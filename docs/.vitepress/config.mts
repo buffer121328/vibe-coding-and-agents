@@ -35,13 +35,14 @@ function chapterGroup(dir: string) {
   return { text: dir.replace(/^\d{2}_/, ''), items }
 }
 
-// 学习路径五大类（与根 README「章节导览：按学习路径分类」保持一致）
+// 学习路径六大类（与根 README「章节导览：按学习路径分类」保持一致）
 const categories = [
   { text: '🧭 入门概念', full: '🧭 入门概念（打地基）', link: '/01_发展之路/', prefixes: ['01_', '02_', '03_'] },
   { text: '🛠️ 主流工具实战', full: '🛠️ 主流工具实战（多备几把趁手的刀）', link: '/04_Dify实战/', prefixes: ['04_', '05_', '06_', '07_'] },
   { text: '🏭 主流 Agent 框架', full: '🏭 主流 Agent 框架（底层实现、框架编排与知识库工程）', link: '/08_手搓Agent/', prefixes: ['08_', '09_', '10_', '11_'] },
-  { text: '💆 对 Agent 与 AI 的思考', full: '💆 对 Agent 与 AI 的思考与高效驾驭（认知碰撞与实战指南）', link: '/12_如何做一个自己的项目/', prefixes: ['12_', '13_', '14_'] },
-  { text: '🧪 Agent 开发面试题', full: '🧪 Agent 开发面试题（基础内功与业务选型）', link: '/15_面试题/', prefixes: ['15_'] },
+  { text: '🧩 MCP 与 Agent 实战', full: '🧩 MCP 与 Agent 实战（FastMCP 服务与 Pi Agent）', link: '/12_FastMCP搭建MCP服务/', prefixes: ['12_', '13_'] },
+  { text: '💆 对 Agent 与 AI 的思考', full: '💆 对 Agent 与 AI 的思考与高效驾驭（认知碰撞与实战指南）', link: '/14_如何做一个自己的项目/', prefixes: ['14_', '15_', '16_'] },
+  { text: '🧪 Agent 开发面试题', full: '🧪 Agent 开发面试题（基础内功与业务选型）', link: '/17_面试题/', prefixes: ['17_'] },
 ]
 
 // 某个分类的侧边栏（仅该分类下的各章节子页）

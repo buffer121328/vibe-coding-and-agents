@@ -7,6 +7,7 @@ __pycache__/
 .venv/
 venv/
 env/
+*.egg-info/
 
 # 第三方依赖
 node_modules/
@@ -31,6 +32,11 @@ gradio_sessions/
 # s02 清洗演示写的临时脏文档（跑完会删；旧版曾误写成仓库根下的 demo.md）
 11_RAG实战/code/_demo_dirty.md
 11_RAG实战/code/demo.md
+# 11 章 enterprise_kb 的本地跑产物：向量索引、审计/缓存日志、评测报告、界面截图（不入库）
+11_RAG实战/code/enterprise_kb/runtime/
+# 10 章 travel_assistant 的走查截图与 SQLite 备份（本地跑出来的，不入库）
+10_LangGraph搭建工作流/code/travel_assistant/tests/screenshots/
+10_LangGraph搭建工作流/code/travel_assistant/data/app/*.bak-*
 
 # VitePress 文档站：docs 章节内容为 sync 脚本生成的产物（不入库），配置/首页/脚本入库
 docs/[0-9][0-9]_*/
