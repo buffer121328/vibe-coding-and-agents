@@ -1,0 +1,21 @@
+{
+  "name": "pi-agent-chapter-13-examples",
+  "private": true,
+  "type": "module",
+  "description": "第十三章 Pi Agent 教学示例（基线 v1.5.0）",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "lab:trace": "node s18_task_trace.mjs",
+    "lab:context": "node s19_context_lab.mjs",
+    "lab:failure": "node s20_failure_lab.mjs",
+    "test:principles": "node --test s21_principles.test.mjs"
+  },
+  "dependencies": {
+    "@earendil-works/pi-agent-core": "1.5.0",
+    "@earendil-works/pi-coding-agent": "1.5.0",
+    "@earendil-works/pi-ai": "1.5.0",
+    "typebox": "1.3.27"
+  }
+}

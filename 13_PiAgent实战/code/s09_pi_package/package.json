@@ -1,0 +1,18 @@
+{
+  "name": "pi-repo-toolkit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "s09 —— 13.9 最小 Pi 包：扩展 + 技能 + 提示模板 + 主题",
+  "keywords": ["pi-package"],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "pi": {
+    "extensions": ["./extensions/*.ts"],
+    "skills": ["./skills"],
+    "prompts": ["./prompts/*.md"],
+    "themes": ["./themes/*.json"]
+  }
+}

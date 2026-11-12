@@ -1,0 +1,11 @@
+# 本章的真实 .env 是密码文件，不进版本库；模板 .env.example 要保留。
+.env
+.env.*
+!.env.example
+
+# npm 依赖
+node_modules/
+
+# Pi 会话与日志
+.pi/
+*.jsonl

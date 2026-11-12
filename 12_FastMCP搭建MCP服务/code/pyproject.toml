@@ -1,0 +1,26 @@
+[project]
+name = "fastmcp-ch12"
+version = "0.1.0"
+description = "第十二章 FastMCP 全站示例"
+requires-python = ">=3.10"
+dependencies = [
+    "fastmcp==4.1.6",
+]
+
+[project.optional-dependencies]
+apps = [
+    "fastmcp[apps]==4.1.6",
+]
+tasks = [
+    "fastmcp[tasks]==4.1.6",
+]
+openapi = [
+    "httpx2>=2.13",
+]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+]
+
+[tool.uv]
+package = false

@@ -1,0 +1,9 @@
+{
+  "entrypoint": "s01_my_server.py:mcp",
+  "dependencies": [
+    "fastmcp==4.1.6"
+  ],
+  "env": {
+    "LOG_LEVEL": "INFO"
+  }
+}
