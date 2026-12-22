@@ -1,77 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 857.1279999999999 1209.3449999999998" width="857.1279999999999" height="1209.3449999999998" style="--bg:#eff1f5;--fg:#4c4f69;--line:#9ca0b0;--accent:#8839ef;--muted:#9ca0b0;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<polyline class="edge" data-from="Start" data-to="Q1" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="347.3325,72.9 347.3325,128.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Q1" data-to="RAG" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="是" points="296.2033333333333,384.5458333333333 296.2033333333333,921.445 157.01,921.445 157.01,1009.745" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Q1" data-to="Q2" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="否" points="398.46166666666664,384.5458333333333 398.46166666666664,447.67499999999995 537.655,447.67499999999995 537.655,535.975" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Q2" data-to="SFT" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="是" points="462.44333333333327,912.0333333333333 462.44333333333327,1031.245 391.49399999999997,1031.245 391.49399999999997,1119.5449999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Q2" data-to="Prompt" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="否" points="612.8666666666666,912.0333333333334 612.8666666666666,1031.245 683.8159999999999,1031.245 683.8159999999999,1119.5449999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="Q1" data-to="RAG" data-label="是">
-  <rect x="142.01" y="928.445" width="29.53" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="156.77499999999998" y="943.595" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">是</text>
-</g>
-<g class="edge-label" data-from="Q1" data-to="Q2" data-label="否">
-  <rect x="522.655" y="454.67499999999995" width="29.53" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="537.42" y="469.82499999999993" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">否</text>
-</g>
-<g class="edge-label" data-from="Q2" data-to="SFT" data-label="是">
-  <rect x="376.49399999999997" y="1038.245" width="29.53" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="391.25899999999996" y="1053.395" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">是</text>
-</g>
-<g class="edge-label" data-from="Q2" data-to="Prompt" data-label="否">
-  <rect x="668.8159999999999" y="1038.245" width="29.53" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="683.5809999999999" y="1053.395" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">否</text>
-</g>
-<g class="node" data-id="Start" data-label="业务需求：需要大模型具备专业能力" data-shape="rectangle">
-  <rect x="207.7975" y="36" width="279.06999999999994" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="347.3325" y="54.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">业务需求：需要大模型具备专业能力</text>
-</g>
-<g class="node" data-id="Q1" data-label="需要引入外部最新/海量动态知识库？" data-shape="diamond">
-  <polygon points="347.3325,128.90000000000003 500.71999999999997,282.2875 347.3325,435.675 193.945,282.2875" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="347.3325" y="282.2875" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">需要引入外部最新/海量动态知识库？</text>
-</g>
-<g class="node" data-id="RAG" data-label="首选 RAG 知识库检索增强
-(开卷翻书，解决幻觉与时效性)" data-shape="rectangle">
-  <rect x="36" y="1009.745" width="242.01999999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="157.01" y="1036.645" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="157.01" dy="-3.9000000000000012">首选 RAG 知识库检索增强</tspan><tspan x="157.01" dy="16.900000000000002">(开卷翻书，解决幻觉与时效性)</tspan></text>
-</g>
-<g class="node" data-id="Q2" data-label="需要定制特定的输出格式、严谨口吻或掌握特定任务逻辑？" data-shape="diamond">
-  <polygon points="537.655,535.975 763.29,761.61 537.655,987.245 312.02,761.61" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="537.655" y="761.61" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">需要定制特定的输出格式、严谨口吻或掌握特定任务逻辑？</text>
-</g>
-<g class="node" data-id="SFT" data-label="选择 垂直微调 SFT / LoRA
-(专科深造，内化固定推理模式)" data-shape="rectangle">
-  <rect x="270.484" y="1119.5449999999998" width="242.01999999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="391.49399999999997" y="1146.445" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="391.49399999999997" dy="-3.9000000000000012">选择 垂直微调 SFT / LoRA</tspan><tspan x="391.49399999999997" dy="16.900000000000002">(专科深造，内化固定推理模式)</tspan></text>
-</g>
-<g class="node" data-id="Prompt" data-label="选择 提示词工程 (Few-Shot Prompting)
-(成本最低，极速验证)" data-shape="rectangle">
-  <rect x="546.5039999999999" y="1119.5449999999998" width="274.6239999999999" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="683.8159999999998" y="1146.445" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="683.8159999999998" dy="-3.9000000000000012">选择 提示词工程 (Few-Shot Prompting)</tspan><tspan x="683.8159999999998" dy="16.900000000000002">(成本最低，极速验证)</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 998 587" width="998" height="587" role="img" aria-label="04-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="998" height="587" fill="#FCF9F2" />
+  <rect width="998" height="587" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="982" height="571" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <path d="M 213 95 Q 212.6 133.4 213 171" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 208.1 162.5 L 213 171 L 217.9 162.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 213 249 Q 213 284.3 213 319" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 208.1 310.5 L 213 319 L 217.9 310.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 213 249 Q 213.4 259.5 213 270 Q 213 282 225 282 Q 447.9 282.4 683 282 Q 695 282 695 294 Q 695.3 300.9 695 319" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 690.1 310.5 L 695 319 L 699.9 310.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 695 397 Q 694.9 407.5 695 418 Q 695 430 683 430 Q 460.4 430 225 430 Q 213 430 213 442 Q 213.2 448.6 213 467" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 208.1 458.5 L 213 467 L 217.9 458.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 695 397 Q 695.3 431.9 695 467" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 690.1 458.5 L 695 467 L 699.9 458.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="Start" data-shape="rectangle">
+  <rect x="85" y="50" width="264" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 90.9 46.2 Q 213 46.6 334.8 46.2 Q 344.9 46.2 345.2 56.1 Q 345.5 69.5 345.1 83.2 Q 344.8 92.8 334.9 93 Q 213 92.7 91.1 93.1 Q 80.8 92.8 81 83.1 Q 80.4 69.5 81.3 55.8 Q 81 45.9 90.9 46.1 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="91" y="49" width="244" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 90.9 46.2 Q 213 46.6 334.8 46.2 Q 344.9 46.2 345.2 56.1 Q 345.5 69.5 345.1 83.2 Q 344.8 92.8 334.9 93 Q 213 92.7 91.1 93.1 Q 80.8 92.8 81 83.1 Q 80.4 69.5 81.3 55.8 Q 81 45.9 90.9 46.1 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 91 45.9 Q 213 46.3 335.2 46.2 Q 345.3 46 344.7 56 Q 344.7 69.5 345.2 82.9 Q 345 92.7 335.2 93.3 Q 213 92.5 90.8 93.1 Q 80.9 92.8 80.9 82.7 Q 81 69.5 81 55.7 Q 81.1 45.7 91.3 46 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="213" y="74" text-anchor="middle" font-size="13">业务需求：需要大模型具备专业能力</text>
+  </g>
+  <g class="node" data-id="Q1" data-shape="diamond">
+  <path d="M 216 170 L 393 211 L 216 252 L 39 211 Z" fill="#B7E0D1" stroke="#B7E0D1" stroke-width="6" stroke-linejoin="round" />
+  <path d="M 213.4 166.4 Q 301.4 187.2 390.1 207.9 Q 301.3 228.2 212.9 248.8 Q 125 227.9 36.7 208.4 Q 125.1 188 213.4 166.4 Z" fill="#DFF3EC" stroke="#246A5A" stroke-width="1.9" stroke-linejoin="round" />
+  <path d="M 213.3 167.4 Q 301.6 187.1 390.1 207.9 Q 301.7 228.5 213.6 248.7 Q 124.2 228.8 36.5 208.7 Q 124.7 187.7 213.3 167.4 Z" fill="none" stroke="#246A5A" stroke-width="0.9" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="213" y="212.5" text-anchor="middle" font-size="13">需要引入外部最新/海量动态知识库？</text>
+  </g>
+  <g class="node" data-id="RAG" data-shape="rectangle">
+  <rect x="116.5" y="327" width="201" height="66" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 122.7 322.9 Q 213 322.9 303.3 323 Q 313.7 323.2 313.7 333.2 Q 313.6 356 313.2 379 Q 313.7 388.7 303.7 389.3 Q 213 388.8 122.4 388.9 Q 112.4 389 112.3 379.1 Q 112.1 356 112.6 332.9 Q 112.7 323.3 122.3 323.2 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="122.5" y="326" width="181" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 122.7 322.9 Q 213 322.9 303.3 323 Q 313.7 323.2 313.7 333.2 Q 313.6 356 313.2 379 Q 313.7 388.7 303.7 389.3 Q 213 388.8 122.4 388.9 Q 112.4 389 112.3 379.1 Q 112.1 356 112.6 332.9 Q 112.7 323.3 122.3 323.2 Z" fill="none" stroke="#9C6A0F" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 122.8 323.3 Q 213 322.4 303.6 322.9 Q 313.8 322.9 313.2 332.8 Q 313.1 356 313.4 378.7 Q 313.2 389.1 303.7 388.7 Q 213 389.6 122.5 389 Q 112.4 389 112.3 378.7 Q 111.8 356 112.7 333 Q 112.8 322.8 122.5 323 Z" fill="none" stroke="#9C6A0F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="213" y="351" text-anchor="middle" font-size="13">首选 RAG 知识库检索增强</text>
+    <text class="sk-sub" x="213" y="370" text-anchor="middle" font-size="11.4">(开卷翻书，解决幻觉与时效性)</text>
+  </g>
+  <g class="node" data-id="Q2" data-shape="diamond">
+  <path d="M 698 318 L 959 359 L 698 400 L 437 359 Z" fill="#D8C6F0" stroke="#D8C6F0" stroke-width="6" stroke-linejoin="round" />
+  <path d="M 694.4 314.4 Q 824.2 334.8 955.4 355.8 Q 825.3 377.3 694.3 397.2 Q 564.4 376.1 434.3 355.6 Q 564.1 335.1 694.4 314.4 Z" fill="#EFE7FA" stroke="#5F4294" stroke-width="1.9" stroke-linejoin="round" />
+  <path d="M 695.8 315.2 Q 826.3 334.5 956.4 355.2 Q 826.6 376.1 695.7 396.6 Q 564.8 375.7 433.2 355.9 Q 564.5 336.1 695.8 315.2 Z" fill="none" stroke="#5F4294" stroke-width="0.9" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="695" y="360.5" text-anchor="middle" font-size="13">需要定制特定的输出格式、严谨口吻或掌握特定任务逻辑？</text>
+  </g>
+  <g class="node" data-id="SFT" data-shape="rectangle">
+  <rect x="112" y="475" width="210" height="66" rx="10" ry="10" fill="#F2C5BB" />
+  <path d="M 117.9 470.8 Q 213 470.9 307.9 470.7 Q 318.1 470.9 317.8 481.2 Q 317.7 504 318 527 Q 317.9 537 308.1 537 Q 213 536.6 118.2 537.2 Q 108.2 537.1 107.9 527.1 Q 108.2 504 108.2 481.2 Q 108.3 471 118.1 470.7 Z" fill="#FDE6E1" stroke="none" />
+  <rect x="118" y="474" width="190" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 117.9 470.8 Q 213 470.9 307.9 470.7 Q 318.1 470.9 317.8 481.2 Q 317.7 504 318 527 Q 317.9 537 308.1 537 Q 213 536.6 118.2 537.2 Q 108.2 537.1 107.9 527.1 Q 108.2 504 108.2 481.2 Q 108.3 471 118.1 470.7 Z" fill="none" stroke="#A84232" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 118.1 470.8 Q 213 471.4 308 471.1 Q 318.1 471 317.7 481 Q 317.6 504 318.4 527 Q 318.3 536.7 307.8 537.1 Q 213 537.2 118.2 537.3 Q 108.1 536.8 107.9 526.9 Q 107.7 504 107.7 480.8 Q 107.7 471 118.1 471 Z" fill="none" stroke="#A84232" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="213" y="499" text-anchor="middle" font-size="13">选择 垂直微调 SFT / LoRA</text>
+    <text class="sk-sub" x="213" y="518" text-anchor="middle" font-size="11.4">(专科深造，内化固定推理模式)</text>
+  </g>
+  <g class="node" data-id="Prompt" data-shape="rectangle">
+  <rect x="553.5" y="475" width="291" height="66" rx="10" ry="10" fill="#CFD7E2" />
+  <path d="M 559.3 471.1 Q 695 470.6 830.7 471.2 Q 840.7 470.9 840.6 481.1 Q 840.6 504 840.8 526.8 Q 840.3 536.7 830.4 537.1 Q 695 537.1 559.5 536.8 Q 549.7 537.1 549.2 526.9 Q 549.5 504 549.6 481 Q 549.3 470.8 559.4 470.7 Z" fill="#EEF1F5" stroke="none" />
+  <rect x="559.5" y="474" width="271" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 559.3 471.1 Q 695 470.6 830.7 471.2 Q 840.7 470.9 840.6 481.1 Q 840.6 504 840.8 526.8 Q 840.3 536.7 830.4 537.1 Q 695 537.1 559.5 536.8 Q 549.7 537.1 549.2 526.9 Q 549.5 504 549.6 481 Q 549.3 470.8 559.4 470.7 Z" fill="none" stroke="#475569" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 559.2 471.1 Q 695 470.6 830.5 471.3 Q 840.8 471.2 840.2 480.9 Q 840.9 504 840.7 526.9 Q 840.4 536.8 830.7 536.7 Q 695 536.3 559.8 537 Q 549.6 536.9 549.4 527.3 Q 550.1 504 549.7 480.9 Q 549.3 470.9 559.2 470.7 Z" fill="none" stroke="#475569" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="695" y="499" text-anchor="middle" font-size="13">选择 提示词工程 (Few-Shot Prompting)</text>
+    <text class="sk-sub" x="695" y="518" text-anchor="middle" font-size="11.4">(成本最低，极速验证)</text>
+  </g>
+  <g class="edge-label">
+    <rect x="198.1" y="273" width="29.8" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="213" y="288" text-anchor="middle" font-size="11.4">是</text>
+  </g>
+  <g class="edge-label">
+    <rect x="439.1" y="271" width="29.8" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="454" y="286" text-anchor="middle" font-size="11.4">否</text>
+  </g>
+  <g class="edge-label">
+    <rect x="439.1" y="419" width="29.8" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="454" y="434" text-anchor="middle" font-size="11.4">是</text>
+  </g>
+  <g class="edge-label">
+    <rect x="680.1" y="421" width="29.8" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="695" y="436" text-anchor="middle" font-size="11.4">否</text>
+  </g>
 </svg>

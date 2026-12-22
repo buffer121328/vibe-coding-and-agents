@@ -1,73 +1,93 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 338.61 720.8" width="338.61" height="720.8" style="--bg:#eff1f5;--fg:#4c4f69;--line:#9ca0b0;--accent:#8839ef;--muted:#9ca0b0;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="M1" data-label="1. 优质合规公开源挖掘">
-  <rect x="36" y="36" width="236.22899999999996" height="130.7" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="36" y="36" width="236.22899999999996" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="48" y="50" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">1. 优质合规公开源挖掘</text>
-</g>
-<g class="subgraph" data-id="M2" data-label="2. AI 扩增 + 人工注脏质检">
-  <rect x="36" y="208.69999999999996" width="264.38699999999994" height="130.7" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="36" y="208.69999999999996" width="264.38699999999994" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="48" y="222.69999999999996" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">2. AI 扩增 + 人工注脏质检</text>
-</g>
-<g class="subgraph" data-id="M3" data-label="3. 超窄切口垂直场景策略">
-  <rect x="36" y="381.4" width="257.71799999999996" height="130.7" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="36" y="381.4" width="257.71799999999996" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="48" y="395.4" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">3. 超窄切口垂直场景策略</text>
-</g>
-<g class="subgraph" data-id="M4" data-label="4. 实时动态外挂 (Real-time MCP)">
-  <rect x="36" y="554.0999999999999" width="266.61" height="130.7" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="36" y="554.0999999999999" width="266.61" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="48" y="568.0999999999999" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">4. 实时动态外挂 (Real-time MCP)</text>
-</g>
-<g class="node" data-id="A1" data-label="Hugging Face Datasets
-ModelScope 魔搭社区
-Kaggle 真实比赛脱敏数据" data-shape="rectangle">
-  <rect x="52" y="80" width="204.22899999999996" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="154.11449999999996" y="115.35" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="154.11449999999996" dy="-12.350000000000001">Hugging Face Datasets</tspan><tspan x="154.11449999999996" dy="16.900000000000002">ModelScope 魔搭社区</tspan><tspan x="154.11449999999996" dy="16.900000000000002">Kaggle 真实比赛脱敏数据</tspan></text>
-</g>
-<g class="node" data-id="A2" data-label="AI 生成骨架数据
-人工注入 15% 错别字/口语噪声
-自制极端长尾异常案例库" data-shape="rectangle">
-  <rect x="52" y="252.69999999999996" width="232.38699999999997" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="168.19349999999997" y="288.04999999999995" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="168.19349999999997" dy="-12.350000000000001">AI 生成骨架数据</tspan><tspan x="168.19349999999997" dy="16.900000000000002">人工注入 15% 错别字/口语噪声</tspan><tspan x="168.19349999999997" dy="16.900000000000002">自制极端长尾异常案例库</tspan></text>
-</g>
-<g class="node" data-id="A3" data-label="不做'通用法律助手'
-做'二手车过户合同纠纷分析'
-场景越窄，数据越容易打透" data-shape="rectangle">
-  <rect x="52" y="425.4" width="225.71799999999996" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="164.85899999999998" y="460.75" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="164.85899999999998" dy="-12.350000000000001">不做&#39;通用法律助手&#39;</tspan><tspan x="164.85899999999998" dy="16.900000000000002">做&#39;二手车过户合同纠纷分析&#39;</tspan><tspan x="164.85899999999998" dy="16.900000000000002">场景越窄，数据越容易打透</tspan></text>
-</g>
-<g class="node" data-id="A4" data-label="外挂高德/谷歌实时地图 API
-实时天气与航班动态接口
-用实时检索弥补静态数据不足" data-shape="rectangle">
-  <rect x="52" y="598.0999999999999" width="234.60999999999999" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="169.305" y="633.4499999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="169.305" dy="-12.350000000000001">外挂高德/谷歌实时地图 API</tspan><tspan x="169.305" dy="16.900000000000002">实时天气与航班动态接口</tspan><tspan x="169.305" dy="16.900000000000002">用实时检索弥补静态数据不足</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 352 662" width="352" height="662" role="img" aria-label="03-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="352" height="662" fill="#FCF9F2" />
+  <rect width="352" height="662" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="336" height="646" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="M1">
+  <path d="M 55.7 52.2 Q 160.5 51.3 264.9 52.1 Q 278.8 52.3 278.6 65.7 Q 279.4 121.5 279 176.8 Q 279.1 190.7 265.3 190.8 Q 160.5 190.7 55.9 191 Q 42.3 191.1 41.9 176.8 Q 42.3 121.5 42 65.7 Q 42.2 52 55.7 52.2 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 55.7 52.2 Q 160.5 51.3 264.9 52.1 Q 278.8 52.3 278.6 65.7 Q 279.4 121.5 279 176.8 Q 279.1 190.7 265.3 190.8 Q 160.5 190.7 55.9 191 Q 42.3 191.1 41.9 176.8 Q 42.3 121.5 42 65.7 Q 42.2 52 55.7 52.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="M2">
+  <path d="M 55.7 192.8 Q 166 192.9 275.9 192.9 Q 289.8 192.7 289.9 206.8 Q 289.9 262.5 289.7 317.7 Q 290.1 331.9 276.2 332.2 Q 166 332.1 55.7 331.6 Q 41.9 331.9 41.8 318 Q 42.3 262.5 41.7 206.8 Q 42.1 192.7 55.9 193.2 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 55.7 192.8 Q 166 192.9 275.9 192.9 Q 289.8 192.7 289.9 206.8 Q 289.9 262.5 289.7 317.7 Q 290.1 331.9 276.2 332.2 Q 166 332.1 55.7 331.6 Q 41.9 331.9 41.8 318 Q 42.3 262.5 41.7 206.8 Q 42.1 192.7 55.9 193.2 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="M3">
+  <path d="M 56.1 333.9 Q 157 333.6 257.8 334.2 Q 271.9 333.7 271.8 348 Q 271.3 403.5 272 459.2 Q 272.3 473.2 258 473.3 Q 157 473.3 55.8 472.9 Q 42 472.7 42.3 458.8 Q 41.8 403.5 41.8 347.8 Q 42.2 333.7 56.2 333.6 Z" fill="#fdf6e3" stroke="none" />
+  <path d="M 56.1 333.9 Q 157 333.6 257.8 334.2 Q 271.9 333.7 271.8 348 Q 271.3 403.5 272 459.2 Q 272.3 473.2 258 473.3 Q 157 473.3 55.8 472.9 Q 42 472.7 42.3 458.8 Q 41.8 403.5 41.8 347.8 Q 42.2 333.7 56.2 333.6 Z" fill="none" stroke="#9C6A0F" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="M4">
+  <path d="M 56.2 475 Q 173 474.5 290.3 474.7 Q 304 474.8 303.6 488.8 Q 303.3 544.5 304.3 600 Q 303.7 614.1 290.2 614 Q 173 614.5 56.2 614.3 Q 42.1 614 41.7 599.8 Q 42 544.5 42.2 489.2 Q 42.3 474.9 56.1 474.7 Z" fill="#f7f1f5" stroke="none" />
+  <path d="M 56.2 475 Q 173 474.5 290.3 474.7 Q 304 474.8 303.6 488.8 Q 303.3 544.5 304.3 600 Q 303.7 614.1 290.2 614 Q 173 614.5 56.2 614.3 Q 42.1 614 41.7 599.8 Q 42 544.5 42.2 489.2 Q 42.3 474.9 56.1 474.7 Z" fill="none" stroke="#5F4294" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="node" data-id="A1" data-shape="rectangle">
+  <rect x="68" y="90" width="193" height="85" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 73.9 86.2 Q 160.5 86 246.8 85.8 Q 256.8 85.9 256.9 96.2 Q 257.5 128.5 257.1 161.2 Q 257.2 171 246.9 171 Q 160.5 171.2 73.8 171.3 Q 64 171.3 64.1 161 Q 64.2 128.5 63.9 95.9 Q 64.1 86.2 73.8 85.9 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="89" width="173" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.9 86.2 Q 160.5 86 246.8 85.8 Q 256.8 85.9 256.9 96.2 Q 257.5 128.5 257.1 161.2 Q 257.2 171 246.9 171 Q 160.5 171.2 73.8 171.3 Q 64 171.3 64.1 161 Q 64.2 128.5 63.9 95.9 Q 64.1 86.2 73.8 85.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.7 86.3 Q 160.5 85.6 246.9 86.1 Q 256.8 86.1 257.4 96 Q 256.6 128.5 256.9 161 Q 257.3 170.9 247.1 171.3 Q 160.5 170.6 74.3 171.3 Q 64.1 171 64.3 160.9 Q 64 128.5 63.6 96.2 Q 64.2 86.1 74.3 85.8 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="160.5" y="114" text-anchor="middle" font-size="13">Hugging Face Datasets</text>
+    <text class="sk-sub" x="160.5" y="133" text-anchor="middle" font-size="11.4">ModelScope 魔搭社区</text>
+    <text class="sk-sub" x="160.5" y="152" text-anchor="middle" font-size="11.4">Kaggle 真实比赛脱敏数据</text>
+  </g>
+  <g class="node" data-id="A2" data-shape="rectangle">
+  <rect x="68" y="231" width="204" height="85" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 73.8 227 Q 166 226.4 257.9 227.1 Q 268.1 227 268.2 237 Q 268.2 269.5 267.9 302.2 Q 268.1 311.8 258 311.9 Q 166 312 73.8 311.7 Q 64.1 311.9 64.2 302.1 Q 64.6 269.5 64 237.2 Q 64.2 226.9 74.2 227.1 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="74" y="230" width="184" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.8 227 Q 166 226.4 257.9 227.1 Q 268.1 227 268.2 237 Q 268.2 269.5 267.9 302.2 Q 268.1 311.8 258 311.9 Q 166 312 73.8 311.7 Q 64.1 311.9 64.2 302.1 Q 64.6 269.5 64 237.2 Q 64.2 226.9 74.2 227.1 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.9 226.9 Q 166 227.5 258.3 227.1 Q 268.2 226.8 268.2 237.1 Q 268.7 269.5 268.1 301.9 Q 267.7 311.8 257.7 312.1 Q 166 312.2 74.1 311.7 Q 64.2 312.3 63.8 302 Q 63.9 269.5 63.8 237.3 Q 64 226.8 74.3 227.2 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="166" y="255" text-anchor="middle" font-size="13">AI 生成骨架数据</text>
+    <text class="sk-sub" x="166" y="274" text-anchor="middle" font-size="11.4">人工注入 15% 错别字/口语噪声</text>
+    <text class="sk-sub" x="166" y="293" text-anchor="middle" font-size="11.4">自制极端长尾异常案例库</text>
+  </g>
+  <g class="node" data-id="A3" data-shape="rectangle">
+  <rect x="68" y="372" width="186" height="85" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 74 368.2 Q 157 367.4 240.1 368.3 Q 250.1 368.1 250.3 378 Q 250 410.5 250 442.8 Q 249.7 453 240 452.8 Q 157 453.6 73.9 453.1 Q 64.3 453.1 63.9 443.2 Q 63.7 410.5 64.2 378.1 Q 64 368 73.8 367.7 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="74" y="371" width="166" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74 368.2 Q 157 367.4 240.1 368.3 Q 250.1 368.1 250.3 378 Q 250 410.5 250 442.8 Q 249.7 453 240 452.8 Q 157 453.6 73.9 453.1 Q 64.3 453.1 63.9 443.2 Q 63.7 410.5 64.2 378.1 Q 64 368 73.8 367.7 Z" fill="none" stroke="#9C6A0F" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74 367.7 Q 157 367.6 239.8 367.9 Q 250 368.2 250 378.2 Q 249.8 410.5 250.3 443 Q 250.1 452.7 239.8 453 Q 157 452.5 74 453 Q 64 452.7 64.1 443.2 Q 64.1 410.5 64.3 377.7 Q 64.1 368 74.2 367.7 Z" fill="none" stroke="#9C6A0F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="157" y="396" text-anchor="middle" font-size="13">不做'通用法律助手'</text>
+    <text class="sk-sub" x="157" y="415" text-anchor="middle" font-size="11.4">做'二手车过户合同纠纷分析'</text>
+    <text class="sk-sub" x="157" y="434" text-anchor="middle" font-size="11.4">场景越窄，数据越容易打透</text>
+  </g>
+  <g class="node" data-id="A4" data-shape="rectangle">
+  <rect x="68" y="513" width="218" height="85" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 73.8 509.3 Q 173 508.5 272 509.2 Q 282.3 509.1 281.9 519 Q 281.5 551.5 282 584.1 Q 282.1 594 271.8 594.2 Q 173 593.5 73.9 594 Q 64 594 63.9 583.8 Q 63.8 551.5 64 518.8 Q 63.8 509.2 73.8 509.2 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="74" y="512" width="198" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.8 509.3 Q 173 508.5 272 509.2 Q 282.3 509.1 281.9 519 Q 281.5 551.5 282 584.1 Q 282.1 594 271.8 594.2 Q 173 593.5 73.9 594 Q 64 594 63.9 583.8 Q 63.8 551.5 64 518.8 Q 63.8 509.2 73.8 509.2 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74 508.7 Q 173 509.7 272.1 508.6 Q 281.7 508.8 281.8 518.9 Q 281.7 551.5 281.9 584 Q 281.7 593.8 272.1 594.2 Q 173 594.1 74.1 593.9 Q 63.9 594.3 64.1 583.7 Q 63.8 551.5 63.9 519.2 Q 64.1 509.3 73.8 509.3 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="173" y="537" text-anchor="middle" font-size="13">外挂高德/谷歌实时地图 API</text>
+    <text class="sk-sub" x="173" y="556" text-anchor="middle" font-size="11.4">实时天气与航班动态接口</text>
+    <text class="sk-sub" x="173" y="575" text-anchor="middle" font-size="11.4">用实时检索弥补静态数据不足</text>
+  </g>
+  <g class="subgraph-tape" data-id="M1">
+    <rect x="60" y="41" width="168.4" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="168.4" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="142.2" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">1. 优质合规公开源挖掘</text>
+  </g>
+  <g class="subgraph-tape" data-id="M2">
+    <rect x="60" y="182" width="192.3" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="58" y="180" width="192.3" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="154.1" y="196.8" text-anchor="middle" font-size="12.4" fill="#246A5A">2. AI 扩增 + 人工注脏质检</text>
+  </g>
+  <g class="subgraph-tape" data-id="M3">
+    <rect x="60" y="323" width="182.1" height="25" rx="7" fill="#F2DC9B" opacity="0.65" />
+    <rect x="58" y="321" width="182.1" height="25" rx="7" fill="#FCE9B1" stroke="#9C6A0F" stroke-width="1.4" />
+    <text class="sk-title" x="149.1" y="337.8" text-anchor="middle" font-size="12.4" fill="#9C6A0F">3. 超窄切口垂直场景策略</text>
+  </g>
+  <g class="subgraph-tape" data-id="M4">
+    <rect x="60" y="464" width="236.8" height="25" rx="7" fill="#D8C6F0" opacity="0.65" />
+    <rect x="58" y="462" width="236.8" height="25" rx="7" fill="#E4D6F6" stroke="#5F4294" stroke-width="1.4" />
+    <text class="sk-title" x="176.4" y="478.8" text-anchor="middle" font-size="12.4" fill="#5F4294">4. 实时动态外挂 (Real-time MCP)</text>
+  </g>
 </svg>

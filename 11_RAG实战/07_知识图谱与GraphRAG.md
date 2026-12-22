@@ -13,7 +13,7 @@
 <!-- 图表源文件：img/diagrams/07-diagram-01.mmd；视觉风格：Linear 紫色科技感 -->
 <p align="center">
   <a href="img/diagrams/07-diagram-01.svg">
-    <img src="img/diagrams/07-diagram-01.svg" alt="🩹 痛点：向量 RAG 的“一叶障目”" width="760">
+    <img src="img/diagrams/07-diagram-01.svg" alt="🩹 痛点：向量 RAG 的“一叶障目”" width="920" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -28,7 +28,7 @@
 <!-- 图表源文件：img/diagrams/07-diagram-02.mmd；视觉风格：GitHub Dark -->
 <p align="center">
   <a href="img/diagrams/07-diagram-02.svg">
-    <img src="img/diagrams/07-diagram-02.svg" alt="💡 思路：微软 GraphRAG 的四步流水线" width="760">
+    <img src="img/diagrams/07-diagram-02.svg" alt="💡 思路：微软 GraphRAG 的四步流水线" width="784" style="max-width:100%;height:auto;">
   </a>
 </p>
 

@@ -1,84 +1,107 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 417.746 872.0999999999999" width="417.746" height="872.0999999999999" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="S1" data-label="1. 工作区 (Working Tree)">
-  <rect x="90.388" y="40" width="236.96999999999997" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="90.388" y="40" width="236.96999999999997" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="102.388" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">1. 工作区 (Working Tree)</text>
-</g>
-<g class="subgraph" data-id="S2" data-label="2. 暂存区 (Staging Area)">
-  <rect x="55.56100000000001" y="266.1" width="306.62399999999997" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="55.56100000000001" y="266.1" width="306.62399999999997" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="67.561" y="280.1" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">2. 暂存区 (Staging Area)</text>
-</g>
-<g class="subgraph" data-id="S3" data-label="3. 本地仓库 (Local Repo)">
-  <rect x="40" y="492.20000000000005" width="337.746" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="492.20000000000005" width="337.746" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="506.20000000000005" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">3. 本地仓库 (Local Repo)</text>
-</g>
-<g class="subgraph" data-id="S4" data-label="4. 远程仓库 (GitHub)">
-  <rect x="66.67599999999999" y="718.3" width="284.394" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="66.67599999999999" y="718.3" width="284.394" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="78.67599999999999" y="732.3" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">4. 远程仓库 (GitHub)</text>
-</g>
-<polyline class="edge" data-from="W" data-to="S" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="git add" points="208.873,137.8 208.873,310.1" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="S" data-to="L" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="git commit" points="208.873,363.90000000000003 208.873,536.2" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="L" data-to="R" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="git push" points="208.873,590 208.873,762.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="W" data-to="S" data-label="git add">
-  <rect x="184.873" y="194.8" width="47.944" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="208.845" y="209.95000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">git add</text>
-</g>
-<g class="edge-label" data-from="S" data-to="L" data-label="git commit">
-  <rect x="177.873" y="420.90000000000003" width="61.01200000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="208.379" y="436.05" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">git commit</text>
-</g>
-<g class="edge-label" data-from="L" data-to="R" data-label="git push">
-  <rect x="181.873" y="647" width="53.884" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="208.815" y="662.15" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">git push</text>
-</g>
-<g class="node" data-id="W" data-label="你的办公桌
-随时在上面写字涂改代码" data-shape="rectangle">
-  <rect x="106.388" y="84" width="204.96999999999997" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="208.873" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="208.873" dy="-3.9000000000000012">你的办公桌</tspan><tspan x="208.873" dy="16.900000000000002">随时在上面写字涂改代码</tspan></text>
-</g>
-<g class="node" data-id="S" data-label="打包快递纸箱
-执行 git add：把满意的修改装进纸箱" data-shape="rectangle">
-  <rect x="71.561" y="310.1" width="274.62399999999997" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="208.873" y="337" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="208.873" dy="-3.9000000000000012">打包快递纸箱</tspan><tspan x="208.873" dy="16.900000000000002">执行 git add：把满意的修改装进纸箱</tspan></text>
-</g>
-<g class="node" data-id="L" data-label="自家地下室货架
-执行 git commit：给纸箱贴上封条编号存档" data-shape="rectangle">
-  <rect x="56" y="536.2" width="305.746" height="53.800000000000004" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="208.873" y="563.1" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="208.873" dy="-3.9000000000000012">自家地下室货架</tspan><tspan x="208.873" dy="16.900000000000002">执行 git commit：给纸箱贴上封条编号存档</tspan></text>
-</g>
-<g class="node" data-id="R" data-label="全球云端总仓库
-执行 git push：顺丰寄到云端备份" data-shape="rectangle">
-  <rect x="82.67599999999999" y="762.3" width="252.39399999999998" height="53.800000000000004" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="208.873" y="789.1999999999999" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="208.873" dy="-3.9000000000000012">全球云端总仓库</tspan><tspan x="208.873" dy="16.900000000000002">执行 git push：顺丰寄到云端备份</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 396 1018" width="396" height="1018" role="img" aria-label="02-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="396" height="1018" fill="#FCF9F2" />
+  <rect width="396" height="1018" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="380" height="1002" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="S1">
+  <path d="M 103.6 51.6 Q 195 51.9 286.5 52 Q 300.7 52.1 300.8 66.2 Q 300.6 112 300.3 158.3 Q 300.8 171.9 286.3 171.7 Q 195 171.6 103.3 172.3 Q 89.7 172.2 89.5 157.9 Q 89.9 112 89.7 66.1 Q 89.6 52.1 103.5 51.9 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 103.6 51.6 Q 195 51.9 286.5 52 Q 300.7 52.1 300.8 66.2 Q 300.6 112 300.3 158.3 Q 300.8 171.9 286.3 171.7 Q 195 171.6 103.3 172.3 Q 89.7 172.2 89.5 157.9 Q 89.9 112 89.7 66.1 Q 89.6 52.1 103.5 51.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="S2">
+  <path d="M 70.3 318 Q 195 317.5 319.7 317.7 Q 333.4 317.8 333.8 332 Q 334.1 378 333.4 423.9 Q 333.3 437.8 319.7 437.8 Q 195 438.3 70.2 437.7 Q 56.4 438 56.6 424.2 Q 56.2 378 56.5 332 Q 56.4 318.1 70.5 317.9 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 70.3 318 Q 195 317.5 319.7 317.7 Q 333.4 317.8 333.8 332 Q 334.1 378 333.4 423.9 Q 333.3 437.8 319.7 437.8 Q 195 438.3 70.2 437.7 Q 56.4 438 56.6 424.2 Q 56.2 378 56.5 332 Q 56.4 318.1 70.5 317.9 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="S3">
+  <path d="M 56.3 584 Q 195 584.2 334.3 584.2 Q 348 584 348.1 598.3 Q 347.7 644 347.9 689.9 Q 348.3 704.2 334.2 703.9 Q 195 704 55.8 704.2 Q 42.1 703.9 41.8 690 Q 41.4 644 41.9 597.7 Q 42.1 584.2 56 584.1 Z" fill="#fdf6e3" stroke="none" />
+  <path d="M 56.3 584 Q 195 584.2 334.3 584.2 Q 348 584 348.1 598.3 Q 347.7 644 347.9 689.9 Q 348.3 704.2 334.2 703.9 Q 195 704 55.8 704.2 Q 42.1 703.9 41.8 690 Q 41.4 644 41.9 597.7 Q 42.1 584.2 56 584.1 Z" fill="none" stroke="#9C6A0F" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="S4">
+  <path d="M 79.3 849.7 Q 195 850.2 310.9 849.8 Q 325 850 325.2 863.9 Q 325.5 910 325 956.2 Q 324.7 969.7 310.9 970 Q 195 970.6 78.8 969.6 Q 65 970.1 65.4 955.7 Q 64.5 910 64.8 864.3 Q 65.2 850.2 78.8 849.7 Z" fill="#f7f1f5" stroke="none" />
+  <path d="M 79.3 849.7 Q 195 850.2 310.9 849.8 Q 325 850 325.2 863.9 Q 325.5 910 325 956.2 Q 324.7 969.7 310.9 970 Q 195 970.6 78.8 969.6 Q 65 970.1 65.4 955.7 Q 64.5 910 64.8 864.3 Q 65.2 850.2 78.8 849.7 Z" fill="none" stroke="#5F4294" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 195 154 Q 194.8 250.7 195 348" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 190.1 339.5 L 195 348 L 199.9 339.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 195 420 Q 194.9 517.1 195 614" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 190.1 605.5 L 195 614 L 199.9 605.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 195 686 Q 195 782.7 195 880" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 190.1 871.5 L 195 880 L 199.9 871.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="W" data-shape="rectangle">
+  <rect x="115.5" y="90" width="167" height="66" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 121.6 85.8 Q 195 86.2 268.6 86.2 Q 278.8 86.3 278.6 96.2 Q 279 119 278.8 141.8 Q 278.3 152.1 268.6 151.9 Q 195 151.6 121.3 152.2 Q 111.7 152 111.7 142 Q 110.9 119 111.5 95.8 Q 111.7 85.9 121.3 86.3 Z" fill="#eef4fa" stroke="none" />
+  <rect x="121.5" y="89" width="147" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 121.6 85.8 Q 195 86.2 268.6 86.2 Q 278.8 86.3 278.6 96.2 Q 279 119 278.8 141.8 Q 278.3 152.1 268.6 151.9 Q 195 151.6 121.3 152.2 Q 111.7 152 111.7 142 Q 110.9 119 111.5 95.8 Q 111.7 85.9 121.3 86.3 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 121.5 86.1 Q 195 86.2 268.2 86.4 Q 278.2 86.3 278.7 96.1 Q 278.9 119 278.3 142.1 Q 278.7 151.8 268.7 152.3 Q 195 151.3 121.7 152.4 Q 111.7 152 111.4 141.8 Q 111.7 119 111.9 96.1 Q 111.6 85.8 121.7 85.6 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="195" y="114" text-anchor="middle" font-size="13">你的办公桌</text>
+    <text class="sk-sub" x="195" y="133" text-anchor="middle" font-size="11.4">随时在上面写字涂改代码</text>
+  </g>
+  <g class="node" data-id="S" data-shape="rectangle">
+  <rect x="82.5" y="356" width="233" height="66" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 88.5 351.9 Q 195 352.6 301.4 351.8 Q 311.3 352.2 311.6 361.9 Q 311.7 385 311.7 408 Q 311.7 417.8 301.3 418.3 Q 195 417.7 88.4 418.2 Q 78.7 418.2 78.2 408.2 Q 78.8 385 78.4 361.8 Q 78.2 352.2 88.4 351.7 Z" fill="#edf7f3" stroke="none" />
+  <rect x="88.5" y="355" width="213" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 88.5 351.9 Q 195 352.6 301.4 351.8 Q 311.3 352.2 311.6 361.9 Q 311.7 385 311.7 408 Q 311.7 417.8 301.3 418.3 Q 195 417.7 88.4 418.2 Q 78.7 418.2 78.2 408.2 Q 78.8 385 78.4 361.8 Q 78.2 352.2 88.4 351.7 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 88.5 352.4 Q 195 352.3 301.7 352.3 Q 311.6 352.3 311.7 362.1 Q 311 385 311.5 408.3 Q 311.5 417.8 301.5 417.8 Q 195 418 88.8 418.1 Q 78.5 418 78.8 407.9 Q 78.3 385 78.9 362.3 Q 78.6 352.3 88.6 352.2 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="195" y="380" text-anchor="middle" font-size="13">打包快递纸箱</text>
+    <text class="sk-sub" x="195" y="399" text-anchor="middle" font-size="11.4">执行 git add：把满意的修改装进纸箱</text>
+  </g>
+  <g class="node" data-id="L" data-shape="rectangle">
+  <rect x="68" y="622" width="262" height="66" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 73.8 617.8 Q 195 618 316 617.9 Q 325.8 617.7 325.9 628 Q 325.9 651 326.1 674.2 Q 326.2 684.1 316.1 683.9 Q 195 684 73.9 684.3 Q 64.1 684.1 63.7 673.8 Q 64.4 651 64.1 627.8 Q 64.2 617.8 74 618.2 Z" fill="#fff6e3" stroke="none" />
+  <rect x="74" y="621" width="242" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.8 617.8 Q 195 618 316 617.9 Q 325.8 617.7 325.9 628 Q 325.9 651 326.1 674.2 Q 326.2 684.1 316.1 683.9 Q 195 684 73.9 684.3 Q 64.1 684.1 63.7 673.8 Q 64.4 651 64.1 627.8 Q 64.2 617.8 74 618.2 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.3 618.3 Q 195 617.3 316.2 617.6 Q 326 617.8 326.1 627.9 Q 325.9 651 325.6 674.2 Q 325.8 683.8 315.8 684.1 Q 195 684.8 74.1 684.3 Q 64.2 684.2 64.2 673.8 Q 64.6 651 64.3 627.7 Q 64 618 74.2 618.2 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="195" y="646" text-anchor="middle" font-size="13">自家地下室货架</text>
+    <text class="sk-sub" x="195" y="665" text-anchor="middle" font-size="11.4">执行 git commit：给纸箱贴上封条编号存档</text>
+  </g>
+  <g class="node" data-id="R" data-shape="rectangle">
+  <rect x="91" y="888" width="216" height="66" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 97.2 883.9 Q 195 884.5 293.2 884.2 Q 303.2 884.2 302.8 893.9 Q 303.1 917 302.7 940.1 Q 303.1 949.9 293.2 950.1 Q 195 949.9 96.9 950.2 Q 86.8 950 86.9 940.2 Q 87.3 917 86.9 894 Q 86.9 883.9 96.8 883.9 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="97" y="887" width="196" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 97.2 883.9 Q 195 884.5 293.2 884.2 Q 303.2 884.2 302.8 893.9 Q 303.1 917 302.7 940.1 Q 303.1 949.9 293.2 950.1 Q 195 949.9 96.9 950.2 Q 86.8 950 86.9 940.2 Q 87.3 917 86.9 894 Q 86.9 883.9 96.8 883.9 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 96.7 883.9 Q 195 884.6 293 883.8 Q 302.9 883.8 303.1 893.7 Q 303.2 917 302.8 940 Q 303.2 950.2 292.8 950.4 Q 195 949.4 97.1 949.8 Q 86.7 949.8 86.9 940.2 Q 86.3 917 87.3 893.9 Q 87 883.9 96.8 883.6 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="195" y="912" text-anchor="middle" font-size="13">全球云端总仓库</text>
+    <text class="sk-sub" x="195" y="931" text-anchor="middle" font-size="11.4">执行 git push：顺丰寄到云端备份</text>
+  </g>
+  <g class="subgraph-tape" data-id="S1">
+    <rect x="107.5" y="41" width="187.7" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="105.5" y="39" width="187.7" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="199.4" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">1. 工作区 (Working Tree)</text>
+  </g>
+  <g class="subgraph-tape" data-id="S2">
+    <rect x="74.5" y="307" width="185.5" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="72.5" y="305" width="185.5" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="165.2" y="321.8" text-anchor="middle" font-size="12.4" fill="#246A5A">2. 暂存区 (Staging Area)</text>
+  </g>
+  <g class="subgraph-tape" data-id="S3">
+    <rect x="60" y="573" width="184.3" height="25" rx="7" fill="#F2DC9B" opacity="0.65" />
+    <rect x="58" y="571" width="184.3" height="25" rx="7" fill="#FCE9B1" stroke="#9C6A0F" stroke-width="1.4" />
+    <text class="sk-title" x="150.1" y="587.8" text-anchor="middle" font-size="12.4" fill="#9C6A0F">3. 本地仓库 (Local Repo)</text>
+  </g>
+  <g class="subgraph-tape" data-id="S4">
+    <rect x="83" y="839" width="157.8" height="25" rx="7" fill="#D8C6F0" opacity="0.65" />
+    <rect x="81" y="837" width="157.8" height="25" rx="7" fill="#E4D6F6" stroke="#5F4294" stroke-width="1.4" />
+    <text class="sk-title" x="159.9" y="853.8" text-anchor="middle" font-size="12.4" fill="#5F4294">4. 远程仓库 (GitHub)</text>
+  </g>
+  <g class="edge-label">
+    <rect x="166.2" y="240" width="57.6" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="195" y="255" text-anchor="middle" font-size="11.4">git add</text>
+  </g>
+  <g class="edge-label">
+    <rect x="157.8" y="506" width="74.4" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="195" y="521" text-anchor="middle" font-size="11.4">git commit</text>
+  </g>
+  <g class="edge-label">
+    <rect x="163" y="772" width="64" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="195" y="787" text-anchor="middle" font-size="11.4">git push</text>
+  </g>
 </svg>

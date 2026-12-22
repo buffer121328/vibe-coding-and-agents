@@ -1,78 +1,93 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 879.706 418.29999999999995" width="879.706" height="418.29999999999995" style="--bg:#eff1f5;--fg:#4c4f69;--line:#9ca0b0;--accent:#8839ef;--muted:#9ca0b0;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<polyline class="edge" data-from="Q1" data-to="C" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="本地教学/快速 Demo" points="440.3136666666667,154.06666666666666 440.3136666666667,225.1 109.58600000000001,225.1 109.58600000000001,329.4" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Q1" data-to="P" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="已有 PostgreSQL" points="469.83033333333333,183.5833333333333 469.83033333333333,237.1 300.0205,237.1 300.0205,329.4" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Q1" data-to="Q" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="生产级 / 复杂过滤 / 需混合检索" points="499.34700000000004,213.1 499.34700000000004,329.4" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Q1" data-to="M" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="超 1 亿条 / 需分布式" points="528.8636666666666,183.5833333333334 528.8636666666666,237.1 656.4365,237.1 656.4365,329.4" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Q1" data-to="Pi" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="云端免运维" points="558.3803333333333,154.06666666666675 558.3803333333333,225.1 780.181,225.1 780.181,329.4" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="Q1" data-to="C" data-label="本地教学/快速 Demo">
-  <rect x="49.58600000000001" y="232.1" width="119.81800000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="109.49500000000002" y="247.25" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">本地教学/快速 Demo</text>
-</g>
-<g class="edge-label" data-from="Q1" data-to="P" data-label="已有 PostgreSQL">
-  <rect x="248.52050000000003" y="244.1" width="102.592" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="299.8165" y="259.25" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">已有 PostgreSQL</text>
-</g>
-<g class="edge-label" data-from="Q1" data-to="Q" data-label="生产级 / 复杂过滤 / 需混合检索">
-  <rect x="412.34700000000004" y="264.1" width="173.27800000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="498.98600000000005" y="279.25" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">生产级 / 复杂过滤 / 需混合检索</text>
-</g>
-<g class="edge-label" data-from="Q1" data-to="M" data-label="超 1 亿条 / 需分布式">
-  <rect x="599.4365" y="244.1" width="113.28400000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="656.0785000000001" y="259.25" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">超 1 亿条 / 需分布式</text>
-</g>
-<g class="edge-label" data-from="Q1" data-to="Pi" data-label="云端免运维">
-  <rect x="741.181" y="232.1" width="77.05000000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="779.706" y="247.25" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">云端免运维</text>
-</g>
-<g class="node" data-id="Q1" data-label="数据规模与环境?" data-shape="diamond">
-  <polygon points="499.34700000000004,36 587.897,124.55 499.34700000000004,213.1 410.797,124.55" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="499.34700000000004" y="124.55" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">数据规模与环境?</text>
-</g>
-<g class="node" data-id="C" data-label="Chroma (pip 一键)" data-shape="rectangle">
-  <rect x="36" y="329.4" width="147.17200000000003" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="109.58600000000001" y="347.84999999999997" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Chroma (pip 一键)</text>
-</g>
-<g class="node" data-id="P" data-label="Pgvector (免新集群)" data-shape="rectangle">
-  <rect x="217.17200000000003" y="329.4" width="165.697" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="300.0205" y="347.84999999999997" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Pgvector (免新集群)</text>
-</g>
-<g class="node" data-id="Q" data-label="Qdrant (Rust 稳准狠)" data-shape="rectangle">
-  <rect x="416.869" y="329.4" width="164.95600000000002" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="499.34700000000004" y="347.84999999999997" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Qdrant (Rust 稳准狠)</text>
-</g>
-<g class="node" data-id="M" data-label="Milvus" data-shape="rectangle">
-  <rect x="615.825" y="329.4" width="81.22299999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="656.4365" y="347.84999999999997" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Milvus</text>
-</g>
-<g class="node" data-id="Pi" data-label="Pinecone" data-shape="rectangle">
-  <rect x="731.048" y="329.4" width="98.26599999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="780.181" y="347.84999999999997" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Pinecone</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1059 291" width="1059" height="291" role="img" aria-label="04-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="1059" height="291" fill="#FCF9F2" />
+  <rect width="1059" height="291" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="1043" height="275" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <path d="M 133 120 Q 132.9 155 133 190" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 128.1 181.5 L 133 190 L 137.9 181.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 133 120 Q 132.7 130.5 133 141 Q 133 153 145 153 Q 242.6 153.2 353 153 Q 365 153 365 165 Q 364.6 171.8 365 190" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 360.1 181.5 L 365 190 L 369.9 181.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 133 120 Q 132.9 130.3 133 141 Q 133 153 145 153 Q 357.6 152.9 582.5 153 Q 594.5 153 594.5 165 Q 594.5 171.4 594.5 190" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 589.6 181.5 L 594.5 190 L 599.4 181.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 133 120 Q 133.2 130.1 133 141 Q 133 153 145 153 Q 456.9 152.9 781 153 Q 793 153 793 165 Q 792.7 171.5 793 190" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 788.1 181.5 L 793 190 L 797.9 181.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 133 120 Q 133.2 130.7 133 141 Q 133 153 145 153 Q 539 152.9 945 153 Q 957 153 957 165 Q 957.2 171.6 957 190" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 952.1 181.5 L 957 190 L 961.9 181.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="Q1" data-shape="diamond">
+  <path d="M 136 41 L 233 82 L 136 123 L 39 82 Z" fill="#C3D9F0" stroke="#C3D9F0" stroke-width="6" stroke-linejoin="round" />
+  <path d="M 133.4 37.4 Q 181.4 58.2 230.1 78.9 Q 181.3 99.2 132.9 119.8 Q 85 98.9 36.7 79.4 Q 85.1 59 133.4 37.4 Z" fill="#E3F0FC" stroke="#2B5B84" stroke-width="1.9" stroke-linejoin="round" />
+  <path d="M 133.3 38.4 Q 181.6 58.1 230.1 78.9 Q 181.7 99.5 133.6 119.7 Q 84.2 99.8 36.5 79.7 Q 84.7 58.7 133.3 38.4 Z" fill="none" stroke="#2B5B84" stroke-width="0.9" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="133" y="83.5" text-anchor="middle" font-size="13">数据规模与环境?</text>
+  </g>
+  <g class="node" data-id="C" data-shape="rectangle">
+  <rect x="61.5" y="198" width="151" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 67.4 194.2 Q 133 194.2 198.6 193.7 Q 208.4 193.9 208.3 204 Q 208 217.5 208.4 231.1 Q 208.7 240.9 198.7 241.2 Q 133 240.9 67.6 241.1 Q 57.4 241 57.3 231.2 Q 57.7 217.5 57.7 203.9 Q 57.5 194 67.5 193.8 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="67.5" y="197" width="131" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 67.4 194.2 Q 133 194.2 198.6 193.7 Q 208.4 193.9 208.3 204 Q 208 217.5 208.4 231.1 Q 208.7 240.9 198.7 241.2 Q 133 240.9 67.6 241.1 Q 57.4 241 57.3 231.2 Q 57.7 217.5 57.7 203.9 Q 57.5 194 67.5 193.8 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 67.4 194 Q 133 193.6 198.2 193.8 Q 208.6 194.2 208.5 203.7 Q 208 217.5 208.3 230.9 Q 208.3 241 198.4 241 Q 133 240.7 67.3 240.6 Q 57.2 240.9 57.7 230.9 Q 57.3 217.5 57.7 204 Q 57.7 193.9 67.4 193.8 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="133" y="222" text-anchor="middle" font-size="13">Chroma (pip 一键)</text>
+  </g>
+  <g class="node" data-id="P" data-shape="rectangle">
+  <rect x="284" y="198" width="170" height="47" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 289.8 194.2 Q 365 193.5 440.2 194.3 Q 450.2 193.8 449.8 204.2 Q 449.6 217.5 449.7 231.2 Q 450.2 241 440.1 241.2 Q 365 241.4 289.8 240.8 Q 279.8 241.1 279.7 230.9 Q 280.5 217.5 280.2 204.2 Q 280 193.9 289.8 194.3 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="290" y="197" width="150" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 289.8 194.2 Q 365 193.5 440.2 194.3 Q 450.2 193.8 449.8 204.2 Q 449.6 217.5 449.7 231.2 Q 450.2 241 440.1 241.2 Q 365 241.4 289.8 240.8 Q 279.8 241.1 279.7 230.9 Q 280.5 217.5 280.2 204.2 Q 280 193.9 289.8 194.3 Z" fill="none" stroke="#9C6A0F" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 290.3 194.4 Q 365 194.1 439.9 194.1 Q 450.3 193.7 449.9 204.3 Q 449.4 217.5 450 231.1 Q 450 240.9 440.2 241 Q 365 241.3 290 241.1 Q 280.3 240.7 280.3 231.1 Q 279.5 217.5 279.6 204.2 Q 279.9 194.2 290.1 194 Z" fill="none" stroke="#9C6A0F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="365" y="222" text-anchor="middle" font-size="13">Pgvector (免新集群)</text>
+  </g>
+  <g class="node" data-id="Q" data-shape="rectangle">
+  <rect x="510" y="198" width="177" height="47" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 516.3 194 Q 594.5 193.9 672.9 194.2 Q 682.8 193.8 682.9 203.9 Q 683 217.5 683.1 231.1 Q 683.3 240.9 673.2 240.8 Q 594.5 241.4 516 241 Q 505.9 241.2 505.7 231 Q 505.6 217.5 505.9 203.8 Q 505.9 194 516 193.7 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="516" y="197" width="157" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 516.3 194 Q 594.5 193.9 672.9 194.2 Q 682.8 193.8 682.9 203.9 Q 683 217.5 683.1 231.1 Q 683.3 240.9 673.2 240.8 Q 594.5 241.4 516 241 Q 505.9 241.2 505.7 231 Q 505.6 217.5 505.9 203.8 Q 505.9 194 516 193.7 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 516.2 193.8 Q 594.5 193.7 672.7 194.1 Q 683.2 194.2 683.2 203.8 Q 682.7 217.5 683 231.3 Q 683.1 240.9 672.8 240.9 Q 594.5 240.7 515.9 241 Q 506.2 241 506.2 230.9 Q 506.1 217.5 506.4 204.2 Q 506 194.2 515.7 193.9 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="594.5" y="222" text-anchor="middle" font-size="13">Qdrant (Rust 稳准狠)</text>
+  </g>
+  <g class="node" data-id="M" data-shape="rectangle">
+  <rect x="743" y="198" width="108" height="47" rx="10" ry="10" fill="#F2C5BB" />
+  <path d="M 749.2 193.7 Q 793 193.6 837 193.8 Q 846.8 194 846.7 204.1 Q 846.6 217.5 846.9 230.9 Q 846.8 241.1 836.7 240.9 Q 793 241.1 748.8 240.8 Q 739.3 240.9 738.8 230.8 Q 739 217.5 739.1 203.9 Q 738.8 194.2 749.2 194 Z" fill="#FDE6E1" stroke="none" />
+  <rect x="749" y="197" width="88" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 749.2 193.7 Q 793 193.6 837 193.8 Q 846.8 194 846.7 204.1 Q 846.6 217.5 846.9 230.9 Q 846.8 241.1 836.7 240.9 Q 793 241.1 748.8 240.8 Q 739.3 240.9 738.8 230.8 Q 739 217.5 739.1 203.9 Q 738.8 194.2 749.2 194 Z" fill="none" stroke="#A84232" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 748.9 193.9 Q 793 193.3 837.1 194.1 Q 846.8 193.7 847.1 204.2 Q 847.4 217.5 847.1 231.3 Q 846.9 240.8 836.8 240.9 Q 793 241.5 748.7 241.2 Q 739.1 241.2 739 230.8 Q 739 217.5 739.1 203.7 Q 739.3 194.1 749.1 194.3 Z" fill="none" stroke="#A84232" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="793" y="222" text-anchor="middle" font-size="13">Milvus</text>
+  </g>
+  <g class="node" data-id="Pi" data-shape="rectangle">
+  <rect x="907" y="198" width="108" height="47" rx="10" ry="10" fill="#CFD7E2" />
+  <path d="M 913.1 193.9 Q 957 194.5 1000.9 193.9 Q 1011.2 194 1011.1 203.8 Q 1010.9 217.5 1010.8 231.2 Q 1011 240.8 1000.9 241.3 Q 957 241.3 913.1 241.3 Q 902.9 240.8 902.8 231.2 Q 903.2 217.5 902.8 203.9 Q 903.3 194.2 913 193.8 Z" fill="#EEF1F5" stroke="none" />
+  <rect x="913" y="197" width="88" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 913.1 193.9 Q 957 194.5 1000.9 193.9 Q 1011.2 194 1011.1 203.8 Q 1010.9 217.5 1010.8 231.2 Q 1011 240.8 1000.9 241.3 Q 957 241.3 913.1 241.3 Q 902.9 240.8 902.8 231.2 Q 903.2 217.5 902.8 203.9 Q 903.3 194.2 913 193.8 Z" fill="none" stroke="#475569" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 912.7 194 Q 957 193.4 1001.1 194 Q 1011 194.3 1010.7 204 Q 1010.3 217.5 1010.6 231.2 Q 1011.2 241 1001.2 241.1 Q 957 241 912.7 240.8 Q 902.9 241.1 902.8 231 Q 902.8 217.5 903.3 204.3 Q 903.2 194.3 912.7 193.7 Z" fill="none" stroke="#475569" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="957" y="222" text-anchor="middle" font-size="13">Pinecone</text>
+  </g>
+  <g class="edge-label">
+    <rect x="70" y="144" width="126.1" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="133" y="159" text-anchor="middle" font-size="11.4">本地教学/快速 Demo</text>
+  </g>
+  <g class="edge-label">
+    <rect x="191.5" y="167" width="115.1" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="249" y="182" text-anchor="middle" font-size="11.4">已有 PostgreSQL</text>
+  </g>
+  <g class="edge-label">
+    <rect x="270.3" y="142" width="186.8" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="363.8" y="157" text-anchor="middle" font-size="11.4">生产级 / 复杂过滤 / 需混合检索</text>
+  </g>
+  <g class="edge-label">
+    <rect x="399" y="167" width="128.1" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="463" y="182" text-anchor="middle" font-size="11.4">超 1 亿条 / 需分布式</text>
+  </g>
+  <g class="edge-label">
+    <rect x="506.4" y="142" width="77.2" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="545" y="157" text-anchor="middle" font-size="11.4">云端免运维</text>
+  </g>
 </svg>

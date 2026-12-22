@@ -13,7 +13,7 @@
 <!-- 图表源文件：img/diagrams/overview-diagram-01.mmd；视觉风格：Pastel 多巴胺 -->
 <p align="center">
   <a href="img/diagrams/overview-diagram-01.svg">
-    <img src="img/diagrams/overview-diagram-01.svg" alt="🧭 第十五章整体认知图谱" width="760">
+    <img src="img/diagrams/overview-diagram-01.svg" alt="🧭 第十五章整体认知图谱" width="631" style="max-width:100%;height:auto;">
   </a>
 </p>
 

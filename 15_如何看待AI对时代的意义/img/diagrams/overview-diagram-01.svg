@@ -1,83 +1,105 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 661.6859999999999 865" width="661.6859999999999" height="865" style="--bg:#eff1f5;--fg:#4c4f69;--line:#9ca0b0;--accent:#8839ef;--muted:#9ca0b0;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Part1" data-label="第一部分：正向审视 —— 生产力跃迁与超级个体红利">
-  <rect x="126.40199999999999" y="36" width="408.88199999999995" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="126.40199999999999" y="36" width="408.88199999999995" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="138.402" y="50" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">第一部分：正向审视 —— 生产力跃迁与超级个体红利</text>
-</g>
-<g class="subgraph" data-id="Part2" data-label="第二部分：理性反思 —— 结构性阵痛与岗位洗牌">
-  <rect x="89.352" y="205.8" width="482.9819999999999" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="89.352" y="205.8" width="482.9819999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="101.352" y="219.8" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">第二部分：理性反思 —— 结构性阵痛与岗位洗牌</text>
-</g>
-<g class="subgraph" data-id="Part3" data-label="第三部分：历史回响 —— 从马车夫到出租车司机的大进化">
-  <rect x="36" y="375.6" width="589.6859999999999" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="36" y="375.6" width="589.6859999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="48" y="389.6" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">第三部分：历史回响 —— 从马车夫到出租车司机的大进化</text>
-</g>
-<g class="subgraph" data-id="Part4" data-label="第四部分：清醒定力 —— 拒绝焦虑割韭菜与打造个人护城河">
-  <rect x="66.38099999999997" y="545.4000000000001" width="528.924" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="66.38099999999997" y="545.4000000000001" width="528.924" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="78.38099999999997" y="559.4000000000001" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">第四部分：清醒定力 —— 拒绝焦虑割韭菜与打造个人护城河</text>
-</g>
-<g class="subgraph" data-id="Part5" data-label="第五部分：红线警示 —— AI 绝不能碰的边界">
-  <rect x="91.94550000000001" y="715.2" width="477.7949999999999" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="91.94550000000001" y="715.2" width="477.7949999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="103.94550000000001" y="729.2" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">第五部分：红线警示 —— AI 绝不能碰的边界</text>
-</g>
-<polyline class="edge" data-from="Part1" data-to="Part2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="330.84299999999996,149.8 330.84299999999996,205.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Part2" data-to="Part3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="330.84299999999996,319.6 330.84299999999996,375.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Part3" data-to="Part4" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="330.84299999999996,489.40000000000003 330.84299999999996,545.4000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Part4" data-to="Part5" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="330.84299999999996,659.2 330.84299999999996,715.2" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="A1" data-label="01 生产力跃迁与超级个体
-(告别机械苦力 / 创造力平民化 / 一个人就是一支军队)" data-shape="rectangle">
-  <rect x="142.402" y="80" width="376.88199999999995" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="330.84299999999996" y="106.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="330.84299999999996" dy="-3.9000000000000012">01 生产力跃迁与超级个体</tspan><tspan x="330.84299999999996" dy="16.900000000000002">(告别机械苦力 / 创造力平民化 / 一个人就是一支军队)</tspan></text>
-</g>
-<g class="node" data-id="B1" data-label="02 结构性阵痛与传统岗位洗牌
-(机械搬砖岗位承压 / 任务消失不等于需求消亡 / 拒绝做执行末端)" data-shape="rectangle">
-  <rect x="105.352" y="249.8" width="450.9819999999999" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="330.84299999999996" y="276.7" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="330.84299999999996" dy="-3.9000000000000012">02 结构性阵痛与传统岗位洗牌</tspan><tspan x="330.84299999999996" dy="16.900000000000002">(机械搬砖岗位承压 / 任务消失不等于需求消亡 / 拒绝做执行末端)</tspan></text>
-</g>
-<g class="node" data-id="C1" data-label="03 从马夫到司机的历史回响
-(百年汽车演进 / 王选激光照排 / ETC收费员转岗 / 网约车再就业 / 5大AI新职业浪潮)" data-shape="rectangle">
-  <rect x="52" y="419.6" width="557.6859999999999" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="330.84299999999996" y="446.5" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="330.84299999999996" dy="-3.9000000000000012">03 从马夫到司机的历史回响</tspan><tspan x="330.84299999999996" dy="16.900000000000002">(百年汽车演进 / 王选激光照排 / ETC收费员转岗 / 网约车再就业 / 5大AI新职业浪潮)</tspan></text>
-</g>
-<g class="node" data-id="D1" data-label="04 拒绝焦虑割韭菜与个人护城河
-(揭穿焦虑营销套路 / 深度技术硬功 / 思想架构 / 第一性原理 / 对抗性思考)" data-shape="rectangle">
-  <rect x="82.38099999999997" y="589.4000000000001" width="496.9239999999999" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="330.84299999999996" y="616.3000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="330.84299999999996" dy="-3.9000000000000012">04 拒绝焦虑割韭菜与个人护城河</tspan><tspan x="330.84299999999996" dy="16.900000000000002">(揭穿焦虑营销套路 / 深度技术硬功 / 思想架构 / 第一性原理 / 对抗性思考)</tspan></text>
-</g>
-<g class="node" data-id="E1" data-label="05 AI 绝不能碰的红线
-(安防攻击 / 伦理道德 / 暴力违法 / 造谣造假 / 数据隐私 / 学术诚信)" data-shape="rectangle">
-  <rect x="107.94550000000001" y="759.2" width="445.7949999999999" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="330.84299999999996" y="786.1" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="330.84299999999996" dy="-3.9000000000000012">05 AI 绝不能碰的红线</tspan><tspan x="330.84299999999996" dy="16.900000000000002">(安防攻击 / 伦理道德 / 暴力违法 / 造谣造假 / 数据隐私 / 学术诚信)</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 605 824" width="605" height="824" role="img" aria-label="overview-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="605" height="824" fill="#FCF9F2" />
+  <rect width="605" height="824" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="589" height="808" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Part1">
+  <path d="M 50.3 38.4 Q 302.5 38.5 555.3 38.2 Q 569.2 37.9 568.8 51.9 Q 569.1 98 568.9 144 Q 569 157.9 555 158.4 Q 302.5 158.1 49.8 158.3 Q 36 157.7 36.3 144.3 Q 35.4 98 35.8 52.2 Q 36.1 37.9 50.1 38 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 50.3 38.4 Q 302.5 38.5 555.3 38.2 Q 569.2 37.9 568.8 51.9 Q 569.1 98 568.9 144 Q 569 157.9 555 158.4 Q 302.5 158.1 49.8 158.3 Q 36 157.7 36.3 144.3 Q 35.4 98 35.8 52.2 Q 36.1 37.9 50.1 38 Z" fill="none" stroke="#5d7b99" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="27" width="346.8" height="26" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="54" y="25" width="346.8" height="26" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="227.4" y="42.2" text-anchor="middle" font-size="12.6" fill="#2B5B84">第一部分：正向审视 —— 生产力跃迁与超级个体红利</text>
+  </g>
+  <g class="subgraph" data-id="Part2">
+  <path d="M 50.1 195.8 Q 302.5 196.1 554.7 195.7 Q 568.8 196.3 569.2 209.8 Q 569.2 256 569.3 302 Q 568.7 315.8 554.7 316 Q 302.5 315.8 49.9 315.8 Q 35.9 316.2 35.7 301.7 Q 36.3 256 35.8 209.8 Q 35.9 195.9 50.2 195.6 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 50.1 195.8 Q 302.5 196.1 554.7 195.7 Q 568.8 196.3 569.2 209.8 Q 569.2 256 569.3 302 Q 568.7 315.8 554.7 316 Q 302.5 315.8 49.9 315.8 Q 35.9 316.2 35.7 301.7 Q 36.3 256 35.8 209.8 Q 35.9 195.9 50.2 195.6 Z" fill="none" stroke="#598482" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="185" width="318.9" height="26" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="54" y="183" width="318.9" height="26" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="213.4" y="200.2" text-anchor="middle" font-size="12.6" fill="#246A5A">第二部分：理性反思 —— 结构性阵痛与岗位洗牌</text>
+  </g>
+  <g class="subgraph" data-id="Part3">
+  <path d="M 50.3 354.2 Q 302.5 354.2 555.2 353.9 Q 569.2 354 568.9 367.9 Q 568.7 414 569.3 460 Q 569 474 555 473.7 Q 302.5 474.6 50.3 474.1 Q 36.2 474.1 35.8 459.8 Q 35.3 414 35.9 367.9 Q 36.3 353.8 50.2 354.2 Z" fill="#fdf6e3" stroke="none" />
+  <path d="M 50.3 354.2 Q 302.5 354.2 555.2 353.9 Q 569.2 354 568.9 367.9 Q 568.7 414 569.3 460 Q 569 474 555 473.7 Q 302.5 474.6 50.3 474.1 Q 36.2 474.1 35.8 459.8 Q 35.3 414 35.9 367.9 Q 36.3 353.8 50.2 354.2 Z" fill="none" stroke="#9b8458" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="343" width="374.8" height="26" rx="7" fill="#F2DC9B" opacity="0.65" />
+    <rect x="54" y="341" width="374.8" height="26" rx="7" fill="#FCE9B1" stroke="#9C6A0F" stroke-width="1.4" />
+    <text class="sk-title" x="241.4" y="358.2" text-anchor="middle" font-size="12.6" fill="#9C6A0F">第三部分：历史回响 —— 从马车夫到出租车司机的大进化</text>
+  </g>
+  <g class="subgraph" data-id="Part4">
+  <path d="M 49.8 512.2 Q 302.5 511.4 555.2 512.2 Q 569.3 512 568.8 525.8 Q 568.5 572 569.2 617.9 Q 569.3 632.2 555.1 632.2 Q 302.5 631.8 49.8 632.1 Q 35.9 632.2 36.4 618.3 Q 36.5 572 35.7 526.3 Q 35.7 511.9 50.3 512.1 Z" fill="#f7f1f5" stroke="none" />
+  <path d="M 49.8 512.2 Q 302.5 511.4 555.2 512.2 Q 569.3 512 568.8 525.8 Q 568.5 572 569.2 617.9 Q 569.3 632.2 555.1 632.2 Q 302.5 631.8 49.8 632.1 Q 35.9 632.2 36.4 618.3 Q 36.5 572 35.7 526.3 Q 35.7 511.9 50.3 512.1 Z" fill="none" stroke="#7a6ea2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="501" width="388.7" height="26" rx="7" fill="#D8C6F0" opacity="0.65" />
+    <rect x="54" y="499" width="388.7" height="26" rx="7" fill="#E4D6F6" stroke="#5F4294" stroke-width="1.4" />
+    <text class="sk-title" x="248.4" y="516.2" text-anchor="middle" font-size="12.6" fill="#5F4294">第四部分：清醒定力 —— 拒绝焦虑割韭菜与打造个人护城河</text>
+  </g>
+  <g class="subgraph" data-id="Part5">
+  <path d="M 50 669.7 Q 302.5 670.8 555.3 670.3 Q 569.3 669.9 568.7 683.7 Q 569 730 569.3 775.9 Q 569 789.7 554.8 790.3 Q 302.5 789.8 50.1 790.4 Q 36 790.1 35.8 776.2 Q 35.3 730 36.2 683.8 Q 36.3 670 50.1 670.1 Z" fill="#fcf1eb" stroke="none" />
+  <path d="M 50 669.7 Q 302.5 670.8 555.3 670.3 Q 569.3 669.9 568.7 683.7 Q 569 730 569.3 775.9 Q 569 789.7 554.8 790.3 Q 302.5 789.8 50.1 790.4 Q 36 790.1 35.8 776.2 Q 35.3 730 36.2 683.8 Q 36.3 670 50.1 670.1 Z" fill="none" stroke="#a26e6c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="659" width="299.5" height="26" rx="7" fill="#F2C5BB" opacity="0.65" />
+    <rect x="54" y="657" width="299.5" height="26" rx="7" fill="#FAD5CC" stroke="#A84232" stroke-width="1.4" />
+    <text class="sk-title" x="203.7" y="674.2" text-anchor="middle" font-size="12.6" fill="#A84232">第五部分：红线警示 —— AI 绝不能碰的边界</text>
+  </g>
+  <path d="M 302.5 159.9 Q 303.1 171.5 302.5 183" fill="none" stroke="#2B5B84" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 297 173.5 L 302.5 183 L 308 173.5" fill="none" stroke="#2B5B84" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 302.5 318 Q 301.9 329.5 302.6 341" fill="none" stroke="#246A5A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 297 331.5 L 302.5 341 L 308 331.5" fill="none" stroke="#246A5A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 302.5 476.1 Q 303 487.5 302.6 499" fill="none" stroke="#9C6A0F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 297 489.5 L 302.5 499 L 308 489.5" fill="none" stroke="#9C6A0F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 302.4 634 Q 302.3 645.5 302.6 657" fill="none" stroke="#5F4294" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 297 647.5 L 302.5 657 L 308 647.5" fill="none" stroke="#5F4294" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="A1">
+  <rect x="147.5" y="76" width="318" height="68" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 153.4 72.2 Q 302.5 72 451.3 71.8 Q 461.3 71.9 461.4 82.2 Q 462 106 461.6 130.2 Q 461.7 140 451.4 140 Q 302.5 140.2 153.3 140.3 Q 143.5 140.3 143.6 130 Q 143.7 106 143.4 81.9 Q 143.6 72.2 153.3 71.9 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="153.5" y="75" width="298" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 153.4 72.2 Q 302.5 72 451.3 71.8 Q 461.3 71.9 461.4 82.2 Q 462 106 461.6 130.2 Q 461.7 140 451.4 140 Q 302.5 140.2 153.3 140.3 Q 143.5 140.3 143.6 130 Q 143.7 106 143.4 81.9 Q 143.6 72.2 153.3 71.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 153.2 72.3 Q 302.5 71.6 451.4 72.1 Q 461.3 72.1 461.9 82 Q 461.1 106 461.4 130 Q 461.8 139.9 451.6 140.3 Q 302.5 139.6 153.8 140.3 Q 143.6 140 143.8 129.9 Q 143.5 106 143.1 82.2 Q 143.7 72.1 153.8 71.8 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="302.5" y="101" text-anchor="middle" font-size="13">01 生产力跃迁与超级个体</text>
+    <text class="sk-sub" x="302.5" y="120" text-anchor="middle" font-size="11.4">(告别机械苦力 / 创造力平民化 / 一个人就是一支军队)</text>
+  </g>
+  <g class="node" data-id="B1">
+  <rect x="118" y="234" width="377" height="68" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 124 230.1 Q 302.5 230.1 480.9 229.9 Q 491.1 229.8 491.1 240.1 Q 491.4 264 491.1 288 Q 490.9 297.8 481.1 297.8 Q 302.5 297.9 124.2 297.8 Q 113.9 298.3 114.2 288.2 Q 113.5 264 113.8 240 Q 113.9 230.1 124.1 229.9 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="124" y="233" width="357" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 124 230.1 Q 302.5 230.1 480.9 229.9 Q 491.1 229.8 491.1 240.1 Q 491.4 264 491.1 288 Q 490.9 297.8 481.1 297.8 Q 302.5 297.9 124.2 297.8 Q 113.9 298.3 114.2 288.2 Q 113.5 264 113.8 240 Q 113.9 230.1 124.1 229.9 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 124.2 229.8 Q 302.5 230.7 481.1 229.9 Q 490.8 230.1 490.7 239.8 Q 491.3 264 491 288 Q 491.3 298.2 480.9 297.9 Q 302.5 297.6 123.9 297.7 Q 114 298.2 114.2 287.8 Q 113.5 264 114.1 239.8 Q 114 229.8 124.3 230 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="302.5" y="259" text-anchor="middle" font-size="13">02 结构性阵痛与传统岗位洗牌</text>
+    <text class="sk-sub" x="302.5" y="278" text-anchor="middle" font-size="11.4">(机械搬砖岗位承压 / 任务消失不等于需求消亡 / 拒绝做执行末端)</text>
+  </g>
+  <g class="node" data-id="C1">
+  <rect x="64" y="392" width="485" height="68" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 69.9 387.8 Q 302.5 388.2 535.2 388.2 Q 545 388.1 545.1 397.9 Q 544.5 422 545.3 445.9 Q 544.8 455.8 535 455.9 Q 302.5 455.4 70.1 456.1 Q 60.2 455.8 59.7 445.9 Q 59.6 422 59.9 398.1 Q 60.3 387.8 70.1 387.7 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="70" y="391" width="465" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 69.9 387.8 Q 302.5 388.2 535.2 388.2 Q 545 388.1 545.1 397.9 Q 544.5 422 545.3 445.9 Q 544.8 455.8 535 455.9 Q 302.5 455.4 70.1 456.1 Q 60.2 455.8 59.7 445.9 Q 59.6 422 59.9 398.1 Q 60.3 387.8 70.1 387.7 Z" fill="none" stroke="#9C6A0F" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 70.2 388.2 Q 302.5 388 535.2 388.1 Q 544.8 387.8 545.1 398.3 Q 544.9 422 545.1 446 Q 544.7 455.9 535 456.4 Q 302.5 456.8 70 456 Q 59.8 456.2 60.3 446.3 Q 60.2 422 60.3 398 Q 60.3 387.9 70.2 388 Z" fill="none" stroke="#9C6A0F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="302.5" y="417" text-anchor="middle" font-size="13">03 从马夫到司机的历史回响</text>
+    <text class="sk-sub" x="302.5" y="436" text-anchor="middle" font-size="11.4">(百年汽车演进 / 王选激光照排 / ETC收费员转岗 / 网约车再就业 / 5大AI新职业浪潮)</text>
+  </g>
+  <g class="node" data-id="D1">
+  <rect x="93" y="550" width="427" height="68" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 99.1 545.9 Q 302.5 545.5 506.1 546.1 Q 516.1 545.9 516 556.3 Q 515.8 580 515.9 604.1 Q 515.9 614.3 506.1 613.7 Q 302.5 614.4 98.9 613.7 Q 89.2 613.9 89.3 603.9 Q 88.4 580 89.2 556 Q 88.8 546.1 98.9 545.9 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="99" y="549" width="407" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 99.1 545.9 Q 302.5 545.5 506.1 546.1 Q 516.1 545.9 516 556.3 Q 515.8 580 515.9 604.1 Q 515.9 614.3 506.1 613.7 Q 302.5 614.4 98.9 613.7 Q 89.2 613.9 89.3 603.9 Q 88.4 580 89.2 556 Q 88.8 546.1 98.9 545.9 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 99.3 545.8 Q 302.5 546.7 506.1 546 Q 515.8 546.2 515.8 556.2 Q 516 580 516.2 604 Q 516.2 613.7 506.2 614 Q 302.5 614.3 99.1 614.2 Q 88.9 613.9 88.8 604 Q 88.9 580 89.3 556.1 Q 89.2 545.9 98.9 545.8 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="302.5" y="575" text-anchor="middle" font-size="13">04 拒绝焦虑割韭菜与个人护城河</text>
+    <text class="sk-sub" x="302.5" y="594" text-anchor="middle" font-size="11.4">(揭穿焦虑营销套路 / 深度技术硬功 / 思想架构 / 第一性原理 / 对抗性思考)</text>
+  </g>
+  <g class="node" data-id="E1">
+  <rect x="110" y="708" width="393" height="68" rx="10" ry="10" fill="#F2C5BB" />
+  <path d="M 116 704 Q 302.5 704.6 489 704.1 Q 498.9 703.9 498.8 713.9 Q 499.2 738 499 762 Q 499.2 772.2 489.2 772.2 Q 302.5 772.2 116 771.9 Q 105.8 772.1 106.3 761.7 Q 106.3 738 105.7 713.9 Q 105.9 703.9 116.2 704.1 Z" fill="#FDE6E1" stroke="none" />
+  <rect x="116" y="707" width="373" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 116 704 Q 302.5 704.6 489 704.1 Q 498.9 703.9 498.8 713.9 Q 499.2 738 499 762 Q 499.2 772.2 489.2 772.2 Q 302.5 772.2 116 771.9 Q 105.8 772.1 106.3 761.7 Q 106.3 738 105.7 713.9 Q 105.9 703.9 116.2 704.1 Z" fill="none" stroke="#A84232" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 116.3 703.9 Q 302.5 703.3 489 704.1 Q 499.1 704.2 499.4 714.2 Q 498.9 738 499 762.3 Q 498.8 772 489.2 771.7 Q 302.5 772.1 115.9 772.1 Q 105.9 772.2 105.9 762.2 Q 106.3 738 106.3 713.8 Q 105.7 703.7 116.1 704.3 Z" fill="none" stroke="#A84232" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="302.5" y="733" text-anchor="middle" font-size="13">05 AI 绝不能碰的红线</text>
+    <text class="sk-sub" x="302.5" y="752" text-anchor="middle" font-size="11.4">(安防攻击 / 伦理道德 / 暴力违法 / 造谣造假 / 数据隐私 / 学术诚信)</text>
+  </g>
 </svg>

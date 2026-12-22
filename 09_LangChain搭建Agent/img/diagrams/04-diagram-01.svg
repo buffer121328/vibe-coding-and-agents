@@ -1,57 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 591.7449999999999 398.3" width="591.7449999999999" height="398.3" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<polyline class="edge" data-from="Raw" data-to="LLM" data-style="thick" data-arrow-start="false" data-arrow-end="true" points="155.4525,93.80000000000001 155.4525,113.80000000000001 289.38875,113.80000000000001 289.38875,133.8" fill="none" stroke="var(--_line)" stroke-width="2" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Schema" data-to="LLM" data-style="thick" data-arrow-start="false" data-arrow-end="true" points="423.32499999999993,93.80000000000001 423.32499999999993,113.80000000000001 289.38875,113.80000000000001 289.38875,133.8" fill="none" stroke="var(--_line)" stroke-width="2" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="LLM" data-to="Output" data-style="thick" data-arrow-start="false" data-arrow-end="true" points="289.38874999999996,187.60000000000002 289.38874999999996,227.60000000000002" fill="none" stroke="var(--_line)" stroke-width="2" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Output" data-to="Downstream" data-style="thick" data-arrow-start="false" data-arrow-end="true" points="289.38874999999996,281.40000000000003 289.38874999999996,321.40000000000003" fill="none" stroke="var(--_line)" stroke-width="2" marker-end="url(#arrowhead)" />
-<g class="node" data-id="Raw" data-label="📰 非结构化原始文本
-(长篇财报新闻/用户嘈杂留言)" data-shape="rectangle">
-  <rect x="40" y="40" width="230.90499999999997" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="155.4525" y="66.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="155.4525" dy="-3.9000000000000012">📰 非结构化原始文本</tspan><tspan x="155.4525" dy="16.900000000000002">(长篇财报新闻/用户嘈杂留言)</tspan></text>
-</g>
-<g class="node" data-id="Schema" data-label="📋 Pydantic BaseModel
-(定义字段、类型注解、数值边界)" data-shape="rectangle">
-  <rect x="294.905" y="40" width="256.84" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="423.32499999999993" y="66.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="423.32499999999993" dy="-3.9000000000000012">📋 Pydantic BaseModel</tspan><tspan x="423.32499999999993" dy="16.900000000000002">(定义字段、类型注解、数值边界)</tspan></text>
-</g>
-<g class="node" data-id="LLM" data-label="🧠 LLM + with_structured_output()
-(底座 Function Calling 强制结构化)" data-shape="rectangle">
-  <rect x="163.56225" y="133.8" width="251.653" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="289.38875" y="160.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="289.38875" dy="-3.9000000000000012">🧠 LLM + with_structured_output()</tspan><tspan x="289.38875" dy="16.900000000000002">(底座 Function Calling 强制结构化)</tspan></text>
-</g>
-<g class="node" data-id="Output" data-label="✅ 强类型 Python 对象 (Pydantic Instance)
-data.company_name / data.sentiment_score" data-shape="rectangle">
-  <rect x="141.33225000000004" y="227.60000000000002" width="296.1129999999999" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="289.38874999999996" y="254.50000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="289.38874999999996" dy="-3.9000000000000012">✅ 强类型 Python 对象 (Pydantic Instance)</tspan><tspan x="289.38874999999996" dy="16.900000000000002">data.company_name / data.sentiment_score</tspan></text>
-</g>
-<g class="node" data-id="Downstream" data-label="💾 直接入库 (PostgreSQL / Redis / 业务 API)" data-shape="rectangle">
-  <rect x="136.88625000000002" y="321.40000000000003" width="305.00499999999994" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="289.38874999999996" y="339.85" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">💾 直接入库 (PostgreSQL / Redis / 业务 API)</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1032 371" width="1032" height="371" role="img" aria-label="04-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="1032" height="371" fill="#FCF9F2" />
+  <rect width="1032" height="371" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="1016" height="355" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <path d="M 844.5 114 Q 844.9 120.1 844.5 126.8 Q 844.5 136 835.3 136 Q 532.6 135.6 220.9 136 Q 212.5 136 212.5 144.4 Q 212.7 145.7 212.5 156" fill="none" stroke="#475061" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 207.6 147.5 L 212.5 156 L 217.4 147.5" fill="none" stroke="#475061" stroke-width="2.3000000000000003" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 212.5 228 Q 212.2 249.3 212.5 270" fill="none" stroke="#475061" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 207.6 261.5 L 212.5 270 L 217.4 261.5" fill="none" stroke="#475061" stroke-width="2.3000000000000003" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="Raw" data-shape="rectangle">
+  <rect x="120" y="50" width="193" height="66" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 126 46.2 Q 212.5 46.4 299.3 46.1 Q 309.1 46.1 308.9 56.3 Q 308.4 79 309 102.1 Q 309.2 111.9 298.9 111.8 Q 212.5 111.9 125.9 112.2 Q 116.1 111.8 115.8 102.3 Q 116 79 115.9 56 Q 116.2 46 126.2 46.2 Z" fill="#eef4fa" stroke="none" />
+  <rect x="126" y="49" width="173" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 126 46.2 Q 212.5 46.4 299.3 46.1 Q 309.1 46.1 308.9 56.3 Q 308.4 79 309 102.1 Q 309.2 111.9 298.9 111.8 Q 212.5 111.9 125.9 112.2 Q 116.1 111.8 115.8 102.3 Q 116 79 115.9 56 Q 116.2 46 126.2 46.2 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 126.1 46.1 Q 212.5 45.7 299.3 45.8 Q 308.8 45.7 309.2 56.1 Q 309.5 79 309.1 101.8 Q 308.7 112.2 299.1 111.8 Q 212.5 111.7 126.3 112 Q 115.7 111.8 115.9 102.2 Q 115.8 79 115.8 56.1 Q 116.2 46.1 125.7 45.7 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="212.5" y="74" text-anchor="middle" font-size="13">📰 非结构化原始文本</text>
+    <text class="sk-sub" x="212.5" y="93" text-anchor="middle" font-size="11.4">(长篇财报新闻/用户嘈杂留言)</text>
+  </g>
+  <g class="node" data-id="Schema" data-shape="rectangle">
+  <rect x="443" y="50" width="210" height="66" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 448.9 46.2 Q 544 46.1 639.2 46.3 Q 648.9 46.2 649.2 56 Q 648.9 79 649.1 101.9 Q 648.8 112.2 639.1 112 Q 544 111.9 449 112.3 Q 438.8 111.8 438.9 101.8 Q 439.3 79 439 55.7 Q 439.1 46.1 448.8 46.3 Z" fill="#edf7f3" stroke="none" />
+  <rect x="449" y="49" width="190" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 448.9 46.2 Q 544 46.1 639.2 46.3 Q 648.9 46.2 649.2 56 Q 648.9 79 649.1 101.9 Q 648.8 112.2 639.1 112 Q 544 111.9 449 112.3 Q 438.8 111.8 438.9 101.8 Q 439.3 79 439 55.7 Q 439.1 46.1 448.8 46.3 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 449.2 46.3 Q 544 46.8 639 46.1 Q 648.7 45.8 648.9 55.9 Q 649.4 79 649.3 102.1 Q 649 111.8 638.8 111.8 Q 544 111.8 448.8 112 Q 438.9 112.2 438.6 101.8 Q 438.3 79 439.1 55.8 Q 438.8 45.7 448.9 45.8 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="544" y="74" text-anchor="middle" font-size="13">📋 Pydantic BaseModel</text>
+    <text class="sk-sub" x="544" y="93" text-anchor="middle" font-size="11.4">(定义字段、类型注解、数值边界)</text>
+  </g>
+  <g class="node" data-id="LLM" data-shape="rectangle">
+  <rect x="709" y="50" width="279" height="66" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 715.1 46 Q 844.5 45.7 974 45.9 Q 983.9 45.8 983.7 55.9 Q 983.7 79 983.7 102.2 Q 983.9 112.2 973.9 112 Q 844.5 112.4 714.9 112.1 Q 705.2 111.8 704.8 102 Q 705.3 79 705.1 56.1 Q 705 46.1 715.2 46.3 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="715" y="49" width="259" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 715.1 46 Q 844.5 45.7 974 45.9 Q 983.9 45.8 983.7 55.9 Q 983.7 79 983.7 102.2 Q 983.9 112.2 973.9 112 Q 844.5 112.4 714.9 112.1 Q 705.2 111.8 704.8 102 Q 705.3 79 705.1 56.1 Q 705 46.1 715.2 46.3 Z" fill="none" stroke="#9C6A0F" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 714.7 46.2 Q 844.5 45.6 974 46.1 Q 983.9 46.1 984.2 55.9 Q 983.9 79 984.3 101.7 Q 984 111.7 974.3 112.1 Q 844.5 112.3 714.8 112.3 Q 705.2 111.7 704.8 102 Q 704.6 79 705 55.9 Q 704.8 46.3 715.3 46.3 Z" fill="none" stroke="#9C6A0F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="844.5" y="74" text-anchor="middle" font-size="13">🧠 LLM + with_structured_output()</text>
+    <text class="sk-sub" x="844.5" y="93" text-anchor="middle" font-size="11.4">(底座 Function Calling 强制结构化)</text>
+  </g>
+  <g class="node" data-id="Output" data-shape="rectangle">
+  <rect x="54.5" y="164" width="324" height="66" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 60.4 159.7 Q 212.5 159.9 364.5 160.3 Q 374.6 159.9 374.6 169.8 Q 375.1 193 374.7 215.7 Q 374.7 226.1 364.7 226.1 Q 212.5 225.7 60.6 225.8 Q 50.5 225.9 50.3 216.2 Q 50.1 193 50.8 169.9 Q 50.7 159.7 60.6 160.1 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="60.5" y="163" width="304" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 60.4 159.7 Q 212.5 159.9 364.5 160.3 Q 374.6 159.9 374.6 169.8 Q 375.1 193 374.7 215.7 Q 374.7 226.1 364.7 226.1 Q 212.5 225.7 60.6 225.8 Q 50.5 225.9 50.3 216.2 Q 50.1 193 50.8 169.9 Q 50.7 159.7 60.6 160.1 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 60.8 160 Q 212.5 159.5 364.3 160.1 Q 374.3 159.9 374.9 169.8 Q 374.6 193 374.8 215.9 Q 374.5 226.1 364.7 225.7 Q 212.5 226 60.2 226.2 Q 50.8 226.3 50.8 216 Q 49.9 193 50.9 170 Q 50.2 159.7 60.7 159.6 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="212.5" y="188" text-anchor="middle" font-size="13">✅ 强类型 Python 对象 (Pydantic Instance)</text>
+    <text class="sk-sub" x="212.5" y="207" text-anchor="middle" font-size="11.4">data.company_name / data.sentiment_score</text>
+  </g>
+  <g class="node" data-id="Downstream" data-shape="rectangle">
+  <rect x="46" y="278" width="341" height="47" rx="10" ry="10" fill="#F2C5BB" />
+  <path d="M 51.8 273.7 Q 212.5 273.9 373.2 274.1 Q 382.9 273.8 383.2 284 Q 382.7 297.5 383 310.9 Q 383.2 321.1 372.8 320.8 Q 212.5 321.6 52.2 321 Q 42.2 321.2 42.3 311.1 Q 41.5 297.5 42.2 283.9 Q 41.8 274.2 51.8 273.8 Z" fill="#FDE6E1" stroke="none" />
+  <rect x="52" y="277" width="321" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 51.8 273.7 Q 212.5 273.9 373.2 274.1 Q 382.9 273.8 383.2 284 Q 382.7 297.5 383 310.9 Q 383.2 321.1 372.8 320.8 Q 212.5 321.6 52.2 321 Q 42.2 321.2 42.3 311.1 Q 41.5 297.5 42.2 283.9 Q 41.8 274.2 51.8 273.8 Z" fill="none" stroke="#A84232" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 51.7 273.8 Q 212.5 274.4 372.9 274.4 Q 383.1 273.8 383 284.2 Q 383.1 297.5 383.3 310.7 Q 383.2 320.8 373.1 321.4 Q 212.5 321.6 52 320.7 Q 42 320.9 41.7 311.1 Q 42.3 297.5 41.7 284.2 Q 42.2 273.7 51.9 273.8 Z" fill="none" stroke="#A84232" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="212.5" y="302" text-anchor="middle" font-size="13">💾 直接入库 (PostgreSQL / Redis / 业务 API)</text>
+  </g>
 </svg>

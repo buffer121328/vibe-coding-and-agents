@@ -1,86 +1,145 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 837.422 440" width="837.422" height="440" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="seq-arrow" markerWidth="8" markerHeight="5" refX="8" refY="2.5" orient="auto-start-reverse">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" />
-  </marker>
-  <marker id="seq-arrow-open" markerWidth="8" markerHeight="5" refX="8" refY="2.5" orient="auto-start-reverse">
-    <polyline points="0 0, 8 2.5, 0 5" fill="none" stroke="var(--_arrow)" stroke-width="1" />
-  </marker>
-</defs>
-<line class="lifeline" data-actor="User" x1="70" y1="70" x2="70" y2="410" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<line class="lifeline" data-actor="Browser" x1="226.255" y1="70" x2="226.255" y2="410" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<line class="lifeline" data-actor="DNS" x1="396.1645" y1="70" x2="396.1645" y2="410" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<line class="lifeline" data-actor="Server" x1="570.52" y1="70" x2="570.52" y2="410" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<line class="lifeline" data-actor="API" x1="749.3215" y1="70" x2="749.3215" y2="410" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<g class="message" data-from="User" data-to="Browser" data-label="输入 github.com 并回车" data-line-style="solid" data-arrow-head="filled" data-self="false">
-  <line x1="70" y1="90" x2="226.255" y2="90" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="148.1275" y="80" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">输入 github.com 并回车</text>
-</g>
-<g class="message" data-from="Browser" data-to="DNS" data-label="这个域名对应哪个 IP？" data-line-style="solid" data-arrow-head="filled" data-self="false">
-  <line x1="226.255" y1="130" x2="396.1645" y2="130" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="311.20975" y="120" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">这个域名对应哪个 IP？</text>
-</g>
-<g class="message" data-from="DNS" data-to="Browser" data-label="返回服务器的 IP 门牌号" data-line-style="dashed" data-arrow-head="filled" data-self="false">
-  <line x1="396.1645" y1="170" x2="226.255" y2="170" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
-  <text x="311.20975" y="160" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">返回服务器的 IP 门牌号</text>
-</g>
-<g class="message" data-from="Browser" data-to="Server" data-label="连接 443 端口并发送 HTTP 请求" data-line-style="solid" data-arrow-head="filled" data-self="false">
-  <line x1="226.255" y1="210" x2="570.52" y2="210" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="398.3875" y="200" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">连接 443 端口并发送 HTTP 请求</text>
-</g>
-<g class="message" data-from="Server" data-to="API" data-label="按接口规则处理这张点菜单" data-line-style="solid" data-arrow-head="filled" data-self="false">
-  <line x1="570.52" y1="250" x2="749.3215" y2="250" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="659.92075" y="240" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">按接口规则处理这张点菜单</text>
-</g>
-<g class="message" data-from="API" data-to="Server" data-label="返回处理结果与数据" data-line-style="dashed" data-arrow-head="filled" data-self="false">
-  <line x1="749.3215" y1="290" x2="570.52" y2="290" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
-  <text x="659.92075" y="280" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">返回处理结果与数据</text>
-</g>
-<g class="message" data-from="Server" data-to="Browser" data-label="返回 HTTP 响应" data-line-style="dashed" data-arrow-head="filled" data-self="false">
-  <line x1="570.52" y1="330" x2="226.255" y2="330" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
-  <text x="398.3875" y="320" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">返回 HTTP 响应</text>
-</g>
-<g class="message" data-from="Browser" data-to="User" data-label="把数据渲染成看得见的网页" data-line-style="dashed" data-arrow-head="filled" data-self="false">
-  <line x1="226.255" y1="370" x2="70" y2="370" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
-  <text x="148.1275" y="360" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">把数据渲染成看得见的网页</text>
-</g>
-<g class="actor" data-id="User" data-label="用户" data-type="participant">
-  <rect x="30" y="30" width="80" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="70" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">用户</text>
-</g>
-<g class="actor" data-id="Browser" data-label="浏览器（客户端）" data-type="participant">
-  <rect x="150" y="30" width="152.51" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="226.255" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">浏览器（客户端）</text>
-</g>
-<g class="actor" data-id="DNS" data-label="DNS 查号台" data-type="participant">
-  <rect x="342.51" y="30" width="107.30899999999998" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="396.1645" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">DNS 查号台</text>
-</g>
-<g class="actor" data-id="Server" data-label="服务器（IP + 端口）" data-type="participant">
-  <rect x="489.81899999999996" y="30" width="161.402" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="570.52" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">服务器（IP + 端口）</text>
-</g>
-<g class="actor" data-id="API" data-label="API 服务窗口" data-type="participant">
-  <rect x="691.221" y="30" width="116.20099999999998" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="749.3215" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">API 服务窗口</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 984 632" width="984" height="632" role="img" aria-label="01-basics-web.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="984" height="632" fill="#FCF9F2" />
+  <rect width="984" height="632" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="968" height="616" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <path d="M 96 85.9 Q 96.3 115 95.9 144 Q 95.6 173 96.3 202 Q 95.5 231 96.2 260 Q 96 289 95.8 318 Q 95.7 347 95.9 376 Q 96.1 405 96.1 434 Q 95.8 463 95.8 492 Q 95.8 521 96.1 550" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <path d="M 300.2 86.1 Q 300.3 115 300.4 144 Q 300.5 173 300.1 202 Q 301 231 300.4 260 Q 300.9 289 300.2 318 Q 300.8 347 300.5 376 Q 300.1 405 300.6 434 Q 300 463 300.2 492 Q 300.1 521 300.4 550" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <path d="M 491 85.8 Q 490.9 115 491 144 Q 491.1 173 490.9 202 Q 490.5 231 491.3 260 Q 491.6 289 491.3 318 Q 490.8 347 491.1 376 Q 491.2 405 491.2 434 Q 491.7 463 491 492 Q 490.6 521 491 550" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <path d="M 668 86.1 Q 667.6 115 668 144 Q 667.4 173 668 202 Q 667.9 231 668.3 260 Q 668.4 289 668.2 318 Q 667.6 347 668 376 Q 667.6 405 667.8 434 Q 667.9 463 668.1 492 Q 667.7 521 668.1 550" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <path d="M 872.3 86 Q 872.8 115 872.5 144 Q 872.6 173 872.2 202 Q 872.6 231 872.5 260 Q 871.7 289 872.3 318 Q 871.9 347 872.7 376 Q 872.7 405 872.6 434 Q 872.2 463 872.4 492 Q 872.3 521 872.4 550" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <g class="actor" data-id="User">
+  <rect x="52" y="38" width="96" height="48" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 58 34.1 Q 96 34.2 133.9 33.7 Q 144 34.2 144.1 43.8 Q 144.3 58 143.9 71.9 Q 144.2 82 134 82.2 Q 96 81.5 57.7 82.1 Q 47.7 82.1 48.2 71.9 Q 48.2 58 48.2 43.9 Q 47.8 33.9 57.8 34.1 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="58" y="37" width="76" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 58 34.1 Q 96 34.2 133.9 33.7 Q 144 34.2 144.1 43.8 Q 144.3 58 143.9 71.9 Q 144.2 82 134 82.2 Q 96 81.5 57.7 82.1 Q 47.7 82.1 48.2 71.9 Q 48.2 58 48.2 43.9 Q 47.8 33.9 57.8 34.1 Z" fill="none" stroke="#2B5B84" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 58 33.9 Q 96 33.9 134.3 33.9 Q 144.1 34.2 144 43.9 Q 143.6 58 144.1 71.8 Q 144.2 81.7 134.2 81.7 Q 96 82.3 57.7 82.1 Q 48.3 81.8 48.3 71.9 Q 47.3 58 47.9 44 Q 48 33.9 58 34 Z" fill="none" stroke="#2B5B84" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="96" y="63" text-anchor="middle" font-size="13.5">用户</text>
+  </g>
+  <g class="actor-bottom" data-id="User">
+  <rect x="51" y="557" width="96" height="42" rx="9" ry="9" fill="#C3D9F0" />
+  <path d="M 56.8 554.2 Q 96 554.1 135.2 553.8 Q 143.9 553.8 144.3 562.9 Q 143.5 575 144.3 587 Q 143.8 595.9 135.2 595.8 Q 96 596.2 56.8 595.9 Q 47.9 596 47.8 586.9 Q 48.3 575 47.9 562.8 Q 48.1 553.9 56.9 554.2 Z" fill="#E3F0FC" stroke="none" />
+  <path d="M 56.8 554.2 Q 96 554.1 135.2 553.8 Q 143.9 553.8 144.3 562.9 Q 143.5 575 144.3 587 Q 143.8 595.9 135.2 595.8 Q 96 596.2 56.8 595.9 Q 47.9 596 47.8 586.9 Q 48.3 575 47.9 562.8 Q 48.1 553.9 56.9 554.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 57 554 Q 96 554.1 135.2 553.9 Q 144.3 554.3 144.1 563.3 Q 143.3 575 143.8 587.3 Q 143.9 595.8 134.9 596.1 Q 96 595.4 57.2 596.2 Q 47.8 595.9 47.7 586.7 Q 47.4 575 47.6 563 Q 48.1 553.7 57.2 553.7 Z" fill="none" stroke="#2B5B84" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="96" y="579.5" text-anchor="middle" font-size="12.5">用户</text>
+  </g>
+  <g class="actor" data-id="Browser">
+  <rect x="228.3" y="38" width="152" height="48" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 234.3 33.8 Q 300.3 34.1 366.4 34.2 Q 376.6 34.2 376.3 43.9 Q 376.5 58 376.1 72.1 Q 376.1 82.2 366.3 81.9 Q 300.3 81.7 234.6 82.1 Q 224.2 82.1 224 72.1 Q 224.2 58 224 44.2 Q 224.4 33.8 234.6 34 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="234.3" y="37" width="132" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 234.3 33.8 Q 300.3 34.1 366.4 34.2 Q 376.6 34.2 376.3 43.9 Q 376.5 58 376.1 72.1 Q 376.1 82.2 366.3 81.9 Q 300.3 81.7 234.6 82.1 Q 224.2 82.1 224 72.1 Q 224.2 58 224 44.2 Q 224.4 33.8 234.6 34 Z" fill="none" stroke="#246A5A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 234 33.9 Q 300.3 34.2 366.1 33.8 Q 376.2 33.8 376.2 43.9 Q 376.6 58 376.1 71.8 Q 376.4 81.7 366.4 82 Q 300.3 82.3 234.6 81.9 Q 224.4 81.7 224 72.2 Q 224.8 58 224.3 44.2 Q 224.1 33.7 234.5 33.8 Z" fill="none" stroke="#246A5A" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="300.3" y="63" text-anchor="middle" font-size="13.5">浏览器（客户端）</text>
+  </g>
+  <g class="actor-bottom" data-id="Browser">
+  <rect x="227.3" y="557" width="152" height="42" rx="9" ry="9" fill="#B7E0D1" />
+  <path d="M 233.4 554.1 Q 300.3 554.5 367.4 553.7 Q 376.2 553.9 376.2 563 Q 376 575 376.4 587 Q 376.5 595.9 367.4 596 Q 300.3 595.6 233.2 595.8 Q 224.6 595.9 224.2 586.7 Q 224.4 575 224.2 563.2 Q 224.5 554 233.4 553.7 Z" fill="#DFF3EC" stroke="none" />
+  <path d="M 233.4 554.1 Q 300.3 554.5 367.4 553.7 Q 376.2 553.9 376.2 563 Q 376 575 376.4 587 Q 376.5 595.9 367.4 596 Q 300.3 595.6 233.2 595.8 Q 224.6 595.9 224.2 586.7 Q 224.4 575 224.2 563.2 Q 224.5 554 233.4 553.7 Z" fill="none" stroke="#246A5A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 233.6 553.9 Q 300.3 554.5 367.5 553.9 Q 376.3 554.2 376.5 562.8 Q 375.9 575 375.9 587.1 Q 376.6 596 367.4 595.7 Q 300.3 595.9 233.1 595.9 Q 224.4 596.2 224.4 587.1 Q 224.9 575 223.9 563.3 Q 224 553.9 233.1 553.8 Z" fill="none" stroke="#246A5A" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="300.3" y="579.5" text-anchor="middle" font-size="12.5">浏览器（客户端）</text>
+  </g>
+  <g class="actor" data-id="DNS">
+  <rect x="439.1" y="38" width="112" height="48" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 445.1 33.9 Q 491.1 34.6 536.9 33.9 Q 547 34.1 546.8 44.2 Q 547.1 58 547.2 72 Q 547.2 82.1 537.1 81.8 Q 491.1 82.4 445 81.8 Q 435 82.2 435.4 71.8 Q 434.6 58 435 44.2 Q 435 34 445 34 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="445.1" y="37" width="92" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 445.1 33.9 Q 491.1 34.6 536.9 33.9 Q 547 34.1 546.8 44.2 Q 547.1 58 547.2 72 Q 547.2 82.1 537.1 81.8 Q 491.1 82.4 445 81.8 Q 435 82.2 435.4 71.8 Q 434.6 58 435 44.2 Q 435 34 445 34 Z" fill="none" stroke="#9C6A0F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 444.8 34.3 Q 491.1 34.4 537 34.4 Q 546.8 33.7 546.9 43.8 Q 547.1 58 546.7 72.1 Q 546.8 82.3 537.4 82.3 Q 491.1 82.7 445 82.3 Q 435 81.7 435 72.1 Q 435.7 58 435.4 44.2 Q 435.1 33.9 445.3 34.2 Z" fill="none" stroke="#9C6A0F" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="491.1" y="63" text-anchor="middle" font-size="13.5">DNS 查号台</text>
+  </g>
+  <g class="actor-bottom" data-id="DNS">
+  <rect x="438.1" y="557" width="112" height="42" rx="9" ry="9" fill="#F2DC9B" />
+  <path d="M 444.1 553.7 Q 491.1 554.5 538.2 554.2 Q 547.1 553.9 546.8 562.8 Q 547 575 547.1 586.8 Q 547.1 596.3 538 596.2 Q 491.1 595.9 444.2 596.2 Q 435.1 596.2 435.2 587 Q 435.4 575 435.2 562.8 Q 435.3 553.9 443.9 553.7 Z" fill="#FFF3CE" stroke="none" />
+  <path d="M 444.1 553.7 Q 491.1 554.5 538.2 554.2 Q 547.1 553.9 546.8 562.8 Q 547 575 547.1 586.8 Q 547.1 596.3 538 596.2 Q 491.1 595.9 444.2 596.2 Q 435.1 596.2 435.2 587 Q 435.4 575 435.2 562.8 Q 435.3 553.9 443.9 553.7 Z" fill="none" stroke="#9C6A0F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 444 554.3 Q 491.1 554.6 538.1 554.3 Q 546.9 554.1 547.2 563.3 Q 547 575 547.5 586.7 Q 546.9 596 538.1 596 Q 491.1 596.2 444.4 595.8 Q 435 595.8 435.1 587.3 Q 435.1 575 435 563.1 Q 434.8 553.7 443.9 554.1 Z" fill="none" stroke="#9C6A0F" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="491.1" y="579.5" text-anchor="middle" font-size="12.5">DNS 查号台</text>
+  </g>
+  <g class="actor" data-id="Server">
+  <rect x="585.1" y="38" width="174" height="48" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 590.9 34 Q 668.1 34.6 744.9 34 Q 755 34.2 755.1 44 Q 755.4 58 755.1 72.1 Q 755.2 81.8 744.9 82.1 Q 668.1 82.2 591.3 81.8 Q 581.2 82.2 580.9 72 Q 581.4 58 581.3 43.7 Q 581.1 34.3 591.1 33.7 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="591.1" y="37" width="154" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 590.9 34 Q 668.1 34.6 744.9 34 Q 755 34.2 755.1 44 Q 755.4 58 755.1 72.1 Q 755.2 81.8 744.9 82.1 Q 668.1 82.2 591.3 81.8 Q 581.2 82.2 580.9 72 Q 581.4 58 581.3 43.7 Q 581.1 34.3 591.1 33.7 Z" fill="none" stroke="#5F4294" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 591.2 33.7 Q 668.1 34.1 745.1 33.9 Q 755.2 33.7 755.5 44 Q 755.2 58 754.7 72.1 Q 755 81.8 744.8 81.7 Q 668.1 82.3 591.2 81.8 Q 581.3 82 581.2 71.8 Q 580.4 58 581 43.9 Q 581.2 34.1 590.8 33.9 Z" fill="none" stroke="#5F4294" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="668.1" y="63" text-anchor="middle" font-size="13.5">服务器（IP + 端口）</text>
+  </g>
+  <g class="actor-bottom" data-id="Server">
+  <rect x="584.1" y="557" width="174" height="42" rx="9" ry="9" fill="#D8C6F0" />
+  <path d="M 589.9 554.3 Q 668.1 554.5 746.3 554.2 Q 754.8 554.1 755.2 562.8 Q 755.4 575 755.3 587.2 Q 754.9 596.2 745.9 595.7 Q 668.1 596.1 590.2 596.3 Q 581.2 596 581.2 587.1 Q 580.6 575 581.3 563.2 Q 580.9 554 590.3 554.2 Z" fill="#EFE7FA" stroke="none" />
+  <path d="M 589.9 554.3 Q 668.1 554.5 746.3 554.2 Q 754.8 554.1 755.2 562.8 Q 755.4 575 755.3 587.2 Q 754.9 596.2 745.9 595.7 Q 668.1 596.1 590.2 596.3 Q 581.2 596 581.2 587.1 Q 580.6 575 581.3 563.2 Q 580.9 554 590.3 554.2 Z" fill="none" stroke="#5F4294" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 590 554 Q 668.1 554.4 746.4 554.2 Q 755.1 554 754.7 563.3 Q 755.8 575 755.4 587.2 Q 755.2 595.7 745.8 595.9 Q 668.1 595.7 589.8 596.4 Q 581.2 595.9 581.1 587 Q 581.6 575 580.9 563.1 Q 581.3 553.7 590.4 553.7 Z" fill="none" stroke="#5F4294" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="668.1" y="579.5" text-anchor="middle" font-size="12.5">服务器（IP + 端口）</text>
+  </g>
+  <g class="actor" data-id="API">
+  <rect x="812.9" y="38" width="127" height="48" rx="10" ry="10" fill="#F2C5BB" />
+  <path d="M 818.9 34 Q 872.4 34.2 926 34.3 Q 936.1 34.2 935.8 44.1 Q 935.5 58 935.8 72.1 Q 935.9 81.8 925.9 81.7 Q 872.4 82.5 818.7 82.3 Q 808.8 82 808.9 71.8 Q 809 58 808.7 44 Q 809 34 818.7 34.2 Z" fill="#FDE6E1" stroke="none" />
+  <rect x="818.9" y="37" width="107" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 818.9 34 Q 872.4 34.2 926 34.3 Q 936.1 34.2 935.8 44.1 Q 935.5 58 935.8 72.1 Q 935.9 81.8 925.9 81.7 Q 872.4 82.5 818.7 82.3 Q 808.8 82 808.9 71.8 Q 809 58 808.7 44 Q 809 34 818.7 34.2 Z" fill="none" stroke="#A84232" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 818.6 33.7 Q 872.4 34.5 925.6 34 Q 935.9 33.7 935.8 43.8 Q 936.5 58 935.9 72.3 Q 935.7 81.9 926.1 81.7 Q 872.4 82.1 818.9 82.2 Q 808.9 82.2 808.7 71.7 Q 808.6 58 808.7 44.3 Q 809.2 34 819 33.6 Z" fill="none" stroke="#A84232" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="872.4" y="63" text-anchor="middle" font-size="13.5">API 服务窗口</text>
+  </g>
+  <g class="actor-bottom" data-id="API">
+  <rect x="811.9" y="557" width="127" height="42" rx="9" ry="9" fill="#F2C5BB" />
+  <path d="M 817.7 554.1 Q 872.4 553.6 926.9 553.8 Q 935.9 554 935.9 562.9 Q 936.2 575 936.2 586.8 Q 936 595.7 926.7 595.9 Q 872.4 596.3 817.7 595.8 Q 809.1 595.8 808.7 586.8 Q 808.4 575 809.1 563.1 Q 808.9 553.8 817.8 553.7 Z" fill="#FDE6E1" stroke="none" />
+  <path d="M 817.7 554.1 Q 872.4 553.6 926.9 553.8 Q 935.9 554 935.9 562.9 Q 936.2 575 936.2 586.8 Q 936 595.7 926.7 595.9 Q 872.4 596.3 817.7 595.8 Q 809.1 595.8 808.7 586.8 Q 808.4 575 809.1 563.1 Q 808.9 553.8 817.8 553.7 Z" fill="none" stroke="#A84232" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 818.2 554.1 Q 872.4 554.4 926.8 554.3 Q 936 554.3 935.6 562.8 Q 935.6 575 936.2 586.7 Q 936 595.8 927.1 596.2 Q 872.4 595.3 818 595.8 Q 808.8 595.8 809.2 587.2 Q 808.6 575 809.2 562.7 Q 809.2 553.7 817.8 554.1 Z" fill="none" stroke="#A84232" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="872.4" y="579.5" text-anchor="middle" font-size="12.5">API 服务窗口</text>
+  </g>
+  <path d="M 100 120.1 Q 124.4 119.9 148.8 119.9 Q 173.2 119.9 197.7 120.3 Q 222.1 120.6 246.5 120 Q 270.9 120.6 295.3 119.9" fill="none" stroke="#2B5B84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 286.8 124.9 L 295.3 120 L 286.8 115.1" fill="none" stroke="#2B5B84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="110.7" y="94" width="173.9" height="22" rx="11" fill="#FFFDF8" stroke="#8aa5bb" stroke-width="1.15" />
+  <circle cx="122.7" cy="105" r="9.5" fill="#2B5B84" />
+  <text x="122.7" y="108.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+  <text class="sk-edge-lbl" x="207.7" y="109" text-anchor="middle" font-size="12">输入 github.com 并回车</text>
+  <path d="M 304.3 172.1 Q 327 171.6 349.8 171.8 Q 372.5 172.2 395.2 172 Q 417.9 171.4 440.6 171.9 Q 463.4 171.6 486.1 172.2" fill="none" stroke="#246A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 477.6 176.9 L 486.1 172 L 477.6 167.1" fill="none" stroke="#246A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="308.1" y="146" width="174.2" height="22" rx="11" fill="#FFFDF8" stroke="#87ada4" stroke-width="1.15" />
+  <circle cx="320.1" cy="157" r="9.5" fill="#246A5A" />
+  <text x="320.1" y="160.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+  <text class="sk-edge-lbl" x="405.2" y="161" text-anchor="middle" font-size="12">这个域名对应哪个 IP？</text>
+  <path d="M 487.1 224 Q 464.4 223.9 441.6 223.9 Q 418.9 223.4 396.2 223.8 Q 373.5 223.8 350.8 224 Q 328 224 305.3 224" fill="none" stroke="#5C6B7E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" opacity="1" />
+  <path d="M 313.8 219.1 L 305.3 224 L 313.8 228.9" fill="none" stroke="#5C6B7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="307.3" y="198" width="177.8" height="22" rx="11" fill="#FFFDF8" stroke="#a5aeb8" stroke-width="1.15" />
+  <circle cx="319.3" cy="209" r="9.5" fill="#9C6A0F" />
+  <text x="319.3" y="212.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+  <text class="sk-edge-lbl" x="406.2" y="213" text-anchor="middle" font-size="12">返回服务器的 IP 门牌号</text>
+  <path d="M 304.5 275.9 Q 326.7 275.7 349.2 275.9 Q 371.6 275.4 394 276 Q 416.4 276.4 438.9 276.1 Q 461.3 275.8 483.7 276.1 Q 506.1 276.7 528.5 275.9 Q 551 275.9 573.4 276 Q 595.8 276.3 618.2 276.1 Q 640.7 275.6 663.1 276" fill="none" stroke="#246A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 654.6 280.9 L 663.1 276 L 654.6 271.1" fill="none" stroke="#246A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="372.3" y="250" width="222.9" height="22" rx="11" fill="#FFFDF8" stroke="#87ada4" stroke-width="1.15" />
+  <circle cx="384.3" cy="261" r="9.5" fill="#246A5A" />
+  <text x="384.3" y="264.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">4</text>
+  <text class="sk-edge-lbl" x="493.7" y="265" text-anchor="middle" font-size="12">连接 443 端口并发送 HTTP 请求</text>
+  <path d="M 672.2 328 Q 696.5 328.4 720.9 328.2 Q 745.3 327.7 769.7 327.8 Q 794.2 327.7 818.6 328.2 Q 843 328.3 867.4 327.9" fill="none" stroke="#5F4294" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 858.9 332.9 L 867.4 328 L 858.9 323.1" fill="none" stroke="#5F4294" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="674.1" y="302" width="191.3" height="22" rx="11" fill="#FFFDF8" stroke="#a797c4" stroke-width="1.15" />
+  <circle cx="686.1" cy="313" r="9.5" fill="#5F4294" />
+  <text x="686.1" y="316.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">5</text>
+  <text class="sk-edge-lbl" x="779.7" y="317" text-anchor="middle" font-size="12">按接口规则处理这张点菜单</text>
+  <path d="M 868.5 380.1 Q 844 380.5 819.6 380 Q 795.2 380.4 770.7 380.3 Q 746.3 379.5 721.9 379.9 Q 697.5 380.2 673.1 380.1" fill="none" stroke="#5C6B7E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" opacity="1" />
+  <path d="M 681.6 375.1 L 673.1 380 L 681.6 384.9" fill="none" stroke="#5C6B7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="693.6" y="354" width="154.2" height="22" rx="11" fill="#FFFDF8" stroke="#a5aeb8" stroke-width="1.15" />
+  <circle cx="705.6" cy="365" r="9.5" fill="#A84232" />
+  <text x="705.6" y="368.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">6</text>
+  <text class="sk-edge-lbl" x="780.7" y="369" text-anchor="middle" font-size="12">返回处理结果与数据</text>
+  <path d="M 664.1 432.2 Q 641.7 432.4 619.2 432.1 Q 596.8 432.6 574.4 431.9 Q 552 431.3 529.5 431.8 Q 507.1 432.1 484.7 431.9 Q 462.3 431.5 439.9 432.2 Q 417.4 432.4 395 431.8 Q 372.6 431.4 350.2 431.7 Q 327.7 432.7 305.3 432.1" fill="none" stroke="#5C6B7E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" opacity="1" />
+  <path d="M 313.8 427.1 L 305.3 432 L 313.8 436.9" fill="none" stroke="#5C6B7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="418.6" y="406" width="132.3" height="22" rx="11" fill="#FFFDF8" stroke="#a5aeb8" stroke-width="1.15" />
+  <circle cx="430.6" cy="417" r="9.5" fill="#5F4294" />
+  <text x="430.6" y="420.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">7</text>
+  <text class="sk-edge-lbl" x="494.7" y="421" text-anchor="middle" font-size="12">返回 HTTP 响应</text>
+  <path d="M 296.4 483.9 Q 271.9 483.5 247.5 484 Q 223.1 484 198.7 483.8 Q 174.2 484.5 149.8 483.9 Q 125.4 484.1 101 484" fill="none" stroke="#5C6B7E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" opacity="1" />
+  <path d="M 109.5 479.1 L 101 484 L 109.5 488.9" fill="none" stroke="#5C6B7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="103" y="458" width="191.3" height="22" rx="11" fill="#FFFDF8" stroke="#a5aeb8" stroke-width="1.15" />
+  <circle cx="115" cy="469" r="9.5" fill="#246A5A" />
+  <text x="115" y="472.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">8</text>
+  <text class="sk-edge-lbl" x="208.7" y="473" text-anchor="middle" font-size="12">把数据渲染成看得见的网页</text>
 </svg>

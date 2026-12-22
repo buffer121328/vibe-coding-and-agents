@@ -1,84 +1,123 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 581.703 662.3000000000001" width="581.703" height="662.3000000000001" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Trigger" data-label="敲击触发">
-  <rect x="40" y="207.8" width="209.841" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="207.8" width="209.841" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="221.8" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">敲击触发</text>
-</g>
-<g class="subgraph" data-id="Audio" data-label="声音引擎">
-  <rect x="279.841" y="40" width="227.337" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="279.841" y="40" width="227.337" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="291.841" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">声音引擎</text>
-</g>
-<g class="subgraph" data-id="Visual" data-label="视觉引擎">
-  <rect x="295.841" y="160.9" width="245.862" height="218.70000000000002" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="295.841" y="160.9" width="245.862" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="307.841" y="174.9" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">视觉引擎</text>
-</g>
-<g class="subgraph" data-id="State" data-label="状态持久化">
-  <rect x="279.841" y="403.6" width="216.96300000000002" height="218.70000000000002" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="279.841" y="403.6" width="216.96300000000002" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="291.841" y="417.6" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">状态持久化</text>
-</g>
-<polyline class="edge" data-from="A" data-to="Audio" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="209.841,261.02500000000003 221.841,261.02500000000003 221.841,260.25 267.841,260.25000000000006 267.841,88.45000000000005 279.841,88.45000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="A" data-to="Visual" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="209.841,270.25 295.841,270.25000000000006" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="A" data-to="State" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="209.841,279.475 221.841,279.475 221.841,280.25 267.841,280.25000000000006 267.841,512.95 279.841,512.95" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="A" data-label="鼠标点击 / 空格键" data-shape="rectangle">
-  <rect x="56" y="251.8" width="153.841" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="132.9205" y="270.25" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">鼠标点击 / 空格键</text>
-</g>
-<g class="node" data-id="B" data-label="Web Audio 算法合成音效" data-shape="rectangle">
-  <rect x="316.8085" y="84" width="195.337" height="36.900000000000006" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="414.477" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">Web Audio 算法合成音效</text>
-</g>
-<g class="node" data-id="C1" data-label="木鱼 SVG 缩放回弹" data-shape="rectangle">
-  <rect x="316.8085" y="265.8" width="161.99200000000002" height="36.900000000000006" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="397.80449999999996" y="284.25" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">木鱼 SVG 缩放回弹</text>
-</g>
-<g class="node" data-id="C2" data-label="Canvas 60fps 霓虹粒子爆发" data-shape="rectangle">
-  <rect x="316.8085" y="326.70000000000005" width="213.862" height="36.900000000000006" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="423.73949999999996" y="345.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">Canvas 60fps 霓虹粒子爆发</text>
-</g>
-<g class="node" data-id="C3" data-label="随机祝福词上浮渐隐" data-shape="rectangle">
-  <rect x="316.8085" y="204.9" width="175.32999999999998" height="36.900000000000006" rx="0" ry="0" fill="#FCE9E6" stroke="#B65C4A" stroke-width="0.75" />
-  <text x="404.47349999999994" y="223.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">随机祝福词上浮渐隐</text>
-</g>
-<g class="node" data-id="D1" data-label="连击倍率 Combo +1" data-shape="rectangle">
-  <rect x="316.8085" y="508.5" width="156.06400000000002" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="394.8405" y="526.95" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">连击倍率 Combo +1</text>
-</g>
-<g class="node" data-id="D2" data-label="总功德 / 今日功德更新" data-shape="rectangle">
-  <rect x="316.8085" y="569.4000000000001" width="183.481" height="36.900000000000006" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="408.549" y="587.8500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">总功德 / 今日功德更新</text>
-</g>
-<g class="node" data-id="D3" data-label="LocalStorage 实时写入" data-shape="rectangle">
-  <rect x="316.8085" y="447.6" width="184.96300000000002" height="36.900000000000006" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="409.28999999999996" y="466.05" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">LocalStorage 实时写入</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 664 747" width="664" height="747" role="img" aria-label="03-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="664" height="747" fill="#FCF9F2" />
+  <rect width="664" height="747" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="648" height="731" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Trigger">
+  <path d="M 56.2 52.3 Q 140 51.3 224 51.8 Q 238 51.7 237.7 65.8 Q 238.5 102.5 237.8 139 Q 237.9 152.7 224.3 153.2 Q 140 153.5 55.7 153.4 Q 42.1 152.9 42.2 139.3 Q 42.4 102.5 41.9 66 Q 42.2 52 56 52.3 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 56.2 52.3 Q 140 51.3 224 51.8 Q 238 51.7 237.7 65.8 Q 238.5 102.5 237.8 139 Q 237.9 152.7 224.3 153.2 Q 140 153.5 55.7 153.4 Q 42.1 152.9 42.2 139.3 Q 42.4 102.5 41.9 66 Q 42.2 52 56 52.3 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="Audio">
+  <path d="M 368.3 52.1 Q 473 51.8 577.8 51.6 Q 592.2 52.1 591.9 65.9 Q 592.4 102.5 591.6 139 Q 592.1 152.9 578.2 153.1 Q 473 152.8 368 153.3 Q 354.2 153 354.1 138.8 Q 354.3 102.5 353.6 65.7 Q 354 51.8 368.3 52.1 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 368.3 52.1 Q 473 51.8 577.8 51.6 Q 592.2 52.1 591.9 65.9 Q 592.4 102.5 591.6 139 Q 592.1 152.9 578.2 153.1 Q 473 152.8 368 153.3 Q 354.2 153 354.1 138.8 Q 354.3 102.5 353.6 65.7 Q 354 51.8 368.3 52.1 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="Visual">
+  <path d="M 367.8 154.9 Q 485 154.6 601.9 154.6 Q 616.1 154.9 616.1 169 Q 616.1 290.5 616.2 411.8 Q 616.3 426.3 601.8 426.2 Q 485 426.6 368.3 425.6 Q 354.2 425.8 353.7 411.8 Q 353.9 290.5 353.7 168.7 Q 353.8 154.9 368.2 154.7 Z" fill="#fdf6e3" stroke="none" />
+  <path d="M 367.8 154.9 Q 485 154.6 601.9 154.6 Q 616.1 154.9 616.1 169 Q 616.1 290.5 616.2 411.8 Q 616.3 426.3 601.8 426.2 Q 485 426.6 368.3 425.6 Q 354.2 425.8 353.7 411.8 Q 353.9 290.5 353.7 168.7 Q 353.8 154.9 368.2 154.7 Z" fill="none" stroke="#9C6A0F" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="State">
+  <path d="M 368 427.8 Q 471 427.9 573.9 427.9 Q 587.7 427.9 587.8 442.1 Q 587.3 563.5 588.1 685 Q 587.7 699.2 574 698.9 Q 471 698.8 367.9 699.2 Q 354.1 698.7 354 684.7 Q 354.6 563.5 354 442.3 Q 353.8 428.1 368.1 428 Z" fill="#f7f1f5" stroke="none" />
+  <path d="M 368 427.8 Q 471 427.9 573.9 427.9 Q 587.7 427.9 587.8 442.1 Q 587.3 563.5 588.1 685 Q 587.7 699.2 574 698.9 Q 471 698.8 367.9 699.2 Q 354.1 698.7 354 684.7 Q 354.6 563.5 354 442.3 Q 353.8 428.1 368.1 428 Z" fill="none" stroke="#5F4294" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 218 109.5 Q 250.4 109.2 282.1 109.5 Q 285 109.5 285 106.6 Q 285.1 107.1 285 105.4 Q 285 102.5 287.9 102.5 Q 317.5 102.7 350 102.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 341.5 107.4 L 350 102.5 L 341.5 97.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 218 109.5 Q 245.2 109.8 273 109.5 Q 285 109.5 285 121.5 Q 285 194.1 285 278.5 Q 285 290.5 297 290.5 Q 317.6 290.4 350 290.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 341.5 295.4 L 350 290.5 L 341.5 285.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 218 109.5 Q 245.4 109.8 273 109.5 Q 285 109.5 285 121.5 Q 285.3 330.1 285 551.5 Q 285 563.5 297 563.5 Q 317.4 563.6 350 563.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 341.5 568.4 L 350 563.5 L 341.5 558.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="A" data-shape="rectangle">
+  <rect x="68" y="90" width="152" height="47" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 73.8 86.1 Q 140 86.2 206.1 85.8 Q 215.9 86 215.7 95.8 Q 215.5 109.5 215.8 123 Q 215.9 132.8 205.9 132.9 Q 140 133.5 73.8 133.2 Q 63.9 132.9 64.1 122.9 Q 64.2 109.5 64.1 96 Q 63.8 86.2 74 85.7 Z" fill="#eef4fa" stroke="none" />
+  <rect x="74" y="89" width="132" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.8 86.1 Q 140 86.2 206.1 85.8 Q 215.9 86 215.7 95.8 Q 215.5 109.5 215.8 123 Q 215.9 132.8 205.9 132.9 Q 140 133.5 73.8 133.2 Q 63.9 132.9 64.1 122.9 Q 64.2 109.5 64.1 96 Q 63.8 86.2 74 85.7 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.1 85.8 Q 140 85.9 205.8 85.7 Q 216.2 86 215.7 96.1 Q 216.7 109.5 215.8 122.7 Q 216 133 206.1 133.3 Q 140 132.9 73.9 133.2 Q 63.9 133.2 64.4 123.3 Q 63.4 109.5 63.9 95.7 Q 64.1 85.9 74 86.3 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="140" y="114" text-anchor="middle" font-size="13">鼠标点击 / 空格键</text>
+  </g>
+  <g class="node" data-id="B" data-shape="rectangle">
+  <rect x="380" y="90" width="194" height="47" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 385.9 86.3 Q 473 86.6 559.9 86.3 Q 570 86.2 570 95.7 Q 570.4 109.5 569.8 123.1 Q 569.8 132.8 560.2 132.8 Q 473 132.6 386.1 132.7 Q 375.9 133.2 375.9 123.2 Q 375.7 109.5 375.7 96.1 Q 376.1 85.8 385.9 86 Z" fill="#edf7f3" stroke="none" />
+  <rect x="386" y="89" width="174" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 385.9 86.3 Q 473 86.6 559.9 86.3 Q 570 86.2 570 95.7 Q 570.4 109.5 569.8 123.1 Q 569.8 132.8 560.2 132.8 Q 473 132.6 386.1 132.7 Q 375.9 133.2 375.9 123.2 Q 375.7 109.5 375.7 96.1 Q 376.1 85.8 385.9 86 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 386.2 86 Q 473 86.2 559.8 86.1 Q 570 85.8 570 96.1 Q 570 109.5 570 123.1 Q 570.2 133.1 559.9 133.2 Q 473 132.8 385.7 133.2 Q 375.9 133.3 376.3 123.1 Q 375.8 109.5 376 95.9 Q 376 86.2 386.1 86.1 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="473" y="114" text-anchor="middle" font-size="13">Web Audio 算法合成音效</text>
+  </g>
+  <g class="node" data-id="C1" data-shape="rectangle">
+  <rect x="380" y="193" width="158" height="47" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 385.9 188.8 Q 455 189.2 524.2 189.2 Q 534 189.1 534.1 198.9 Q 533.5 212.5 534.3 225.9 Q 533.8 235.8 524 235.9 Q 455 235.4 386.1 236.1 Q 376.2 235.8 375.7 225.9 Q 375.6 212.5 375.9 199.1 Q 376.3 188.8 386.1 188.7 Z" fill="#fff6e3" stroke="none" />
+  <rect x="386" y="192" width="138" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 385.9 188.8 Q 455 189.2 524.2 189.2 Q 534 189.1 534.1 198.9 Q 533.5 212.5 534.3 225.9 Q 533.8 235.8 524 235.9 Q 455 235.4 386.1 236.1 Q 376.2 235.8 375.7 225.9 Q 375.6 212.5 375.9 199.1 Q 376.3 188.8 386.1 188.7 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 386.2 189.2 Q 455 189 524.2 189.1 Q 533.8 188.8 534.1 199.3 Q 533.9 212.5 534.1 226 Q 533.7 235.9 524 236.4 Q 455 236.8 386 236 Q 375.8 236.2 376.3 226.3 Q 376.2 212.5 376.3 199 Q 376.3 188.9 386.2 189 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="455" y="217" text-anchor="middle" font-size="13">木鱼 SVG 缩放回弹</text>
+  </g>
+  <g class="node" data-id="C2" data-shape="rectangle">
+  <rect x="380" y="278" width="218" height="47" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 385.8 273.9 Q 485 274 583.9 273.8 Q 594.1 274.1 594.2 283.9 Q 593.4 297.5 593.7 311.3 Q 594.2 321.1 583.9 321.2 Q 485 320.7 386.2 321.2 Q 376.1 320.9 376.2 310.8 Q 375.7 297.5 375.9 284 Q 376 273.8 386.2 274.2 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="386" y="277" width="198" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 385.8 273.9 Q 485 274 583.9 273.8 Q 594.1 274.1 594.2 283.9 Q 593.4 297.5 593.7 311.3 Q 594.2 321.1 583.9 321.2 Q 485 320.7 386.2 321.2 Q 376.1 320.9 376.2 310.8 Q 375.7 297.5 375.9 284 Q 376 273.8 386.2 274.2 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 386 273.8 Q 485 274.1 584.3 274.3 Q 593.7 273.8 593.8 284.1 Q 594.5 297.5 594 311 Q 594.1 320.8 583.9 321 Q 485 321.6 386 320.8 Q 375.7 321 375.8 310.8 Q 376.1 297.5 376.1 283.7 Q 376.1 273.8 385.8 274 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="485" y="302" text-anchor="middle" font-size="13">Canvas 60fps 霓虹粒子爆发</text>
+  </g>
+  <g class="node" data-id="C3" data-shape="rectangle">
+  <rect x="380" y="363" width="164" height="47" rx="10" ry="10" fill="#e0cecb" />
+  <path d="M 386.2 359.1 Q 458 359.3 529.8 359.2 Q 539.8 358.9 539.9 369.2 Q 540.5 382.5 540.1 396.2 Q 540 406 530.1 406.3 Q 458 406.5 385.8 406.3 Q 376 405.8 376.3 396 Q 376.4 382.5 376.2 368.8 Q 375.9 359.1 386 358.7 Z" fill="#fdeeeb" stroke="none" />
+  <rect x="386" y="362" width="144" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 386.2 359.1 Q 458 359.3 529.8 359.2 Q 539.8 358.9 539.9 369.2 Q 540.5 382.5 540.1 396.2 Q 540 406 530.1 406.3 Q 458 406.5 385.8 406.3 Q 376 405.8 376.3 396 Q 376.4 382.5 376.2 368.8 Q 375.9 359.1 386 358.7 Z" fill="none" stroke="#8f5046" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 386.1 359.3 Q 458 358.4 529.9 358.7 Q 540.3 359.2 540.2 368.9 Q 539.9 382.5 539.7 395.7 Q 539.8 406.2 530.1 405.6 Q 458 406.4 386 406.2 Q 376.2 406.3 375.8 396 Q 376.4 382.5 375.7 369.1 Q 376 358.7 385.8 359 Z" fill="none" stroke="#8f5046" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="458" y="387" text-anchor="middle" font-size="13">随机祝福词上浮渐隐</text>
+  </g>
+  <g class="node" data-id="D1" data-shape="rectangle">
+  <rect x="380" y="466" width="158" height="47" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 386.1 461.9 Q 455 461.5 524.1 462.1 Q 534.1 461.9 534 472.3 Q 533.8 485.5 533.9 499.1 Q 533.9 509.3 524.1 508.7 Q 455 509.4 385.9 508.7 Q 376.2 508.9 376.3 498.9 Q 375.4 485.5 376.2 472 Q 375.8 462.1 385.9 461.9 Z" fill="#eef4fa" stroke="none" />
+  <rect x="386" y="465" width="138" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 386.1 461.9 Q 455 461.5 524.1 462.1 Q 534.1 461.9 534 472.3 Q 533.8 485.5 533.9 499.1 Q 533.9 509.3 524.1 508.7 Q 455 509.4 385.9 508.7 Q 376.2 508.9 376.3 498.9 Q 375.4 485.5 376.2 472 Q 375.8 462.1 385.9 461.9 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 386.3 461.8 Q 455 462.7 524.1 462 Q 533.8 462.2 533.8 472.2 Q 534 485.5 534.2 499 Q 534.2 508.7 524.2 509 Q 455 509.3 386.1 509.2 Q 375.9 508.9 375.8 499 Q 375.9 485.5 376.3 472.1 Q 376.2 461.9 385.9 461.8 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="455" y="490" text-anchor="middle" font-size="13">连击倍率 Combo +1</text>
+  </g>
+  <g class="node" data-id="D2" data-shape="rectangle">
+  <rect x="380" y="551" width="180" height="47" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 385.9 547.1 Q 466 547.6 545.8 547.2 Q 556 547.2 556.1 557 Q 556.3 570.5 556.3 583.8 Q 556.1 594.2 545.8 593.7 Q 466 593.7 385.8 593.9 Q 375.8 593.9 375.9 583.8 Q 376.1 570.5 375.9 556.8 Q 376 547.1 385.8 547.1 Z" fill="#edf7f3" stroke="none" />
+  <rect x="386" y="550" width="160" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 385.9 547.1 Q 466 547.6 545.8 547.2 Q 556 547.2 556.1 557 Q 556.3 570.5 556.3 583.8 Q 556.1 594.2 545.8 593.7 Q 466 593.7 385.8 593.9 Q 375.8 593.9 375.9 583.8 Q 376.1 570.5 375.9 556.8 Q 376 547.1 385.8 547.1 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 385.7 547.2 Q 466 547.5 546.2 547.1 Q 556 546.7 555.6 556.9 Q 555.3 570.5 555.9 584.1 Q 555.9 594.1 545.8 594.3 Q 466 594.3 385.7 593.7 Q 375.9 593.9 375.6 584.2 Q 376.5 570.5 375.9 557.2 Q 375.8 547.2 386.3 546.6 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="466" y="575" text-anchor="middle" font-size="13">总功德 / 今日功德更新</text>
+  </g>
+  <g class="node" data-id="D3" data-shape="rectangle">
+  <rect x="380" y="636" width="190" height="47" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 385.9 631.7 Q 471 632.2 556 631.9 Q 566.2 632.1 566.1 642.1 Q 565.6 655.5 565.8 668.9 Q 566 679.2 555.9 678.8 Q 471 678.4 386.1 679.2 Q 375.8 679 375.8 668.8 Q 376.1 655.5 375.9 642 Q 376.1 632 385.9 632.1 Z" fill="#fff6e3" stroke="none" />
+  <rect x="386" y="635" width="170" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 385.9 631.7 Q 471 632.2 556 631.9 Q 566.2 632.1 566.1 642.1 Q 565.6 655.5 565.8 668.9 Q 566 679.2 555.9 678.8 Q 471 678.4 386.1 679.2 Q 375.8 679 375.8 668.8 Q 376.1 655.5 375.9 642 Q 376.1 632 385.9 632.1 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 386 631.8 Q 471 632.8 556.2 632.2 Q 566.3 631.8 565.7 641.9 Q 565.7 655.5 566.3 669 Q 565.7 678.9 556.3 679 Q 471 678.9 385.8 678.8 Q 376.1 679 375.7 668.7 Q 376.3 655.5 376 642.2 Q 376 632.1 385.9 631.9 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="471" y="660" text-anchor="middle" font-size="13">LocalStorage 实时写入</text>
+  </g>
+  <g class="subgraph-tape" data-id="Trigger">
+    <rect x="60" y="41" width="83" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="83" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="99.5" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">敲击触发</text>
+  </g>
+  <g class="subgraph-tape" data-id="Audio">
+    <rect x="372" y="41" width="83" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="370" y="39" width="83" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="411.5" y="55.8" text-anchor="middle" font-size="12.4" fill="#246A5A">声音引擎</text>
+  </g>
+  <g class="subgraph-tape" data-id="Visual">
+    <rect x="372" y="144" width="83" height="25" rx="7" fill="#F2DC9B" opacity="0.65" />
+    <rect x="370" y="142" width="83" height="25" rx="7" fill="#FCE9B1" stroke="#9C6A0F" stroke-width="1.4" />
+    <text class="sk-title" x="411.5" y="158.8" text-anchor="middle" font-size="12.4" fill="#9C6A0F">视觉引擎</text>
+  </g>
+  <g class="subgraph-tape" data-id="State">
+    <rect x="372" y="417" width="96.8" height="25" rx="7" fill="#D8C6F0" opacity="0.65" />
+    <rect x="370" y="415" width="96.8" height="25" rx="7" fill="#E4D6F6" stroke="#5F4294" stroke-width="1.4" />
+    <text class="sk-title" x="418.4" y="431.8" text-anchor="middle" font-size="12.4" fill="#5F4294">状态持久化</text>
+  </g>
 </svg>

@@ -1,75 +1,100 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 553.5 225.8" width="553.5" height="225.8" style="--bg:#eff1f5;--fg:#4c4f69;--line:#9ca0b0;--accent:#8839ef;--muted:#9ca0b0;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<polyline class="edge" data-from="Primary" data-to="Flight" data-style="normal" data-arrow-start="false" data-arrow-end="true" points="106,72.9 106,118.9 81,118.9 81,164.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="Primary" data-to="Flight" data-label="转交工具：机票业务">
-  <rect x="37" y="107.9" width="113" height="22" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="93.5" y="118.9" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.85">转交工具：机票业务</text>
-</g>
-<polyline class="edge" data-from="Primary" data-to="Car" data-style="normal" data-arrow-start="false" data-arrow-end="true" points="106,72.9 106,118.9 277,118.9 277,164.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="Primary" data-to="Car" data-label="转交工具：租车业务">
-  <rect x="135" y="107.9" width="113" height="22" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="191.5" y="118.9" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.85">转交工具：租车业务</text>
-</g>
-<polyline class="edge" data-from="Primary" data-to="Hotel" data-style="normal" data-arrow-start="false" data-arrow-end="true" points="106,72.9 106,118.9 423,118.9 423,164.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="Primary" data-to="Hotel" data-label="转交工具：酒店业务">
-  <rect x="208" y="107.9" width="113" height="22" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="264.5" y="118.9" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.85">转交工具：酒店业务</text>
-</g>
-<polyline class="edge" data-from="Flight" data-to="Primary" data-style="dotted" data-arrow-start="false" data-arrow-end="true" points="126,183.35 192,183.35 192,54.45 176,54.45" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="Flight" data-to="Primary" data-label="任务完成或升级">
-  <rect x="146.5" y="107.9" width="91" height="22" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="192" y="118.9" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.85">任务完成或升级</text>
-</g>
-<polyline class="edge" data-from="Car" data-to="Primary" data-style="dotted" data-arrow-start="false" data-arrow-end="true" points="322,183.35 338,183.35 338,54.45 176,54.45" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="Car" data-to="Primary" data-label="任务完成或升级">
-  <rect x="292.5" y="107.9" width="91" height="22" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="338" y="118.9" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.85">任务完成或升级</text>
-</g>
-<polyline class="edge" data-from="Hotel" data-to="Primary" data-style="dotted" data-arrow-start="false" data-arrow-end="true" points="468,183.35 484,183.35 484,54.45 176,54.45" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="Hotel" data-to="Primary" data-label="任务完成或升级">
-  <rect x="438.5" y="107.9" width="91" height="22" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="484" y="118.9" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.85">任务完成或升级</text>
-</g>
-<g class="node" data-id="Primary" data-label="主助理 (前台接待)" data-shape="rectangle">
-  <rect x="36" y="36" width="140" height="36.9" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="106" y="54.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="106" dy="4.55">主助理 (前台接待)</tspan></text>
-</g>
-<g class="node" data-id="Flight" data-label="航班专员" data-shape="rectangle">
-  <rect x="36" y="164.9" width="90" height="36.9" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="81" y="183.35" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="81" dy="4.55">航班专员</tspan></text>
-</g>
-<g class="node" data-id="Car" data-label="租车专员" data-shape="rectangle">
-  <rect x="232" y="164.9" width="90" height="36.9" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="277" y="183.35" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="277" dy="4.55">租车专员</tspan></text>
-</g>
-<g class="node" data-id="Hotel" data-label="酒店专员" data-shape="rectangle">
-  <rect x="378" y="164.9" width="90" height="36.9" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="423" y="183.35" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="423" dy="4.55">酒店专员</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 635 401" width="635" height="401" role="img" aria-label="07-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="635" height="401" fill="#FCF9F2" />
+  <rect width="635" height="401" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="619" height="385" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <path d="M 116.5 95 Q 116.8 133 116.5 171" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 111.6 162.5 L 116.5 171 L 121.4 162.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 121.4 103.5 L 116.5 95 L 111.6 103.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 116.5 224 Q 116.3 261.7 116.5 300" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 111.6 291.5 L 116.5 300 L 121.4 291.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 116.5 224 Q 116.6 237.9 116.5 251 Q 116.5 263 128.5 263 Q 202.6 263.3 289 263 Q 301 263 301 275 Q 300.8 281.2 301 300" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 296.1 291.5 L 301 300 L 305.9 291.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 116.5 224 Q 116.7 237.5 116.5 251 Q 116.5 263 128.5 263 Q 284.9 263.1 453 263 Q 465 263 465 275 Q 465.2 281.5 465 300" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 460.1 291.5 L 465 300 L 469.9 291.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 170.5 327.5 Q 192.1 327.8 213 327.5 Q 225 327.5 225 315.5 Q 225.3 269.2 225 210.5 Q 225 198.5 213 198.5 Q 210 198.6 195 198.5" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" />
+  <path d="M 203.5 193.6 L 195 198.5 L 203.5 203.4" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 355 327.5 Q 378.4 327.6 401 327.5 Q 413 327.5 413 315.5 Q 413.4 269.1 413 210.5 Q 413 198.5 401 198.5 Q 303.7 198.3 195 198.5" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" />
+  <path d="M 203.5 193.6 L 195 198.5 L 203.5 203.4" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 519 327.5 Q 554.1 327.4 589 327.5 Q 601 327.5 601 315.5 Q 600.6 268.8 601 210.5 Q 601 198.5 589 198.5 Q 397.7 198.7 195 198.5" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" />
+  <path d="M 203.5 193.6 L 195 198.5 L 203.5 203.4" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="User" data-shape="stadium">
+  <rect x="66.5" y="50" width="108" height="47" rx="22" ry="22" fill="#C3D9F0" />
+  <path d="M 74.5 46.3 Q 116.5 46.4 158.6 45.7 Q 170.6 46.1 170.2 57.6 Q 170.8 69.5 170.5 81 Q 170.6 93 158.9 93.1 Q 116.5 93 74.5 93 Q 62.5 92.9 62.7 81.5 Q 62.5 69.5 62.3 57.7 Q 62.6 46.1 74.5 45.9 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="84.5" y="49" width="64" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74.5 46.3 Q 116.5 46.4 158.6 45.7 Q 170.6 46.1 170.2 57.6 Q 170.8 69.5 170.5 81 Q 170.6 93 158.9 93.1 Q 116.5 93 74.5 93 Q 62.5 92.9 62.7 81.5 Q 62.5 69.5 62.3 57.7 Q 62.6 46.1 74.5 45.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74 45.9 Q 116.5 45.9 159 45.9 Q 170.7 46 170.8 57.6 Q 171.2 69.5 170.3 81.1 Q 170.8 92.8 158.8 92.8 Q 116.5 92.2 74 92.9 Q 62.7 93 62.5 81.2 Q 63 69.5 62.4 57.6 Q 62.6 46.2 73.9 46.2 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="116.5" y="74" text-anchor="middle" font-size="13">用户</text>
+  </g>
+  <g class="node" data-id="Primary" data-shape="rectangle">
+  <rect x="46" y="179" width="149" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 52.1 175.2 Q 116.5 174.8 181 175 Q 190.8 174.8 190.7 185.1 Q 191.5 198.5 190.9 212 Q 190.8 222.1 181.1 221.9 Q 116.5 222.4 52.2 222.3 Q 42 222.2 42.1 212 Q 42.6 198.5 42.3 185.1 Q 41.8 175 51.8 174.8 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="52" y="178" width="129" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 52.1 175.2 Q 116.5 174.8 181 175 Q 190.8 174.8 190.7 185.1 Q 191.5 198.5 190.9 212 Q 190.8 222.1 181.1 221.9 Q 116.5 222.4 52.2 222.3 Q 42 222.2 42.1 212 Q 42.6 198.5 42.3 185.1 Q 41.8 175 51.8 174.8 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 51.7 175.1 Q 116.5 174.7 180.9 174.9 Q 191 174.7 191.2 184.7 Q 191.2 198.5 191.4 212 Q 190.8 222.3 181.3 221.9 Q 116.5 221.8 52.1 222.1 Q 42.3 222 41.7 212.2 Q 42 198.5 41.6 185.3 Q 41.7 175.3 52.1 175.1 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="116.5" y="203" text-anchor="middle" font-size="13">主助理 (前台接待)</text>
+  </g>
+  <g class="node" data-id="Flight" data-shape="rectangle">
+  <rect x="66.5" y="308" width="108" height="47" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 72.7 304.3 Q 116.5 303.6 160.2 304.1 Q 170.7 303.8 170.7 314 Q 170.8 327.5 170.8 340.8 Q 170.6 351 160.7 351.1 Q 116.5 350.9 72.4 351 Q 62.6 351.2 62.4 340.8 Q 62.8 327.5 62.8 313.9 Q 62.3 304.2 72.7 304 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="72.5" y="307" width="88" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 72.7 304.3 Q 116.5 303.6 160.2 304.1 Q 170.7 303.8 170.7 314 Q 170.8 327.5 170.8 340.8 Q 170.6 351 160.7 351.1 Q 116.5 350.9 72.4 351 Q 62.6 351.2 62.4 340.8 Q 62.8 327.5 62.8 313.9 Q 62.3 304.2 72.7 304 Z" fill="none" stroke="#9C6A0F" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 72.4 303.8 Q 116.5 304.1 160.6 304 Q 170.6 304.1 170.3 313.9 Q 171 327.5 170.1 341.3 Q 170.4 351.1 160.8 350.9 Q 116.5 350.6 72.4 350.8 Q 62.4 351.2 62.5 341.2 Q 62.6 327.5 62.5 313.8 Q 62.3 303.8 72.4 304.3 Z" fill="none" stroke="#9C6A0F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="116.5" y="332" text-anchor="middle" font-size="13">航班专员</text>
+  </g>
+  <g class="node" data-id="Car" data-shape="rectangle">
+  <rect x="251" y="308" width="108" height="47" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 257 303.7 Q 301 304 344.9 304.2 Q 354.8 304.1 355.2 314.3 Q 355 327.5 355.1 341.1 Q 354.9 350.9 344.8 350.9 Q 301 351.2 257 350.9 Q 247.1 351.2 247.2 341.1 Q 246.7 327.5 247.3 314.1 Q 247.2 303.9 257 303.7 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="257" y="307" width="88" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 257 303.7 Q 301 304 344.9 304.2 Q 354.8 304.1 355.2 314.3 Q 355 327.5 355.1 341.1 Q 354.9 350.9 344.8 350.9 Q 301 351.2 257 350.9 Q 247.1 351.2 247.2 341.1 Q 246.7 327.5 247.3 314.1 Q 247.2 303.9 257 303.7 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 257.1 304.1 Q 301 304.2 345 303.7 Q 355 303.9 355.2 313.7 Q 355.5 327.5 354.9 340.8 Q 355.3 351.3 344.7 350.6 Q 301 350.9 256.7 351.1 Q 246.8 350.9 246.9 340.7 Q 246.5 327.5 246.9 314 Q 247.3 304 256.9 304.1 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="301" y="332" text-anchor="middle" font-size="13">租车专员</text>
+  </g>
+  <g class="node" data-id="Hotel" data-shape="rectangle">
+  <rect x="415" y="308" width="108" height="47" rx="10" ry="10" fill="#F2C5BB" />
+  <path d="M 420.9 304 Q 465 304.4 509.3 304.2 Q 518.7 304.2 519 313.9 Q 518.4 327.5 519 341.3 Q 518.9 350.9 509.1 351 Q 465 350.5 420.8 350.9 Q 410.8 351 411.1 340.8 Q 411 327.5 411 313.8 Q 410.9 304 421.2 304.1 Z" fill="#FDE6E1" stroke="none" />
+  <rect x="421" y="307" width="88" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 420.9 304 Q 465 304.4 509.3 304.2 Q 518.7 304.2 519 313.9 Q 518.4 327.5 519 341.3 Q 518.9 350.9 509.1 351 Q 465 350.5 420.8 350.9 Q 410.8 351 411.1 340.8 Q 411 327.5 411 313.8 Q 410.9 304 421.2 304.1 Z" fill="none" stroke="#A84232" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 421.1 303.6 Q 465 304.8 509.1 304.1 Q 519.1 304.1 518.8 314.1 Q 518.8 327.5 519.1 341.1 Q 519.1 351.2 509.3 350.9 Q 465 351 421.3 350.7 Q 410.8 351.1 410.6 340.9 Q 411.6 327.5 411.1 313.9 Q 410.7 304.1 420.7 303.7 Z" fill="none" stroke="#A84232" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="465" y="332" text-anchor="middle" font-size="13">酒店专员</text>
+  </g>
+  <g class="edge-label">
+    <rect x="95.7" y="122" width="41.7" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="116.5" y="137" text-anchor="middle" font-size="11.4">对话</text>
+  </g>
+  <g class="edge-label">
+    <rect x="54.2" y="251" width="124.6" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="116.5" y="266" text-anchor="middle" font-size="11.4">转交工具：机票业务</text>
+  </g>
+  <g class="edge-label">
+    <rect x="146.4" y="277" width="124.6" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="208.8" y="292" text-anchor="middle" font-size="11.4">转交工具：租车业务</text>
+  </g>
+  <g class="edge-label">
+    <rect x="228.4" y="252" width="124.6" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="290.8" y="267" text-anchor="middle" font-size="11.4">转交工具：酒店业务</text>
+  </g>
+  <g class="edge-label">
+    <rect x="174.5" y="302" width="100.9" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="225" y="317" text-anchor="middle" font-size="11.4">任务完成或升级</text>
+  </g>
+  <g class="edge-label">
+    <rect x="253.5" y="187.5" width="100.9" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="304" y="202.5" text-anchor="middle" font-size="11.4">任务完成或升级</text>
+  </g>
+  <g class="edge-label">
+    <rect x="347.5" y="212.5" width="100.9" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="398" y="227.5" text-anchor="middle" font-size="11.4">任务完成或升级</text>
+  </g>
 </svg>

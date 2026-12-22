@@ -13,7 +13,7 @@
 <!-- 图表源文件：img/diagrams/06-diagram-01.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/06-diagram-01.svg">
-    <img src="img/diagrams/06-diagram-01.svg" alt="一、SpringBoot 三层架构的职责边界" width="760">
+    <img src="img/diagrams/06-diagram-01.svg" alt="一、SpringBoot 三层架构的职责边界" width="553" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -42,7 +42,7 @@
 <!-- 图表源文件：img/diagrams/06-diagram-02.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/06-diagram-02.svg">
-    <img src="img/diagrams/06-diagram-02.svg" alt="🌪️ 二、为什么要进行目录治理？" width="760">
+    <img src="img/diagrams/06-diagram-02.svg" alt="🌪️ 二、为什么要进行目录治理？" width="386" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -199,7 +199,7 @@ project_01_个人博客系统二次开发/
 <!-- 图表源文件：img/diagrams/06-diagram-03.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/06-diagram-03.svg">
-    <img src="img/diagrams/06-diagram-03.svg" alt="三层架构、六边形架构与洋葱架构的比较" width="960">
+    <img src="img/diagrams/06-diagram-03.svg" alt="三层架构、六边形架构与洋葱架构的比较" width="709" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -273,7 +273,7 @@ project_01_个人博客系统二次开发/
 <!-- 图表源文件：img/diagrams/06-diagram-04.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/06-diagram-04.svg">
-    <img src="img/diagrams/06-diagram-04.svg" alt="🚀 五、第六章本章回顾" width="760">
+    <img src="img/diagrams/06-diagram-04.svg" alt="🚀 五、第六章本章回顾" width="404" style="max-width:100%;height:auto;">
   </a>
 </p>
 

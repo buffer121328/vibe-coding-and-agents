@@ -1,57 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448.9722499999999 407.9" width="448.9722499999999" height="407.9" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<polyline class="edge" data-from="Req" data-to="Main" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="158.046,76.9 158.046,116.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Main" data-to="Success" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="正常响应" points="118.69733333333332,153.8 118.69733333333332,181.8 70.73724999999999,181.8 70.73724999999999,319 136.4813333333333,319 136.4813333333333,331" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Main" data-to="Fallback" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="网络超时 / 5xx 服务宕机" points="197.39466666666664,153.8 197.39466666666664,181.8 245.35474999999997,181.8 245.35474999999997,254.10000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Fallback" data-to="Success" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="245.35474999999997,291 245.35474999999997,319 179.61066666666665,319 179.61066666666665,331" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="Main" data-to="Success" data-label="正常响应">
-  <rect x="37.737249999999996" y="188.8" width="65.17" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="70.32225" y="203.95000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">正常响应</text>
-</g>
-<g class="edge-label" data-from="Main" data-to="Fallback" data-label="网络超时 / 5xx 服务宕机">
-  <rect x="175.85474999999997" y="188.8" width="138.82600000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="245.26774999999998" y="203.95000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">网络超时 / 5xx 服务宕机</text>
-</g>
-<g class="node" data-id="Req" data-label="Agent 请求" data-shape="stadium">
-  <rect x="104.09649999999998" y="40" width="107.899" height="36.900000000000006" rx="18.450000000000003" ry="18.450000000000003" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="158.046" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">Agent 请求</text>
-</g>
-<g class="node" data-id="Main" data-label="主力引擎：智谱 GLM-5.3-Flash" data-shape="rectangle">
-  <rect x="40" y="116.9" width="236.09199999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="158.046" y="135.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">主力引擎：智谱 GLM-5.3-Flash</text>
-</g>
-<g class="node" data-id="Success" data-label="返回 Token 流" data-shape="stadium">
-  <rect x="93.35199999999998" y="331" width="129.388" height="36.900000000000006" rx="18.450000000000003" ry="18.450000000000003" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="158.046" y="349.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">返回 Token 流</text>
-</g>
-<g class="node" data-id="Fallback" data-label="自动无缝降级：火山方舟 DeepSeek-V4-Flash" data-shape="rectangle">
-  <rect x="81.73724999999999" y="254.10000000000002" width="327.23499999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="245.35474999999997" y="272.55" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">自动无缝降级：火山方舟 DeepSeek-V4-Flash</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 422 428" width="422" height="428" role="img" aria-label="14-diagram-04.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="422" height="428" fill="#FCF9F2" />
+  <rect width="422" height="428" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="406" height="412" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <path d="M 208 95 Q 208 116.3 208 137" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 203.1 128.5 L 208 137 L 212.9 128.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 208 190 Q 207.8 258.9 208 327" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 203.1 318.5 L 208 327 L 212.9 318.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 208 190 Q 208.4 210.6 208 232" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 203.1 223.5 L 208 232 L 212.9 223.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 208 285 Q 208.2 306 208 327" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 203.1 318.5 L 208 327 L 212.9 318.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="Req" data-shape="stadium">
+  <rect x="157.5" y="50" width="109" height="47" rx="22" ry="22" fill="#c7d2dd" />
+  <path d="M 165.4 46.2 Q 208 45.5 250.7 45.7 Q 262.4 46.2 262.5 57.9 Q 262.2 69.5 262.4 81.4 Q 262.3 93 250.9 93.3 Q 208 93.3 165.3 93.3 Q 153.3 92.8 153.3 81.3 Q 153 69.5 153.5 57.6 Q 153.6 46.1 165.3 46.2 Z" fill="#eef4fa" stroke="none" />
+  <rect x="175.5" y="49" width="65" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 165.4 46.2 Q 208 45.5 250.7 45.7 Q 262.4 46.2 262.5 57.9 Q 262.2 69.5 262.4 81.4 Q 262.3 93 250.9 93.3 Q 208 93.3 165.3 93.3 Q 153.3 92.8 153.3 81.3 Q 153 69.5 153.5 57.6 Q 153.6 46.1 165.3 46.2 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 165.6 46.1 Q 208 45.3 251 45.8 Q 262.5 45.8 262.8 58 Q 262.5 69.5 262.6 81.4 Q 262.4 92.9 250.8 93.1 Q 208 92.9 165.4 93.4 Q 153.6 92.8 153.7 81.5 Q 154.1 69.5 153.6 58.1 Q 153.5 45.8 165.2 45.8 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="208" y="74" text-anchor="middle" font-size="13">Agent 请求</text>
+  </g>
+  <g class="node" data-id="Main" data-shape="rectangle">
+  <rect x="90" y="145" width="244" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 96.1 141.2 Q 208 141.2 320 140.7 Q 329.8 141 329.7 151.1 Q 329.6 164.5 330.1 177.8 Q 329.9 187.8 319.8 188 Q 208 188.4 96 188.2 Q 85.9 188.2 86.2 177.8 Q 85.7 164.5 85.9 150.8 Q 85.8 140.8 96.2 141 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="96" y="144" width="224" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 96.1 141.2 Q 208 141.2 320 140.7 Q 329.8 141 329.7 151.1 Q 329.6 164.5 330.1 177.8 Q 329.9 187.8 319.8 188 Q 208 188.4 96 188.2 Q 85.9 188.2 86.2 177.8 Q 85.7 164.5 85.9 150.8 Q 85.8 140.8 96.2 141 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 95.8 140.6 Q 208 140.5 320.1 141.3 Q 329.8 141.1 330.3 151.1 Q 330.6 164.5 329.9 178.2 Q 330.1 188.2 319.8 188.4 Q 208 187.9 96 188.1 Q 86.1 188.1 85.7 178.1 Q 86 164.5 85.9 150.9 Q 86.3 141.1 96.2 140.9 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="208" y="169" text-anchor="middle" font-size="13">主力引擎：智谱 GLM-5.3-Flash</text>
+  </g>
+  <g class="node" data-id="Success" data-shape="stadium">
+  <rect x="148" y="335" width="128" height="47" rx="22" ry="22" fill="#F2DC9B" />
+  <path d="M 155.8 331.3 Q 208 331.6 260 331.2 Q 271.8 331 271.9 342.6 Q 272.4 354.5 271.9 366.1 Q 272.1 377.8 260.4 377.8 Q 208 378 156 378.1 Q 143.8 378 144 366.3 Q 143.8 354.5 144.2 342.9 Q 143.9 331.2 155.7 331.1 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="166" y="334" width="84" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 155.8 331.3 Q 208 331.6 260 331.2 Q 271.8 331 271.9 342.6 Q 272.4 354.5 271.9 366.1 Q 272.1 377.8 260.4 377.8 Q 208 378 156 378.1 Q 143.8 378 144 366.3 Q 143.8 354.5 144.2 342.9 Q 143.9 331.2 155.7 331.1 Z" fill="none" stroke="#9C6A0F" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 155.7 330.6 Q 208 331.1 260.3 330.9 Q 272 331.2 271.8 342.4 Q 271.5 354.5 271.7 366.4 Q 271.9 378.1 260.3 378.1 Q 208 377.6 155.7 377.9 Q 143.8 377.7 144.1 366.2 Q 144.4 354.5 144.1 342.8 Q 144.2 330.7 155.5 331.1 Z" fill="none" stroke="#9C6A0F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="208" y="359" text-anchor="middle" font-size="13">返回 Token 流</text>
+  </g>
+  <g class="node" data-id="Fallback" data-shape="rectangle">
+  <rect x="46" y="240" width="332" height="47" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 51.9 235.7 Q 208 235.7 364.2 235.7 Q 373.9 235.9 374 246 Q 374.3 259.5 374.1 272.7 Q 373.8 283.1 364 282.9 Q 208 283.2 51.8 283.1 Q 42.1 282.8 41.8 272.7 Q 42.5 259.5 41.9 246.3 Q 42.2 236 52.2 236.1 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="52" y="239" width="312" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 51.9 235.7 Q 208 235.7 364.2 235.7 Q 373.9 235.9 374 246 Q 374.3 259.5 374.1 272.7 Q 373.8 283.1 364 282.9 Q 208 283.2 51.8 283.1 Q 42.1 282.8 41.8 272.7 Q 42.5 259.5 41.9 246.3 Q 42.2 236 52.2 236.1 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 51.8 236.3 Q 208 236 363.8 235.7 Q 374.1 236.1 374.2 245.8 Q 373.9 259.5 374.2 273.2 Q 373.7 282.9 363.7 282.6 Q 208 283.6 52.3 283 Q 41.9 283 42.2 273.3 Q 41.8 259.5 42.3 246.1 Q 41.7 236 52.1 235.9 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="208" y="264" text-anchor="middle" font-size="13">自动无缝降级：火山方舟 DeepSeek-V4-Flash</text>
+  </g>
+  <g class="edge-label">
+    <rect x="175.3" y="247.5" width="65.4" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="208" y="262.5" text-anchor="middle" font-size="11.4">正常响应</text>
+  </g>
+  <g class="edge-label">
+    <rect x="133.3" y="200" width="149.3" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="208" y="215" text-anchor="middle" font-size="11.4">网络超时 / 5xx 服务宕机</text>
+  </g>
 </svg>

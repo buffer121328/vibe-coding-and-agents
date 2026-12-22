@@ -1,49 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 402.926 356.1" width="402.926" height="356.1" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="A4Layout" data-label="A4 黄金双栏视觉模型">
-  <rect x="40" y="40" width="322.926" height="276.1" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="40" width="322.926" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">A4 黄金双栏视觉模型</text>
-</g>
-<g class="node" data-id="LeftCol" data-label="🌑 左侧深色信息栏 (48mm)
-• 姓名 / 求职意向 (突出展示)
-• 联系方式 / 邮箱 / 电话
-• 核心技术关键词 / 技能标签
-• 竞赛成果 / 荣誉奖项 / 论文专利" data-shape="rectangle">
-  <rect x="67.30025" y="84" width="245.725" height="104.50000000000001" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="190.16275000000002" y="136.25" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="190.16275000000002" dy="-29.250000000000004">🌑 左侧深色信息栏 (48mm)</tspan><tspan x="190.16275000000002" dy="16.900000000000002">• 姓名 / 求职意向 (突出展示)</tspan><tspan x="190.16275000000002" dy="16.900000000000002">• 联系方式 / 邮箱 / 电话</tspan><tspan x="190.16275000000002" dy="16.900000000000002">• 核心技术关键词 / 技能标签</tspan><tspan x="190.16275000000002" dy="16.900000000000002">• 竞赛成果 / 荣誉奖项 / 论文专利</tspan></text>
-</g>
-<g class="node" data-id="RightCol" data-label="⚪ 右侧白色主内容区 (自适应剩余宽度)
-• 🎓 教育背景 (专业/主修/方向)
-• 💼 实习与工作经历 (轻量信息条)
-• 🚀 STAR 核心项目深度展示 (3-4 Bullet)" data-shape="rectangle">
-  <rect x="67.30025" y="212.5" width="290.926" height="87.60000000000001" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="212.76325" y="256.3" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="212.76325" dy="-20.8">⚪ 右侧白色主内容区 (自适应剩余宽度)</tspan><tspan x="212.76325" dy="16.900000000000002">• 🎓 教育背景 (专业/主修/方向)</tspan><tspan x="212.76325" dy="16.900000000000002">• 💼 实习与工作经历 (轻量信息条)</tspan><tspan x="212.76325" dy="16.900000000000002">• 🚀 STAR 核心项目深度展示 (3-4 Bullet)</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 416 419" width="416" height="419" role="img" aria-label="07-diagram-03.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="416" height="419" fill="#FCF9F2" />
+  <rect width="416" height="419" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="400" height="403" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="A4Layout">
+  <path d="M 56.3 52.4 Q 205 51.5 354.2 52.3 Q 368.3 52 368.3 66.1 Q 367.4 211.5 367.7 357.1 Q 367.8 371 354.3 371.1 Q 205 370.6 55.9 370.9 Q 42 370.7 42.1 356.9 Q 41.4 211.5 41.7 66.2 Q 42 51.7 55.9 52.2 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 56.3 52.4 Q 205 51.5 354.2 52.3 Q 368.3 52 368.3 66.1 Q 367.4 211.5 367.7 357.1 Q 367.8 371 354.3 371.1 Q 205 370.6 55.9 370.9 Q 42 370.7 42.1 356.9 Q 41.4 211.5 41.7 66.2 Q 42 51.7 55.9 52.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="node" data-id="LeftCol" data-shape="rectangle">
+  <rect x="68" y="90" width="215" height="123" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 74.1 86 Q 171.5 85.9 268.9 85.7 Q 278.9 85.9 279.2 96 Q 278.6 147.5 279.2 198.9 Q 279.1 209 269 209.3 Q 171.5 208.4 74 209 Q 64 209 64.3 198.9 Q 63.6 147.5 63.8 96.2 Q 64.1 85.9 74 86.1 Z" fill="#eef4fa" stroke="none" />
+  <rect x="74" y="89" width="195" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74.1 86 Q 171.5 85.9 268.9 85.7 Q 278.9 85.9 279.2 96 Q 278.6 147.5 279.2 198.9 Q 279.1 209 269 209.3 Q 171.5 208.4 74 209 Q 64 209 64.3 198.9 Q 63.6 147.5 63.8 96.2 Q 64.1 85.9 74 86.1 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.8 86.1 Q 171.5 86.2 268.8 86.2 Q 279.1 86.2 279.4 96.3 Q 279.2 147.5 278.7 199.3 Q 279.1 209.1 269.1 209.3 Q 171.5 209.2 73.7 208.7 Q 64 208.8 64.1 198.9 Q 64.6 147.5 64.3 96.2 Q 63.8 85.8 74 86.4 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="171.5" y="114" text-anchor="middle" font-size="13">🌑 左侧深色信息栏 (48mm)</text>
+    <text class="sk-sub" x="171.5" y="133" text-anchor="middle" font-size="11.4">• 姓名 / 求职意向 (突出展示)</text>
+    <text class="sk-sub" x="171.5" y="152" text-anchor="middle" font-size="11.4">• 联系方式 / 邮箱 / 电话</text>
+    <text class="sk-sub" x="171.5" y="171" text-anchor="middle" font-size="11.4">• 核心技术关键词 / 技能标签</text>
+    <text class="sk-sub" x="171.5" y="190" text-anchor="middle" font-size="11.4">• 竞赛成果 / 荣誉奖项 / 论文专利</text>
+  </g>
+  <g class="node" data-id="RightCol" data-shape="rectangle">
+  <rect x="68" y="251" width="282" height="104" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 73.9 247.2 Q 205 247.6 336.1 246.8 Q 345.8 247.2 345.7 256.8 Q 346.1 299 346.3 340.8 Q 346.2 350.9 335.9 350.7 Q 205 351.6 74.2 350.9 Q 63.9 350.8 63.8 341.2 Q 63.6 299 64.1 256.8 Q 64.2 246.9 74.2 246.7 Z" fill="#edf7f3" stroke="none" />
+  <rect x="74" y="250" width="262" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.9 247.2 Q 205 247.6 336.1 246.8 Q 345.8 247.2 345.7 256.8 Q 346.1 299 346.3 340.8 Q 346.2 350.9 335.9 350.7 Q 205 351.6 74.2 350.9 Q 63.9 350.8 63.8 341.2 Q 63.6 299 64.1 256.8 Q 64.2 246.9 74.2 246.7 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74 246.8 Q 205 247.1 335.8 247.3 Q 346.2 246.7 346.3 257.1 Q 346.2 299 346.2 341.3 Q 346 351.3 336 351.4 Q 205 350.3 74 351.1 Q 64.3 350.7 64 341.2 Q 63.6 299 64.2 256.7 Q 63.8 246.9 73.8 247.3 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="205" y="275" text-anchor="middle" font-size="13">⚪ 右侧白色主内容区 (自适应剩余宽度)</text>
+    <text class="sk-sub" x="205" y="294" text-anchor="middle" font-size="11.4">• 🎓 教育背景 (专业/主修/方向)</text>
+    <text class="sk-sub" x="205" y="313" text-anchor="middle" font-size="11.4">• 💼 实习与工作经历 (轻量信息条)</text>
+    <text class="sk-sub" x="205" y="332" text-anchor="middle" font-size="11.4">• 🚀 STAR 核心项目深度展示 (3-4 Bullet)</text>
+  </g>
+  <g class="subgraph-tape" data-id="A4Layout">
+    <rect x="60" y="41" width="159.2" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="159.2" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="137.6" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">A4 黄金双栏视觉模型</text>
+  </g>
 </svg>

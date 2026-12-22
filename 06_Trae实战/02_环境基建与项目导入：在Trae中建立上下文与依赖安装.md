@@ -11,7 +11,7 @@
 <!-- 图表源文件：img/diagrams/02-diagram-01.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/02-diagram-01.svg">
-    <img src="img/diagrams/02-diagram-01.svg" alt="💡 一、项目迁移与上下文建立" width="760">
+    <img src="img/diagrams/02-diagram-01.svg" alt="💡 一、项目迁移与上下文建立" width="920" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -330,7 +330,7 @@ CodeGraph 是一款开源的 **代码知识图谱（Codebase Knowledge Graph）*
 <!-- 图表源文件：img/diagrams/02-diagram-02.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/02-diagram-02.svg">
-    <img src="img/diagrams/02-diagram-02.svg" alt="🧬 原理说明：CodeGraph 是如何给 AI 画“代码地图”的？" width="1100">
+    <img src="img/diagrams/02-diagram-02.svg" alt="🧬 原理说明：CodeGraph 是如何给 AI 画“代码地图”的？" width="699" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -360,7 +360,7 @@ MCP（Model Context Protocol）是 Anthropic 提出的**开放标准协议**，�
 <!-- 图表源文件：img/diagrams/02-diagram-03.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/02-diagram-03.svg">
-    <img src="img/diagrams/02-diagram-03.svg" alt="🛠️ 四、Trae Code 新手必装扩展推荐（幸福感倍增）" width="960">
+    <img src="img/diagrams/02-diagram-03.svg" alt="🛠️ 四、Trae Code 新手必装扩展推荐（幸福感倍增）" width="384" style="max-width:100%;height:auto;">
   </a>
 </p>
 

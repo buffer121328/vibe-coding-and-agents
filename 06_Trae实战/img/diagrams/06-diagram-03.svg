@@ -1,84 +1,111 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 648.0430000000001 435.6" width="648.0430000000001" height="435.6" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Layer3Tier" data-label="三层架构 (经典)">
-  <rect x="40.000000000000085" y="40" width="231.042" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40.000000000000085" y="40" width="231.042" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52.000000000000085" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">三层架构 (经典)</text>
-</g>
-<g class="subgraph" data-id="Hex" data-label="六边形架构 (端口&amp;适配器)">
-  <rect x="40" y="160.90000000000003" width="291.063" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="160.90000000000003" width="291.063" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="174.90000000000003" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">六边形架构 (端口&amp;适配器)</text>
-</g>
-<g class="subgraph" data-id="Onion" data-label="洋葱架构 (Clean Architecture)">
-  <rect x="40.00000000000006" y="298.70000000000005" width="305.883" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40.00000000000006" y="298.70000000000005" width="305.883" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52.00000000000006" y="312.70000000000005" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">洋葱架构 (Clean Architecture)</text>
-</g>
-<polyline class="edge" data-from="Layer3Tier" data-to="Current" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="简单够用" points="271.0420000000001,88.45 408.2120000000001,88.45" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Hex" data-to="Next1" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="中型项目" points="331.063,217.8 468.233,217.8" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Onion" data-to="Next2" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="大型复杂系统" points="345.88300000000004,347.15000000000003 506.81300000000005,347.15000000000003" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="Layer3Tier" data-to="Current" data-label="简单够用">
-  <rect x="307.0420000000001" y="72.44999999999999" width="65.17" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="339.62700000000007" y="87.6" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">简单够用</text>
-</g>
-<g class="edge-label" data-from="Hex" data-to="Next1" data-label="中型项目">
-  <rect x="367.063" y="201.8" width="65.17" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="399.64799999999997" y="216.95000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">中型项目</text>
-</g>
-<g class="edge-label" data-from="Onion" data-to="Next2" data-label="大型复杂系统">
-  <rect x="381.88300000000004" y="331.15000000000003" width="88.93" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="426.34800000000007" y="346.3" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">大型复杂系统</text>
-</g>
-<g class="node" data-id="Current" data-label="✅ 本博客（教学优选）" data-shape="rectangle">
-  <rect x="408.2120000000001" y="70" width="192.373" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="504.3985000000001" y="88.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">✅ 本博客（教学优选）</text>
-</g>
-<g class="node" data-id="Next1" data-label="进阶方向" data-shape="rectangle">
-  <rect x="468.233" y="199.35000000000002" width="101.22999999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="518.848" y="217.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">进阶方向</text>
-</g>
-<g class="node" data-id="Next2" data-label="高阶方向" data-shape="rectangle">
-  <rect x="506.81300000000005" y="328.70000000000005" width="101.22999999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="557.428" y="347.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">高阶方向</text>
-</g>
-<g class="node" data-id="L3A" data-label="Controller → Service → DAO" data-shape="rectangle">
-  <rect x="56.000000000000085" y="84" width="199.042" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="155.52100000000007" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">Controller → Service → DAO</text>
-</g>
-<g class="node" data-id="H1" data-label="核心领域 ←→ 输入端口(API/CLI)
-核心领域 ←→ 输出端口(DB/外部API)" data-shape="rectangle">
-  <rect x="56" y="204.90000000000003" width="259.063" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="185.5315" y="231.80000000000004" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="185.5315" dy="-3.9000000000000012">核心领域 ←→ 输入端口(API/CLI)</tspan><tspan x="185.5315" dy="16.900000000000002">核心领域 ←→ 输出端口(DB/外部API)</tspan></text>
-</g>
-<g class="node" data-id="O1" data-label="实体 → 用例 → 接口适配器 → 框架/驱动" data-shape="rectangle">
-  <rect x="56.00000000000006" y="342.70000000000005" width="273.883" height="36.900000000000006" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="192.94150000000005" y="361.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">实体 → 用例 → 接口适配器 → 框架/驱动</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 709 426" width="709" height="426" role="img" aria-label="06-diagram-03.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="709" height="426" fill="#FCF9F2" />
+  <rect width="709" height="426" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="693" height="410" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Layer3Tier">
+  <path d="M 56 51.9 Q 175 52.6 294.3 51.8 Q 307.8 51.9 307.7 65.8 Q 307.9 102.5 308.2 138.8 Q 308 153.3 293.9 153 Q 175 152.4 56.3 153.2 Q 41.7 153.2 42.1 138.9 Q 42.5 102.5 42.1 66 Q 41.9 52.2 56 52.2 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 56 51.9 Q 175 52.6 294.3 51.8 Q 307.8 51.9 307.7 65.8 Q 307.9 102.5 308.2 138.8 Q 308 153.3 293.9 153 Q 175 152.4 56.3 153.2 Q 41.7 153.2 42.1 138.9 Q 42.5 102.5 42.1 66 Q 41.9 52.2 56 52.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="Hex">
+  <path d="M 55.8 155 Q 187.5 154.5 318.9 155.3 Q 333 155 333 169.2 Q 333.6 215 332.8 261.1 Q 332.8 274.9 319.1 275.1 Q 187.5 275.4 56.3 275.2 Q 41.7 275.1 42 260.7 Q 42.1 215 41.8 168.9 Q 41.8 155.2 55.9 154.7 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 55.8 155 Q 187.5 154.5 318.9 155.3 Q 333 155 333 169.2 Q 333.6 215 332.8 261.1 Q 332.8 274.9 319.1 275.1 Q 187.5 275.4 56.3 275.2 Q 41.7 275.1 42 260.7 Q 42.1 215 41.8 168.9 Q 41.8 155.2 55.9 154.7 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="Onion">
+  <path d="M 56.2 277 Q 202.5 276.9 349 277.2 Q 363.1 277.1 362.8 290.8 Q 363 327.5 362.9 364.3 Q 363.1 377.9 349.1 378.2 Q 202.5 378.6 55.7 378.1 Q 42 378.1 41.9 364.2 Q 42.6 327.5 42.1 291.3 Q 42.2 276.9 56.3 277.3 Z" fill="#fdf6e3" stroke="none" />
+  <path d="M 56.2 277 Q 202.5 276.9 349 277.2 Q 363.1 277.1 362.8 290.8 Q 363 327.5 362.9 364.3 Q 363.1 377.9 349.1 378.2 Q 202.5 378.6 55.7 378.1 Q 42 378.1 41.9 364.2 Q 42.6 327.5 42.1 291.3 Q 42.2 276.9 56.3 277.3 Z" fill="none" stroke="#9C6A0F" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 310 102.5 Q 349.9 102.6 389.6 102.5 Q 392.5 102.5 392.5 105.4 Q 392.5 104.6 392.5 106.6 Q 392.5 109.5 395.4 109.5 Q 433.1 109.2 473 109.5" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" />
+  <path d="M 464.5 114.4 L 473 109.5 L 464.5 104.6" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 335 215 Q 368.4 215.3 402.1 215 Q 405 215 405 217.9 Q 405.2 216.8 405 219.1 Q 405 222 407.9 222 Q 439.2 222.3 473 222" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" />
+  <path d="M 464.5 226.9 L 473 222 L 464.5 217.1" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 365 327.5 Q 391.3 327.2 417.1 327.5 Q 420 327.5 420 330.4 Q 419.9 329.9 420 331.6 Q 420 334.5 422.9 334.5 Q 446.5 334.2 473 334.5" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" />
+  <path d="M 464.5 339.4 L 473 334.5 L 464.5 329.6" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="L3A" data-shape="rectangle">
+  <rect x="68" y="90" width="222" height="47" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 73.8 85.8 Q 175 86.1 275.9 85.9 Q 286 85.9 285.8 96.3 Q 286.5 109.5 286.2 122.9 Q 286.3 132.8 276 133 Q 175 132.7 73.9 132.9 Q 64 132.9 64.1 123.2 Q 64 109.5 64 96.1 Q 64.1 86.3 73.9 85.9 Z" fill="#eef4fa" stroke="none" />
+  <rect x="74" y="89" width="202" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.8 85.8 Q 175 86.1 275.9 85.9 Q 286 85.9 285.8 96.3 Q 286.5 109.5 286.2 122.9 Q 286.3 132.8 276 133 Q 175 132.7 73.9 132.9 Q 64 132.9 64.1 123.2 Q 64 109.5 64 96.1 Q 64.1 86.3 73.9 85.9 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74 86.3 Q 175 85.9 275.7 85.8 Q 285.9 86 285.9 95.9 Q 286.2 109.5 286.2 123.1 Q 286.1 133 275.7 132.6 Q 175 132.8 73.8 132.6 Q 64 132.7 63.6 123.3 Q 64.3 109.5 63.7 96.3 Q 63.8 86 73.9 86.3 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="175" y="114" text-anchor="middle" font-size="13">Controller → Service → DAO</text>
+  </g>
+  <g class="node" data-id="H1" data-shape="rectangle">
+  <rect x="68" y="193" width="247" height="66" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 73.7 188.9 Q 187.5 189 301.2 188.7 Q 311 189.2 310.8 199.2 Q 311.5 222 311.1 245.1 Q 311.2 255.2 301.1 255 Q 187.5 254.7 73.8 255.1 Q 64.2 254.8 64 244.9 Q 64.4 222 64.1 198.9 Q 64 189 74.2 188.8 Z" fill="#edf7f3" stroke="none" />
+  <rect x="74" y="192" width="227" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.7 188.9 Q 187.5 189 301.2 188.7 Q 311 189.2 310.8 199.2 Q 311.5 222 311.1 245.1 Q 311.2 255.2 301.1 255 Q 187.5 254.7 73.8 255.1 Q 64.2 254.8 64 244.9 Q 64.4 222 64.1 198.9 Q 64 189 74.2 188.8 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.3 189.1 Q 187.5 189.5 300.8 189.3 Q 311 188.8 311 198.7 Q 310.5 222 310.8 245.1 Q 311.1 255 301 254.7 Q 187.5 255.3 74.2 255.3 Q 63.9 255.2 64.4 245.1 Q 63.3 222 64.2 199.1 Q 63.9 188.8 74 189 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="187.5" y="217" text-anchor="middle" font-size="13">核心领域 ←→ 输入端口(API/CLI)</text>
+    <text class="sk-sub" x="187.5" y="236" text-anchor="middle" font-size="11.4">核心领域 ←→ 输出端口(DB/外部API)</text>
+  </g>
+  <g class="node" data-id="O1" data-shape="rectangle">
+  <rect x="68" y="315" width="277" height="47" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 73.9 311.1 Q 202.5 311.4 330.9 311 Q 340.9 311.2 340.8 321.2 Q 341.1 334.5 340.8 348.1 Q 341.2 357.7 330.9 357.8 Q 202.5 358 74 357.7 Q 64.1 357.8 64.2 348 Q 64.2 334.5 64.1 320.8 Q 63.8 310.8 74 311 Z" fill="#fff6e3" stroke="none" />
+  <rect x="74" y="314" width="257" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.9 311.1 Q 202.5 311.4 330.9 311 Q 340.9 311.2 340.8 321.2 Q 341.1 334.5 340.8 348.1 Q 341.2 357.7 330.9 357.8 Q 202.5 358 74 357.7 Q 64.1 357.8 64.2 348 Q 64.2 334.5 64.1 320.8 Q 63.8 310.8 74 311 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.7 310.6 Q 202.5 310.7 331.3 310.7 Q 341.2 311.3 341.1 320.8 Q 340.5 334.5 340.8 347.7 Q 340.9 358 330.9 357.7 Q 202.5 357.4 74.1 358.3 Q 64.2 358.1 63.9 348.1 Q 63.5 334.5 63.9 320.8 Q 64.2 310.7 74.3 311.2 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="202.5" y="339" text-anchor="middle" font-size="13">实体 → 用例 → 接口适配器 → 框架/驱动</text>
+  </g>
+  <g class="node" data-id="Current" data-shape="rectangle">
+  <rect x="481" y="90" width="184" height="47" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 486.8 86 Q 569 85.4 651.1 86 Q 661.2 86.2 660.8 95.8 Q 661.5 109.5 660.7 123.1 Q 661 133.2 651.3 133.2 Q 569 132.9 486.9 132.9 Q 476.8 133.2 476.9 122.9 Q 477.1 109.5 477.1 96 Q 476.9 86.2 487 85.9 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="487" y="89" width="164" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 486.8 86 Q 569 85.4 651.1 86 Q 661.2 86.2 660.8 95.8 Q 661.5 109.5 660.7 123.1 Q 661 133.2 651.3 133.2 Q 569 132.9 486.9 132.9 Q 476.8 133.2 476.9 122.9 Q 477.1 109.5 477.1 96 Q 476.9 86.2 487 85.9 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 487 86.3 Q 569 86.2 651.1 86.2 Q 660.7 85.9 661 96.2 Q 660.9 109.5 660.7 122.8 Q 661.3 133 650.8 133.4 Q 569 133.3 487.2 132.9 Q 477.1 132.7 477.2 123 Q 476.3 109.5 477.1 96.2 Q 476.7 85.8 486.9 85.7 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="569" y="114" text-anchor="middle" font-size="13">✅ 本博客（教学优选）</text>
+  </g>
+  <g class="node" data-id="Next1" data-shape="rectangle">
+  <rect x="481" y="202.5" width="108" height="47" rx="10" ry="10" fill="#F2C5BB" />
+  <path d="M 486.8 198.3 Q 531 199.1 575.1 198.5 Q 584.8 198.5 585.1 208.7 Q 585 222 585.2 235.3 Q 585.2 245.6 575.3 245.3 Q 531 245.2 487 245.7 Q 477 245.6 477.3 235.4 Q 477 222 477.3 208.6 Q 476.8 198.3 486.8 198.6 Z" fill="#FDE6E1" stroke="none" />
+  <rect x="487" y="201.5" width="88" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 486.8 198.3 Q 531 199.1 575.1 198.5 Q 584.8 198.5 585.1 208.7 Q 585 222 585.2 235.3 Q 585.2 245.6 575.3 245.3 Q 531 245.2 487 245.7 Q 477 245.6 477.3 235.4 Q 477 222 477.3 208.6 Q 476.8 198.3 486.8 198.6 Z" fill="none" stroke="#A84232" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 486.7 198.2 Q 531 198 575.2 198.4 Q 585.2 198.8 585.4 208.5 Q 585.3 222 584.7 235.8 Q 585 245.6 574.9 245.2 Q 531 246 487.1 245.6 Q 476.9 245.8 477.1 235.7 Q 477.5 222 477.1 208.7 Q 477.2 198.4 486.7 198.8 Z" fill="none" stroke="#A84232" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="531" y="226.5" text-anchor="middle" font-size="13">进阶方向</text>
+  </g>
+  <g class="node" data-id="Next2" data-shape="rectangle">
+  <rect x="481" y="315" width="108" height="47" rx="10" ry="10" fill="#CFD7E2" />
+  <path d="M 486.8 310.7 Q 531 311.5 575.2 311.1 Q 585.1 310.8 585.2 321 Q 584.6 334.5 585.1 348 Q 584.8 358.2 575.2 358.1 Q 531 357.4 486.8 357.9 Q 477.2 357.8 476.7 348 Q 477.5 334.5 476.8 320.8 Q 477 310.9 486.9 311 Z" fill="#EEF1F5" stroke="none" />
+  <rect x="487" y="314" width="88" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 486.8 310.7 Q 531 311.5 575.2 311.1 Q 585.1 310.8 585.2 321 Q 584.6 334.5 585.1 348 Q 584.8 358.2 575.2 358.1 Q 531 357.4 486.8 357.9 Q 477.2 357.8 476.7 348 Q 477.5 334.5 476.8 320.8 Q 477 310.9 486.9 311 Z" fill="none" stroke="#475569" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 487.1 310.9 Q 531 310.6 575.1 310.8 Q 585.2 311.3 584.9 320.7 Q 585.6 334.5 584.8 347.7 Q 585.2 357.8 575.2 358.3 Q 531 358.1 486.7 357.8 Q 476.8 358.1 477.1 348.1 Q 477.5 334.5 477.3 321 Q 477.1 311.1 486.8 310.8 Z" fill="none" stroke="#475569" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="531" y="339" text-anchor="middle" font-size="13">高阶方向</text>
+  </g>
+  <g class="subgraph-tape" data-id="Layer3Tier">
+    <rect x="60" y="41" width="123.6" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="123.6" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="119.8" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">三层架构 (经典)</text>
+  </g>
+  <g class="subgraph-tape" data-id="Hex">
+    <rect x="60" y="144" width="186.1" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="58" y="142" width="186.1" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="151.1" y="158.8" text-anchor="middle" font-size="12.4" fill="#246A5A">六边形架构 (端口&amp;适配器)</text>
+  </g>
+  <g class="subgraph-tape" data-id="Onion">
+    <rect x="60" y="266" width="224.6" height="25" rx="7" fill="#F2DC9B" opacity="0.65" />
+    <rect x="58" y="264" width="224.6" height="25" rx="7" fill="#FCE9B1" stroke="#9C6A0F" stroke-width="1.4" />
+    <text class="sk-title" x="170.3" y="280.8" text-anchor="middle" font-size="12.4" fill="#9C6A0F">洋葱架构 (Clean Architecture)</text>
+  </g>
+  <g class="edge-label">
+    <rect x="318.6" y="91.5" width="65.4" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="351.3" y="106.5" text-anchor="middle" font-size="11.4">简单够用</text>
+  </g>
+  <g class="edge-label">
+    <rect x="337.3" y="204" width="65.4" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="370" y="219" text-anchor="middle" font-size="11.4">中型项目</text>
+  </g>
+  <g class="edge-label">
+    <rect x="348" y="316.5" width="89.1" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="392.5" y="331.5" text-anchor="middle" font-size="11.4">大型复杂系统</text>
+  </g>
 </svg>

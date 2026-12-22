@@ -15,7 +15,7 @@ Dify 把模型调用、资料检索和工具执行放到同一张画布上。我
 <!-- 图表源文件：img/diagrams/01-diagram-01.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/01-diagram-01.svg">
-    <img src="img/diagrams/01-diagram-01.svg" alt="1. 官方权威档案" width="760">
+    <img src="img/diagrams/01-diagram-01.svg" alt="1. 官方权威档案" width="713" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -79,7 +79,7 @@ Dify 主页内置了海量开箱即用的行业模板：
 <!-- 图表源文件：img/diagrams/01-diagram-02.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/01-diagram-02.svg">
-    <img src="img/diagrams/01-diagram-02.svg" alt="🧩 三、Dify 底层核心概念与节点体系解析" width="760">
+    <img src="img/diagrams/01-diagram-02.svg" alt="🧩 三、Dify 底层核心概念与节点体系解析" width="566" style="max-width:100%;height:auto;">
   </a>
 </p>
 

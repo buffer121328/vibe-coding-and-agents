@@ -1,92 +1,123 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1074.274 655.2" width="1074.274" height="655.2" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Step1" data-label="第一步：修炼核心内功 (严防 YES 工程师)">
-  <rect x="218.21099999999996" y="40" width="637.852" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="218.21099999999996" y="40" width="637.852" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="230.21099999999996" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">第一步：修炼核心内功 (严防 YES 工程师)</text>
-</g>
-<g class="subgraph" data-id="Step2" data-label="第二步：打造现代化开发工位">
-  <rect x="228.95550000000003" y="193.8" width="616.3629999999998" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="228.95550000000003" y="193.8" width="616.3629999999998" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="240.95550000000003" y="207.8" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">第二步：打造现代化开发工位</text>
-</g>
-<g class="subgraph" data-id="Step3" data-label="第三步：规范驱动与进阶外挂">
-  <rect x="40" y="347.6" width="994.2739999999999" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="347.6" width="994.2739999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="361.6" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">第三步：规范驱动与进阶外挂</text>
-</g>
-<g class="subgraph" data-id="Step4" data-label="第四步：调兵遣将心法">
-  <rect x="358.631" y="501.40000000000003" width="357.012" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="358.631" y="501.40000000000003" width="357.012" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="370.631" y="515.4000000000001" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">第四步：调兵遣将心法</text>
-</g>
-<polyline class="edge" data-from="Step1" data-to="Step2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="537.137,153.8 537.137,193.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Step2" data-to="Step3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="537.137,307.6 537.137,347.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Step3" data-to="Step4" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="537.137,461.40000000000003 537.137,501.40000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="A1" data-label="01 Python 编程核心内功
-(拒绝盲目点接受 / 核心语法 / 免费名校教程)" data-shape="rectangle">
-  <rect x="234.21099999999996" y="84" width="317.602" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="393.01199999999994" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="393.01199999999994" dy="-3.9000000000000012">01 Python 编程核心内功</tspan><tspan x="393.01199999999994" dy="16.900000000000002">(拒绝盲目点接受 / 核心语法 / 免费名校教程)</tspan></text>
-</g>
-<g class="node" data-id="A2" data-label="02 API Key 原理申请与安全防泄露
-(VIP 门禁卡 / 供应商平台 / .env 铁律)" data-shape="rectangle">
-  <rect x="575.8129999999999" y="84" width="264.25" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="707.9379999999999" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="707.9379999999999" dy="-3.9000000000000012">02 API Key 原理申请与安全防泄露</tspan><tspan x="707.9379999999999" dy="16.900000000000002">(VIP 门禁卡 / 供应商平台 / .env 铁律)</tspan></text>
-</g>
-<g class="node" data-id="B1" data-label="03 IDE 环境配置：VS Code 与 PyCharm
-(插件天梯榜 / 虚拟环境 venv 与 uv)" data-shape="rectangle">
-  <rect x="244.95550000000003" y="237.8" width="281.29299999999995" height="53.800000000000004" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="385.602" y="264.7" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="385.602" dy="-3.9000000000000012">03 IDE 环境配置：VS Code 与 PyCharm</tspan><tspan x="385.602" dy="16.900000000000002">(插件天梯榜 / 虚拟环境 venv 与 uv)</tspan></text>
-</g>
-<g class="node" data-id="B2" data-label="04 主流 Agent 工具链下载与配置
-(Trae / Claude Code / Codex / OpenCode)" data-shape="rectangle">
-  <rect x="550.2484999999999" y="237.8" width="279.06999999999994" height="53.800000000000004" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="689.7834999999999" y="264.7" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="689.7834999999999" dy="-3.9000000000000012">04 主流 Agent 工具链下载与配置</tspan><tspan x="689.7834999999999" dy="16.900000000000002">(Trae / Claude Code / Codex / OpenCode)</tspan></text>
-</g>
-<g class="node" data-id="C1" data-label="05 Spec 驱动开发与 OpenSpec 实战
-(终结 AI 瞎猜 / OpenSpec 规范 / Qoder 编译器)" data-shape="rectangle">
-  <rect x="374.631" y="391.6" width="319.084" height="53.800000000000004" rx="0" ry="0" fill="#FCE9E6" stroke="#B65C4A" stroke-width="0.75" />
-  <text x="534.173" y="418.5" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="534.173" dy="-3.9000000000000012">05 Spec 驱动开发与 OpenSpec 实战</tspan><tspan x="534.173" dy="16.900000000000002">(终结 AI 瞎猜 / OpenSpec 规范 / Qoder 编译器)</tspan></text>
-</g>
-<g class="node" data-id="C2" data-label="06 Hooks 机制、MCP 与 Skills 配置
-(自动化拦截门禁 / MCP.json / 技能大市场)" data-shape="rectangle">
-  <rect x="717.7149999999999" y="391.6" width="300.55899999999997" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="867.9944999999999" y="418.5" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="867.9944999999999" dy="-3.9000000000000012">06 Hooks 机制、MCP 与 Skills 配置</tspan><tspan x="867.9944999999999" dy="16.900000000000002">(自动化拦截门禁 / MCP.json / 技能大市场)</tspan></text>
-</g>
-<g class="node" data-id="C3" data-label="07 中转上游与代理配置：以 Codex 为例
-(CC-Switch 工具 / .codex 配置 / 极速网关)" data-shape="rectangle">
-  <rect x="56" y="391.6" width="294.631" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="203.3155" y="418.5" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="203.3155" dy="-3.9000000000000012">07 中转上游与代理配置：以 Codex 为例</tspan><tspan x="203.3155" dy="16.900000000000002">(CC-Switch 工具 / .codex 配置 / 极速网关)</tspan></text>
-</g>
-<g class="node" data-id="D1" data-label="08 如何选择 AI：主流大模型全景评测
-(6大业务场景 / 国内外全家桶 / 黄金组合矩阵)" data-shape="rectangle">
-  <rect x="374.631" y="545.4000000000001" width="325.012" height="53.800000000000004" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="537.137" y="572.3000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="537.137" dy="-3.9000000000000012">08 如何选择 AI：主流大模型全景评测</tspan><tspan x="537.137" dy="16.900000000000002">(6大业务场景 / 国内外全家桶 / 黄金组合矩阵)</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1055 666" width="1055" height="666" role="img" aria-label="overview-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="1055" height="666" fill="#FCF9F2" />
+  <rect width="1055" height="666" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="1039" height="650" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Step1">
+  <path d="M 50.2 37.6 Q 527.5 37.8 1005.3 38.1 Q 1018.9 38.2 1019.2 52.1 Q 1019.1 98 1018.8 143.9 Q 1019.1 157.7 1005 157.8 Q 527.5 158.7 50 158.1 Q 35.8 158.1 35.7 144.1 Q 36.4 98 36.1 51.8 Q 36.3 37.7 49.8 37.8 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 50.2 37.6 Q 527.5 37.8 1005.3 38.1 Q 1018.9 38.2 1019.2 52.1 Q 1019.1 98 1018.8 143.9 Q 1019.1 157.7 1005 157.8 Q 527.5 158.7 50 158.1 Q 35.8 158.1 35.7 144.1 Q 36.4 98 36.1 51.8 Q 36.3 37.7 49.8 37.8 Z" fill="none" stroke="#5d7b99" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="27" width="288.7" height="26" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="54" y="25" width="288.7" height="26" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="198.4" y="42.2" text-anchor="middle" font-size="12.6" fill="#2B5B84">第一步：修炼核心内功 (严防 YES 工程师)</text>
+  </g>
+  <g class="subgraph" data-id="Step2">
+  <path d="M 49.8 195.7 Q 527.5 196.1 1005.2 196 Q 1018.8 196.1 1018.7 210 Q 1019.5 256 1018.8 301.7 Q 1018.8 315.8 1004.7 316.3 Q 527.5 316 49.9 315.7 Q 35.9 315.8 36.2 302.1 Q 35.6 256 35.8 209.9 Q 36 195.7 50 195.9 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 49.8 195.7 Q 527.5 196.1 1005.2 196 Q 1018.8 196.1 1018.7 210 Q 1019.5 256 1018.8 301.7 Q 1018.8 315.8 1004.7 316.3 Q 527.5 316 49.9 315.7 Q 35.9 315.8 36.2 302.1 Q 35.6 256 35.8 209.9 Q 36 195.7 50 195.9 Z" fill="none" stroke="#598482" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="185" width="211.7" height="26" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="54" y="183" width="211.7" height="26" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="159.8" y="200.2" text-anchor="middle" font-size="12.6" fill="#246A5A">第二步：打造现代化开发工位</text>
+  </g>
+  <g class="subgraph" data-id="Step3">
+  <path d="M 50 354.3 Q 527.5 353.4 1005.1 354 Q 1019.3 353.7 1018.7 368 Q 1018.7 414 1018.7 460.1 Q 1018.9 473.7 1005.1 474.1 Q 527.5 474.6 50.3 474.2 Q 35.8 474.3 35.7 460.1 Q 36.1 414 35.7 367.8 Q 36.1 354.2 49.8 353.8 Z" fill="#fdf6e3" stroke="none" />
+  <path d="M 50 354.3 Q 527.5 353.4 1005.1 354 Q 1019.3 353.7 1018.7 368 Q 1018.7 414 1018.7 460.1 Q 1018.9 473.7 1005.1 474.1 Q 527.5 474.6 50.3 474.2 Q 35.8 474.3 35.7 460.1 Q 36.1 414 35.7 367.8 Q 36.1 354.2 49.8 353.8 Z" fill="none" stroke="#9b8458" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="343" width="211.7" height="26" rx="7" fill="#F2DC9B" opacity="0.65" />
+    <rect x="54" y="341" width="211.7" height="26" rx="7" fill="#FCE9B1" stroke="#9C6A0F" stroke-width="1.4" />
+    <text class="sk-title" x="159.8" y="358.2" text-anchor="middle" font-size="12.6" fill="#9C6A0F">第三步：规范驱动与进阶外挂</text>
+  </g>
+  <g class="subgraph" data-id="Step4">
+  <path d="M 49.9 512 Q 527.5 511.3 1005 512.1 Q 1019.3 511.7 1018.8 525.8 Q 1018.4 572 1019.2 618 Q 1018.9 631.7 1005.1 632.2 Q 527.5 632.6 50 632.2 Q 36 632.3 36.4 618 Q 36.2 572 36.4 525.9 Q 36.1 511.9 50.2 511.7 Z" fill="#f7f1f5" stroke="none" />
+  <path d="M 49.9 512 Q 527.5 511.3 1005 512.1 Q 1019.3 511.7 1018.8 525.8 Q 1018.4 572 1019.2 618 Q 1018.9 631.7 1005.1 632.2 Q 527.5 632.6 50 632.2 Q 36 632.3 36.4 618 Q 36.2 572 36.4 525.9 Q 36.1 511.9 50.2 511.7 Z" fill="none" stroke="#7a6ea2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="501" width="169.8" height="26" rx="7" fill="#D8C6F0" opacity="0.65" />
+    <rect x="54" y="499" width="169.8" height="26" rx="7" fill="#E4D6F6" stroke="#5F4294" stroke-width="1.4" />
+    <text class="sk-title" x="138.9" y="516.2" text-anchor="middle" font-size="12.6" fill="#5F4294">第四步：调兵遣将心法</text>
+  </g>
+  <path d="M 527.4 160.2 Q 527.4 171.5 527.4 183" fill="none" stroke="#2B5B84" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 522 173.5 L 527.5 183 L 533 173.5" fill="none" stroke="#2B5B84" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 527.6 317.9 Q 528.2 329.5 527.6 341" fill="none" stroke="#246A5A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 522 331.5 L 527.5 341 L 533 331.5" fill="none" stroke="#246A5A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 527.6 476.1 Q 527.5 487.5 527.6 499" fill="none" stroke="#9C6A0F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 522 489.5 L 527.5 499 L 533 489.5" fill="none" stroke="#9C6A0F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="A1">
+  <rect x="245.5" y="76" width="270" height="68" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 251.4 72.2 Q 376.5 72 501.3 71.8 Q 511.3 71.9 511.4 82.2 Q 512 106 511.6 130.2 Q 511.7 140 501.4 140 Q 376.5 140.2 251.3 140.3 Q 241.5 140.3 241.6 130 Q 241.7 106 241.4 81.9 Q 241.6 72.2 251.3 71.9 Z" fill="#eef4fa" stroke="none" />
+  <rect x="251.5" y="75" width="250" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 251.4 72.2 Q 376.5 72 501.3 71.8 Q 511.3 71.9 511.4 82.2 Q 512 106 511.6 130.2 Q 511.7 140 501.4 140 Q 376.5 140.2 251.3 140.3 Q 241.5 140.3 241.6 130 Q 241.7 106 241.4 81.9 Q 241.6 72.2 251.3 71.9 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 251.2 72.3 Q 376.5 71.6 501.4 72.1 Q 511.3 72.1 511.9 82 Q 511.1 106 511.4 130 Q 511.8 139.9 501.6 140.3 Q 376.5 139.6 251.8 140.3 Q 241.6 140 241.8 129.9 Q 241.5 106 241.1 82.2 Q 241.7 72.1 251.8 71.8 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="376.5" y="101" text-anchor="middle" font-size="13">01 Python 编程核心内功</text>
+    <text class="sk-sub" x="376.5" y="120" text-anchor="middle" font-size="11.4">(拒绝盲目点接受 / 核心语法 / 免费名校教程)</text>
+  </g>
+  <g class="node" data-id="A2">
+  <rect x="559.5" y="76" width="258" height="68" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 565.3 72 Q 684.5 71.4 803.4 72.1 Q 813.6 72 813.7 82 Q 813.7 106 813.4 130.2 Q 813.6 139.8 803.5 139.9 Q 684.5 140 565.3 139.7 Q 555.6 139.9 555.7 130.1 Q 556.1 106 555.5 82.2 Q 555.7 71.9 565.7 72.1 Z" fill="#edf7f3" stroke="none" />
+  <rect x="565.5" y="75" width="238" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 565.3 72 Q 684.5 71.4 803.4 72.1 Q 813.6 72 813.7 82 Q 813.7 106 813.4 130.2 Q 813.6 139.8 803.5 139.9 Q 684.5 140 565.3 139.7 Q 555.6 139.9 555.7 130.1 Q 556.1 106 555.5 82.2 Q 555.7 71.9 565.7 72.1 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 565.4 71.9 Q 684.5 72.5 803.8 72.1 Q 813.7 71.8 813.7 82.1 Q 814.2 106 813.6 129.9 Q 813.2 139.8 803.2 140.1 Q 684.5 140.2 565.6 139.7 Q 555.7 140.3 555.3 130 Q 555.4 106 555.3 82.3 Q 555.5 71.8 565.8 72.2 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="684.5" y="101" text-anchor="middle" font-size="13">02 API Key 原理申请与安全防泄露</text>
+    <text class="sk-sub" x="684.5" y="120" text-anchor="middle" font-size="11.4">(VIP 门禁卡 / 供应商平台 / .env 铁律)</text>
+  </g>
+  <g class="node" data-id="B1">
+  <rect x="230" y="234" width="294" height="68" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 236 230.1 Q 373 230.1 509.9 229.9 Q 520.1 229.8 520.1 240.1 Q 520.4 264 520.1 288 Q 519.9 297.8 510.1 297.8 Q 373 297.9 236.2 297.8 Q 225.9 298.3 226.2 288.2 Q 225.5 264 225.8 240 Q 225.9 230.1 236.1 229.9 Z" fill="#fff6e3" stroke="none" />
+  <rect x="236" y="233" width="274" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 236 230.1 Q 373 230.1 509.9 229.9 Q 520.1 229.8 520.1 240.1 Q 520.4 264 520.1 288 Q 519.9 297.8 510.1 297.8 Q 373 297.9 236.2 297.8 Q 225.9 298.3 226.2 288.2 Q 225.5 264 225.8 240 Q 225.9 230.1 236.1 229.9 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 236.2 229.8 Q 373 230.7 510.1 229.9 Q 519.8 230.1 519.7 239.8 Q 520.3 264 520 288 Q 520.3 298.2 509.9 297.9 Q 373 297.6 235.9 297.7 Q 226 298.2 226.2 287.8 Q 225.5 264 226.1 239.8 Q 226 229.8 236.3 230 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="373" y="259" text-anchor="middle" font-size="13">03 IDE 环境配置：VS Code 与 PyCharm</text>
+    <text class="sk-sub" x="373" y="278" text-anchor="middle" font-size="11.4">(插件天梯榜 / 虚拟环境 venv 与 uv)</text>
+  </g>
+  <g class="node" data-id="B2">
+  <rect x="568" y="234" width="265" height="68" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 574 229.9 Q 696.5 230.5 819.1 230.1 Q 829.2 230 829.1 240.3 Q 828.5 264 829.3 287.9 Q 828.8 298 818.8 297.8 Q 696.5 297.5 574.1 297.8 Q 564.2 298.1 563.8 287.9 Q 563.7 264 564.2 239.9 Q 563.8 229.8 574.2 230.2 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="574" y="233" width="245" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 574 229.9 Q 696.5 230.5 819.1 230.1 Q 829.2 230 829.1 240.3 Q 828.5 264 829.3 287.9 Q 828.8 298 818.8 297.8 Q 696.5 297.5 574.1 297.8 Q 564.2 298.1 563.8 287.9 Q 563.7 264 564.2 239.9 Q 563.8 229.8 574.2 230.2 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 574 230 Q 696.5 230.8 819.1 229.7 Q 829 230.2 829.1 240.1 Q 828.5 264 829.3 287.7 Q 829.1 298.2 819.3 297.8 Q 696.5 297.2 573.8 297.8 Q 564.2 297.8 564.1 288 Q 563.5 264 563.8 240 Q 564.2 230.3 574.1 230.1 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="696.5" y="259" text-anchor="middle" font-size="13">04 主流 Agent 工具链下载与配置</text>
+    <text class="sk-sub" x="696.5" y="278" text-anchor="middle" font-size="11.4">(Trae / Claude Code / Codex / OpenCode)</text>
+  </g>
+  <g class="node" data-id="C1">
+  <rect x="64" y="392" width="293" height="68" rx="10" ry="10" fill="#e0cecb" />
+  <path d="M 69.9 387.8 Q 206.5 388.2 343.2 388.2 Q 353 388.1 353.1 397.9 Q 352.5 422 353.3 445.9 Q 352.8 455.8 343 455.9 Q 206.5 455.4 70.1 456.1 Q 60.2 455.8 59.7 445.9 Q 59.6 422 59.9 398.1 Q 60.3 387.8 70.1 387.7 Z" fill="#fdeeeb" stroke="none" />
+  <rect x="70" y="391" width="273" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 69.9 387.8 Q 206.5 388.2 343.2 388.2 Q 353 388.1 353.1 397.9 Q 352.5 422 353.3 445.9 Q 352.8 455.8 343 455.9 Q 206.5 455.4 70.1 456.1 Q 60.2 455.8 59.7 445.9 Q 59.6 422 59.9 398.1 Q 60.3 387.8 70.1 387.7 Z" fill="none" stroke="#8f5046" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 70.2 388.2 Q 206.5 388 343.2 388.1 Q 352.8 387.8 353.1 398.3 Q 352.9 422 353.1 446 Q 352.7 455.9 343 456.4 Q 206.5 456.8 70 456 Q 59.8 456.2 60.3 446.3 Q 60.2 422 60.3 398 Q 60.3 387.9 70.2 388 Z" fill="none" stroke="#8f5046" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="206.5" y="417" text-anchor="middle" font-size="13">05 Spec 驱动开发与 OpenSpec 实战</text>
+    <text class="sk-sub" x="206.5" y="436" text-anchor="middle" font-size="11.4">(终结 AI 瞎猜 / OpenSpec 规范 / Qoder 编译器)</text>
+  </g>
+  <g class="node" data-id="C2">
+  <rect x="401" y="392" width="266" height="68" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 406.8 387.9 Q 530 388 652.9 387.8 Q 663.1 388.1 663.2 397.9 Q 662.4 422 662.7 446.3 Q 663.2 456.1 652.9 456.2 Q 530 455.7 407.2 456.2 Q 397.1 455.9 397.2 445.8 Q 396.7 422 396.9 398 Q 397 387.8 407.2 388.2 Z" fill="#eef4fa" stroke="none" />
+  <rect x="407" y="391" width="246" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 406.8 387.9 Q 530 388 652.9 387.8 Q 663.1 388.1 663.2 397.9 Q 662.4 422 662.7 446.3 Q 663.2 456.1 652.9 456.2 Q 530 455.7 407.2 456.2 Q 397.1 455.9 397.2 445.8 Q 396.7 422 396.9 398 Q 397 387.8 407.2 388.2 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 407 387.8 Q 530 388.1 653.3 388.3 Q 662.7 387.8 662.8 398.1 Q 663.5 422 663 446 Q 663.1 455.8 652.9 456 Q 530 456.6 407 455.8 Q 396.7 456 396.8 445.8 Q 397.1 422 397.1 397.7 Q 397.1 387.8 406.8 388 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="530" y="417" text-anchor="middle" font-size="13">06 Hooks 机制、MCP 与 Skills 配置</text>
+    <text class="sk-sub" x="530" y="436" text-anchor="middle" font-size="11.4">(自动化拦截门禁 / MCP.json / 技能大市场)</text>
+  </g>
+  <g class="node" data-id="C3">
+  <rect x="711" y="392" width="288" height="68" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 717.2 388.1 Q 851 388.3 984.8 388.2 Q 994.8 387.9 994.9 398.2 Q 995.5 422 995.1 446.2 Q 995 456 985.1 456.3 Q 851 456.5 716.8 456.3 Q 707 455.8 707.3 446 Q 707.4 422 707.2 397.8 Q 706.9 388.1 717 387.7 Z" fill="#edf7f3" stroke="none" />
+  <rect x="717" y="391" width="268" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 717.2 388.1 Q 851 388.3 984.8 388.2 Q 994.8 387.9 994.9 398.2 Q 995.5 422 995.1 446.2 Q 995 456 985.1 456.3 Q 851 456.5 716.8 456.3 Q 707 455.8 707.3 446 Q 707.4 422 707.2 397.8 Q 706.9 388.1 717 387.7 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 717.1 388.3 Q 851 387.4 984.9 387.7 Q 995.3 388.2 995.2 397.9 Q 994.9 422 994.7 445.7 Q 994.8 456.2 985.1 455.6 Q 851 456.4 717 456.2 Q 707.2 456.3 706.8 446 Q 707.4 422 706.7 398.1 Q 707 387.7 716.8 388 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="851" y="417" text-anchor="middle" font-size="13">07 中转上游与代理配置：以 Codex 为例</text>
+    <text class="sk-sub" x="851" y="436" text-anchor="middle" font-size="11.4">(CC-Switch 工具 / .codex 配置 / 极速网关)</text>
+  </g>
+  <g class="node" data-id="D1">
+  <rect x="393" y="550" width="277" height="68" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 399.1 545.9 Q 527.5 545.5 656.1 546.1 Q 666.1 545.9 666 556.3 Q 665.8 580 665.9 604.1 Q 665.9 614.3 656.1 613.7 Q 527.5 614.4 398.9 613.7 Q 389.2 613.9 389.3 603.9 Q 388.4 580 389.2 556 Q 388.8 546.1 398.9 545.9 Z" fill="#fff6e3" stroke="none" />
+  <rect x="399" y="549" width="257" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 399.1 545.9 Q 527.5 545.5 656.1 546.1 Q 666.1 545.9 666 556.3 Q 665.8 580 665.9 604.1 Q 665.9 614.3 656.1 613.7 Q 527.5 614.4 398.9 613.7 Q 389.2 613.9 389.3 603.9 Q 388.4 580 389.2 556 Q 388.8 546.1 398.9 545.9 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 399.3 545.8 Q 527.5 546.7 656.1 546 Q 665.8 546.2 665.8 556.2 Q 666 580 666.2 604 Q 666.2 613.7 656.2 614 Q 527.5 614.3 399.1 614.2 Q 388.9 613.9 388.8 604 Q 388.9 580 389.3 556.1 Q 389.2 545.9 398.9 545.8 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="527.5" y="575" text-anchor="middle" font-size="13">08 如何选择 AI：主流大模型全景评测</text>
+    <text class="sk-sub" x="527.5" y="594" text-anchor="middle" font-size="11.4">(6大业务场景 / 国内外全家桶 / 黄金组合矩阵)</text>
+  </g>
 </svg>

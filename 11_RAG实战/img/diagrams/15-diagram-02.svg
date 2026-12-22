@@ -1,79 +1,103 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 773 333.40000000000003" width="773" height="333.40000000000003" style="--bg:#eff1f5;--fg:#4c4f69;--line:#9ca0b0;--accent:#8839ef;--muted:#9ca0b0;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<polyline class="edge" data-from="DF" data-to="IMG" data-style="normal" data-arrow-start="false" data-arrow-end="true" points="162,62.9 318,62.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="DF" data-to="IMG" data-label="① build 按菜谱做一版">
-  <rect x="178.6105194091797" y="51.9" width="122.77896118164062" height="22" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="240" y="62.9" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.85">① build 按菜谱做一版</text>
-</g>
-<polyline class="edge" data-from="IMG" data-to="CT" data-style="normal" data-arrow-start="false" data-arrow-end="true" points="500,62.9 602,62.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="IMG" data-to="CT" data-label="② run 装一台跑起来">
-  <rect x="493.6750183105469" y="51.9" width="114.64996337890625" height="22" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="551" y="62.9" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.85">② run 装一台跑起来</text>
-</g>
-<polyline class="edge" data-from="CT" data-to="IMG" data-style="dotted" data-arrow-start="false" data-arrow-end="true" points="675.5,89.8 675.5,105.8 409,105.8 409,89.8" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="CT" data-to="IMG" data-label="改动不写回镜像">
-  <rect x="496.75" y="94.8" width="91" height="22" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="542.25" y="105.8" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.85">改动不写回镜像</text>
-</g>
-<polyline class="edge" data-from="REG" data-to="IMG" data-style="normal" data-arrow-start="false" data-arrow-end="true" points="223,172.70000000000002 270.5,172.70000000000002 270.5,62.9 318,62.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="REG" data-to="IMG" data-label="pull 拉现成镜像">
-  <rect x="225.280517578125" y="106.80000000000001" width="90.43896484375" height="22" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="270.5" y="117.80000000000001" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.85">pull 拉现成镜像</text>
-</g>
-<polyline class="edge" data-from="YML" data-to="ALL" data-style="thick" data-arrow-start="false" data-arrow-end="true" points="226,282.5 272,282.5 272,172.70000000000002 318,172.70000000000002" fill="none" stroke="var(--_line)" stroke-width="2" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="YML" data-to="ALL" data-label="compose up 一键起全套">
-  <rect x="204.3240203857422" y="216.60000000000002" width="135.35195922851562" height="22" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="272" y="227.60000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.85">compose up 一键起全套</text>
-</g>
-<polyline class="edge" data-from="ALL" data-to="CT" data-style="normal" data-arrow-start="false" data-arrow-end="true" points="510,172.70000000000002 556,172.70000000000002 556,62.9 602,62.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="DF" data-label="📜 Dockerfile\n（镜像的菜谱）" data-shape="rectangle">
-  <rect x="36" y="36" width="126" height="53.8" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="99" y="62.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="99" dy="-3.8999999999999995">📜 Dockerfile</tspan><tspan x="99" dy="16.9">（镜像的菜谱）</tspan></text>
-</g>
-<g class="node" data-id="IMG" data-label="📦 镜像 Image\n只读模板（类安装光盘）" data-shape="rectangle">
-  <rect x="318" y="36" width="182" height="53.8" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="409" y="62.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="409" dy="-3.8999999999999995">📦 镜像 Image</tspan><tspan x="409" dy="16.9">只读模板（类安装光盘）</tspan></text>
-</g>
-<g class="node" data-id="CT" data-label="🚢 容器 Container\n运行中的隔离实例" data-shape="rectangle">
-  <rect x="602" y="36" width="147" height="53.8" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="675.5" y="62.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="675.5" dy="-3.8999999999999995">🚢 容器 Container</tspan><tspan x="675.5" dy="16.9">运行中的隔离实例</tspan></text>
-</g>
-<g class="node" data-id="REG" data-label="🏬 镜像仓库 Registry\n(Docker Hub / 私有仓库)" data-shape="rectangle">
-  <rect x="36" y="145.8" width="187" height="53.8" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="129.5" y="172.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="129.5" dy="-3.8999999999999995">🏬 镜像仓库 Registry</tspan><tspan x="129.5" dy="16.9">(Docker Hub / 私有仓库)</tspan></text>
-</g>
-<g class="node" data-id="YML" data-label="🎼 docker-compose.yml\n整套服务的乐谱" data-shape="rectangle">
-  <rect x="36" y="255.60000000000002" width="190" height="53.8" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="131" y="282.5" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="131" dy="-3.8999999999999995">🎼 docker-compose.yml</tspan><tspan x="131" dy="16.9">整套服务的乐谱</tspan></text>
-</g>
-<g class="node" data-id="ALL" data-label="🧩 多容器编排\nneo4j + forge-lite 各一间" data-shape="rectangle">
-  <rect x="318" y="145.8" width="192" height="53.8" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="414" y="172.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="414" dy="-3.8999999999999995">🧩 多容器编排</tspan><tspan x="414" dy="16.9">neo4j + forge-lite 各一间</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 926 406" width="926" height="406" role="img" aria-label="15-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="926" height="406" fill="#FCF9F2" />
+  <rect width="926" height="406" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="910" height="390" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <path d="M 174 79 Q 283 78.9 392.1 79" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 383.6 83.9 L 392.1 79 L 383.6 74.1" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 565.1 79 Q 641.3 78.6 716.8 79" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 708.3 83.9 L 716.8 79 L 708.3 74.1" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 799.3 112 Q 799.4 122.6 799.3 134 Q 799.3 146 787.3 146 Q 645.8 146.3 491.6 146 Q 479.6 146 479.6 134 Q 479.2 130.7 479.6 116" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" />
+  <path d="M 484.5 124.5 L 479.6 116 L 474.7 124.5" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 222 201 Q 259.2 200.9 296 201 Q 308 201 308 189 Q 307.9 145.8 308 91 Q 308 79 320 79 Q 350.5 78.9 392.1 79" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 383.6 83.9 L 392.1 79 L 383.6 74.1" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 234 323 Q 267.7 323.3 302 323 Q 314 323 314 311 Q 314.4 268.2 314 213 Q 314 201 326 201 Q 353 201.3 392.1 201" fill="none" stroke="#475061" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 383.6 205.9 L 392.1 201 L 383.6 196.1" fill="none" stroke="#475061" stroke-width="2.3000000000000003" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 579.1 201 Q 607.7 201.1 637 201 Q 649 201 649 189 Q 648.8 146.2 649 91 Q 649 79 661 79 Q 682.8 79.1 716.8 79" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 708.3 83.9 L 716.8 79 L 708.3 74.1" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="DF" data-shape="rectangle">
+  <rect x="46" y="50" width="130" height="66" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 52 46.2 Q 107 46.1 161.9 46 Q 171.7 45.7 172.1 55.8 Q 172 79 171.9 101.8 Q 172 112.2 161.9 111.9 Q 107 112.1 51.8 111.8 Q 42.2 111.8 41.9 102.3 Q 42.1 79 41.9 55.9 Q 42.1 46.1 51.9 45.7 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="52" y="49" width="110" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 52 46.2 Q 107 46.1 161.9 46 Q 171.7 45.7 172.1 55.8 Q 172 79 171.9 101.8 Q 172 112.2 161.9 111.9 Q 107 112.1 51.8 111.8 Q 42.2 111.8 41.9 102.3 Q 42.1 79 41.9 55.9 Q 42.1 46.1 51.9 45.7 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 51.9 46.2 Q 107 46.1 161.8 45.9 Q 172.3 46 172 55.7 Q 171.9 79 172.3 102.2 Q 171.9 111.9 161.7 111.8 Q 107 112.7 52.2 112.2 Q 42.1 111.8 42 101.8 Q 42.4 79 42.2 56.3 Q 41.8 45.9 51.7 45.7 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="107" y="74" text-anchor="middle" font-size="13">📜 Dockerfile</text>
+    <text class="sk-sub" x="107" y="93" text-anchor="middle" font-size="11.4">（镜像的菜谱）</text>
+  </g>
+  <g class="node" data-id="IMG" data-shape="rectangle">
+  <rect x="400.1" y="50" width="167" height="66" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 405.9 45.9 Q 479.6 46.2 553.1 46.2 Q 562.8 45.9 562.8 55.8 Q 563 79 562.9 102.3 Q 563.2 111.7 553.3 111.7 Q 479.6 112.6 406.3 111.8 Q 396.2 112.2 395.9 101.8 Q 396.6 79 395.9 56.1 Q 396.1 45.8 406 46.2 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="406.1" y="49" width="147" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 405.9 45.9 Q 479.6 46.2 553.1 46.2 Q 562.8 45.9 562.8 55.8 Q 563 79 562.9 102.3 Q 563.2 111.7 553.3 111.7 Q 479.6 112.6 406.3 111.8 Q 396.2 112.2 395.9 101.8 Q 396.6 79 395.9 56.1 Q 396.1 45.8 406 46.2 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 406.1 45.6 Q 479.6 45.7 552.8 45.8 Q 563.2 46.1 563.4 55.9 Q 563 79 563.5 101.7 Q 562.8 111.9 553.1 111.6 Q 479.6 112.5 406 112.1 Q 396.3 112.2 396.2 102.2 Q 396.3 79 395.7 56 Q 396.4 45.7 405.8 46.4 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="479.6" y="74" text-anchor="middle" font-size="13">📦 镜像 Image</text>
+    <text class="sk-sub" x="479.6" y="93" text-anchor="middle" font-size="11.4">只读模板（类安装光盘）</text>
+  </g>
+  <g class="node" data-id="CT" data-shape="rectangle">
+  <rect x="724.8" y="50" width="157" height="66" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 730.7 46 Q 799.3 45.6 868 45.8 Q 877.9 46 877.8 56.2 Q 877.9 79 877.8 102 Q 878 112.1 867.8 111.7 Q 799.3 112.5 730.6 112 Q 720.8 111.9 720.7 102 Q 721.1 79 720.7 56.1 Q 721 46.2 730.9 46.3 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="730.8" y="49" width="137" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 730.7 46 Q 799.3 45.6 868 45.8 Q 877.9 46 877.8 56.2 Q 877.9 79 877.8 102 Q 878 112.1 867.8 111.7 Q 799.3 112.5 730.6 112 Q 720.8 111.9 720.7 102 Q 721.1 79 720.7 56.1 Q 721 46.2 730.9 46.3 Z" fill="none" stroke="#9C6A0F" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 730.8 45.9 Q 799.3 45.4 868.1 45.8 Q 877.8 45.8 877.7 56 Q 878.5 79 877.5 101.7 Q 877.9 112 867.5 112 Q 799.3 112.1 730.7 111.7 Q 721 112 720.5 101.7 Q 720.2 79 720.7 56.3 Q 720.7 46.3 731.1 46 Z" fill="none" stroke="#9C6A0F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="799.3" y="74" text-anchor="middle" font-size="13">🚢 容器 Container</text>
+    <text class="sk-sub" x="799.3" y="93" text-anchor="middle" font-size="11.4">运行中的隔离实例</text>
+  </g>
+  <g class="node" data-id="REG" data-shape="rectangle">
+  <rect x="46" y="172" width="178" height="66" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 51.9 167.9 Q 131 168.3 210 168.3 Q 219.9 167.8 219.7 177.8 Q 220.4 201 219.7 223.9 Q 220 234.3 209.8 234.1 Q 131 233.4 52.1 234.3 Q 42.2 233.7 41.9 223.8 Q 42.1 201 42 177.9 Q 41.9 168.1 51.9 167.9 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="52" y="171" width="158" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 51.9 167.9 Q 131 168.3 210 168.3 Q 219.9 167.8 219.7 177.8 Q 220.4 201 219.7 223.9 Q 220 234.3 209.8 234.1 Q 131 233.4 52.1 234.3 Q 42.2 233.7 41.9 223.8 Q 42.1 201 42 177.9 Q 41.9 168.1 51.9 167.9 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 51.8 167.8 Q 131 167.8 209.9 168.4 Q 220 168.1 219.9 177.8 Q 220 201 219.7 223.7 Q 220.3 233.8 209.9 234.1 Q 131 233.5 52.1 233.9 Q 41.8 234.1 42.1 223.7 Q 42.1 201 42.1 178 Q 41.9 168.3 51.9 167.7 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="131" y="196" text-anchor="middle" font-size="13">🏬 镜像仓库 Registry</text>
+    <text class="sk-sub" x="131" y="215" text-anchor="middle" font-size="11.4">(Docker Hub / 私有仓库)</text>
+  </g>
+  <g class="node" data-id="YML" data-shape="rectangle">
+  <rect x="46" y="294" width="190" height="66" rx="10" ry="10" fill="#F2C5BB" />
+  <path d="M 51.8 290.1 Q 137 290.3 221.8 289.9 Q 232.1 290.1 232.1 300 Q 232.5 323 232.2 345.9 Q 232.3 355.9 222.2 356.3 Q 137 356.1 51.8 356.1 Q 42 356.1 42.3 346.3 Q 41.7 323 42.3 300.1 Q 42 289.8 51.9 289.9 Z" fill="#FDE6E1" stroke="none" />
+  <rect x="52" y="293" width="170" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 51.8 290.1 Q 137 290.3 221.8 289.9 Q 232.1 290.1 232.1 300 Q 232.5 323 232.2 345.9 Q 232.3 355.9 222.2 356.3 Q 137 356.1 51.8 356.1 Q 42 356.1 42.3 346.3 Q 41.7 323 42.3 300.1 Q 42 289.8 51.9 289.9 Z" fill="none" stroke="#A84232" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 51.9 290.3 Q 137 289.4 222.3 289.6 Q 231.9 290.2 231.7 299.9 Q 231.9 323 231.7 345.7 Q 231.9 355.9 222.1 356.1 Q 137 356 52.1 355.7 Q 41.8 356.1 41.6 346.1 Q 42.1 323 41.9 299.9 Q 42.2 290.3 52.1 290.3 Z" fill="none" stroke="#A84232" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="137" y="318" text-anchor="middle" font-size="13">🎼 docker-compose.yml</text>
+    <text class="sk-sub" x="137" y="337" text-anchor="middle" font-size="11.4">整套服务的乐谱</text>
+  </g>
+  <g class="node" data-id="ALL" data-shape="rectangle">
+  <rect x="400.1" y="172" width="181" height="66" rx="10" ry="10" fill="#CFD7E2" />
+  <path d="M 406.1 167.9 Q 486.6 167.8 566.8 168 Q 577.2 168.2 577.2 177.8 Q 576.5 201 576.9 224.1 Q 577.3 233.7 567 234.2 Q 486.6 234.5 406.2 233.9 Q 396.1 234 395.9 223.8 Q 395.8 201 395.8 178.3 Q 396 168.1 406.2 167.9 Z" fill="#EEF1F5" stroke="none" />
+  <rect x="406.1" y="171" width="161" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 406.1 167.9 Q 486.6 167.8 566.8 168 Q 577.2 168.2 577.2 177.8 Q 576.5 201 576.9 224.1 Q 577.3 233.7 567 234.2 Q 486.6 234.5 406.2 233.9 Q 396.1 234 395.9 223.8 Q 395.8 201 395.8 178.3 Q 396 168.1 406.2 167.9 Z" fill="none" stroke="#475569" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 406.2 168.3 Q 486.6 167.5 566.8 168.1 Q 577.2 168 577 177.7 Q 576.4 201 577.3 223.8 Q 577.4 233.8 567.4 234.3 Q 486.6 234.1 406.3 234.1 Q 396 233.9 396.2 224 Q 396.3 201 396.1 178 Q 396.3 168.2 406.2 167.9 Z" fill="none" stroke="#475569" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="486.6" y="196" text-anchor="middle" font-size="13">🧩 多容器编排</text>
+    <text class="sk-sub" x="486.6" y="215" text-anchor="middle" font-size="11.4">neo4j + forge-lite 各一间</text>
+  </g>
+  <g class="edge-label">
+    <rect x="218.3" y="68" width="129.6" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="283" y="83" text-anchor="middle" font-size="11.4">① build 按菜谱做一版</text>
+  </g>
+  <g class="edge-label">
+    <rect x="580.1" y="68" width="121.7" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="641" y="83" text-anchor="middle" font-size="11.4">② run 装一台跑起来</text>
+  </g>
+  <g class="edge-label">
+    <rect x="589" y="135" width="100.9" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="639.5" y="150" text-anchor="middle" font-size="11.4">改动不写回镜像</text>
+  </g>
+  <g class="edge-label">
+    <rect x="257.4" y="129" width="101.4" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="308" y="144" text-anchor="middle" font-size="11.4">pull 拉现成镜像</text>
+  </g>
+  <g class="edge-label">
+    <rect x="243" y="251" width="142.1" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="314" y="266" text-anchor="middle" font-size="11.4">compose up 一键起全套</text>
+  </g>
 </svg>

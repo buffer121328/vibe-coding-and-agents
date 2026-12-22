@@ -1,67 +1,91 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1009.642 307.8" width="1009.642" height="307.8" style="--bg:#eff1f5;--fg:#4c4f69;--line:#9ca0b0;--accent:#8839ef;--muted:#9ca0b0;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Past" data-label="过去：高不可攀的技术壁垒">
-  <rect x="36" y="36" width="761.2839999999999" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="36" y="36" width="761.2839999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="48" y="50" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">过去：高不可攀的技术壁垒</text>
-</g>
-<g class="subgraph" data-id="Present" data-label="现在：超级个体 (Indie Hacker) 时代">
-  <rect x="36" y="174.9" width="937.642" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="36" y="174.9" width="937.642" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="48" y="188.9" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">现在：超级个体 (Indie Hacker) 时代</text>
-</g>
-<polyline class="edge" data-from="P1" data-to="P2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="173.237,98.45 225.237,98.45" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="P2" data-to="P3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="489.48699999999997,98.45 541.487,98.45" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="S1" data-to="S2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="173.237,237.35000000000002 225.237,237.35000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="S2" data-to="S3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="570.256,237.35000000000002 622.256,237.35000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="P1" data-label="好点子 (Idea)" data-shape="rectangle">
-  <rect x="52" y="80" width="121.237" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="112.6185" y="98.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">好点子 (Idea)</text>
-</g>
-<g class="node" data-id="P2" data-label="必须耗费巨资组建 10 人工程师团队" data-shape="rectangle">
-  <rect x="225.237" y="80" width="264.25" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="357.36199999999997" y="98.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">必须耗费巨资组建 10 人工程师团队</text>
-</g>
-<g class="node" data-id="P3" data-label="耗时半年磨出第一个可用 Demo" data-shape="rectangle">
-  <rect x="541.487" y="80" width="239.79699999999994" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="661.3855" y="98.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">耗时半年磨出第一个可用 Demo</text>
-</g>
-<g class="node" data-id="S1" data-label="好点子 (Idea)" data-shape="rectangle">
-  <rect x="52" y="218.9" width="121.237" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="112.6185" y="237.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">好点子 (Idea)</text>
-</g>
-<g class="node" data-id="S2" data-label="1 个懂业务的产品经理/独立开发者 + 3 个 AI Agent" data-shape="rectangle">
-  <rect x="225.237" y="218.9" width="345.01899999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="397.74649999999997" y="237.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">1 个懂业务的产品经理/独立开发者 + 3 个 AI Agent</text>
-</g>
-<g class="node" data-id="S3" data-label="周末 48 小时极速交付生产级 SaaS 并上线收款" data-shape="rectangle">
-  <rect x="622.256" y="218.9" width="335.386" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="789.949" y="237.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">周末 48 小时极速交付生产级 SaaS 并上线收款</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1067 304" width="1067" height="304" role="img" aria-label="01-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="1067" height="304" fill="#FCF9F2" />
+  <rect width="1067" height="304" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="1051" height="288" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Past">
+  <path d="M 56.1 52.1 Q 479.5 52 902.9 52.2 Q 917 51.8 916.9 66.1 Q 917.1 102.5 916.9 138.9 Q 916.8 152.8 902.8 152.7 Q 479.5 152.6 56.1 152.7 Q 41.9 153.2 42.4 138.7 Q 42.4 102.5 42 66.2 Q 41.7 52 55.9 51.8 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 56.1 52.1 Q 479.5 52 902.9 52.2 Q 917 51.8 916.9 66.1 Q 917.1 102.5 916.9 138.9 Q 916.8 152.8 902.8 152.7 Q 479.5 152.6 56.1 152.7 Q 41.9 153.2 42.4 138.7 Q 42.4 102.5 42 66.2 Q 41.7 52 55.9 51.8 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="Present">
+  <path d="M 55.8 154.7 Q 530.5 155.6 1004.7 155.2 Q 1019 155.1 1019 169.3 Q 1018.8 205.5 1019 242 Q 1019.2 256.2 1004.7 256.1 Q 530.5 256.6 56.1 255.7 Q 41.7 255.8 41.7 242.3 Q 42.3 205.5 42 168.8 Q 41.8 154.9 56 154.9 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 55.8 154.7 Q 530.5 155.6 1004.7 155.2 Q 1019 155.1 1019 169.3 Q 1018.8 205.5 1019 242 Q 1019.2 256.2 1004.7 256.1 Q 530.5 256.6 56.1 255.7 Q 41.7 255.8 41.7 242.3 Q 42.3 205.5 42 168.8 Q 41.8 154.9 56 154.9 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 191 109.5 Q 215.7 109.1 241 109.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 232.5 114.4 L 241 109.5 L 232.5 104.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 507 109.5 Q 584.5 109.6 662 109.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 653.5 114.4 L 662 109.5 L 653.5 104.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 191 212.5 Q 215.8 212.7 241 212.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 232.5 217.4 L 241 212.5 L 232.5 207.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 612 212.5 Q 636.9 212.5 662 212.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 653.5 217.4 L 662 212.5 L 653.5 207.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="P1" data-shape="rectangle">
+  <rect x="68" y="90" width="125" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 74 86.1 Q 126.5 86.1 178.9 86.3 Q 188.8 85.8 188.8 96.1 Q 189.5 109.5 188.7 122.8 Q 189.1 133.1 179.1 133.3 Q 126.5 133.3 73.9 133.3 Q 64 133.3 63.9 122.9 Q 64.1 109.5 64 96 Q 63.8 86.1 74.3 85.8 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="89" width="105" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74 86.1 Q 126.5 86.1 178.9 86.3 Q 188.8 85.8 188.8 96.1 Q 189.5 109.5 188.7 122.8 Q 189.1 133.1 179.1 133.3 Q 126.5 133.3 73.9 133.3 Q 64 133.3 63.9 122.9 Q 64.1 109.5 64 96 Q 63.8 86.1 74.3 85.8 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74 85.8 Q 126.5 85.6 179.1 85.6 Q 188.9 85.9 189.1 96.1 Q 189.3 109.5 188.9 123.3 Q 188.8 133.1 179 133.3 Q 126.5 132.4 74 133.1 Q 63.9 132.8 63.7 122.9 Q 64 109.5 63.7 96.1 Q 64.2 86 74.3 86.3 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="126.5" y="114" text-anchor="middle" font-size="13">好点子 (Idea)</text>
+  </g>
+  <g class="node" data-id="P2" data-shape="rectangle">
+  <rect x="249" y="90" width="260" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 255.1 85.9 Q 375 85.6 495 85.9 Q 504.8 86 505.2 96.2 Q 504.9 109.5 505.3 123.2 Q 504.9 133.2 494.9 133.2 Q 375 133.6 255.1 133.2 Q 244.8 132.8 244.8 123.2 Q 245.3 109.5 244.8 95.9 Q 244.9 86.2 254.9 86.2 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="255" y="89" width="240" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 255.1 85.9 Q 375 85.6 495 85.9 Q 504.8 86 505.2 96.2 Q 504.9 109.5 505.3 123.2 Q 504.9 133.2 494.9 133.2 Q 375 133.6 255.1 133.2 Q 244.8 132.8 244.8 123.2 Q 245.3 109.5 244.8 95.9 Q 244.9 86.2 254.9 86.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 255.3 85.7 Q 375 86.6 495.1 85.6 Q 505.1 86.1 505.3 96.3 Q 504.6 109.5 505 122.9 Q 505 133 495 133.2 Q 375 133.7 255 133.1 Q 244.7 133.2 245 123.3 Q 244.8 109.5 244.7 95.9 Q 244.8 85.7 255.1 85.8 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="375" y="114" text-anchor="middle" font-size="13">必须耗费巨资组建 10 人工程师团队</text>
+  </g>
+  <g class="node" data-id="P3" data-shape="rectangle">
+  <rect x="670" y="90" width="229" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 676 85.8 Q 780.5 86.3 885.1 86 Q 895.1 86 895.2 95.9 Q 894.7 109.5 894.8 122.7 Q 895.2 133.2 885 133.2 Q 780.5 133.4 676.1 133.2 Q 665.9 132.9 666.1 123 Q 665.9 109.5 665.8 96.1 Q 665.8 86.2 676 85.9 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="676" y="89" width="209" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 676 85.8 Q 780.5 86.3 885.1 86 Q 895.1 86 895.2 95.9 Q 894.7 109.5 894.8 122.7 Q 895.2 133.2 885 133.2 Q 780.5 133.4 676.1 133.2 Q 665.9 132.9 666.1 123 Q 665.9 109.5 665.8 96.1 Q 665.8 86.2 676 85.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 676.2 86 Q 780.5 86.4 885 85.7 Q 894.9 86.2 895.2 96 Q 895.4 109.5 895 123.2 Q 894.7 132.9 885.3 133.1 Q 780.5 133.6 675.8 132.8 Q 665.8 133.3 665.9 123 Q 666.4 109.5 665.6 95.8 Q 666.2 85.9 676.1 86.3 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="780.5" y="114" text-anchor="middle" font-size="13">耗时半年磨出第一个可用 Demo</text>
+  </g>
+  <g class="node" data-id="S1" data-shape="rectangle">
+  <rect x="68" y="193" width="125" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 73.8 188.8 Q 126.5 189.1 179.1 189.1 Q 189 188.9 188.8 199.2 Q 189.3 212.5 189.1 226.1 Q 188.8 236.2 179.2 235.8 Q 126.5 236.5 74.2 236.3 Q 64 236.2 63.8 226.1 Q 63.8 212.5 64 199.2 Q 64.2 189.2 74.1 188.8 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="74" y="192" width="105" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.8 188.8 Q 126.5 189.1 179.1 189.1 Q 189 188.9 188.8 199.2 Q 189.3 212.5 189.1 226.1 Q 188.8 236.2 179.2 235.8 Q 126.5 236.5 74.2 236.3 Q 64 236.2 63.8 226.1 Q 63.8 212.5 64 199.2 Q 64.2 189.2 74.1 188.8 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.8 189.3 Q 126.5 188.5 179 188.7 Q 189 189 189 199 Q 188.8 212.5 189 226.1 Q 189 236.1 179.3 235.6 Q 126.5 236.4 74.2 235.7 Q 64 236.3 63.7 226.3 Q 63.6 212.5 63.6 198.9 Q 63.9 189.3 74 189.1 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="126.5" y="217" text-anchor="middle" font-size="13">好点子 (Idea)</text>
+  </g>
+  <g class="node" data-id="S2" data-shape="rectangle">
+  <rect x="249" y="193" width="365" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 255.2 189.1 Q 427.5 189 600.1 189.1 Q 609.8 189.2 610.1 199 Q 610.1 212.5 610 225.8 Q 609.9 235.9 600.1 236.2 Q 427.5 236.1 255 236 Q 244.7 235.9 245.2 225.9 Q 244.8 212.5 245.3 199 Q 245 189.1 254.9 189.2 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="255" y="192" width="345" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 255.2 189.1 Q 427.5 189 600.1 189.1 Q 609.8 189.2 610.1 199 Q 610.1 212.5 610 225.8 Q 609.9 235.9 600.1 236.2 Q 427.5 236.1 255 236 Q 244.7 235.9 245.2 225.9 Q 244.8 212.5 245.3 199 Q 245 189.1 254.9 189.2 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 255 188.8 Q 427.5 188.3 600.2 189.2 Q 610 189.2 610.3 199.2 Q 609.7 212.5 610.3 225.9 Q 610.3 235.7 599.8 236.1 Q 427.5 235.6 255.2 235.7 Q 245.1 236.3 245 226.1 Q 245.2 212.5 245.3 198.7 Q 245.1 188.8 255.3 189 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="427.5" y="217" text-anchor="middle" font-size="13">1 个懂业务的产品经理/独立开发者 + 3 个 AI Agent</text>
+  </g>
+  <g class="node" data-id="S3" data-shape="rectangle">
+  <rect x="670" y="193" width="331" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 675.8 189 Q 831.5 188.5 987.2 189 Q 996.8 189.1 997.3 198.9 Q 996.7 212.5 997 226 Q 996.9 236.2 986.8 235.9 Q 831.5 235.6 676 235.9 Q 666 236.1 666.1 226.1 Q 665.5 212.5 666 199.2 Q 665.9 188.8 676.1 188.7 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="676" y="192" width="311" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 675.8 189 Q 831.5 188.5 987.2 189 Q 996.8 189.1 997.3 198.9 Q 996.7 212.5 997 226 Q 996.9 236.2 986.8 235.9 Q 831.5 235.6 676 235.9 Q 666 236.1 666.1 226.1 Q 665.5 212.5 666 199.2 Q 665.9 188.8 676.1 188.7 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 675.8 188.8 Q 831.5 189.8 987.2 189.3 Q 997 189.1 996.8 198.9 Q 997 212.5 997.3 226.1 Q 997.1 236.3 986.8 235.9 Q 831.5 235.8 676.1 236.4 Q 666.2 236 665.7 225.8 Q 665.6 212.5 665.8 198.9 Q 666.1 188.8 676.2 189.3 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="831.5" y="217" text-anchor="middle" font-size="13">周末 48 小时极速交付生产级 SaaS 并上线收款</text>
+  </g>
+  <g class="subgraph-tape" data-id="Past">
+    <rect x="60" y="41" width="193.1" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="193.1" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="154.5" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">过去：高不可攀的技术壁垒</text>
+  </g>
+  <g class="subgraph-tape" data-id="Present">
+    <rect x="60" y="144" width="255.5" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="58" y="142" width="255.5" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="185.7" y="158.8" text-anchor="middle" font-size="12.4" fill="#246A5A">现在：超级个体 (Indie Hacker) 时代</text>
+  </g>
 </svg>

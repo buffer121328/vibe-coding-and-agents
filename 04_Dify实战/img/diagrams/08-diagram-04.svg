@@ -1,98 +1,129 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 534.12 565" width="534.12" height="565" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="seq-arrow" markerWidth="8" markerHeight="5" refX="8" refY="2.5" orient="auto-start-reverse">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" />
-  </marker>
-  <marker id="seq-arrow-open" markerWidth="8" markerHeight="5" refX="8" refY="2.5" orient="auto-start-reverse">
-    <polyline points="0 0, 8 2.5, 0 5" fill="none" stroke="var(--_arrow)" stroke-width="1" />
-  </marker>
-</defs>
-<line class="lifeline" data-actor="User" x1="89.7405" y1="70" x2="89.7405" y2="535" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<line class="lifeline" data-actor="System" x1="267.06" y1="70" x2="267.06" y2="535" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<g class="message" data-from="User" data-to="System" data-label="上传简历 PDF + 粘贴后端开发 JD + 发送“开始模拟面试”" data-line-style="solid" data-arrow-head="filled" data-self="false">
-  <line x1="89.7405" y1="90" x2="267.06" y2="90" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="178.40025" y="80" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">上传简历 PDF + 粘贴后端开发 JD + 发送“开始模拟面试”</text>
-</g>
-<g class="message" data-from="System" data-to="User" data-label="阶段一【开场寒暄】：你好！请先用 1 分钟做一个简要的技术自我介绍。" data-line-style="dashed" data-arrow-head="filled" data-self="false">
-  <line x1="267.06" y1="145" x2="89.7405" y2="145" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
-  <text x="178.40025" y="135" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">阶段一【开场寒暄】：你好！请先用 1 分钟做一个简要的技术自我介绍。</text>
-</g>
-<g class="message" data-from="User" data-to="System" data-label="自我介绍并提及擅长 FastAPI、Redis 缓存与 LangChain" data-line-style="solid" data-arrow-head="filled" data-self="false">
-  <line x1="89.7405" y1="185" x2="267.06" y2="185" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="178.40025" y="175" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">自我介绍并提及擅长 FastAPI、Redis 缓存与 LangChain</text>
-</g>
-<g class="message" data-from="System" data-to="User" data-label="阶段二【技术深挖】：你在高并发场景下如何利用 Redis 解决缓存击穿问题？" data-line-style="dashed" data-arrow-head="filled" data-self="false">
-  <line x1="267.06" y1="240" x2="89.7405" y2="240" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
-  <text x="178.40025" y="230" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">阶段二【技术深挖】：你在高并发场景下如何利用 Redis 解决缓存击穿问题？</text>
-</g>
-<g class="message" data-from="User" data-to="System" data-label="回答互斥锁与逻辑过期的实现原理" data-line-style="solid" data-arrow-head="filled" data-self="false">
-  <line x1="89.7405" y1="280" x2="267.06" y2="280" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="178.40025" y="270" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">回答互斥锁与逻辑过期的实现原理</text>
-</g>
-<g class="message" data-from="System" data-to="User" data-label="阶段三【项目实战】：介绍一下你在简历中提到的 Agent 知识库问答项目架构？" data-line-style="dashed" data-arrow-head="filled" data-self="false">
-  <line x1="267.06" y1="320" x2="89.7405" y2="320" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
-  <text x="178.40025" y="310" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">阶段三【项目实战】：介绍一下你在简历中提到的 Agent 知识库问答项目架构？</text>
-</g>
-<g class="message" data-from="User" data-to="System" data-label="详细阐述 RAG 架构与混合检索方案" data-line-style="solid" data-arrow-head="filled" data-self="false">
-  <line x1="89.7405" y1="360" x2="267.06" y2="360" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="178.40025" y="350" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">详细阐述 RAG 架构与混合检索方案</text>
-</g>
-<g class="message" data-from="System" data-to="User" data-label="阶段四【行为与反问】：你在项目中遇到过的最大技术分歧是什么？是否有问题想问我？" data-line-style="dashed" data-arrow-head="filled" data-self="false">
-  <line x1="267.06" y1="400" x2="89.7405" y2="400" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
-  <text x="178.40025" y="390" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">阶段四【行为与反问】：你在项目中遇到过的最大技术分歧是什么？是否有问题想问我？</text>
-</g>
-<g class="message" data-from="User" data-to="System" data-label="回答并表示“今天面试先到这里吧，我想看看复盘报告”" data-line-style="solid" data-arrow-head="filled" data-self="false">
-  <line x1="89.7405" y1="440" x2="267.06" y2="440" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="178.40025" y="430" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">回答并表示“今天面试先到这里吧，我想看看复盘报告”</text>
-</g>
-<g class="message" data-from="System" data-to="User" data-label="交付《模拟面试综合复盘报告.html》下载卡片，并自动清空状态锁！" data-line-style="dashed" data-arrow-head="filled" data-self="false">
-  <line x1="267.06" y1="495" x2="89.7405" y2="495" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
-  <text x="178.40025" y="485" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">交付《模拟面试综合复盘报告.html》下载卡片，并自动清空状态锁！</text>
-</g>
-<g class="note" data-position="over" data-actors="System">
-  <polygon points="30,98 498.12,98 504.12,104 504.12,121 30,121" fill="var(--bg)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <polygon points="498.12,98 504.12,104 498.12,104" fill="var(--_inner-stroke)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="267.06" y="109.5" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)"><tspan x="267.06" dy="-3.3000000000000007">状态锁识别为 interview 模式并持久化锁定</tspan><tspan x="267.06" dy="14.3">文档提取器解析 PDF 并保存 resume_summary</tspan></text>
-</g>
-<g class="note" data-position="over" data-actors="System">
-  <polygon points="156.81900000000002,193 371.30100000000004,193 377.30100000000004,199 377.30100000000004,216 156.81900000000002,216" fill="var(--bg)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <polygon points="371.30100000000004,193 377.30100000000004,199 371.30100000000004,199" fill="var(--_inner-stroke)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="267.06" y="204.5" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">Python 拼接首轮问答并存入 qa_history</text>
-</g>
-<g class="note" data-position="over" data-actors="System">
-  <polygon points="49.305000000000035,448 478.81499999999994,448 484.81499999999994,454 484.81499999999994,471 49.305000000000035,471" fill="var(--bg)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <polygon points="478.81499999999994,448 484.81499999999994,454 478.81499999999994,454" fill="var(--_inner-stroke)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="267.06" y="459.5" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)"><tspan x="267.06" dy="-3.3000000000000007">面试引擎输出 [INTERVIEW_END]</tspan><tspan x="267.06" dy="14.3">触发三大专家串行打分 ⮕ 代码清洗 ⮕ 生成 HTML</tspan></text>
-</g>
-<g class="actor" data-id="User" data-label="候选人 (User)" data-type="actor">
-  <g transform="translate(71.7405,32) scale(1.5)">
-    <path d="M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" fill="none" stroke="var(--_line)" stroke-width="0.6666666666666666" />
-    <path d="M15 10C15 11.6569 13.6569 13 12 13C10.3431 13 9 11.6569 9 10C9 8.34315 10.3431 7 12 7C13.6569 7 15 8.34315 15 10Z" fill="none" stroke="var(--_line)" stroke-width="0.6666666666666666" />
-    <path d="M5.62842 18.3563C7.08963 17.0398 9.39997 16 12 16C14.6 16 16.9104 17.0398 18.3716 18.3563" fill="none" stroke="var(--_line)" stroke-width="0.6666666666666666" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 844 953" width="844" height="953" role="img" aria-label="08-diagram-04.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="844" height="953" fill="#FCF9F2" />
+  <rect width="844" height="953" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="828" height="937" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <path d="M 111.5 85.9 Q 111.8 135.1 111.4 184.1 Q 111.1 233.2 111.8 282.3 Q 111 331.3 111.7 380.4 Q 111.5 429.4 111.3 478.5 Q 111.2 527.6 111.4 576.6 Q 111.6 625.7 111.6 674.8 Q 111.3 723.8 111.3 772.9 Q 111.3 821.9 111.6 871" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <path d="M 649.5 85.9 Q 649.3 135.1 649.6 184.1 Q 650 233.2 649.7 282.3 Q 650.1 331.3 649.3 380.4 Q 649.1 429.4 649.6 478.5 Q 650.2 527.6 649.6 576.6 Q 649.3 625.7 649.3 674.8 Q 649.3 723.8 649.4 772.9 Q 650.2 821.9 649.5 871" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <g class="actor" data-id="User">
+  <rect x="52" y="38" width="127" height="48" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 58 34.1 Q 111.5 34.2 164.9 33.7 Q 175 34.2 175.1 43.8 Q 175.3 58 174.9 71.9 Q 175.2 82 165 82.2 Q 111.5 81.5 57.7 82.1 Q 47.7 82.1 48.2 71.9 Q 48.2 58 48.2 43.9 Q 47.8 33.9 57.8 34.1 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="58" y="37" width="107" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 58 34.1 Q 111.5 34.2 164.9 33.7 Q 175 34.2 175.1 43.8 Q 175.3 58 174.9 71.9 Q 175.2 82 165 82.2 Q 111.5 81.5 57.7 82.1 Q 47.7 82.1 48.2 71.9 Q 48.2 58 48.2 43.9 Q 47.8 33.9 57.8 34.1 Z" fill="none" stroke="#2B5B84" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 58 33.9 Q 111.5 33.9 165.3 33.9 Q 175.1 34.2 175 43.9 Q 174.6 58 175.1 71.8 Q 175.2 81.7 165.2 81.7 Q 111.5 82.3 57.7 82.1 Q 48.3 81.8 48.3 71.9 Q 47.3 58 47.9 44 Q 48 33.9 58 34 Z" fill="none" stroke="#2B5B84" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="111.5" y="63" text-anchor="middle" font-size="13.5">候选人 (User)</text>
   </g>
-  <text x="89.7405" y="84" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">候选人 (User)</text>
-</g>
-<g class="actor" data-id="System" data-label="「面必过」Chatflow" data-type="participant">
-  <rect x="188.582" y="30" width="156.95600000000002" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="267.06" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">「面必过」Chatflow</text>
-</g>
+  <g class="actor-bottom" data-id="User">
+  <rect x="51" y="878" width="127" height="42" rx="9" ry="9" fill="#C3D9F0" />
+  <path d="M 56.8 875.2 Q 111.5 875.1 166.2 874.8 Q 174.9 874.8 175.3 883.9 Q 174.5 896 175.3 908 Q 174.8 916.9 166.2 916.8 Q 111.5 917.2 56.8 916.9 Q 47.9 917 47.8 907.9 Q 48.3 896 47.9 883.8 Q 48.1 874.9 56.9 875.2 Z" fill="#E3F0FC" stroke="none" />
+  <path d="M 56.8 875.2 Q 111.5 875.1 166.2 874.8 Q 174.9 874.8 175.3 883.9 Q 174.5 896 175.3 908 Q 174.8 916.9 166.2 916.8 Q 111.5 917.2 56.8 916.9 Q 47.9 917 47.8 907.9 Q 48.3 896 47.9 883.8 Q 48.1 874.9 56.9 875.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 57 875 Q 111.5 875.1 166.2 874.9 Q 175.3 875.3 175.1 884.3 Q 174.3 896 174.8 908.3 Q 174.9 916.8 165.9 917.1 Q 111.5 916.4 57.2 917.2 Q 47.8 916.9 47.7 907.7 Q 47.4 896 47.6 884 Q 48.1 874.7 57.2 874.7 Z" fill="none" stroke="#2B5B84" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="111.5" y="900.5" text-anchor="middle" font-size="12.5">候选人 (User)</text>
+  </g>
+  <g class="actor" data-id="System">
+  <rect x="568" y="38" width="171" height="48" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 574.1 33.7 Q 649.5 33.7 725.1 34.2 Q 735.1 33.8 735.1 43.9 Q 735.6 58 735.1 72 Q 735.2 82.1 725.1 82.2 Q 649.5 82.5 573.9 82.1 Q 564.3 81.8 563.9 72.1 Q 564.3 58 564.2 43.8 Q 564.2 34 574.1 34.1 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="574" y="37" width="151" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 574.1 33.7 Q 649.5 33.7 725.1 34.2 Q 735.1 33.8 735.1 43.9 Q 735.6 58 735.1 72 Q 735.2 82.1 725.1 82.2 Q 649.5 82.5 573.9 82.1 Q 564.3 81.8 563.9 72.1 Q 564.3 58 564.2 43.8 Q 564.2 34 574.1 34.1 Z" fill="none" stroke="#246A5A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 573.8 33.9 Q 649.5 34.5 725.3 34.3 Q 735.3 34 735 44.1 Q 734.4 58 735.3 71.8 Q 735.3 82 724.9 82.1 Q 649.5 82.4 573.7 82.2 Q 563.8 81.8 564.4 71.8 Q 564.7 58 564.4 43.7 Q 564.3 34.3 573.7 33.6 Z" fill="none" stroke="#246A5A" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="649.5" y="63" text-anchor="middle" font-size="13.5">「面必过」Chatflow</text>
+  </g>
+  <g class="actor-bottom" data-id="System">
+  <rect x="567" y="878" width="171" height="42" rx="9" ry="9" fill="#B7E0D1" />
+  <path d="M 573.3 875 Q 649.5 874.6 726 875.1 Q 734.8 875 735.2 883.8 Q 734.9 896 735.1 907.9 Q 735.1 916.9 726.1 917.1 Q 649.5 916.6 572.9 917.3 Q 564.1 916.9 563.7 908 Q 564.6 896 564.1 884 Q 563.8 875.1 573.3 874.8 Z" fill="#DFF3EC" stroke="none" />
+  <path d="M 573.3 875 Q 649.5 874.6 726 875.1 Q 734.8 875 735.2 883.8 Q 734.9 896 735.1 907.9 Q 735.1 916.9 726.1 917.1 Q 649.5 916.6 572.9 917.3 Q 564.1 916.9 563.7 908 Q 564.6 896 564.1 884 Q 563.8 875.1 573.3 874.8 Z" fill="none" stroke="#246A5A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 573.1 875 Q 649.5 874.7 726.1 875.3 Q 734.7 874.8 735.2 884 Q 735.4 896 735.1 907.9 Q 734.8 917.1 726.3 917.2 Q 649.5 917 572.9 916.9 Q 564.2 916.8 564 908.3 Q 564.1 896 564.3 884.1 Q 563.9 875.1 573.1 875.1 Z" fill="none" stroke="#246A5A" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="649.5" y="900.5" text-anchor="middle" font-size="12.5">「面必过」Chatflow</text>
+  </g>
+  <path d="M 115.5 120.1 Q 148.6 119.9 181.6 119.9 Q 214.7 119.9 247.8 120.3 Q 280.8 120.6 313.9 120 Q 347 120.6 380 119.9 Q 413.1 120.3 446.2 119.8 Q 479.2 120.1 512.3 119.9 Q 545.3 119.5 578.4 120.2 Q 611.5 120.6 644.5 120.1" fill="none" stroke="#2B5B84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 636 124.9 L 644.5 120 L 636 115.1" fill="none" stroke="#2B5B84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="202.6" y="94" width="354.8" height="22" rx="11" fill="#FFFDF8" stroke="#8aa5bb" stroke-width="1.15" />
+  <circle cx="214.6" cy="105" r="9.5" fill="#2B5B84" />
+  <text x="214.6" y="108.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+  <text class="sk-edge-lbl" x="390" y="109" text-anchor="middle" font-size="12">上传简历 PDF + 粘贴后端开发 JD + 发送“开始模拟面试”</text>
+  <path d="M 645.6 250.1 Q 612.5 250.4 579.4 250.2 Q 546.3 249.8 513.3 250 Q 480.2 250.6 447.2 250.1 Q 414.1 250.4 381 249.7 Q 348 249.8 314.9 250.3 Q 281.8 250 248.8 250.2 Q 215.7 250.6 182.6 250.1 Q 149.6 249.6 116.5 250" fill="none" stroke="#5C6B7E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" opacity="1" />
+  <path d="M 125 245.1 L 116.5 250 L 125 254.9" fill="none" stroke="#5C6B7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="160.7" y="224" width="440.6" height="22" rx="11" fill="#FFFDF8" stroke="#a5aeb8" stroke-width="1.15" />
+  <circle cx="172.7" cy="235" r="9.5" fill="#246A5A" />
+  <text x="172.7" y="238.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+  <text class="sk-edge-lbl" x="391" y="239" text-anchor="middle" font-size="12">阶段一【开场寒暄】：你好！请先用 1 分钟做一个简要的技术自我介绍。</text>
+  <path d="M 115.5 302 Q 148.6 302.1 181.6 302.1 Q 214.7 302.6 247.8 302.2 Q 280.8 302.2 313.9 302 Q 347 302 380 301.9 Q 413.1 302.7 446.2 301.9 Q 479.2 301.7 512.3 302.2 Q 545.3 302.5 578.4 301.7 Q 611.5 302.6 644.5 301.9" fill="none" stroke="#2B5B84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 636 306.9 L 644.5 302 L 636 297.1" fill="none" stroke="#2B5B84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="199.8" y="276" width="360.4" height="22" rx="11" fill="#FFFDF8" stroke="#8aa5bb" stroke-width="1.15" />
+  <circle cx="211.8" cy="287" r="9.5" fill="#2B5B84" />
+  <text x="211.8" y="290.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+  <text class="sk-edge-lbl" x="390" y="291" text-anchor="middle" font-size="12">自我介绍并提及擅长 FastAPI、Redis 缓存与 LangChain</text>
+  <path d="M 645.7 414.9 Q 612.5 415.3 579.4 415.1 Q 546.3 415.6 513.3 415 Q 480.2 414.6 447.2 414.9 Q 414.1 415.2 381 414.9 Q 348 414.3 314.9 415.1 Q 281.8 415.1 248.8 415 Q 215.7 414.7 182.6 414.9 Q 149.6 415.4 116.5 415" fill="none" stroke="#5C6B7E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" opacity="1" />
+  <path d="M 125 410.1 L 116.5 415 L 125 419.9" fill="none" stroke="#5C6B7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="148.1" y="389" width="465.8" height="22" rx="11" fill="#FFFDF8" stroke="#a5aeb8" stroke-width="1.15" />
+  <circle cx="160.1" cy="400" r="9.5" fill="#246A5A" />
+  <text x="160.1" y="403.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">4</text>
+  <text class="sk-edge-lbl" x="391" y="404" text-anchor="middle" font-size="12">阶段二【技术深挖】：你在高并发场景下如何利用 Redis 解决缓存击穿问题？</text>
+  <path d="M 115.6 467 Q 148.6 467.4 181.6 467.2 Q 214.7 466.7 247.8 466.8 Q 280.8 466.7 313.9 467.2 Q 347 467.3 380 466.7 Q 413.1 467.1 446.2 467 Q 479.2 466.6 512.3 466.8 Q 545.3 467 578.4 466.9 Q 611.5 466.9 644.5 467.2" fill="none" stroke="#2B5B84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 636 471.9 L 644.5 467 L 636 462.1" fill="none" stroke="#2B5B84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="265.8" y="441" width="228.4" height="22" rx="11" fill="#FFFDF8" stroke="#8aa5bb" stroke-width="1.15" />
+  <circle cx="277.8" cy="452" r="9.5" fill="#2B5B84" />
+  <text x="277.8" y="455.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">5</text>
+  <text class="sk-edge-lbl" x="390" y="456" text-anchor="middle" font-size="12">回答互斥锁与逻辑过期的实现原理</text>
+  <path d="M 645.6 519.1 Q 612.5 519.5 579.4 519 Q 546.3 519.4 513.3 519.3 Q 480.2 518.5 447.2 518.9 Q 414.1 519.2 381 519.1 Q 348 518.6 314.9 518.8 Q 281.8 519.5 248.8 518.9 Q 215.7 518.6 182.6 518.9 Q 149.6 519.1 116.5 519" fill="none" stroke="#5C6B7E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" opacity="1" />
+  <path d="M 125 514.1 L 116.5 519 L 125 523.9" fill="none" stroke="#5C6B7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="140.6" y="493" width="480.8" height="22" rx="11" fill="#FFFDF8" stroke="#a5aeb8" stroke-width="1.15" />
+  <circle cx="152.6" cy="504" r="9.5" fill="#246A5A" />
+  <text x="152.6" y="507.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">6</text>
+  <text class="sk-edge-lbl" x="391" y="508" text-anchor="middle" font-size="12">阶段三【项目实战】：介绍一下你在简历中提到的 Agent 知识库问答项目架构？</text>
+  <path d="M 115.6 571.2 Q 148.6 570.6 181.6 570.9 Q 214.7 570.4 247.8 571.1 Q 280.8 571.7 313.9 571.2 Q 347 570.9 380 571.1 Q 413.1 571.5 446.2 570.8 Q 479.2 570.6 512.3 571.2 Q 545.3 571.6 578.4 571.3 Q 611.5 570.3 644.5 570.9" fill="none" stroke="#2B5B84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 636 575.9 L 644.5 571 L 636 566.1" fill="none" stroke="#2B5B84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="262.3" y="545" width="235.4" height="22" rx="11" fill="#FFFDF8" stroke="#8aa5bb" stroke-width="1.15" />
+  <circle cx="274.3" cy="556" r="9.5" fill="#2B5B84" />
+  <text x="274.3" y="559.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">7</text>
+  <text class="sk-edge-lbl" x="390" y="560" text-anchor="middle" font-size="12">详细阐述 RAG 架构与混合检索方案</text>
+  <path d="M 645.6 622.9 Q 612.5 622.5 579.4 623 Q 546.3 623 513.3 622.8 Q 480.2 623.5 447.2 622.9 Q 414.1 623.1 381 622.9 Q 348 623.4 314.9 622.8 Q 281.8 623 248.8 622.9 Q 215.7 622.8 182.6 623.1 Q 149.6 623.3 116.5 623.1" fill="none" stroke="#5C6B7E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" opacity="1" />
+  <path d="M 125 618.1 L 116.5 623 L 125 627.9" fill="none" stroke="#5C6B7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="118.5" y="597" width="525" height="22" rx="11" fill="#FFFDF8" stroke="#a5aeb8" stroke-width="1.15" />
+  <circle cx="130.5" cy="608" r="9.5" fill="#246A5A" />
+  <text x="130.5" y="611.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">8</text>
+  <text class="sk-edge-lbl" x="391" y="612" text-anchor="middle" font-size="12">阶段四【行为与反问】：你在项目中遇到过的最大技术分歧是什么？是否有问题想问我？</text>
+  <path d="M 115.7 674.9 Q 148.6 675.5 181.6 675.3 Q 214.7 675.2 247.8 674.7 Q 280.8 675.5 313.9 674.9 Q 347 674.9 380 675 Q 413.1 675.3 446.2 675.3 Q 479.2 674.6 512.3 675.2 Q 545.3 674.7 578.4 674.8 Q 611.5 675.3 644.5 674.9" fill="none" stroke="#2B5B84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 636 679.9 L 644.5 675 L 636 670.1" fill="none" stroke="#2B5B84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="209.7" y="649" width="340.7" height="22" rx="11" fill="#FFFDF8" stroke="#8aa5bb" stroke-width="1.15" />
+  <circle cx="221.7" cy="660" r="9.5" fill="#2B5B84" />
+  <text x="221.7" y="663.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">9</text>
+  <text class="sk-edge-lbl" x="390" y="664" text-anchor="middle" font-size="12">回答并表示“今天面试先到这里吧，我想看看复盘报告”</text>
+  <path d="M 645.6 805 Q 612.5 805.7 579.4 804.7 Q 546.3 804.9 513.3 804.8 Q 480.2 805.2 447.2 805.1 Q 414.1 805.1 381 805.3 Q 348 805.3 314.9 805.1 Q 281.8 805.2 248.8 805.1 Q 215.7 805.3 182.6 804.7 Q 149.6 804.3 116.5 805" fill="none" stroke="#5C6B7E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" opacity="1" />
+  <path d="M 125 800.1 L 116.5 805 L 125 809.9" fill="none" stroke="#5C6B7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="172.3" y="779" width="417.4" height="22" rx="11" fill="#FFFDF8" stroke="#a5aeb8" stroke-width="1.15" />
+  <circle cx="184.3" cy="790" r="9.5" fill="#246A5A" />
+  <text x="184.3" y="793.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">10</text>
+  <text class="sk-edge-lbl" x="391" y="794" text-anchor="middle" font-size="12">交付《模拟面试综合复盘报告.html》下载卡片，并自动清空状态锁！</text>
+  <g class="seq-note">
+  <rect x="512.2" y="163" width="280.7" height="56" rx="8" ry="8" fill="#EFDDA0" />
+  <path d="M 517.1 159.9 Q 649.5 160.3 781.7 160.3 Q 790.1 160.2 790.1 168 Q 789.7 188 789.8 208 Q 790.1 216.1 781.8 216.1 Q 649.5 216.5 517.4 215.7 Q 509.1 215.7 509.1 208.2 Q 509 188 508.9 168 Q 509.2 160.1 517 160.2 Z" fill="#FFF7D1" stroke="none" />
+  <path d="M 517.1 159.9 Q 649.5 160.3 781.7 160.3 Q 790.1 160.2 790.1 168 Q 789.7 188 789.8 208 Q 790.1 216.1 781.8 216.1 Q 649.5 216.5 517.4 215.7 Q 509.1 215.7 509.1 208.2 Q 509 188 508.9 168 Q 509.2 160.1 517 160.2 Z" fill="none" stroke="#B07E15" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="649.5" y="180" text-anchor="middle" font-size="11.6" font-weight="500" fill="#6E4E0B">状态锁识别为 interview 模式并持久化锁定</text>
+    <text x="649.5" y="197" text-anchor="middle" font-size="11.6" font-weight="500" fill="#6E4E0B">文档提取器解析 PDF 并保存 resume_summary</text>
+  </g>
+  <g class="seq-note">
+  <rect x="526" y="345" width="253" height="39" rx="8" ry="8" fill="#EFDDA0" />
+  <path d="M 530.8 342 Q 649.5 341.4 768.2 342 Q 775.9 342 776 350.1 Q 776.1 361.5 776.2 373.1 Q 775.8 380.8 767.9 380.7 Q 649.5 381.1 530.9 380.9 Q 523.3 380.9 523.2 373 Q 522.9 361.5 522.8 350 Q 522.8 341.8 530.9 342.1 Z" fill="#FFF7D1" stroke="none" />
+  <path d="M 530.8 342 Q 649.5 341.4 768.2 342 Q 775.9 342 776 350.1 Q 776.1 361.5 776.2 373.1 Q 775.8 380.8 767.9 380.7 Q 649.5 381.1 530.9 380.9 Q 523.3 380.9 523.2 373 Q 522.9 361.5 522.8 350 Q 522.8 341.8 530.9 342.1 Z" fill="none" stroke="#B07E15" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="649.5" y="362" text-anchor="middle" font-size="11.6" font-weight="500" fill="#6E4E0B">Python 拼接首轮问答并存入 qa_history</text>
+  </g>
+  <g class="seq-note">
+  <rect x="506.8" y="718" width="291.5" height="56" rx="8" ry="8" fill="#EFDDA0" />
+  <path d="M 511.8 715.3 Q 649.5 715.6 787 714.8 Q 795.3 715 795.2 722.8 Q 795.4 743 795.1 763 Q 795.2 771.2 787.5 771 Q 649.5 771.1 511.6 770.8 Q 503.7 770.8 503.9 762.8 Q 503.7 743 504 723 Q 504 715 511.9 714.7 Z" fill="#FFF7D1" stroke="none" />
+  <path d="M 511.8 715.3 Q 649.5 715.6 787 714.8 Q 795.3 715 795.2 722.8 Q 795.4 743 795.1 763 Q 795.2 771.2 787.5 771 Q 649.5 771.1 511.6 770.8 Q 503.7 770.8 503.9 762.8 Q 503.7 743 504 723 Q 504 715 511.9 714.7 Z" fill="none" stroke="#B07E15" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="649.5" y="735" text-anchor="middle" font-size="11.6" font-weight="500" fill="#6E4E0B">面试引擎输出 [INTERVIEW_END]</text>
+    <text x="649.5" y="752" text-anchor="middle" font-size="11.6" font-weight="500" fill="#6E4E0B">触发三大专家串行打分 ⮕ 代码清洗 ⮕ 生成 HTML</text>
+  </g>
 </svg>

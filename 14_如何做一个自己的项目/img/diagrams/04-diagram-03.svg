@@ -1,52 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 376.40099999999995 428.1" width="376.40099999999995" height="428.1" style="--bg:#eff1f5;--fg:#4c4f69;--line:#9ca0b0;--accent:#8839ef;--muted:#9ca0b0;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Toolchain" data-label="🔥 2026 工业级微调三剑客">
-  <rect x="36" y="36" width="304.40099999999995" height="356.1" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="36" y="36" width="304.40099999999995" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="48" y="50" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">🔥 2026 工业级微调三剑客</text>
-</g>
-<g class="node" data-id="T1" data-label="1. LLaMA-Factory
-全中文可视化 WebUI 微调框架
-支持 LoRA/QLoRA 零代码调优" data-shape="rectangle">
-  <rect x="62.0035" y="192.7" width="232.38699999999994" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="178.19699999999997" y="228.04999999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="178.19699999999997" dy="-12.350000000000001">1. LLaMA-Factory</tspan><tspan x="178.19699999999997" dy="16.900000000000002">全中文可视化 WebUI 微调框架</tspan><tspan x="178.19699999999997" dy="16.900000000000002">支持 LoRA/QLoRA 零代码调优</tspan></text>
-</g>
-<g class="node" data-id="T2" data-label="2. Unsloth
-极速显卡算子优化
-显存节省 80%，微调速度提升 2~5 倍" data-shape="rectangle">
-  <rect x="62.0035" y="305.4" width="272.40099999999995" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="198.20399999999998" y="340.75" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="198.20399999999998" dy="-12.350000000000001">2. Unsloth</tspan><tspan x="198.20399999999998" dy="16.900000000000002">极速显卡算子优化</tspan><tspan x="198.20399999999998" dy="16.900000000000002">显存节省 80%，微调速度提升 2~5 倍</tspan></text>
-</g>
-<g class="node" data-id="T3" data-label="3. vLLM / Ollama
-生产级高性能部署
-PagedAttention 高并发低延迟吞吐" data-shape="rectangle">
-  <rect x="62.37399999999998" y="80" width="251.653" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="188.20049999999998" y="115.35" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="188.20049999999998" dy="-12.350000000000001">3. vLLM / Ollama</tspan><tspan x="188.20049999999998" dy="16.900000000000002">生产级高性能部署</tspan><tspan x="188.20049999999998" dy="16.900000000000002">PagedAttention 高并发低延迟吞吐</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 367 485" width="367" height="485" role="img" aria-label="04-diagram-03.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="367" height="485" fill="#FCF9F2" />
+  <rect width="367" height="485" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="351" height="469" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Toolchain">
+  <path d="M 56.1 52.3 Q 180.5 52 305.1 51.8 Q 319.1 51.9 319.3 65.8 Q 319 244.5 319.3 423.3 Q 319.1 437 305.1 437.3 Q 180.5 436.3 56.2 436.9 Q 42.1 437.1 41.8 422.9 Q 42.7 244.5 42 65.9 Q 41.9 52.2 55.9 52.3 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 56.1 52.3 Q 180.5 52 305.1 51.8 Q 319.1 51.9 319.3 65.8 Q 319 244.5 319.3 423.3 Q 319.1 437 305.1 437.3 Q 180.5 436.3 56.2 436.9 Q 42.1 437.1 41.8 422.9 Q 42.7 244.5 42 65.9 Q 41.9 52.2 55.9 52.3 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="node" data-id="T1" data-shape="rectangle">
+  <rect x="68" y="90" width="200" height="85" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 74.2 85.7 Q 164 86.6 254.2 86.3 Q 263.7 85.8 264.1 95.8 Q 264.5 128.5 263.9 160.9 Q 264 171.1 253.9 170.9 Q 164 171.1 74 171 Q 64 171.1 63.7 160.8 Q 63.6 128.5 64.3 96 Q 64.2 86 74.1 86.3 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="89" width="180" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74.2 85.7 Q 164 86.6 254.2 86.3 Q 263.7 85.8 264.1 95.8 Q 264.5 128.5 263.9 160.9 Q 264 171.1 253.9 170.9 Q 164 171.1 74 171 Q 64 171.1 63.7 160.8 Q 63.6 128.5 64.3 96 Q 64.2 86 74.1 86.3 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.3 86.3 Q 164 86.3 253.9 85.9 Q 264.2 86.1 263.7 96.3 Q 264 128.5 264.3 161.2 Q 263.9 171 254.2 171.4 Q 164 171.4 73.9 171 Q 63.7 171.2 64.1 161.3 Q 63.8 128.5 64.4 96 Q 64.1 85.7 73.8 86.2 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="164" y="114" text-anchor="middle" font-size="13">1. LLaMA-Factory</text>
+    <text class="sk-sub" x="164" y="133" text-anchor="middle" font-size="11.4">全中文可视化 WebUI 微调框架</text>
+    <text class="sk-sub" x="164" y="152" text-anchor="middle" font-size="11.4">支持 LoRA/QLoRA 零代码调优</text>
+  </g>
+  <g class="node" data-id="T2" data-shape="rectangle">
+  <rect x="68" y="213" width="233" height="85" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 74 209.1 Q 180.5 209.2 287 209.1 Q 296.8 209.3 297 219.1 Q 296.9 251.5 297.1 284 Q 297 294.1 287.2 293.9 Q 180.5 293.9 74.1 294 Q 63.9 294.1 63.8 284 Q 63.9 251.5 64.1 219 Q 64.2 208.8 74 208.7 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="212" width="213" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74 209.1 Q 180.5 209.2 287 209.1 Q 296.8 209.3 297 219.1 Q 296.9 251.5 297.1 284 Q 297 294.1 287.2 293.9 Q 180.5 293.9 74.1 294 Q 63.9 294.1 63.8 284 Q 63.9 251.5 64.1 219 Q 64.2 208.8 74 208.7 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.1 208.8 Q 180.5 209.2 286.9 208.9 Q 296.9 209.2 296.7 219.1 Q 297.1 251.5 297.1 283.9 Q 297.2 293.9 286.9 293.7 Q 180.5 293.6 74.2 293.7 Q 64 293.9 63.8 284 Q 63.9 251.5 64.3 219 Q 64 209.1 74.2 209.3 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="180.5" y="237" text-anchor="middle" font-size="13">2. Unsloth</text>
+    <text class="sk-sub" x="180.5" y="256" text-anchor="middle" font-size="11.4">极速显卡算子优化</text>
+    <text class="sk-sub" x="180.5" y="275" text-anchor="middle" font-size="11.4">显存节省 80%，微调速度提升 2~5 倍</text>
+  </g>
+  <g class="node" data-id="T3" data-shape="rectangle">
+  <rect x="68" y="336" width="225" height="85" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 73.8 332 Q 176.5 332.1 278.8 332.3 Q 289.2 331.9 289.1 342.1 Q 288.6 374.5 288.9 407 Q 289.1 416.9 279 417 Q 176.5 416.7 73.8 417.3 Q 64 416.8 63.9 407.1 Q 64.5 374.5 64.1 341.8 Q 64.2 332.2 74 331.8 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="335" width="205" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.8 332 Q 176.5 332.1 278.8 332.3 Q 289.2 331.9 289.1 342.1 Q 288.6 374.5 288.9 407 Q 289.1 416.9 279 417 Q 176.5 416.7 73.8 417.3 Q 64 416.8 63.9 407.1 Q 64.5 374.5 64.1 341.8 Q 64.2 332.2 74 331.8 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.9 332.3 Q 176.5 331.8 279.3 331.9 Q 288.9 331.8 288.8 341.9 Q 288.5 374.5 289.4 407.2 Q 289.2 416.8 278.9 417.1 Q 176.5 416.6 74 417.3 Q 64.2 416.7 63.8 406.8 Q 64.1 374.5 64.2 342.2 Q 64.2 332.2 74.3 332 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="176.5" y="360" text-anchor="middle" font-size="13">3. vLLM / Ollama</text>
+    <text class="sk-sub" x="176.5" y="379" text-anchor="middle" font-size="11.4">生产级高性能部署</text>
+    <text class="sk-sub" x="176.5" y="398" text-anchor="middle" font-size="11.4">PagedAttention 高并发低延迟吞吐</text>
+  </g>
+  <g class="subgraph-tape" data-id="Toolchain">
+    <rect x="60" y="41" width="193.9" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="193.9" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="154.9" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">🔥 2026 工业级微调三剑客</text>
+  </g>
 </svg>

@@ -1,64 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 348.092 582.8000000000001" width="348.092" height="582.8000000000001" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Scenarios" data-label="六大核心业务场景矩阵">
-  <rect x="40" y="40" width="268.092" height="502.80000000000007" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="40" width="268.092" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">六大核心业务场景矩阵</text>
-</g>
-<g class="node" data-id="S1" data-label="1. 💻 编程开发场景
-(生成/排错/FIM补全/架构重构)" data-shape="rectangle">
-  <rect x="57.11149999999999" y="161.8" width="231.646" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="172.93449999999999" y="188.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="172.93449999999999" dy="-3.9000000000000012">1. 💻 编程开发场景</tspan><tspan x="172.93449999999999" dy="16.900000000000002">(生成/排错/FIM补全/架构重构)</tspan></text>
-</g>
-<g class="node" data-id="S2" data-label="2. 💼 商业与工作场景
-(深度调研/研报推演/方案论证)" data-shape="rectangle">
-  <rect x="56.740999999999985" y="317.40000000000003" width="234.60999999999999" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="174.046" y="344.3" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="174.046" dy="-3.9000000000000012">2. 💼 商业与工作场景</tspan><tspan x="174.046" dy="16.900000000000002">(深度调研/研报推演/方案论证)</tspan></text>
-</g>
-<g class="node" data-id="S3" data-label="3. 🎨 灵感创作场景
-(爆款文案/故事小说/视频图像)" data-shape="rectangle">
-  <rect x="56.740999999999985" y="84" width="234.60999999999999" height="53.800000000000004" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="174.046" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="174.046" dy="-3.9000000000000012">3. 🎨 灵感创作场景</tspan><tspan x="174.046" dy="16.900000000000002">(爆款文案/故事小说/视频图像)</tspan></text>
-</g>
-<g class="node" data-id="S4" data-label="4. 📊 日常办公场景
-(会议纪要/Excel公式/PPT大纲)" data-shape="rectangle">
-  <rect x="57.11149999999999" y="395.20000000000005" width="236.09199999999996" height="53.800000000000004" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="175.15749999999997" y="422.1" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="175.15749999999997" dy="-3.9000000000000012">4. 📊 日常办公场景</tspan><tspan x="175.15749999999997" dy="16.900000000000002">(会议纪要/Excel公式/PPT大纲)</tspan></text>
-</g>
-<g class="node" data-id="S5" data-label="5. 💬 日常对话场景
-(常识百科/情感陪伴/生活助手)" data-shape="rectangle">
-  <rect x="56.740999999999985" y="473.00000000000006" width="234.60999999999999" height="53.800000000000004" rx="0" ry="0" fill="#FCE9E6" stroke="#B65C4A" stroke-width="0.75" />
-  <text x="174.046" y="499.90000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="174.046" dy="-3.9000000000000012">5. 💬 日常对话场景</tspan><tspan x="174.046" dy="16.900000000000002">(常识百科/情感陪伴/生活助手)</tspan></text>
-</g>
-<g class="node" data-id="S6" data-label="6. 🤖 Agent 智能体场景
-(工具调用/多步规划/Spec遵循)" data-shape="rectangle">
-  <rect x="57.11149999999999" y="239.60000000000002" width="236.09199999999996" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="175.15749999999997" y="266.5" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="175.15749999999997" dy="-3.9000000000000012">6. 🤖 Agent 智能体场景</tspan><tspan x="175.15749999999997" dy="16.900000000000002">(工具调用/多步规划/Spec遵循)</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 342 740" width="342" height="740" role="img" aria-label="08-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="342" height="740" fill="#FCF9F2" />
+  <rect width="342" height="740" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="326" height="724" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Scenarios">
+  <path d="M 56 52.2 Q 168 51.9 280 52.4 Q 293.8 52.2 294.1 66.3 Q 294.7 372 293.9 677.7 Q 293.8 691.8 279.8 691.9 Q 168 691.5 55.8 691.9 Q 42 692.1 42.3 677.9 Q 41.9 372 41.9 65.9 Q 42.2 51.7 56.1 52 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 56 52.2 Q 168 51.9 280 52.4 Q 293.8 52.2 294.1 66.3 Q 294.7 372 293.9 677.7 Q 293.8 691.8 279.8 691.9 Q 168 691.5 55.8 691.9 Q 42 692.1 42.3 677.9 Q 41.9 372 41.9 65.9 Q 42.2 51.7 56.1 52 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="node" data-id="S1" data-shape="rectangle">
+  <rect x="68" y="90" width="208" height="66" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 73.8 85.8 Q 168 86.1 262.1 86.1 Q 272 85.9 271.8 96.2 Q 272.3 119 272.1 142.1 Q 271.8 152.2 262.2 151.8 Q 168 152.5 74.2 152.3 Q 64 152.2 63.8 142.1 Q 63.8 119 64 96.2 Q 64.2 86.2 74.1 85.8 Z" fill="#eef4fa" stroke="none" />
+  <rect x="74" y="89" width="188" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.8 85.8 Q 168 86.1 262.1 86.1 Q 272 85.9 271.8 96.2 Q 272.3 119 272.1 142.1 Q 271.8 152.2 262.2 151.8 Q 168 152.5 74.2 152.3 Q 64 152.2 63.8 142.1 Q 63.8 119 64 96.2 Q 64.2 86.2 74.1 85.8 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.8 86.3 Q 168 85.5 262 85.7 Q 272 86 272 96 Q 271.8 119 272 142.1 Q 272 152.1 262.3 151.6 Q 168 152.4 74.2 151.7 Q 64 152.3 63.7 142.3 Q 63.6 119 63.6 95.9 Q 63.9 86.3 74 86.1 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="168" y="114" text-anchor="middle" font-size="13">1. 💻 编程开发场景</text>
+    <text class="sk-sub" x="168" y="133" text-anchor="middle" font-size="11.4">(生成/排错/FIM补全/架构重构)</text>
+  </g>
+  <g class="node" data-id="S2" data-shape="rectangle">
+  <rect x="68" y="194" width="199" height="66" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 74.2 190.1 Q 163.5 190 253.1 190.1 Q 262.8 190.2 263.1 200 Q 263.1 223 263 245.8 Q 262.9 255.9 253.1 256.2 Q 163.5 256.1 74 256 Q 63.7 255.9 64.2 245.9 Q 63.8 223 64.3 200 Q 64 190.1 73.9 190.2 Z" fill="#edf7f3" stroke="none" />
+  <rect x="74" y="193" width="179" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74.2 190.1 Q 163.5 190 253.1 190.1 Q 262.8 190.2 263.1 200 Q 263.1 223 263 245.8 Q 262.9 255.9 253.1 256.2 Q 163.5 256.1 74 256 Q 63.7 255.9 64.2 245.9 Q 63.8 223 64.3 200 Q 64 190.1 73.9 190.2 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74 189.8 Q 163.5 189.3 253.2 190.2 Q 263 190.2 263.3 200.2 Q 262.7 223 263.3 245.9 Q 263.3 255.7 252.8 256.1 Q 163.5 255.6 74.2 255.7 Q 64.1 256.3 64 246.1 Q 64.2 223 64.3 199.7 Q 64.1 189.8 74.3 190 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="163.5" y="218" text-anchor="middle" font-size="13">2. 💼 商业与工作场景</text>
+    <text class="sk-sub" x="163.5" y="237" text-anchor="middle" font-size="11.4">(深度调研/研报推演/方案论证)</text>
+  </g>
+  <g class="node" data-id="S3" data-shape="rectangle">
+  <rect x="68" y="298" width="199" height="66" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 73.8 294 Q 163.5 293.5 253.2 294 Q 262.8 294.1 263.3 303.9 Q 262.7 327 263 350 Q 262.9 360.2 252.8 359.9 Q 163.5 359.6 74 359.9 Q 64 360.1 64.1 350.1 Q 63.5 327 64 304.2 Q 63.9 293.8 74.1 293.7 Z" fill="#fff6e3" stroke="none" />
+  <rect x="74" y="297" width="179" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.8 294 Q 163.5 293.5 253.2 294 Q 262.8 294.1 263.3 303.9 Q 262.7 327 263 350 Q 262.9 360.2 252.8 359.9 Q 163.5 359.6 74 359.9 Q 64 360.1 64.1 350.1 Q 63.5 327 64 304.2 Q 63.9 293.8 74.1 293.7 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.8 293.8 Q 163.5 294.8 253.2 294.3 Q 263 294.1 262.8 303.9 Q 263 327 263.3 350.1 Q 263.1 360.3 252.8 359.9 Q 163.5 359.8 74.1 360.4 Q 64.2 360 63.7 349.8 Q 63.6 327 63.8 303.9 Q 64.1 293.8 74.2 294.3 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="163.5" y="322" text-anchor="middle" font-size="13">3. 🎨 灵感创作场景</text>
+    <text class="sk-sub" x="163.5" y="341" text-anchor="middle" font-size="11.4">(爆款文案/故事小说/视频图像)</text>
+  </g>
+  <g class="node" data-id="S4" data-shape="rectangle">
+  <rect x="68" y="402" width="206" height="66" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 74.2 397.7 Q 167 397.6 259.9 398.3 Q 269.8 398.2 270.2 407.9 Q 270.4 431 270.3 453.8 Q 270.1 464.2 260.2 463.8 Q 167 463.6 73.8 464.2 Q 64.1 463.9 64.1 453.8 Q 64.5 431 63.8 407.9 Q 64.1 398.1 73.8 397.7 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="74" y="401" width="186" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74.2 397.7 Q 167 397.6 259.9 398.3 Q 269.8 398.2 270.2 407.9 Q 270.4 431 270.3 453.8 Q 270.1 464.2 260.2 463.8 Q 167 463.6 73.8 464.2 Q 64.1 463.9 64.1 453.8 Q 64.5 431 63.8 407.9 Q 64.1 398.1 73.8 397.7 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.2 398.4 Q 167 397.5 259.8 398.1 Q 270.3 398.3 270.1 408 Q 270.5 431 270 454 Q 270.3 463.8 260.1 464.1 Q 167 463.7 73.7 464.2 Q 64 463.8 63.9 453.8 Q 63.3 431 64.3 408.2 Q 63.9 397.9 74.2 397.8 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="167" y="426" text-anchor="middle" font-size="13">4. 📊 日常办公场景</text>
+    <text class="sk-sub" x="167" y="445" text-anchor="middle" font-size="11.4">(会议纪要/Excel公式/PPT大纲)</text>
+  </g>
+  <g class="node" data-id="S5" data-shape="rectangle">
+  <rect x="68" y="506" width="199" height="66" rx="10" ry="10" fill="#e0cecb" />
+  <path d="M 74 502.3 Q 163.5 502.5 253.3 501.8 Q 263 502 262.8 512.2 Q 263.5 535 263 558.1 Q 263.1 567.8 253.1 568 Q 163.5 567.8 74 567.8 Q 63.9 568 63.7 558.1 Q 64.4 535 63.9 512 Q 64 501.9 74 501.8 Z" fill="#fdeeeb" stroke="none" />
+  <rect x="74" y="505" width="179" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74 502.3 Q 163.5 502.5 253.3 501.8 Q 263 502 262.8 512.2 Q 263.5 535 263 558.1 Q 263.1 567.8 253.1 568 Q 163.5 567.8 74 567.8 Q 63.9 568 63.7 558.1 Q 64.4 535 63.9 512 Q 64 501.9 74 501.8 Z" fill="none" stroke="#8f5046" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.7 502.2 Q 163.5 502.7 252.7 501.9 Q 263 501.7 263.4 512.3 Q 262.8 535 263 558 Q 263.3 568.2 253.3 567.8 Q 163.5 567.4 74.3 568 Q 63.8 568.2 63.8 558.3 Q 63.8 535 64.3 512.3 Q 63.9 501.9 74.2 502.2 Z" fill="none" stroke="#8f5046" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="163.5" y="530" text-anchor="middle" font-size="13">5. 💬 日常对话场景</text>
+    <text class="sk-sub" x="163.5" y="549" text-anchor="middle" font-size="11.4">(常识百科/情感陪伴/生活助手)</text>
+  </g>
+  <g class="node" data-id="S6" data-shape="rectangle">
+  <rect x="68" y="610" width="203" height="66" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 73.8 605.7 Q 165.5 605.5 257.2 606.1 Q 267 606 267.2 615.8 Q 267.3 639 267.2 661.9 Q 267.2 672.1 256.7 672.2 Q 165.5 672.1 74.2 672.2 Q 64.1 672 64 661.8 Q 63.6 639 63.8 616 Q 63.9 606.2 73.8 605.9 Z" fill="#eef4fa" stroke="none" />
+  <rect x="74" y="609" width="183" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.8 605.7 Q 165.5 605.5 257.2 606.1 Q 267 606 267.2 615.8 Q 267.3 639 267.2 661.9 Q 267.2 672.1 256.7 672.2 Q 165.5 672.1 74.2 672.2 Q 64.1 672 64 661.8 Q 63.6 639 63.8 616 Q 63.9 606.2 73.8 605.9 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.7 606.3 Q 165.5 606.3 257 606.2 Q 267.2 606.1 266.9 616.3 Q 267.6 639 267.3 661.8 Q 267.3 671.7 256.7 671.9 Q 165.5 671.6 74.2 672 Q 63.7 671.7 63.9 662.1 Q 63.8 639 64 615.7 Q 64 606.1 74 605.6 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="165.5" y="634" text-anchor="middle" font-size="13">6. 🤖 Agent 智能体场景</text>
+    <text class="sk-sub" x="165.5" y="653" text-anchor="middle" font-size="11.4">(工具调用/多步规划/Spec遵循)</text>
+  </g>
+  <g class="subgraph-tape" data-id="Scenarios">
+    <rect x="60" y="41" width="165.6" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="165.6" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="140.8" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">六大核心业务场景矩阵</text>
+  </g>
 </svg>

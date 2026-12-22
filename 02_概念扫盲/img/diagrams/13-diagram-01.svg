@@ -1,76 +1,103 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 898.8531666666665 415.20000000000005" width="898.8531666666665" height="415.20000000000005" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<polyline class="edge" data-from="P1" data-to="P2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="649.8867499999999,93.80000000000001 649.8867499999999,113.80000000000001 498.8696666666666,113.80000000000001 498.8696666666666,133.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="P2" data-to="P3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="498.8696666666666,187.60000000000002 498.8696666666666,207.60000000000002 306.859,207.60000000000002 306.859,227.60000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="P3" data-to="P4" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="306.859,281.40000000000003 306.859,301.40000000000003 147.30149999999998,301.40000000000003 147.30149999999998,321.40000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="P3" data-to="P5" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="306.859,281.40000000000003 306.859,301.40000000000003 405.91149999999993,301.40000000000003 405.91149999999993,321.40000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="P3" data-to="P6" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="306.859,281.40000000000003 306.859,301.40000000000003 657.1114999999999,301.40000000000003 657.1114999999999,321.40000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="P2" data-to="P7" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="498.8696666666666,187.60000000000002 498.8696666666666,207.60000000000002 542.1274999999999,207.60000000000002 542.1274999999999,227.60000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="P1" data-to="P8" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="649.8867499999999,93.80000000000001 649.8867499999999,113.80000000000001 751.5516666666667,113.80000000000001 751.5516666666667,227.60000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="P1" data-label="1. 《Attention Is All You Need》
-(2017 Transformer 奠基)" data-shape="rectangle">
-  <rect x="540.3622499999999" y="40" width="219.049" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="649.8867499999999" y="66.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="649.8867499999999" dy="-3.9000000000000012">1. 《Attention Is All You Need》</tspan><tspan x="649.8867499999999" dy="16.900000000000002">(2017 Transformer 奠基)</tspan></text>
-</g>
-<g class="node" data-id="P2" data-label="2. 《GPT-3: Few-Shot Learners》
-(2020 大模型涌现与提示词)" data-shape="rectangle">
-  <rect x="377.4891666666666" y="133.8" width="242.76099999999997" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="498.8696666666666" y="160.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="498.8696666666666" dy="-3.9000000000000012">2. 《GPT-3: Few-Shot Learners》</tspan><tspan x="498.8696666666666" dy="16.900000000000002">(2020 大模型涌现与提示词)</tspan></text>
-</g>
-<g class="node" data-id="P3" data-label="3. 《ReAct》
-(2022 思考-行动 Agent 闭环开山)" data-shape="rectangle">
-  <rect x="185.849" y="227.60000000000002" width="242.01999999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="306.859" y="254.50000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="306.859" dy="-3.9000000000000012">3. 《ReAct》</tspan><tspan x="306.859" dy="16.900000000000002">(2022 思考-行动 Agent 闭环开山)</tspan></text>
-</g>
-<g class="node" data-id="P4" data-label="4. 《Reflexion》
-(2023 错误反思与自我愈合)" data-shape="rectangle">
-  <rect x="40" y="321.40000000000003" width="214.60299999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="147.30149999999998" y="348.3" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="147.30149999999998" dy="-3.9000000000000012">4. 《Reflexion》</tspan><tspan x="147.30149999999998" dy="16.900000000000002">(2023 错误反思与自我愈合)</tspan></text>
-</g>
-<g class="node" data-id="P5" data-label="5. 《Generative Agents 虚拟小镇》
-(2023 多智能体社会化交互)" data-shape="rectangle">
-  <rect x="278.60299999999995" y="321.40000000000003" width="254.61699999999996" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="405.91149999999993" y="348.3" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="405.91149999999993" dy="-3.9000000000000012">5. 《Generative Agents 虚拟小镇》</tspan><tspan x="405.91149999999993" dy="16.900000000000002">(2023 多智能体社会化交互)</tspan></text>
-</g>
-<g class="node" data-id="P6" data-label="6. 《SWE-bench》
-(2023 软件工程真实考场)" data-shape="rectangle">
-  <rect x="557.2199999999999" y="321.40000000000003" width="199.783" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="657.1114999999999" y="348.3" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="657.1114999999999" dy="-3.9000000000000012">6. 《SWE-bench》</tspan><tspan x="657.1114999999999" dy="16.900000000000002">(2023 软件工程真实考场)</tspan></text>
-</g>
-<g class="node" data-id="P7" data-label="7. 《LoRA》
-(2021 轻量化微调技术)" data-shape="rectangle">
-  <rect x="451.86899999999997" y="227.60000000000002" width="180.51699999999997" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="542.1274999999999" y="254.50000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="542.1274999999999" dy="-3.9000000000000012">7. 《LoRA》</tspan><tspan x="542.1274999999999" dy="16.900000000000002">(2021 轻量化微调技术)</tspan></text>
-</g>
-<g class="node" data-id="P8" data-label="8. 《DeepSeek-R1》
-(2025 强化学习与长思考链)" data-shape="rectangle">
-  <rect x="644.2501666666667" y="227.60000000000002" width="214.60299999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="751.5516666666667" y="254.50000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="751.5516666666667" dy="-3.9000000000000012">8. 《DeepSeek-R1》</tspan><tspan x="751.5516666666667" dy="16.900000000000002">(2025 强化学习与长思考链)</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 910 504" width="910" height="504" role="img" aria-label="13-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="910" height="504" fill="#FCF9F2" />
+  <rect width="910" height="504" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="894" height="488" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <path d="M 175.5 114 Q 175.2 134.6 175.5 156" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 170.6 147.5 L 175.5 156 L 180.4 147.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 175.5 228 Q 175.5 249.1 175.5 270" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 170.6 261.5 L 175.5 270 L 180.4 261.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 175.5 342 Q 175.3 363 175.5 384" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 170.6 375.5 L 175.5 384 L 180.4 375.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 175.5 342 Q 175.5 348.6 175.5 354.8 Q 175.5 364 184.7 364 Q 333.4 363.7 492.1 364 Q 500.5 364 500.5 372.4 Q 500.4 373.9 500.5 384" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 495.6 375.5 L 500.5 384 L 505.4 375.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 175.5 342 Q 175.3 348.4 175.5 354.8 Q 175.5 364 184.7 364 Q 471.8 363.6 768.6 364 Q 777 364 777 372.4 Q 776.9 373.9 777 384" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 772.1 375.5 L 777 384 L 781.9 375.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 175.5 228 Q 175.9 234 175.5 240.8 Q 175.5 250 184.7 250 Q 333.8 250.3 492.1 250 Q 500.5 250 500.5 258.4 Q 500.5 260.1 500.5 270" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 495.6 261.5 L 500.5 270 L 505.4 261.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 175.5 114 Q 175.7 120.1 175.5 126.8 Q 175.5 136 184.7 136 Q 334 136.1 492.1 136 Q 500.5 136 500.5 144.4 Q 500.8 146 500.5 156" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 495.6 147.5 L 500.5 156 L 505.4 147.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="P1" data-shape="rectangle">
+  <rect x="49.5" y="50" width="260" height="66" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 55.5 46.1 Q 175.5 46.1 295.4 46.3 Q 305.3 45.8 305.3 56.1 Q 306 79 305.2 101.8 Q 305.6 112.1 295.6 112.3 Q 175.5 112.3 55.4 112.3 Q 45.5 112.3 45.4 101.9 Q 45.6 79 45.5 56 Q 45.3 46.1 55.8 45.8 Z" fill="#eef4fa" stroke="none" />
+  <rect x="55.5" y="49" width="240" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 55.5 46.1 Q 175.5 46.1 295.4 46.3 Q 305.3 45.8 305.3 56.1 Q 306 79 305.2 101.8 Q 305.6 112.1 295.6 112.3 Q 175.5 112.3 55.4 112.3 Q 45.5 112.3 45.4 101.9 Q 45.6 79 45.5 56 Q 45.3 46.1 55.8 45.8 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 55.5 45.8 Q 175.5 45.6 295.6 45.6 Q 305.4 45.9 305.6 56.1 Q 305.8 79 305.4 102.3 Q 305.3 112.1 295.5 112.3 Q 175.5 111.4 55.5 112.1 Q 45.4 111.8 45.2 101.9 Q 45.5 79 45.2 56.1 Q 45.7 46 55.8 46.3 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="175.5" y="74" text-anchor="middle" font-size="13">1. 《Attention Is All You Need》</text>
+    <text class="sk-sub" x="175.5" y="93" text-anchor="middle" font-size="11.4">(2017 Transformer 奠基)</text>
+  </g>
+  <g class="node" data-id="P2" data-shape="rectangle">
+  <rect x="46" y="164" width="267" height="66" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 52.1 159.9 Q 175.5 159.6 299 159.9 Q 308.8 160 309.2 170.2 Q 308.9 193 309.3 216.2 Q 308.9 226.2 298.9 226.2 Q 175.5 226.6 52.1 226.2 Q 41.8 225.8 41.8 216.2 Q 42.3 193 41.8 169.9 Q 41.9 160.2 51.9 160.2 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="52" y="163" width="247" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 52.1 159.9 Q 175.5 159.6 299 159.9 Q 308.8 160 309.2 170.2 Q 308.9 193 309.3 216.2 Q 308.9 226.2 298.9 226.2 Q 175.5 226.6 52.1 226.2 Q 41.8 225.8 41.8 216.2 Q 42.3 193 41.8 169.9 Q 41.9 160.2 51.9 160.2 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 52.3 159.7 Q 175.5 160.6 299.1 159.6 Q 309.1 160.1 309.3 170.3 Q 308.6 193 309 215.9 Q 309 226 299 226.2 Q 175.5 226.7 52 226.1 Q 41.7 226.2 42 216.3 Q 41.8 193 41.7 169.9 Q 41.8 159.7 52.1 159.8 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="175.5" y="188" text-anchor="middle" font-size="13">2. 《GPT-3: Few-Shot Learners》</text>
+    <text class="sk-sub" x="175.5" y="207" text-anchor="middle" font-size="11.4">(2020 大模型涌现与提示词)</text>
+  </g>
+  <g class="node" data-id="P3" data-shape="rectangle">
+  <rect x="71" y="278" width="217" height="66" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 77 273.8 Q 175.5 274.3 274.1 274 Q 284.1 274 284.2 283.9 Q 283.7 307 283.8 329.7 Q 284.2 340.2 274 340.2 Q 175.5 340.4 77.1 340.2 Q 66.9 339.9 67.1 330 Q 66.9 307 66.8 284.1 Q 66.8 274.2 77 273.9 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="77" y="277" width="197" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 77 273.8 Q 175.5 274.3 274.1 274 Q 284.1 274 284.2 283.9 Q 283.7 307 283.8 329.7 Q 284.2 340.2 274 340.2 Q 175.5 340.4 77.1 340.2 Q 66.9 339.9 67.1 330 Q 66.9 307 66.8 284.1 Q 66.8 274.2 77 273.9 Z" fill="none" stroke="#9C6A0F" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 77.2 274 Q 175.5 274.4 274 273.7 Q 283.9 274.2 284.2 284 Q 284.4 307 284 330.2 Q 283.7 339.9 274.3 340.1 Q 175.5 340.6 76.8 339.8 Q 66.8 340.3 66.9 330 Q 67.4 307 66.6 283.8 Q 67.2 273.9 77.1 274.3 Z" fill="none" stroke="#9C6A0F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="175.5" y="302" text-anchor="middle" font-size="13">3. 《ReAct》</text>
+    <text class="sk-sub" x="175.5" y="321" text-anchor="middle" font-size="11.4">(2022 思考-行动 Agent 闭环开山)</text>
+  </g>
+  <g class="node" data-id="P4" data-shape="rectangle">
+  <rect x="88.5" y="392" width="182" height="66" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 94.4 387.8 Q 175.5 388.1 256.7 387.9 Q 266.7 388.1 266.5 398.2 Q 266.2 421 266.3 444.2 Q 266.6 453.8 256.5 453.7 Q 175.5 454.5 94.4 454.1 Q 84.6 453.9 84.5 444.3 Q 84.8 421 84.4 397.9 Q 84.5 388.2 94.5 387.9 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="94.5" y="391" width="162" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 94.4 387.8 Q 175.5 388.1 256.7 387.9 Q 266.7 388.1 266.5 398.2 Q 266.2 421 266.3 444.2 Q 266.6 453.8 256.5 453.7 Q 175.5 454.5 94.4 454.1 Q 84.6 453.9 84.5 444.3 Q 84.8 421 84.4 397.9 Q 84.5 388.2 94.5 387.9 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 94.6 388.3 Q 175.5 388.1 256.7 387.8 Q 266.6 388.2 266.1 398.1 Q 267 421 266.2 444.3 Q 266.3 454.2 256.7 454 Q 175.5 454.1 94.6 454 Q 84.3 454 84.4 443.8 Q 83.8 421 84.2 397.8 Q 84.2 388 94.3 388.1 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="175.5" y="416" text-anchor="middle" font-size="13">4. 《Reflexion》</text>
+    <text class="sk-sub" x="175.5" y="435" text-anchor="middle" font-size="11.4">(2023 错误反思与自我愈合)</text>
+  </g>
+  <g class="node" data-id="P5" data-shape="rectangle">
+  <rect x="369" y="392" width="271" height="66" rx="10" ry="10" fill="#F2C5BB" />
+  <path d="M 375 388.2 Q 500.5 387.4 626.1 387.9 Q 635.7 388 636 398.1 Q 635.8 421 636.2 444.1 Q 635.9 453.9 626.2 454.1 Q 500.5 454.3 374.8 454 Q 364.8 454.2 364.8 444 Q 364.4 421 365.1 398.2 Q 364.8 387.9 374.9 388.2 Z" fill="#FDE6E1" stroke="none" />
+  <rect x="375" y="391" width="251" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 375 388.2 Q 500.5 387.4 626.1 387.9 Q 635.7 388 636 398.1 Q 635.8 421 636.2 444.1 Q 635.9 453.9 626.2 454.1 Q 500.5 454.3 374.8 454 Q 364.8 454.2 364.8 444 Q 364.4 421 365.1 398.2 Q 364.8 387.9 374.9 388.2 Z" fill="none" stroke="#A84232" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 374.9 387.8 Q 500.5 388.7 626 388.3 Q 636 387.9 635.8 398.3 Q 636.7 421 635.7 444.2 Q 635.9 454 626 454.2 Q 500.5 454.1 374.9 454 Q 364.7 454 364.8 444 Q 364.7 421 365.1 398.2 Q 365.2 387.7 375 387.8 Z" fill="none" stroke="#A84232" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="500.5" y="416" text-anchor="middle" font-size="13">5. 《Generative Agents 虚拟小镇》</text>
+    <text class="sk-sub" x="500.5" y="435" text-anchor="middle" font-size="11.4">(2023 多智能体社会化交互)</text>
+  </g>
+  <g class="node" data-id="P6" data-shape="rectangle">
+  <rect x="696" y="392" width="170" height="66" rx="10" ry="10" fill="#CFD7E2" />
+  <path d="M 702.2 387.8 Q 777 388.1 852.3 388.3 Q 861.9 387.9 862.3 398.3 Q 862.4 421 862.2 444.2 Q 862.1 454.1 851.9 454 Q 777 454.4 701.8 454.3 Q 691.7 454.2 691.8 444.1 Q 692.2 421 692.2 398.2 Q 692.1 387.9 702.2 388.2 Z" fill="#EEF1F5" stroke="none" />
+  <rect x="702" y="391" width="150" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 702.2 387.8 Q 777 388.1 852.3 388.3 Q 861.9 387.9 862.3 398.3 Q 862.4 421 862.2 444.2 Q 862.1 454.1 851.9 454 Q 777 454.4 701.8 454.3 Q 691.7 454.2 691.8 444.1 Q 692.2 421 692.2 398.2 Q 692.1 387.9 702.2 388.2 Z" fill="none" stroke="#475569" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 702.1 387.7 Q 777 388.1 852.2 387.6 Q 862.2 387.9 861.8 397.8 Q 862.5 421 862 443.9 Q 862.1 453.9 851.9 453.9 Q 777 453.4 702.3 454.3 Q 692 453.9 691.8 444.2 Q 691.4 421 691.8 398.2 Q 692.3 387.9 702 387.6 Z" fill="none" stroke="#475569" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="777" y="416" text-anchor="middle" font-size="13">6. 《SWE-bench》</text>
+    <text class="sk-sub" x="777" y="435" text-anchor="middle" font-size="11.4">(2023 软件工程真实考场)</text>
+  </g>
+  <g class="node" data-id="P7" data-shape="rectangle">
+  <rect x="425.5" y="278" width="158" height="66" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 431.6 273.8 Q 500.5 273.9 569.5 273.9 Q 579.5 274.1 579.5 284.1 Q 580 307 579.7 329.8 Q 579.7 340.1 569.5 339.8 Q 500.5 340.1 431.7 339.8 Q 421.5 339.9 421.3 330.2 Q 421.4 307 421.4 284.1 Q 421.7 274.1 431.4 274.2 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="431.5" y="277" width="138" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 431.6 273.8 Q 500.5 273.9 569.5 273.9 Q 579.5 274.1 579.5 284.1 Q 580 307 579.7 329.8 Q 579.7 340.1 569.5 339.8 Q 500.5 340.1 431.7 339.8 Q 421.5 339.9 421.3 330.2 Q 421.4 307 421.4 284.1 Q 421.7 274.1 431.4 274.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 431.2 274.2 Q 500.5 273.6 569.4 274 Q 579.4 274.2 579.4 284.1 Q 578.8 307 579.8 330.3 Q 579.2 340 569.2 340 Q 500.5 339.3 431.6 339.8 Q 421.2 340.2 421.4 330.3 Q 421.1 307 421.9 284 Q 421.3 273.8 431.8 273.7 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="500.5" y="302" text-anchor="middle" font-size="13">7. 《LoRA》</text>
+    <text class="sk-sub" x="500.5" y="321" text-anchor="middle" font-size="11.4">(2021 轻量化微调技术)</text>
+  </g>
+  <g class="node" data-id="P8" data-shape="rectangle">
+  <rect x="413.5" y="164" width="182" height="66" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 419.4 160 Q 500.5 159.8 581.7 159.9 Q 591.5 160.2 591.7 170 Q 591.4 193 591.5 216 Q 591.4 226.1 581.5 226 Q 500.5 226.4 419.6 225.9 Q 409.6 225.9 409.8 216 Q 410 193 409.7 170.1 Q 409.7 159.9 419.7 160.1 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="419.5" y="163" width="162" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 419.4 160 Q 500.5 159.8 581.7 159.9 Q 591.5 160.2 591.7 170 Q 591.4 193 591.5 216 Q 591.4 226.1 581.5 226 Q 500.5 226.4 419.6 225.9 Q 409.6 225.9 409.8 216 Q 410 193 409.7 170.1 Q 409.7 159.9 419.7 160.1 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 419.3 160.2 Q 500.5 160 581.4 160.3 Q 591.3 159.8 591.4 170.3 Q 592 193 591.4 216.3 Q 591.7 226.1 581.6 225.8 Q 500.5 225.7 419.7 225.9 Q 409.5 226.2 409.3 216.1 Q 409 193 409.1 169.8 Q 409.4 160.1 419.4 159.7 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="500.5" y="188" text-anchor="middle" font-size="13">8. 《DeepSeek-R1》</text>
+    <text class="sk-sub" x="500.5" y="207" text-anchor="middle" font-size="11.4">(2025 强化学习与长思考链)</text>
+  </g>
 </svg>

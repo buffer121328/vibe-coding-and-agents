@@ -1,75 +1,97 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 891.6829999999999 271.4" width="891.6829999999999" height="271.4" style="--bg:#eff1f5;--fg:#4c4f69;--line:#9ca0b0;--accent:#8839ef;--muted:#9ca0b0;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<polyline class="edge" data-from="Agent" data-to="MCP1" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="MCP 标准协议" points="253.56699999999995,124.125 265.56699999999995,124.125 265.56699999999995,54.45 425.68499999999995,54.45" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Agent" data-to="MCP2" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="MCP 标准协议" points="253.56699999999995,133.35000000000002 425.68499999999995,133.35000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Agent" data-to="MCP3" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="MCP 标准协议" points="253.56699999999995,142.57500000000002 265.56699999999995,142.57500000000002 265.56699999999995,212.25 425.68499999999995,212.25" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="MCP1" data-to="DB1" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="673.6329999999999,54.45 725.6329999999999,54.45" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="MCP2" data-to="DB2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="673.6329999999999,133.35000000000002 725.6329999999999,133.35000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="MCP3" data-to="DB3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="675.1149999999999,212.25 725.6329999999999,212.25" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="Agent" data-to="MCP1" data-label="MCP 标准协议">
-  <rect x="273.56699999999995" y="38.45" width="90.11800000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="318.626" y="53.6" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">MCP 标准协议</text>
-</g>
-<g class="edge-label" data-from="Agent" data-to="MCP2" data-label="MCP 标准协议">
-  <rect x="301.56699999999995" y="117.35" width="90.11800000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="346.626" y="132.5" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">MCP 标准协议</text>
-</g>
-<g class="edge-label" data-from="Agent" data-to="MCP3" data-label="MCP 标准协议">
-  <rect x="273.56699999999995" y="196.25" width="90.11800000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="318.626" y="211.4" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">MCP 标准协议</text>
-</g>
-<g class="node" data-id="Agent" data-label="Agent / 大模型（任意厂商）" data-shape="rectangle">
-  <rect x="36" y="114.9" width="217.56699999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="144.78349999999998" y="133.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Agent / 大模型（任意厂商）</text>
-</g>
-<g class="node" data-id="MCP1" data-label="MCP Server: 商品查询 / 库存扣减" data-shape="rectangle">
-  <rect x="425.68499999999995" y="36" width="247.94799999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="549.6589999999999" y="54.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">MCP Server: 商品查询 / 库存扣减</text>
-</g>
-<g class="node" data-id="MCP2" data-label="MCP Server: 订单售后 / 发票开具" data-shape="rectangle">
-  <rect x="425.68499999999995" y="114.9" width="247.94799999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="549.6589999999999" y="133.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">MCP Server: 订单售后 / 发票开具</text>
-</g>
-<g class="node" data-id="MCP3" data-label="MCP Server: CRM 商机 / 日程写入" data-shape="rectangle">
-  <rect x="425.68499999999995" y="193.8" width="249.42999999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="550.4" y="212.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">MCP Server: CRM 商机 / 日程写入</text>
-</g>
-<g class="node" data-id="DB1" data-label="业务数据库" data-shape="rectangle">
-  <rect x="725.6329999999999" y="36" width="116.05" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="783.6579999999999" y="54.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">业务数据库</text>
-</g>
-<g class="node" data-id="DB2" data-label="业务数据库" data-shape="rectangle">
-  <rect x="725.6329999999999" y="114.9" width="116.05" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="783.6579999999999" y="133.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">业务数据库</text>
-</g>
-<g class="node" data-id="DB3" data-label="业务数据库" data-shape="rectangle">
-  <rect x="725.6329999999999" y="193.8" width="116.05" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="783.6579999999999" y="212.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">业务数据库</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 885 349" width="885" height="349" role="img" aria-label="02-diagram-06.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="885" height="349" fill="#FCF9F2" />
+  <rect width="885" height="349" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="869" height="333" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <path d="M 264 69.5 Q 318.7 69.4 374.2 69.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 365.7 74.4 L 374.2 69.5 L 365.7 64.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 264 69.5 Q 286 69.1 308.1 69.5 Q 320.1 69.5 320.1 81.5 Q 320.1 115.2 320.1 160.5 Q 320.1 172.5 332.1 172.5 Q 347 172.1 374.2 172.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 365.7 177.4 L 374.2 172.5 L 365.7 167.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 264 69.5 Q 285.8 69.2 308.1 69.5 Q 320.1 69.5 320.1 81.5 Q 320.3 166.8 320.1 263.5 Q 320.1 275.5 332.1 275.5 Q 347.3 275.3 374.2 275.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 365.7 280.4 L 374.2 275.5 L 365.7 270.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 637.2 69.5 Q 680.5 69.7 724.2 69.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 715.7 74.4 L 724.2 69.5 L 715.7 64.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 637.2 172.5 Q 680.3 172.7 724.2 172.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 715.7 177.4 L 724.2 172.5 L 715.7 167.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 644.2 275.5 Q 684.3 275.5 724.2 275.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 715.7 280.4 L 724.2 275.5 L 715.7 270.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="Agent" data-shape="rectangle">
+  <rect x="46" y="50" width="220" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 51.9 45.7 Q 152 45.9 251.8 45.7 Q 262.2 45.8 262.2 56.2 Q 262.1 69.5 261.9 82.8 Q 262.1 92.9 252.1 92.7 Q 152 93.2 52.1 93.1 Q 42.2 92.8 42.1 83.2 Q 41.5 69.5 42.1 56.3 Q 42.1 45.9 51.9 45.9 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="52" y="49" width="200" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 51.9 45.7 Q 152 45.9 251.8 45.7 Q 262.2 45.8 262.2 56.2 Q 262.1 69.5 261.9 82.8 Q 262.1 92.9 252.1 92.7 Q 152 93.2 52.1 93.1 Q 42.2 92.8 42.1 83.2 Q 41.5 69.5 42.1 56.3 Q 42.1 45.9 51.9 45.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 51.7 45.7 Q 152 45.5 252.1 45.8 Q 262.1 46.2 261.7 55.9 Q 261.6 69.5 261.8 82.9 Q 262.2 92.9 252.3 92.6 Q 152 93.1 52 92.9 Q 41.7 93.3 42.3 83.1 Q 42.2 69.5 41.7 56.1 Q 41.7 46.3 51.8 45.9 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="152" y="74" text-anchor="middle" font-size="13">Agent / 大模型（任意厂商）</text>
+  </g>
+  <g class="node" data-id="MCP1" data-shape="rectangle">
+  <rect x="382.2" y="50" width="257" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 388.1 45.7 Q 506.7 45.5 625.1 46.2 Q 635.2 46.1 635 55.9 Q 634.8 69.5 635.4 83.1 Q 635.3 92.9 625.1 93.1 Q 506.7 93 388.3 92.7 Q 378.1 93.1 378.2 82.8 Q 378.1 69.5 378.1 56.2 Q 378.2 46 388.1 45.8 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="388.2" y="49" width="237" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 388.1 45.7 Q 506.7 45.5 625.1 46.2 Q 635.2 46.1 635 55.9 Q 634.8 69.5 635.4 83.1 Q 635.3 92.9 625.1 93.1 Q 506.7 93 388.3 92.7 Q 378.1 93.1 378.2 82.8 Q 378.1 69.5 378.1 56.2 Q 378.2 46 388.1 45.8 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 388.2 46.2 Q 506.7 45.9 625 46.4 Q 635.1 45.8 635.5 56.1 Q 634.8 69.5 635.4 83.2 Q 635.3 93.2 625.4 92.7 Q 506.7 93 388.5 93.3 Q 378.5 93.1 378.5 83.3 Q 378 69.5 378.4 56 Q 378.3 46.1 388.2 46.3 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="506.7" y="74" text-anchor="middle" font-size="13">MCP Server: 商品查询 / 库存扣减</text>
+  </g>
+  <g class="node" data-id="MCP2" data-shape="rectangle">
+  <rect x="382.2" y="153" width="257" height="47" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 388.2 149.1 Q 506.7 148.6 625.5 148.8 Q 635.3 148.7 635.3 159.2 Q 635 172.5 635 186.1 Q 635.5 196.1 625.5 196.1 Q 506.7 196.2 388.4 196.1 Q 378.3 195.9 378.1 186.2 Q 378.6 172.5 378.5 159.1 Q 378.2 149.2 388.1 149 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="388.2" y="152" width="237" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 388.2 149.1 Q 506.7 148.6 625.5 148.8 Q 635.3 148.7 635.3 159.2 Q 635 172.5 635 186.1 Q 635.5 196.1 625.5 196.1 Q 506.7 196.2 388.4 196.1 Q 378.3 195.9 378.1 186.2 Q 378.6 172.5 378.5 159.1 Q 378.2 149.2 388.1 149 Z" fill="none" stroke="#9C6A0F" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 388.5 149 Q 506.7 149.1 625 149.4 Q 634.9 148.8 635.3 158.9 Q 634.8 172.5 634.9 186.3 Q 635.5 196 625.3 195.9 Q 506.7 196.1 388.4 196.3 Q 378 195.8 377.9 186.3 Q 378.1 172.5 377.9 159.2 Q 378.6 148.9 388.5 148.8 Z" fill="none" stroke="#9C6A0F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="506.7" y="177" text-anchor="middle" font-size="13">MCP Server: 订单售后 / 发票开具</text>
+  </g>
+  <g class="node" data-id="MCP3" data-shape="rectangle">
+  <rect x="382.2" y="256" width="264" height="47" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 388.5 252.1 Q 510.2 251.6 632.3 251.9 Q 642.2 252.2 642.1 262 Q 642.6 275.5 642.3 288.9 Q 642.3 298.8 632.5 298.9 Q 510.2 299 388.5 299.3 Q 378.1 298.9 378.4 288.8 Q 377.7 275.5 378.5 262.2 Q 378.1 252 388 252 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="388.2" y="255" width="244" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 388.5 252.1 Q 510.2 251.6 632.3 251.9 Q 642.2 252.2 642.1 262 Q 642.6 275.5 642.3 288.9 Q 642.3 298.8 632.5 298.9 Q 510.2 299 388.5 299.3 Q 378.1 298.9 378.4 288.8 Q 377.7 275.5 378.5 262.2 Q 378.1 252 388 252 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 388.3 251.9 Q 510.2 251.6 632.2 251.9 Q 642.1 252.3 642.4 262 Q 642.8 275.5 642.3 288.7 Q 641.9 299.1 632 299.3 Q 510.2 298.5 388.4 298.7 Q 377.9 299 378 289.3 Q 378.7 275.5 378.6 262.2 Q 378 251.7 388 252.3 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="510.2" y="280" text-anchor="middle" font-size="13">MCP Server: CRM 商机 / 日程写入</text>
+  </g>
+  <g class="node" data-id="DB1" data-shape="rectangle">
+  <rect x="732.2" y="50" width="108" height="47" rx="10" ry="10" fill="#F2C5BB" />
+  <path d="M 738.1 46.1 Q 782.2 45.6 826.1 45.8 Q 836.1 45.9 836.1 56.2 Q 836 69.5 836.4 82.9 Q 836.5 93.1 826.4 93 Q 782.2 92.6 738.1 93.3 Q 728.3 93.1 728.3 83.2 Q 728.1 69.5 728.5 56.2 Q 728 45.8 738.2 46.1 Z" fill="#FDE6E1" stroke="none" />
+  <rect x="738.2" y="49" width="88" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 738.1 46.1 Q 782.2 45.6 826.1 45.8 Q 836.1 45.9 836.1 56.2 Q 836 69.5 836.4 82.9 Q 836.5 93.1 826.4 93 Q 782.2 92.6 738.1 93.3 Q 728.3 93.1 728.3 83.2 Q 728.1 69.5 728.5 56.2 Q 728 45.8 738.2 46.1 Z" fill="none" stroke="#A84232" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 738 46.2 Q 782.2 46.2 826.2 46.2 Q 836.6 45.7 836.1 55.9 Q 836.6 69.5 835.9 82.8 Q 835.9 93.3 826.3 92.8 Q 782.2 92.4 738.2 93.1 Q 728.3 92.7 727.8 82.8 Q 727.7 69.5 728.4 55.8 Q 728.2 46.2 738.3 46.2 Z" fill="none" stroke="#A84232" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="782.2" y="74" text-anchor="middle" font-size="13">业务数据库</text>
+  </g>
+  <g class="node" data-id="DB2" data-shape="rectangle">
+  <rect x="732.2" y="153" width="108" height="47" rx="10" ry="10" fill="#CFD7E2" />
+  <path d="M 738.3 149 Q 782.2 148.6 826.1 149 Q 836.3 149.1 836.3 159.1 Q 835.8 172.5 836.1 186.1 Q 836 196 826.3 195.8 Q 782.2 195.9 738.4 196.3 Q 728.4 196.1 728.2 186.1 Q 728.5 172.5 728.1 159 Q 728.4 149.1 738.2 148.8 Z" fill="#EEF1F5" stroke="none" />
+  <rect x="738.2" y="152" width="88" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 738.3 149 Q 782.2 148.6 826.1 149 Q 836.3 149.1 836.3 159.1 Q 835.8 172.5 836.1 186.1 Q 836 196 826.3 195.8 Q 782.2 195.9 738.4 196.3 Q 728.4 196.1 728.2 186.1 Q 728.5 172.5 728.1 159 Q 728.4 149.1 738.2 148.8 Z" fill="none" stroke="#475569" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 738.4 149.2 Q 782.2 148.6 826 148.8 Q 836.2 149 836.3 158.7 Q 835.7 172.5 836.4 185.8 Q 836.3 196.3 826.2 196.1 Q 782.2 196.1 738.5 196.3 Q 728.1 196.1 728.3 186 Q 728.1 172.5 728.2 159.3 Q 728.2 149.2 738 149.2 Z" fill="none" stroke="#475569" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="782.2" y="177" text-anchor="middle" font-size="13">业务数据库</text>
+  </g>
+  <g class="node" data-id="DB3" data-shape="rectangle">
+  <rect x="732.2" y="256" width="108" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 738.2 252.2 Q 782.2 251.4 826 251.7 Q 836.3 252.2 836.1 262 Q 836.3 275.5 836 288.9 Q 836.2 298.8 826.1 299.1 Q 782.2 299.3 738.2 298.9 Q 728.1 298.9 728.4 289 Q 727.9 275.5 728.1 261.8 Q 728 252 738.1 252.2 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="738.2" y="255" width="88" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 738.2 252.2 Q 782.2 251.4 826 251.7 Q 836.3 252.2 836.1 262 Q 836.3 275.5 836 288.9 Q 836.2 298.8 826.1 299.1 Q 782.2 299.3 738.2 298.9 Q 728.1 298.9 728.4 289 Q 727.9 275.5 728.1 261.8 Q 728 252 738.1 252.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 738.4 251.9 Q 782.2 252.3 826.2 251.8 Q 836.3 251.9 836.2 262.2 Q 836.2 275.5 836.5 289.1 Q 836 299.1 826.4 299.1 Q 782.2 298.7 738.3 299.1 Q 728.3 298.8 728.2 289.1 Q 728 275.5 728.1 261.8 Q 728.3 252 738 251.6 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="782.2" y="280" text-anchor="middle" font-size="13">业务数据库</text>
+  </g>
+  <g class="edge-label">
+    <rect x="272" y="58.5" width="94.2" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="319.1" y="73.5" text-anchor="middle" font-size="11.4">MCP 标准协议</text>
+  </g>
+  <g class="edge-label">
+    <rect x="273" y="110" width="94.2" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="320.1" y="125" text-anchor="middle" font-size="11.4">MCP 标准协议</text>
+  </g>
+  <g class="edge-label">
+    <rect x="273" y="161.5" width="94.2" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="320.1" y="176.5" text-anchor="middle" font-size="11.4">MCP 标准协议</text>
+  </g>
 </svg>

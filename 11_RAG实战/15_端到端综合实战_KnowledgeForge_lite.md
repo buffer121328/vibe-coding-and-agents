@@ -23,7 +23,7 @@
 <!-- 图表源文件：img/diagrams/15-diagram-01.mmd；视觉风格：House 统一风格 -->
 <p align="center">
   <a href="img/diagrams/15-diagram-01.svg">
-    <img src="img/diagrams/15-diagram-01.svg" alt="🗺️ 总装图：一次问答的完整旅程" width="760">
+    <img src="img/diagrams/15-diagram-01.svg" alt="🗺️ 总装图：一次问答的完整旅程" width="748" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -173,7 +173,7 @@ uvicorn forge_lite.web.app:app --port 8800         # ⑫ 起服务：浏览器�
 <!-- 图表源文件：img/diagrams/15-diagram-02.mmd；视觉风格：House 统一风格 -->
 <p align="center">
   <a href="img/diagrams/15-diagram-02.svg">
-    <img src="img/diagrams/15-diagram-02.svg" alt="🐳 Docker 五个核心概念" width="820">
+    <img src="img/diagrams/15-diagram-02.svg" alt="🐳 Docker 五个核心概念" width="920" style="max-width:100%;height:auto;">
   </a>
 </p>
 

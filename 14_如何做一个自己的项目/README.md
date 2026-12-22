@@ -18,7 +18,7 @@
 <!-- 图表源文件：img/diagrams/overview-diagram-01.mmd；视觉风格：Notion 简洁 -->
 <p align="center">
   <a href="img/diagrams/overview-diagram-01.svg">
-    <img src="img/diagrams/overview-diagram-01.svg" alt="🧭 第十四章整体知识图谱" width="760">
+    <img src="img/diagrams/overview-diagram-01.svg" alt="🧭 第十四章整体知识图谱" width="483" style="max-width:100%;height:auto;">
   </a>
 </p>
 

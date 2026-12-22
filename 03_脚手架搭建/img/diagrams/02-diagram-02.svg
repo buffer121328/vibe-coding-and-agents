@@ -1,69 +1,93 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 746.1469999999999 347.6" width="746.1469999999999" height="347.6" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Bad" data-label="❌ 致命错误操作 (千万别做！)">
-  <rect x="40" y="40" width="311.06999999999994" height="267.6" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="40" width="311.06999999999994" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">❌ 致命错误操作 (千万别做！)</text>
-</g>
-<g class="subgraph" data-id="Good" data-label="✅ 工业级标准安全做法 (.env 隔离)">
-  <rect x="375.06999999999994" y="40" width="331.077" height="267.6" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="375.06999999999994" y="40" width="331.077" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="387.06999999999994" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">✅ 工业级标准安全做法 (.env 隔离)</text>
-</g>
-<polyline class="edge" data-from="B1" data-to="B2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="195.53499999999997,137.8 195.53499999999997,169.35000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="B2" data-to="B3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="195.53499999999997,206.25000000000003 195.53499999999997,246.25" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="G1" data-to="G2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="540.6084999999999,120.9 540.6084999999999,169.35000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="G2" data-to="G3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="540.6084999999999,206.25000000000003 540.6084999999999,246.25" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="B1" data-label="把 API Key 直接明文写在代码里：
-client = OpenAI(api_key='sk-123456...')" data-shape="rectangle">
-  <rect x="63.78050000000002" y="84" width="263.5089999999999" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="195.53499999999997" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="195.53499999999997" dy="-3.9000000000000012">把 API Key 直接明文写在代码里：</tspan><tspan x="195.53499999999997" dy="16.900000000000002">client = OpenAI(api_key=&#39;sk-123456...&#39;)</tspan></text>
-</g>
-<g class="node" data-id="B2" data-label="执行 git push 推送到公开 GitHub 仓库" data-shape="rectangle">
-  <rect x="61.557500000000005" y="169.35000000000002" width="267.9549999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="195.53499999999997" y="187.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">执行 git push 推送到公开 GitHub 仓库</text>
-</g>
-<g class="node" data-id="B3" data-label="全网扫描黑客秒级盗刷你的额度！💥" data-shape="rectangle">
-  <rect x="56" y="246.25" width="279.06999999999994" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="195.53499999999997" y="264.7" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">全网扫描黑客秒级盗刷你的额度！💥</text>
-</g>
-<g class="node" data-id="G1" data-label="把密钥保存在本地单独的 .env 文件中" data-shape="rectangle">
-  <rect x="401.07349999999997" y="84" width="279.06999999999994" height="36.900000000000006" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="540.6084999999999" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">把密钥保存在本地单独的 .env 文件中</text>
-</g>
-<g class="node" data-id="G2" data-label="在 .gitignore 中加上一行：.env (严禁上传)" data-shape="rectangle">
-  <rect x="391.06999999999994" y="169.35000000000002" width="299.077" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="540.6084999999999" y="187.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">在 .gitignore 中加上一行：.env (严禁上传)</text>
-</g>
-<g class="node" data-id="G3" data-label="代码中通过环境变量动态读取：
-api_key = os.getenv('OPENAI_API_KEY')" data-shape="rectangle">
-  <rect x="399.5915" y="246.25" width="282.0339999999999" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="540.6084999999999" y="273.15" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="540.6084999999999" dy="-3.9000000000000012">代码中通过环境变量动态读取：</tspan><tspan x="540.6084999999999" dy="16.900000000000002">api_key = os.getenv(&#39;OPENAI_API_KEY&#39;)</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 782 429" width="782" height="429" role="img" aria-label="02-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="782" height="429" fill="#FCF9F2" />
+  <rect width="782" height="429" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="766" height="413" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Bad">
+  <path d="M 55.7 51.9 Q 205 52.4 353.7 52.3 Q 368 52.2 367.7 65.8 Q 367.9 207 367.9 347.8 Q 367.9 361.7 354.2 361.7 Q 205 361.5 56.1 361.9 Q 42.1 362.2 41.7 347.8 Q 42.7 207 42.1 65.7 Q 42.3 51.9 56 51.6 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 55.7 51.9 Q 205 52.4 353.7 52.3 Q 368 52.2 367.7 65.8 Q 367.9 207 367.9 347.8 Q 367.9 361.7 354.2 361.7 Q 205 361.5 56.1 361.9 Q 42.1 362.2 41.7 347.8 Q 42.7 207 42.1 65.7 Q 42.3 51.9 56 51.6 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="Good">
+  <path d="M 393.7 51.8 Q 557 52.3 719.9 51.7 Q 733.8 52 733.8 65.8 Q 733.4 216.5 734.1 366.7 Q 733.9 381.3 720.2 380.9 Q 557 380.8 393.7 380.9 Q 380.2 381.2 379.8 367.3 Q 380.1 216.5 379.8 66.1 Q 379.8 52.1 393.9 52.2 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 393.7 51.8 Q 557 52.3 719.9 51.7 Q 733.8 52 733.8 65.8 Q 733.4 216.5 734.1 366.7 Q 733.9 381.3 720.2 380.9 Q 557 380.8 393.7 380.9 Q 380.2 381.2 379.8 367.3 Q 380.1 216.5 379.8 66.1 Q 379.8 52.1 393.9 52.2 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 205 154 Q 204.6 175.2 205 196" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 200.1 187.5 L 205 196 L 209.9 187.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 205 249 Q 205.3 270.4 205 291" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 200.1 282.5 L 205 291 L 209.9 282.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 557 135 Q 557 165.8 557 196" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 552.1 187.5 L 557 196 L 561.9 187.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 557 249 Q 557.3 269.9 557 291" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 552.1 282.5 L 557 291 L 561.9 282.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="B1" data-shape="rectangle">
+  <rect x="77.5" y="90" width="263" height="66" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 83.5 86.1 Q 205 86.1 326.4 85.9 Q 336.6 85.8 336.6 96.1 Q 336.9 119 336.6 142 Q 336.4 151.8 326.6 151.8 Q 205 151.9 83.7 151.8 Q 73.4 152.3 73.7 142.2 Q 73 119 73.3 96 Q 73.4 86.1 83.6 85.9 Z" fill="#eef4fa" stroke="none" />
+  <rect x="83.5" y="89" width="243" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 83.5 86.1 Q 205 86.1 326.4 85.9 Q 336.6 85.8 336.6 96.1 Q 336.9 119 336.6 142 Q 336.4 151.8 326.6 151.8 Q 205 151.9 83.7 151.8 Q 73.4 152.3 73.7 142.2 Q 73 119 73.3 96 Q 73.4 86.1 83.6 85.9 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 83.7 85.8 Q 205 86.7 326.6 85.9 Q 336.3 86.1 336.2 95.8 Q 336.8 119 336.5 142 Q 336.8 152.2 326.4 151.9 Q 205 151.6 83.4 151.7 Q 73.5 152.2 73.7 141.8 Q 73 119 73.6 95.8 Q 73.5 85.8 83.8 86 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="205" y="114" text-anchor="middle" font-size="13">把 API Key 直接明文写在代码里：</text>
+    <text class="sk-sub" x="205" y="133" text-anchor="middle" font-size="11.4">client = OpenAI(api_key='sk-123456...')</text>
+  </g>
+  <g class="node" data-id="B2" data-shape="rectangle">
+  <rect x="68" y="204" width="282" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 74 199.9 Q 205 200.5 336.1 200.1 Q 346.2 200 346.1 210.3 Q 345.5 223.5 346.3 236.9 Q 345.8 247 335.8 246.8 Q 205 246.5 74.1 246.8 Q 64.2 247.1 63.8 236.9 Q 63.7 223.5 64.2 209.9 Q 63.8 199.8 74.2 200.2 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="203" width="262" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74 199.9 Q 205 200.5 336.1 200.1 Q 346.2 200 346.1 210.3 Q 345.5 223.5 346.3 236.9 Q 345.8 247 335.8 246.8 Q 205 246.5 74.1 246.8 Q 64.2 247.1 63.8 236.9 Q 63.7 223.5 64.2 209.9 Q 63.8 199.8 74.2 200.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74 200 Q 205 200.8 336.1 199.7 Q 346 200.2 346.1 210.1 Q 345.5 223.5 346.3 236.7 Q 346.1 247.2 336.3 246.8 Q 205 246.2 73.8 246.8 Q 64.2 246.8 64.1 237 Q 63.5 223.5 63.8 210 Q 64.2 200.3 74.1 200.1 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="205" y="228" text-anchor="middle" font-size="13">执行 git push 推送到公开 GitHub 仓库</text>
+  </g>
+  <g class="node" data-id="B3" data-shape="rectangle">
+  <rect x="76" y="299" width="266" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 82.1 295.3 Q 205 295.4 328 295.1 Q 337.8 295.2 338.1 304.8 Q 337.8 318.5 337.7 332.2 Q 337.8 342 327.8 342 Q 205 342.4 82.2 342.2 Q 71.9 342.1 72.1 332.2 Q 72.5 318.5 72 304.9 Q 71.9 295.1 82.2 295.2 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="82" y="298" width="246" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 82.1 295.3 Q 205 295.4 328 295.1 Q 337.8 295.2 338.1 304.8 Q 337.8 318.5 337.7 332.2 Q 337.8 342 327.8 342 Q 205 342.4 82.2 342.2 Q 71.9 342.1 72.1 332.2 Q 72.5 318.5 72 304.9 Q 71.9 295.1 82.2 295.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 81.8 295 Q 205 295.1 327.7 294.7 Q 337.9 295.1 338.3 304.7 Q 338.6 318.5 338.1 331.7 Q 338.1 341.9 327.8 341.9 Q 205 341.5 81.9 342.3 Q 71.8 342 72.4 332.2 Q 71.3 318.5 72.4 305.2 Q 72.1 295.1 81.7 295.3 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="205" y="323" text-anchor="middle" font-size="13">全网扫描黑客秒级盗刷你的额度！💥</text>
+  </g>
+  <g class="node" data-id="G1" data-shape="rectangle">
+  <rect x="425.5" y="90" width="271" height="47" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 431.6 85.9 Q 557 85.4 682.5 86.2 Q 692.7 86.3 692.7 95.8 Q 692.7 109.5 692.3 123 Q 692.3 132.8 682.4 133.1 Q 557 133.5 431.6 133.1 Q 421.7 133 421.5 123.3 Q 420.9 109.5 421.8 96 Q 421.5 85.9 431.7 86.3 Z" fill="#edf7f3" stroke="none" />
+  <rect x="431.5" y="89" width="251" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 431.6 85.9 Q 557 85.4 682.5 86.2 Q 692.7 86.3 692.7 95.8 Q 692.7 109.5 692.3 123 Q 692.3 132.8 682.4 133.1 Q 557 133.5 431.6 133.1 Q 421.7 133 421.5 123.3 Q 420.9 109.5 421.8 96 Q 421.5 85.9 431.7 86.3 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 431.7 86.1 Q 557 86.8 682.7 86 Q 692.8 86.2 692.3 96 Q 692.9 109.5 692.6 123 Q 692.3 132.9 682.6 133 Q 557 132.7 431.5 133.4 Q 421.6 132.8 421.8 122.7 Q 421.1 109.5 421.5 96 Q 421.5 86.2 431.3 86 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="557" y="114" text-anchor="middle" font-size="13">把密钥保存在本地单独的 .env 文件中</text>
+  </g>
+  <g class="node" data-id="G2" data-shape="rectangle">
+  <rect x="406" y="204" width="310" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 412 200 Q 557 200 701.8 199.8 Q 712 200 711.8 209.9 Q 711.7 223.5 712.2 237 Q 712.2 246.9 701.9 247 Q 557 247.4 411.9 247.3 Q 402.2 246.9 402 237.2 Q 402.4 223.5 401.8 210.1 Q 402.3 200.3 412.2 199.8 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="412" y="203" width="290" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 412 200 Q 557 200 701.8 199.8 Q 712 200 711.8 209.9 Q 711.7 223.5 712.2 237 Q 712.2 246.9 701.9 247 Q 557 247.4 411.9 247.3 Q 402.2 246.9 402 237.2 Q 402.4 223.5 401.8 210.1 Q 402.3 200.3 412.2 199.8 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 412.1 200.2 Q 557 200.5 701.9 199.9 Q 711.8 199.7 712.3 209.8 Q 711.6 223.5 712 237 Q 712.1 247.2 701.7 247 Q 557 247.1 411.9 246.8 Q 401.7 246.9 402.3 236.8 Q 402.6 223.5 401.9 209.9 Q 401.9 199.7 411.8 199.8 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="557" y="228" text-anchor="middle" font-size="13">在 .gitignore 中加上一行：.env (严禁上传)</text>
+  </g>
+  <g class="node" data-id="G3" data-shape="rectangle">
+  <rect x="426" y="299" width="270" height="66" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 432.1 294.9 Q 557 295.4 682.1 294.8 Q 692 294.9 691.9 304.9 Q 691.5 328 691.7 351 Q 692 361.2 682.3 360.8 Q 557 361.1 431.9 360.9 Q 422.3 360.9 421.8 351 Q 421.6 328 422.1 304.8 Q 422.1 295 431.7 295.3 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="432" y="298" width="250" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 432.1 294.9 Q 557 295.4 682.1 294.8 Q 692 294.9 691.9 304.9 Q 691.5 328 691.7 351 Q 692 361.2 682.3 360.8 Q 557 361.1 431.9 360.9 Q 422.3 360.9 421.8 351 Q 421.6 328 422.1 304.8 Q 422.1 295 431.7 295.3 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 432 294.8 Q 557 295.5 682.3 295 Q 692.3 295 692 305 Q 692.5 328 692.3 350.8 Q 691.7 360.7 682.1 360.9 Q 557 360.6 432.1 361 Q 421.9 360.9 422.1 351 Q 422.2 328 421.9 305.3 Q 421.9 295 432.3 294.7 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="557" y="323" text-anchor="middle" font-size="13">代码中通过环境变量动态读取：</text>
+    <text class="sk-sub" x="557" y="342" text-anchor="middle" font-size="11.4">api_key = os.getenv('OPENAI_API_KEY')</text>
+  </g>
+  <g class="subgraph-tape" data-id="Bad">
+    <rect x="60" y="41" width="211.1" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="211.1" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="163.6" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">❌ 致命错误操作 (千万别做！)</text>
+  </g>
+  <g class="subgraph-tape" data-id="Good">
+    <rect x="398" y="41" width="242.1" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="396" y="39" width="242.1" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="517" y="55.8" text-anchor="middle" font-size="12.4" fill="#246A5A">✅ 工业级标准安全做法 (.env 隔离)</text>
+  </g>
 </svg>

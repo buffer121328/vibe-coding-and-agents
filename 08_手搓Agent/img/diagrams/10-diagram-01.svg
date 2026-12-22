@@ -1,88 +1,110 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 482.166 894.1999999999999" width="482.166" height="894.1999999999999" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="DeepResearch" data-label="DeepResearch 4 专家协同子代理流水线 (各自独立上下文)">
-  <rect x="40" y="58" width="289.581" height="576.1" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="58" width="289.581" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="72" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">DeepResearch 4 专家协同子代理流水线 (各自独立上下文)</text>
-</g>
-<polyline class="edge" data-from="Main" data-to="Delivery" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="283.68575,777.3 283.68575000000004,817.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Main" data-to="S1" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="派发课题" points="325.87491666666665,740.4 325.87491666666665,728.4 382.581,728.4 382.581,40 184.7905,40 184.7905,102" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="S4" data-to="Main" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="回传纯净终稿报告" points="184.7905,618.1 184.7905,728.4 241.49658333333335,728.4 241.49658333333335,740.4" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="S1" data-to="S2" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="独立议题" points="184.7905,155.8 184.7905,256.1" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="S2" data-to="S3" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="研究草稿" points="184.7905,309.90000000000003 184.7905,410.20000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="S3" data-to="S4" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="评审意见" points="184.7905,464.00000000000006 184.7905,564.3000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="Main" data-to="S1" data-label="派发课题">
-  <rect x="349.581" y="675.1" width="65.17" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="382.166" y="690.25" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">派发课题</text>
-</g>
-<g class="edge-label" data-from="S4" data-to="Main" data-label="回传纯净终稿报告">
-  <rect x="128.2905" y="675.1" width="112.69000000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="184.6355" y="690.25" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">回传纯净终稿报告</text>
-</g>
-<g class="edge-label" data-from="S1" data-to="S2" data-label="独立议题">
-  <rect x="151.7905" y="190.8" width="65.17" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="184.37550000000002" y="205.95000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">独立议题</text>
-</g>
-<g class="edge-label" data-from="S2" data-to="S3" data-label="研究草稿">
-  <rect x="151.7905" y="344.90000000000003" width="65.17" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="184.37550000000002" y="360.05" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">研究草稿</text>
-</g>
-<g class="edge-label" data-from="S3" data-to="S4" data-label="评审意见">
-  <rect x="151.7905" y="499.0000000000001" width="65.17" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="184.37550000000002" y="514.1500000000001" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">评审意见</text>
-</g>
-<g class="node" data-id="Main" data-label="👔 主调度 Agent (拥有主任务目标)" data-shape="rectangle">
-  <rect x="157.11825000000005" y="740.4" width="253.13499999999996" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="283.68575000000004" y="758.85" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">👔 主调度 Agent (拥有主任务目标)</text>
-</g>
-<g class="node" data-id="Delivery" data-label="🎯 交付给最终用户" data-shape="stadium">
-  <rect x="202.31925000000004" y="817.3" width="162.733" height="36.900000000000006" rx="18.450000000000003" ry="18.450000000000003" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="283.68575000000004" y="835.75" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">🎯 交付给最终用户</text>
-</g>
-<g class="node" data-id="S1" data-label="1. 🎯 规划子代理 (Planner)
-拆解 2-3 个核心研究议题" data-shape="rectangle">
-  <rect x="85.64000000000001" y="102" width="198.301" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="184.7905" y="128.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="184.7905" dy="-3.9000000000000012">1. 🎯 规划子代理 (Planner)</tspan><tspan x="184.7905" dy="16.900000000000002">拆解 2-3 个核心研究议题</tspan></text>
-</g>
-<g class="node" data-id="S2" data-label="2. 🔍 检索研究子代理 (Researcher)
-深度技术推演与方案论证" data-shape="rectangle">
-  <rect x="56" y="256.1" width="257.581" height="53.800000000000004" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="184.7905" y="283" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="184.7905" dy="-3.9000000000000012">2. 🔍 检索研究子代理 (Researcher)</tspan><tspan x="184.7905" dy="16.900000000000002">深度技术推演与方案论证</tspan></text>
-</g>
-<g class="node" data-id="S3" data-label="3. 🧐 批判审查子代理 (Critic)
-漏洞排查与极限情况挑刺" data-shape="rectangle">
-  <rect x="76.74800000000003" y="410.20000000000005" width="216.08499999999995" height="53.800000000000004" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="184.7905" y="437.1" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="184.7905" dy="-3.9000000000000012">3. 🧐 批判审查子代理 (Critic)</tspan><tspan x="184.7905" dy="16.900000000000002">漏洞排查与极限情况挑刺</tspan></text>
-</g>
-<g class="node" data-id="S4" data-label="4. ✍️ 终稿撰写子代理 (Writer)
-汇总成高质量 Markdown 交付报告" data-shape="rectangle">
-  <rect x="56" y="564.3000000000001" width="257.581" height="53.800000000000004" rx="0" ry="0" fill="#FCE9E6" stroke="#B65C4A" stroke-width="0.75" />
-  <text x="184.7905" y="591.2" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="184.7905" dy="-3.9000000000000012">4. ✍️ 终稿撰写子代理 (Writer)</tspan><tspan x="184.7905" dy="16.900000000000002">汇总成高质量 Markdown 交付报告</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 707 837" width="707" height="837" role="img" aria-label="10-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="707" height="837" fill="#FCF9F2" />
+  <rect width="707" height="837" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="691" height="821" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="DeepResearch">
+  <path d="M 56.1 225.4 Q 243 224.4 430.1 225 Q 443.7 224.9 444.2 239.1 Q 444 507 443.8 774.7 Q 443.7 789 429.6 789.3 Q 243 789.1 56.2 789.2 Q 41.7 789 42.1 774.9 Q 41.9 507 42.2 239 Q 42 224.7 55.8 224.8 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 56.1 225.4 Q 243 224.4 430.1 225 Q 443.7 224.9 444.2 239.1 Q 444 507 443.8 774.7 Q 443.7 789 429.6 789.3 Q 243 789.1 56.2 789.2 Q 41.7 789 42.1 774.9 Q 41.9 507 42.2 239 Q 42 224.7 55.8 224.8 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 243 327 Q 242.6 365.1 243 403" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 238 394.5 L 243 403 L 247.9 394.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 243 475 Q 243.3 513.2 243 551" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 238 542.5 L 243 551 L 247.9 542.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 243 623 Q 242.8 661 243 699" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 238 690.5 L 243 699 L 247.9 690.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 243 95 Q 242.7 174.7 243 255" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 238 246.5 L 243 255 L 247.9 246.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 366.5 736 Q 416.3 736.2 465.9 736 Q 477.9 736 477.9 724 Q 477.8 408.7 477.9 81.5 Q 477.9 69.5 465.9 69.5 Q 426.9 69.6 375.5 69.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 384 64.6 L 375.5 69.5 L 384 74.4" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 243 95 Q 242.8 129.6 243 164 Q 243 176 255 176 Q 405.8 176.3 568.9 176 Q 580.9 176 580.9 188 Q 580.7 215.9 580.9 255" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 576 246.5 L 580.9 255 L 585.9 246.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="Main" data-shape="rectangle">
+  <rect x="118.5" y="50" width="257" height="47" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 124.6 46.2 Q 243 46.2 361.5 45.7 Q 371.3 46 371.2 56.1 Q 371.1 69.5 371.6 82.8 Q 371.4 92.8 361.3 93 Q 243 93.4 124.5 93.2 Q 114.4 93.2 114.7 82.8 Q 114.2 69.5 114.4 55.8 Q 114.3 45.8 124.6 46 Z" fill="#eef4fa" stroke="none" />
+  <rect x="124.5" y="49" width="237" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 124.6 46.2 Q 243 46.2 361.5 45.7 Q 371.3 46 371.2 56.1 Q 371.1 69.5 371.6 82.8 Q 371.4 92.8 361.3 93 Q 243 93.4 124.5 93.2 Q 114.4 93.2 114.7 82.8 Q 114.2 69.5 114.4 55.8 Q 114.3 45.8 124.6 46 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 124.2 45.6 Q 243 45.5 361.6 46.3 Q 371.2 46.1 371.8 56.1 Q 372 69.5 371.4 83.2 Q 371.6 93.2 361.3 93.4 Q 243 92.9 124.5 93.1 Q 114.6 93.1 114.2 83.1 Q 114.5 69.5 114.3 55.9 Q 114.7 46.1 124.7 45.9 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="243" y="74" text-anchor="middle" font-size="13">👔 主调度 Agent (拥有主任务目标)</text>
+  </g>
+  <g class="node" data-id="S1" data-shape="rectangle">
+  <rect x="141.5" y="263" width="211" height="66" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 147.3 258.8 Q 243 259.1 338.6 259.1 Q 348.5 258.9 348.3 269.2 Q 348.7 292 348.6 315.1 Q 348.3 325.2 338.7 324.8 Q 243 325.5 147.7 325.3 Q 137.5 325.2 137.2 315.1 Q 137.3 292 137.5 269.2 Q 137.6 259.2 147.6 258.8 Z" fill="#edf7f3" stroke="none" />
+  <rect x="147.5" y="262" width="191" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 147.3 258.8 Q 243 259.1 338.6 259.1 Q 348.5 258.9 348.3 269.2 Q 348.7 292 348.6 315.1 Q 348.3 325.2 338.7 324.8 Q 243 325.5 147.7 325.3 Q 137.5 325.2 137.2 315.1 Q 137.3 292 137.5 269.2 Q 137.6 259.2 147.6 258.8 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 147.3 259.3 Q 243 258.5 338.5 258.7 Q 348.5 259 348.4 269 Q 348.2 292 348.5 315.1 Q 348.5 325.1 338.7 324.6 Q 243 325.4 147.7 324.7 Q 137.4 325.3 137.2 315.3 Q 137.1 292 137.1 268.9 Q 137.4 259.3 147.4 259.1 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="243" y="287" text-anchor="middle" font-size="13">1. 🎯 规划子代理 (Planner)</text>
+    <text class="sk-sub" x="243" y="306" text-anchor="middle" font-size="11.4">拆解 2-3 个核心研究议题</text>
+  </g>
+  <g class="node" data-id="S2" data-shape="rectangle">
+  <rect x="114" y="411" width="266" height="66" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 120.2 407.1 Q 243 407 366 407.1 Q 375.8 407.2 376 417 Q 376 440 375.9 462.8 Q 375.9 472.9 366.1 473.2 Q 243 473.1 120 473 Q 109.7 472.9 110.2 462.9 Q 109.8 440 110.2 417 Q 110 407.1 119.9 407.2 Z" fill="#fff6e3" stroke="none" />
+  <rect x="120" y="410" width="246" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 120.2 407.1 Q 243 407 366 407.1 Q 375.8 407.2 376 417 Q 376 440 375.9 462.8 Q 375.9 472.9 366.1 473.2 Q 243 473.1 120 473 Q 109.7 472.9 110.2 462.9 Q 109.8 440 110.2 417 Q 110 407.1 119.9 407.2 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 120 406.8 Q 243 406.3 366.2 407.2 Q 376 407.2 376.3 417.2 Q 375.6 440 376.3 462.9 Q 376.2 472.7 365.8 473.1 Q 243 472.6 120.1 472.7 Q 110.1 473.3 110 463.1 Q 110.2 440 110.2 416.7 Q 110 406.8 120.3 407 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="243" y="435" text-anchor="middle" font-size="13">2. 🔍 检索研究子代理 (Researcher)</text>
+    <text class="sk-sub" x="243" y="454" text-anchor="middle" font-size="11.4">深度技术推演与方案论证</text>
+  </g>
+  <g class="node" data-id="S3" data-shape="rectangle">
+  <rect x="132.5" y="559" width="229" height="66" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 138.3 555 Q 243 554.5 347.7 555 Q 357.3 555.1 357.7 564.9 Q 357.1 588 357.5 611 Q 357.4 621.2 347.3 620.9 Q 243 620.6 138.5 620.9 Q 128.5 621.1 128.6 611.1 Q 128 588 128.5 565.2 Q 128.4 554.8 138.6 554.7 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="138.5" y="558" width="209" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 138.3 555 Q 243 554.5 347.7 555 Q 357.3 555.1 357.7 564.9 Q 357.1 588 357.5 611 Q 357.4 621.2 347.3 620.9 Q 243 620.6 138.5 620.9 Q 128.5 621.1 128.6 611.1 Q 128 588 128.5 565.2 Q 128.4 554.8 138.6 554.7 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 138.3 554.8 Q 243 555.8 347.7 555.3 Q 357.5 555.1 357.2 564.9 Q 357.5 588 357.7 611.1 Q 357.5 621.3 347.3 620.9 Q 243 620.8 138.6 621.4 Q 128.6 621 128.2 610.8 Q 128.1 588 128.2 564.9 Q 128.6 554.8 138.6 555.3 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="243" y="583" text-anchor="middle" font-size="13">3. 🧐 批判审查子代理 (Critic)</text>
+    <text class="sk-sub" x="243" y="602" text-anchor="middle" font-size="11.4">漏洞排查与极限情况挑刺</text>
+  </g>
+  <g class="node" data-id="S4" data-shape="rectangle">
+  <rect x="123.5" y="707" width="247" height="66" rx="10" ry="10" fill="#e0cecb" />
+  <path d="M 129.6 702.7 Q 243 702.6 356.4 703.3 Q 366.3 703.2 366.6 712.9 Q 366.9 736 366.8 758.8 Q 366.6 769.2 356.6 768.8 Q 243 768.6 129.3 769.2 Q 119.5 768.9 119.6 758.8 Q 120 736 119.2 712.9 Q 119.6 703.1 129.3 702.7 Z" fill="#fdeeeb" stroke="none" />
+  <rect x="129.5" y="706" width="227" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 129.6 702.7 Q 243 702.6 356.4 703.3 Q 366.3 703.2 366.6 712.9 Q 366.9 736 366.8 758.8 Q 366.6 769.2 356.6 768.8 Q 243 768.6 129.3 769.2 Q 119.5 768.9 119.6 758.8 Q 120 736 119.2 712.9 Q 119.6 703.1 129.3 702.7 Z" fill="none" stroke="#8f5046" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 129.7 703.4 Q 243 702.5 356.3 703.1 Q 366.7 703.3 366.6 713 Q 367 736 366.5 759 Q 366.8 768.8 356.5 769.1 Q 243 768.7 129.2 769.2 Q 119.5 768.8 119.3 758.8 Q 118.8 736 119.8 713.2 Q 119.3 702.9 129.7 702.8 Z" fill="none" stroke="#8f5046" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="243" y="731" text-anchor="middle" font-size="13">4. ✍️ 终稿撰写子代理 (Writer)</text>
+    <text class="sk-sub" x="243" y="750" text-anchor="middle" font-size="11.4">汇总成高质量 Markdown 交付报告</text>
+  </g>
+  <g class="node" data-id="Delivery" data-shape="stadium">
+  <rect x="506.9" y="263" width="156" height="47" rx="22" ry="22" fill="#CFD7E2" />
+  <path d="M 514.8 259 Q 580.9 259.1 647.4 258.7 Q 659.2 258.7 659.1 270.9 Q 659.3 282.5 659.2 294.2 Q 658.8 306 647.4 305.9 Q 580.9 305.7 514.6 306 Q 502.8 306.2 503.1 294.3 Q 503.4 282.5 503 270.8 Q 502.9 258.8 514.5 258.8 Z" fill="#EEF1F5" stroke="none" />
+  <rect x="524.9" y="262" width="112" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 514.8 259 Q 580.9 259.1 647.4 258.7 Q 659.2 258.7 659.1 270.9 Q 659.3 282.5 659.2 294.2 Q 658.8 306 647.4 305.9 Q 580.9 305.7 514.6 306 Q 502.8 306.2 503.1 294.3 Q 503.4 282.5 503 270.8 Q 502.9 258.8 514.5 258.8 Z" fill="none" stroke="#475569" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 514.7 259.1 Q 580.9 259.3 647.1 258.7 Q 659.2 258.8 659.3 270.7 Q 658.8 282.5 659 294 Q 658.9 305.8 647.1 305.7 Q 580.9 306.7 515 305.7 Q 503.1 306.3 502.8 294 Q 503.6 282.5 502.6 270.9 Q 503 259.2 514.8 259.3 Z" fill="none" stroke="#475569" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="580.9" y="287" text-anchor="middle" font-size="13">🎯 交付给最终用户</text>
+  </g>
+  <g class="subgraph-tape" data-id="DeepResearch">
+    <rect x="60" y="214" width="383.9" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="212" width="383.9" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="250" y="228.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">DeepResearch 4 专家协同子代理流水线 (各自独立上下文)</text>
+  </g>
+  <g class="edge-label">
+    <rect x="210.3" y="354" width="65.4" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="243" y="369" text-anchor="middle" font-size="11.4">独立议题</text>
+  </g>
+  <g class="edge-label">
+    <rect x="210.3" y="502" width="65.4" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="243" y="517" text-anchor="middle" font-size="11.4">研究草稿</text>
+  </g>
+  <g class="edge-label">
+    <rect x="210.3" y="650" width="65.4" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="243" y="665" text-anchor="middle" font-size="11.4">评审意见</text>
+  </g>
+  <g class="edge-label">
+    <rect x="210.3" y="164" width="65.4" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="243" y="179" text-anchor="middle" font-size="11.4">派发课题</text>
+  </g>
+  <g class="edge-label">
+    <rect x="421.6" y="391.8" width="112.8" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="477.9" y="406.8" text-anchor="middle" font-size="11.4">回传纯净终稿报告</text>
+  </g>
 </svg>

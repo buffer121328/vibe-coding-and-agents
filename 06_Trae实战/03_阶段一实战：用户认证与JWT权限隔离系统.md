@@ -11,7 +11,7 @@
 <!-- 图表源文件：img/diagrams/03-diagram-01.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/03-diagram-01.svg">
-    <img src="img/diagrams/03-diagram-01.svg" alt="一、认证与授权的职责边界" width="860">
+    <img src="img/diagrams/03-diagram-01.svg" alt="一、认证与授权的职责边界" width="438" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -244,7 +244,7 @@ JWT 本质上是一串被 `.` 分成三段的 Base64 字符串：**`Header.Paylo
 <!-- 图表源文件：img/diagrams/03-diagram-02.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/03-diagram-02.svg">
-    <img src="img/diagrams/03-diagram-02.svg" alt="1. 🪪 JWT 的“三段式”结构：为什么改一个字节都会被识破？" width="860">
+    <img src="img/diagrams/03-diagram-02.svg" alt="1. 🪪 JWT 的“三段式”结构：为什么改一个字节都会被识破？" width="614" style="max-width:100%;height:auto;">
   </a>
 </p>
 

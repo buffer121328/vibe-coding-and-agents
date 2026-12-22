@@ -1,51 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940.9010000000001 218.70000000000002" width="940.9010000000001" height="218.70000000000002" style="--bg:#1e1e2e;--fg:#cdd6f4;--line:#585b70;--accent:#cba6f7;--muted:#6c7086;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<polyline class="edge" data-from="A" data-to="S1" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="470.821,72.9 470.821,84.9 172.9415,84.9 172.9415,96.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="A" data-to="S2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="470.821,72.9 470.821,84.9 470.821,84.9 470.821,128.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="A" data-to="S3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="470.821,72.9 470.821,84.9 768.33,84.9 768.33,96.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="A" data-label="🧠 Agentic RAG 范式" data-shape="rectangle">
-  <rect x="388.7135" y="36" width="164.21499999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="470.821" y="54.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">🧠 Agentic RAG 范式</text>
-</g>
-<g class="node" data-id="S1" data-label="Self-RAG：边想边查边评
-(反思 Token 控制是否检索/是否忠实)" data-shape="rectangle">
-  <rect x="36" y="96.9" width="273.883" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="172.9415" y="123.80000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="172.9415" dy="-3.9000000000000012">Self-RAG：边想边查边评</tspan><tspan x="172.9415" dy="16.900000000000002">(反思 Token 控制是否检索/是否忠实)</tspan></text>
-</g>
-<g class="node" data-id="S2" data-label="CRAG：检索结果置信度分级
-(正确/错误/模糊 → 提炼/联网/融合)" data-shape="rectangle">
-  <rect x="343.88300000000004" y="128.9" width="253.87599999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="470.821" y="155.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="470.821" dy="-3.9000000000000012">CRAG：检索结果置信度分级</tspan><tspan x="470.821" dy="16.900000000000002">(正确/错误/模糊 → 提炼/联网/融合)</tspan></text>
-</g>
-<g class="node" data-id="S3" data-label="Adaptive RAG：按难度路由
-(简单直接答 / 中等查一次 / 困难多跳)" data-shape="rectangle">
-  <rect x="631.759" y="96.9" width="273.142" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="768.33" y="123.80000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="768.33" dy="-3.9000000000000012">Adaptive RAG：按难度路由</tspan><tspan x="768.33" dy="16.900000000000002">(简单直接答 / 中等查一次 / 困难多跳)</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 898 257" width="898" height="257" role="img" aria-label="08-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="898" height="257" fill="#FCF9F2" />
+  <rect width="898" height="257" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="882" height="241" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <path d="M 158.5 95 Q 158.9 116.1 158.5 137" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 153.6 128.5 L 158.5 137 L 163.4 128.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 158.5 95 Q 158.1 101.2 158.5 107.8 Q 158.5 117 167.7 117 Q 297.4 117.1 435.6 117 Q 444 117 444 125.4 Q 443.9 126.6 444 137" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 439.1 128.5 L 444 137 L 448.9 128.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 158.5 95 Q 158.8 101.1 158.5 107.8 Q 158.5 117 167.7 117 Q 440.8 117.1 723.1 117 Q 731.5 117 731.5 125.4 Q 731.6 127 731.5 137" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 726.6 128.5 L 731.5 137 L 736.4 128.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="A" data-shape="rectangle">
+  <rect x="75.5" y="50" width="174" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 81.3 46.1 Q 158.5 46.2 235.6 45.8 Q 245.4 46 245.2 55.8 Q 245 69.5 245.3 83 Q 245.4 92.8 235.4 92.9 Q 158.5 93.5 81.3 93.2 Q 71.4 92.9 71.6 82.9 Q 71.7 69.5 71.6 56 Q 71.3 46.2 81.5 45.7 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="81.5" y="49" width="154" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 81.3 46.1 Q 158.5 46.2 235.6 45.8 Q 245.4 46 245.2 55.8 Q 245 69.5 245.3 83 Q 245.4 92.8 235.4 92.9 Q 158.5 93.5 81.3 93.2 Q 71.4 92.9 71.6 82.9 Q 71.7 69.5 71.6 56 Q 71.3 46.2 81.5 45.7 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 81.6 45.8 Q 158.5 45.9 235.3 45.7 Q 245.7 46 245.2 56.1 Q 246.2 69.5 245.3 82.7 Q 245.5 93 235.6 93.3 Q 158.5 92.9 81.4 93.2 Q 71.4 93.2 71.9 83.3 Q 70.9 69.5 71.4 55.7 Q 71.6 45.9 81.5 46.3 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="158.5" y="74" text-anchor="middle" font-size="13">🧠 Agentic RAG 范式</text>
+  </g>
+  <g class="node" data-id="S1" data-shape="rectangle">
+  <rect x="46" y="145" width="233" height="66" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 51.8 140.8 Q 158.5 141.1 265.1 141.1 Q 275 140.9 274.8 151.2 Q 275.3 174 275.1 197.1 Q 274.8 207.2 265.2 206.8 Q 158.5 207.5 52.2 207.3 Q 42 207.2 41.8 197.1 Q 41.8 174 42 151.2 Q 42.2 141.2 52.1 140.8 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="52" y="144" width="213" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 51.8 140.8 Q 158.5 141.1 265.1 141.1 Q 275 140.9 274.8 151.2 Q 275.3 174 275.1 197.1 Q 274.8 207.2 265.2 206.8 Q 158.5 207.5 52.2 207.3 Q 42 207.2 41.8 197.1 Q 41.8 174 42 151.2 Q 42.2 141.2 52.1 140.8 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 51.8 141.3 Q 158.5 140.5 265 140.7 Q 275 141 275 151 Q 274.8 174 275 197.1 Q 275 207.1 265.3 206.6 Q 158.5 207.4 52.2 206.7 Q 42 207.3 41.7 197.3 Q 41.6 174 41.6 150.9 Q 41.9 141.3 52 141.1 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="158.5" y="169" text-anchor="middle" font-size="13">Self-RAG：边想边查边评</text>
+    <text class="sk-sub" x="158.5" y="188" text-anchor="middle" font-size="11.4">(反思 Token 控制是否检索/是否忠实)</text>
+  </g>
+  <g class="node" data-id="S2" data-shape="rectangle">
+  <rect x="335" y="145" width="226" height="66" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 341.2 141.1 Q 444 141 547.1 141.1 Q 556.8 141.2 557.1 151 Q 557.1 174 557 196.8 Q 556.9 206.9 547.1 207.2 Q 444 207.1 341 207 Q 330.7 206.9 331.2 196.9 Q 330.8 174 331.3 151 Q 331 141.1 340.9 141.2 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="341" y="144" width="206" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 341.2 141.1 Q 444 141 547.1 141.1 Q 556.8 141.2 557.1 151 Q 557.1 174 557 196.8 Q 556.9 206.9 547.1 207.2 Q 444 207.1 341 207 Q 330.7 206.9 331.2 196.9 Q 330.8 174 331.3 151 Q 331 141.1 340.9 141.2 Z" fill="none" stroke="#9C6A0F" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 341 140.8 Q 444 140.3 547.2 141.2 Q 557 141.2 557.3 151.2 Q 556.7 174 557.3 196.9 Q 557.3 206.7 546.8 207.1 Q 444 206.6 341.2 206.7 Q 331.1 207.3 331 197.1 Q 331.2 174 331.3 150.7 Q 331.1 140.8 341.3 141 Z" fill="none" stroke="#9C6A0F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="444" y="169" text-anchor="middle" font-size="13">CRAG：检索结果置信度分级</text>
+    <text class="sk-sub" x="444" y="188" text-anchor="middle" font-size="11.4">(正确/错误/模糊 → 提炼/联网/融合)</text>
+  </g>
+  <g class="node" data-id="S3" data-shape="rectangle">
+  <rect x="617" y="145" width="237" height="66" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 622.8 141 Q 731.5 140.5 840.2 141 Q 849.8 141.1 850.3 150.9 Q 849.7 174 850 197 Q 849.9 207.2 839.8 206.9 Q 731.5 206.6 623 206.9 Q 613 207.1 613.1 197.1 Q 612.5 174 613 151.2 Q 612.9 140.8 623.1 140.7 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="623" y="144" width="217" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 622.8 141 Q 731.5 140.5 840.2 141 Q 849.8 141.1 850.3 150.9 Q 849.7 174 850 197 Q 849.9 207.2 839.8 206.9 Q 731.5 206.6 623 206.9 Q 613 207.1 613.1 197.1 Q 612.5 174 613 151.2 Q 612.9 140.8 623.1 140.7 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 622.8 140.8 Q 731.5 141.8 840.2 141.3 Q 850 141.1 849.8 150.9 Q 850 174 850.3 197.1 Q 850.1 207.3 839.8 206.9 Q 731.5 206.8 623.1 207.4 Q 613.2 207 612.7 196.8 Q 612.6 174 612.8 150.9 Q 613.1 140.8 623.2 141.3 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="731.5" y="169" text-anchor="middle" font-size="13">Adaptive RAG：按难度路由</text>
+    <text class="sk-sub" x="731.5" y="188" text-anchor="middle" font-size="11.4">(简单直接答 / 中等查一次 / 困难多跳)</text>
+  </g>
 </svg>

@@ -1,83 +1,102 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1762.6649999999997 565.45" width="1762.6649999999997" height="565.45" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="DecisionMatrix" data-label="现代 AI 编程工具黄金选型法则">
-  <rect x="40" y="40" width="1682.6649999999997" height="485.45000000000005" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="40" width="1682.6649999999997" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">现代 AI 编程工具黄金选型法则</text>
-</g>
-<polyline class="edge" data-from="Q" data-to="PickCodex" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="最爱 GPT 的超强逻辑推理与生态" points="858.4848333333332,324.20833333333337 858.4848333333332,396.25 541.9534999999998,396.25 541.9534999999998,472.55" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Q" data-to="PickClaude" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="偏好 Claude 细腻的代码审美与超长文本" points="906.5264999999998,372.25 906.5264999999998,472.55" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Q" data-to="PickCursor" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="偏好 xAI Grok 的极客敏捷与长推理" points="810.4431666666665,276.16666666666663 810.4431666666665,384.25 179.97399999999993,384.25 179.97399999999993,472.55" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Q" data-to="PickDeepSeek" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="追求 DeepSeek 极致性价比与开源自由" points="954.5681666666665,324.2083333333334 954.5681666666665,396.25 1198.4814999999999,396.25 1198.4814999999999,472.55" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Q" data-to="PickTrae" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="国内网络直连、追求极致福利与低成本" points="1002.6098333333332,276.1666666666667 1002.6098333333332,384.25 1535.2669999999998,384.25 1535.2669999999998,472.55" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="Q" data-to="PickCodex" data-label="最爱 GPT 的超强逻辑推理与生态">
-  <rect x="448.9534999999998" y="407.25" width="185.15800000000004" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="541.5324999999998" y="422.4" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">最爱 GPT 的超强逻辑推理与生态</text>
-</g>
-<g class="edge-label" data-from="Q" data-to="PickClaude" data-label="偏好 Claude 细腻的代码审美与超长文本">
-  <rect x="796.0264999999998" y="407.25" width="220.79800000000003" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="906.4254999999998" y="422.4" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">偏好 Claude 细腻的代码审美与超长文本</text>
-</g>
-<g class="edge-label" data-from="Q" data-to="PickCursor" data-label="偏好 xAI Grok 的极客敏捷与长推理">
-  <rect x="83.47399999999992" y="407.25" width="192.88000000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="179.91399999999993" y="422.4" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">偏好 xAI Grok 的极客敏捷与长推理</text>
-</g>
-<g class="edge-label" data-from="Q" data-to="PickDeepSeek" data-label="追求 DeepSeek 极致性价比与开源自由">
-  <rect x="1091.4814999999999" y="407.25" width="213.67000000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="1198.3165" y="422.4" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">追求 DeepSeek 极致性价比与开源自由</text>
-</g>
-<g class="edge-label" data-from="Q" data-to="PickTrae" data-label="国内网络直连、追求极致福利与低成本">
-  <rect x="1425.2669999999998" y="407.25" width="219.61" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="1535.072" y="422.4" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">国内网络直连、追求极致福利与低成本</text>
-</g>
-<g class="node" data-id="Q" data-label="你的核心需求与模型偏好是什么？" data-shape="diamond">
-  <polygon points="906.5264999999998,84 1050.6515,228.125 906.5264999999998,372.25 762.4014999999998,228.125" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="906.5264999999998" y="228.125" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">你的核心需求与模型偏好是什么？</text>
-</g>
-<g class="node" data-id="PickCodex" data-label="👉 选 OpenAI Codex (GPT-5.6 Sol/Terra/Luna，已并入 ChatGPT)" data-shape="rectangle">
-  <rect x="327.94799999999987" y="472.55" width="428.01099999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="541.9534999999998" y="491" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">👉 选 OpenAI Codex (GPT-5.6 Sol/Terra/Luna，已并入 ChatGPT)</text>
-</g>
-<g class="node" data-id="PickClaude" data-label="👉 选 Claude Code (Opus 5 / Fable 5)" data-shape="rectangle">
-  <rect x="779.9589999999998" y="472.55" width="253.13499999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="906.5264999999998" y="491" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">👉 选 Claude Code (Opus 5 / Fable 5)</text>
-</g>
-<g class="node" data-id="PickCursor" data-label="👉 选 Cursor / Grok Build (Grok 4.x)" data-shape="rectangle">
-  <rect x="56" y="472.55" width="247.94799999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="179.974" y="491" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">👉 选 Cursor / Grok Build (Grok 4.x)</text>
-</g>
-<g class="node" data-id="PickDeepSeek" data-label="👉 选 OpenCode / Hermes (DeepSeek V4)" data-shape="rectangle">
-  <rect x="1057.0939999999998" y="472.55" width="282.775" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="1198.4814999999999" y="491" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">👉 选 OpenCode / Hermes (DeepSeek V4)</text>
-</g>
-<g class="node" data-id="PickTrae" data-label="👉 选 字节 Trae (每日免费额度，首月低至2.5折)" data-shape="rectangle">
-  <rect x="1363.869" y="472.55" width="342.796" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="1535.2669999999998" y="491" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">👉 选 字节 Trae (每日免费额度，首月低至2.5折)</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2343 349" width="2343" height="349" role="img" aria-label="01-diagram-03.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="2343" height="349" fill="#FCF9F2" />
+  <rect width="2343" height="349" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="2327" height="333" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="DecisionMatrix">
+  <path d="M 56.1 52 Q 1168.5 52.6 2281.2 52.2 Q 2295.3 51.9 2294.7 65.8 Q 2295.6 176.5 2294.7 287 Q 2295.1 300.9 2281.1 301 Q 1168.5 301.8 56.2 300.9 Q 42.2 300.8 42.1 287.3 Q 42.7 176.5 42.3 66.3 Q 42.2 51.8 56.2 52.2 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 56.1 52 Q 1168.5 52.6 2281.2 52.2 Q 2295.3 51.9 2294.7 65.8 Q 2295.6 176.5 2294.7 287 Q 2295.1 300.9 2281.1 301 Q 1168.5 301.8 56.2 300.9 Q 42.2 300.8 42.1 287.3 Q 42.7 176.5 42.3 66.3 Q 42.2 51.8 56.2 52.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 1168.5 160 Q 1168.7 170.2 1168.5 181 Q 1168.5 193 1156.5 193 Q 741.5 192.7 314.5 193 Q 302.5 193 302.5 205 Q 302.5 211.9 302.5 230" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 297.6 221.5 L 302.5 230 L 307.4 221.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1168.5 160 Q 1168.3 170.6 1168.5 181 Q 1168.5 193 1156.5 193 Q 996 193 823.5 193 Q 811.5 193 811.5 205 Q 811.5 211.7 811.5 230" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 806.6 221.5 L 811.5 230 L 816.4 221.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1168.5 160 Q 1168.8 170.5 1168.5 181 Q 1168.5 193 1180.5 193 Q 1189.9 192.9 1210.5 193 Q 1222.5 193 1222.5 205 Q 1222.1 211.7 1222.5 230" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1217.6 221.5 L 1222.5 230 L 1227.4 221.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1168.5 160 Q 1168.8 170.1 1168.5 181 Q 1168.5 193 1180.5 193 Q 1400.8 193.2 1633.5 193 Q 1645.5 193 1645.5 205 Q 1645.4 211.4 1645.5 230" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1640.6 221.5 L 1645.5 230 L 1650.4 221.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1168.5 160 Q 1168.4 170.7 1168.5 181 Q 1168.5 193 1180.5 193 Q 1628.3 193.1 2088.5 193 Q 2100.5 193 2100.5 205 Q 2100.3 211.1 2100.5 230" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 2095.6 221.5 L 2100.5 230 L 2105.4 221.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="Q" data-shape="diamond">
+  <path d="M 1171.5 81 L 1335 122 L 1171.5 163 L 1008 122 Z" fill="#c7d2dd" stroke="#c7d2dd" stroke-width="6" stroke-linejoin="round" />
+  <path d="M 1169.2 78 Q 1250.4 98.5 1331.9 118.8 Q 1250.7 139.5 1169.1 159.5 Q 1087.5 138.8 1004.4 118.8 Q 1087.5 97.8 1169.2 78 Z" fill="#eef4fa" stroke="#365d87" stroke-width="1.9" stroke-linejoin="round" />
+  <path d="M 1169.1 78.1 Q 1250.1 97.8 1331.9 118.5 Q 1250.1 138.8 1169.2 159.1 Q 1087.1 137.8 1005 118.4 Q 1087.6 97.8 1169.1 78.1 Z" fill="none" stroke="#365d87" stroke-width="0.9" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1168.5" y="123.5" text-anchor="middle" font-size="13">你的核心需求与模型偏好是什么？</text>
+  </g>
+  <g class="node" data-id="PickCodex" data-shape="rectangle">
+  <rect x="68" y="238" width="477" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 74.1 234.1 Q 302.5 233.9 530.8 233.8 Q 541.1 233.9 541 244.1 Q 540.5 257.5 540.7 271 Q 540.9 280.9 531 281.2 Q 302.5 281.1 74.2 281.2 Q 63.8 280.8 64.2 271.1 Q 63.8 257.5 64.1 244.1 Q 64 234 74.2 233.9 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="237" width="457" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74.1 234.1 Q 302.5 233.9 530.8 233.8 Q 541.1 233.9 541 244.1 Q 540.5 257.5 540.7 271 Q 540.9 280.9 531 281.2 Q 302.5 281.1 74.2 281.2 Q 63.8 280.8 64.2 271.1 Q 63.8 257.5 64.1 244.1 Q 64 234 74.2 233.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.8 234.2 Q 302.5 234.1 531.1 234 Q 541 234.1 540.6 244.2 Q 541.3 257.5 541 270.8 Q 540.7 281 531 281.4 Q 302.5 280.5 73.9 281 Q 63.9 280.9 64 271 Q 63.8 257.5 64.3 243.7 Q 64.1 234.3 73.9 234.1 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="302.5" y="262" text-anchor="middle" font-size="13">👉 选 OpenAI Codex (GPT-5.6 Sol/Terra/Luna，已并入 ChatGPT)</text>
+  </g>
+  <g class="node" data-id="PickClaude" data-shape="rectangle">
+  <rect x="675" y="238" width="281" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 681 234.2 Q 811.5 233.8 942.1 234.3 Q 952.2 234.1 952.3 244 Q 951.7 257.5 952.2 271.2 Q 952.1 281.1 942.1 280.9 Q 811.5 280.5 680.8 281.2 Q 671.2 280.9 670.8 270.8 Q 671 257.5 671 244.2 Q 670.8 234.2 681 234.2 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="681" y="237" width="261" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 681 234.2 Q 811.5 233.8 942.1 234.3 Q 952.2 234.1 952.3 244 Q 951.7 257.5 952.2 271.2 Q 952.1 281.1 942.1 280.9 Q 811.5 280.5 680.8 281.2 Q 671.2 280.9 670.8 270.8 Q 671 257.5 671 244.2 Q 670.8 234.2 681 234.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 680.8 234.3 Q 811.5 233.7 942 233.9 Q 952.2 234 951.6 244.2 Q 951.9 257.5 951.9 271 Q 952.3 281.1 941.7 280.7 Q 811.5 281.6 680.9 280.8 Q 670.7 281.1 671 271 Q 670.9 257.5 671 244.1 Q 670.8 233.8 680.8 234.1 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="811.5" y="262" text-anchor="middle" font-size="13">👉 选 Claude Code (Opus 5 / Fable 5)</text>
+  </g>
+  <g class="node" data-id="PickCursor" data-shape="rectangle">
+  <rect x="1086" y="238" width="281" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 1092 233.9 Q 1222.5 234.3 1353 234.1 Q 1363.1 233.9 1362.8 243.9 Q 1363.1 257.5 1363 271 Q 1363.2 281.2 1353.1 281.1 Q 1222.5 280.6 1092.2 280.9 Q 1081.7 280.9 1081.9 270.8 Q 1081.8 257.5 1082 244.1 Q 1082.2 234 1092.1 234.2 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="1092" y="237" width="261" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 1092 233.9 Q 1222.5 234.3 1353 234.1 Q 1363.1 233.9 1362.8 243.9 Q 1363.1 257.5 1363 271 Q 1363.2 281.2 1353.1 281.1 Q 1222.5 280.6 1092.2 280.9 Q 1081.7 280.9 1081.9 270.8 Q 1081.8 257.5 1082 244.1 Q 1082.2 234 1092.1 234.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1092.1 233.9 Q 1222.5 234.7 1352.7 234.3 Q 1363 233.7 1363.2 243.9 Q 1363.3 257.5 1362.9 271.2 Q 1362.9 280.9 1353 281.3 Q 1222.5 280.6 1092.1 280.8 Q 1081.8 281.1 1082.4 271 Q 1081.6 257.5 1082.4 244 Q 1082.2 234.3 1091.9 234 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1222.5" y="262" text-anchor="middle" font-size="13">👉 选 Cursor / Grok Build (Grok 4.x)</text>
+  </g>
+  <g class="node" data-id="PickDeepSeek" data-shape="rectangle">
+  <rect x="1497" y="238" width="305" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 1503 234.3 Q 1645.5 233.8 1787.9 234.1 Q 1798 234.1 1797.9 244.2 Q 1798 257.5 1798 270.9 Q 1798.2 280.8 1788.2 280.9 Q 1645.5 280.8 1503.2 280.7 Q 1493.2 281.2 1493.2 270.7 Q 1492.6 257.5 1493.1 244.2 Q 1492.8 233.9 1502.7 234.1 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="1503" y="237" width="285" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 1503 234.3 Q 1645.5 233.8 1787.9 234.1 Q 1798 234.1 1797.9 244.2 Q 1798 257.5 1798 270.9 Q 1798.2 280.8 1788.2 280.9 Q 1645.5 280.8 1503.2 280.7 Q 1493.2 281.2 1493.2 270.7 Q 1492.6 257.5 1493.1 244.2 Q 1492.8 233.9 1502.7 234.1 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1503.1 233.8 Q 1645.5 233.8 1787.9 233.8 Q 1798.3 233.9 1798 244.1 Q 1797.3 257.5 1798 271.2 Q 1797.8 280.9 1787.7 281 Q 1645.5 281.3 1503 280.6 Q 1492.9 280.7 1492.8 270.7 Q 1493.3 257.5 1492.8 244.3 Q 1493.3 234.3 1503.1 233.7 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1645.5" y="262" text-anchor="middle" font-size="13">👉 选 OpenCode / Hermes (DeepSeek V4)</text>
+  </g>
+  <g class="node" data-id="PickTrae" data-shape="rectangle">
+  <rect x="1932" y="238" width="345" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 1937.9 234.3 Q 2100.5 234.3 2263 233.7 Q 2273.2 233.9 2273.2 244.3 Q 2272.8 257.5 2273 271.2 Q 2273 281.2 2263.2 280.9 Q 2100.5 280.9 1937.8 281.1 Q 1928.3 280.9 1928 271.1 Q 1927.9 257.5 1928.2 244 Q 1927.8 234.1 1937.7 233.8 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="1938" y="237" width="325" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 1937.9 234.3 Q 2100.5 234.3 2263 233.7 Q 2273.2 233.9 2273.2 244.3 Q 2272.8 257.5 2273 271.2 Q 2273 281.2 2263.2 280.9 Q 2100.5 280.9 1937.8 281.1 Q 1928.3 280.9 1928 271.1 Q 1927.9 257.5 1928.2 244 Q 1927.8 234.1 1937.7 233.8 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1937.8 234.3 Q 2100.5 233.5 2263.3 233.7 Q 2272.9 234.3 2273.2 243.8 Q 2272.8 257.5 2272.7 271.2 Q 2272.9 280.8 2262.7 280.8 Q 2100.5 280.8 1937.9 281.4 Q 1928 281.2 1927.9 271.2 Q 1927.9 257.5 1927.8 244.1 Q 1928.1 234.3 1937.8 233.7 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="2100.5" y="262" text-anchor="middle" font-size="13">👉 选 字节 Trae (每日免费额度，首月低至2.5折)</text>
+  </g>
+  <g class="subgraph-tape" data-id="DecisionMatrix">
+    <rect x="60" y="41" width="219.3" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="219.3" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="167.6" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">现代 AI 编程工具黄金选型法则</text>
+  </g>
+  <g class="edge-label">
+    <rect x="640.3" y="182" width="190.5" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="735.5" y="197" text-anchor="middle" font-size="11.4">最爱 GPT 的超强逻辑推理与生态</text>
+  </g>
+  <g class="edge-label">
+    <rect x="875.9" y="182" width="228.2" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="990" y="197" text-anchor="middle" font-size="11.4">偏好 Claude 细腻的代码审美与超长文本</text>
+  </g>
+  <g class="edge-label">
+    <rect x="1091.6" y="207" width="207.9" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="1195.5" y="222" text-anchor="middle" font-size="11.4">偏好 xAI Grok 的极客敏捷与长推理</text>
+  </g>
+  <g class="edge-label">
+    <rect x="1296.3" y="182" width="221.3" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="1407" y="197" text-anchor="middle" font-size="11.4">追求 DeepSeek 极致性价比与开源自由</text>
+  </g>
+  <g class="edge-label">
+    <rect x="1524.8" y="182" width="219.4" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="1634.5" y="197" text-anchor="middle" font-size="11.4">国内网络直连、追求极致福利与低成本</text>
+  </g>
 </svg>

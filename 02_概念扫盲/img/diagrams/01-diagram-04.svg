@@ -1,82 +1,135 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 677.13 475" width="677.13" height="475" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="seq-arrow" markerWidth="8" markerHeight="5" refX="8" refY="2.5" orient="auto-start-reverse">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" />
-  </marker>
-  <marker id="seq-arrow-open" markerWidth="8" markerHeight="5" refX="8" refY="2.5" orient="auto-start-reverse">
-    <polyline points="0 0, 8 2.5, 0 5" fill="none" stroke="var(--_arrow)" stroke-width="1" />
-  </marker>
-</defs>
-<line class="lifeline" data-actor="A" x1="70" y1="70" x2="70" y2="445" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<line class="lifeline" data-actor="B" x1="210" y1="70" x2="210" y2="445" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<line class="lifeline" data-actor="C" x1="350" y1="70" x2="350" y2="445" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<line class="lifeline" data-actor="D" x1="490" y1="70" x2="490" y2="445" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<g class="message" data-from="A" data-to="B" data-label="打电话订机票：“帮我查下明天的票”" data-line-style="solid" data-arrow-head="filled" data-self="false">
-  <line x1="70" y1="90" x2="210" y2="90" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="140" y="80" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">打电话订机票：“帮我查下明天的票”</text>
-</g>
-<g class="message" data-from="A" data-to="A" data-label="举着手机干等 5 分钟（完全卡住，无法离开）" data-line-style="dashed" data-arrow-head="filled" data-self="true">
-  <polyline points="70,130 100,130 100,150 70,150" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
-  <text x="108" y="140" font-size="11" text-anchor="start" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">举着手机干等 5 分钟（完全卡住，无法离开）</text>
-</g>
-<g class="message" data-from="B" data-to="A" data-label="“查到了，给你出票”" data-line-style="solid" data-arrow-head="filled" data-self="false">
-  <line x1="210" y1="200" x2="70" y2="200" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="140" y="190" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">“查到了，给你出票”</text>
-</g>
-<g class="message" data-from="C" data-to="D" data-label="餐厅点餐扫码下单" data-line-style="solid" data-arrow-head="filled" data-self="false">
-  <line x1="350" y1="255" x2="490" y2="255" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="420" y="245" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">餐厅点餐扫码下单</text>
-</g>
-<g class="message" data-from="D" data-to="C" data-label="立刻返回：“已接单，你的排队号是 88”" data-line-style="solid" data-arrow-head="filled" data-self="false">
-  <line x1="490" y1="295" x2="350" y2="295" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="420" y="285" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">立刻返回：“已接单，你的排队号是 88”</text>
-</g>
-<g class="message" data-from="C" data-to="C" data-label="放心去隔壁买杯咖啡、看会手机（完全非阻塞）" data-line-style="dashed" data-arrow-head="filled" data-self="true">
-  <polyline points="350,335 380,335 380,355 350,355" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
-  <text x="388" y="345" font-size="11" text-anchor="start" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">放心去隔壁买杯咖啡、看会手机（完全非阻塞）</text>
-</g>
-<g class="message" data-from="D" data-to="C" data-label="手机弹窗推送通知：“您的 88 号餐品制作完成，请取餐！”" data-line-style="solid" data-arrow-head="filled" data-self="false">
-  <line x1="490" y1="405" x2="350" y2="405" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="420" y="395" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">手机弹窗推送通知：“您的 88 号餐品制作完成，请取餐！”</text>
-</g>
-<g class="note" data-position="over" data-actors="C,D">
-  <polygon points="282.435,208 551.565,208 557.565,214 557.565,231 282.435,231" fill="var(--bg)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <polygon points="551.565,208 557.565,214 551.565,214" fill="var(--_inner-stroke)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="420" y="219.5" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">【异步模式】：先拿凭证，各自忙碌，搞定通知</text>
-</g>
-<g class="actor" data-id="A" data-label="A" data-type="participant">
-  <rect x="30" y="30" width="80" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="70" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">A</text>
-</g>
-<g class="actor" data-id="B" data-label="B" data-type="participant">
-  <rect x="170" y="30" width="80" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="210" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">B</text>
-</g>
-<g class="actor" data-id="C" data-label="C" data-type="participant">
-  <rect x="310" y="30" width="80" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="350" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">C</text>
-</g>
-<g class="actor" data-id="D" data-label="D" data-type="participant">
-  <rect x="450" y="30" width="80" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="490" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">D</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 953 714" width="953" height="714" role="img" aria-label="01-diagram-04.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="953" height="714" fill="#FCF9F2" />
+  <rect width="953" height="714" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="937" height="698" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <path d="M 95.8 85.9 Q 95.8 120.1 95.9 154.3 Q 95.6 188.4 96.2 222.5 Q 95.8 256.6 95.8 290.8 Q 96.5 324.9 96 359 Q 96.2 393.1 96.1 427.3 Q 95.9 461.4 96 495.5 Q 95.5 529.6 95.7 563.8 Q 95.6 597.9 96 632" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <path d="M 351 86.1 Q 351.2 120.1 351 154.3 Q 351.2 188.4 350.7 222.5 Q 350.8 256.6 350.9 290.8 Q 350.4 324.9 350.6 359 Q 350.3 393.1 351 427.3 Q 351.4 461.4 350.7 495.5 Q 351.3 529.6 350.6 563.8 Q 351.1 597.9 351 632" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <path d="M 481 85.9 Q 481.4 120.1 481 154.3 Q 481.1 188.4 481 222.5 Q 481.3 256.6 480.6 290.8 Q 480.5 324.9 480.9 359 Q 480.3 393.1 480.5 427.3 Q 481.1 461.4 481.1 495.5 Q 480.7 529.6 480.6 563.8 Q 480.7 597.9 480.9 632" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <path d="M 856 85.9 Q 855.6 120.1 856.3 154.3 Q 856.7 188.4 856.3 222.5 Q 856.1 256.6 856.2 290.8 Q 856.6 324.9 856.3 359 Q 855.8 393.1 856.2 427.3 Q 855.9 461.4 856.3 495.5 Q 856.5 529.6 856.2 563.8 Q 856.7 597.9 856.2 632" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <g class="actor" data-id="A">
+  <rect x="52" y="38" width="96" height="48" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 58.3 34.2 Q 96 33.5 134.1 34.1 Q 143.9 34.2 143.9 44.1 Q 144.5 58 144.1 71.9 Q 144.2 82.2 134.1 82 Q 96 82.6 58.1 82 Q 48 82.2 47.7 71.9 Q 47.7 58 47.9 44.2 Q 48.2 33.8 58 33.8 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="58" y="37" width="76" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 58.3 34.2 Q 96 33.5 134.1 34.1 Q 143.9 34.2 143.9 44.1 Q 144.5 58 144.1 71.9 Q 144.2 82.2 134.1 82 Q 96 82.6 58.1 82 Q 48 82.2 47.7 71.9 Q 47.7 58 47.9 44.2 Q 48.2 33.8 58 33.8 Z" fill="none" stroke="#2B5B84" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 58 34.1 Q 96 33.3 134.2 33.7 Q 143.7 33.9 144.2 44 Q 144.5 58 144.2 71.8 Q 143.7 82.2 133.9 81.8 Q 96 81.5 58.3 82.4 Q 48.3 82.1 48.2 71.7 Q 48.5 58 48 43.8 Q 47.7 33.9 58.2 33.6 Z" fill="none" stroke="#2B5B84" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="96" y="63" text-anchor="middle" font-size="13.5">A</text>
+  </g>
+  <g class="actor-bottom" data-id="A">
+  <rect x="51" y="639" width="96" height="42" rx="9" ry="9" fill="#C3D9F0" />
+  <path d="M 57.2 635.8 Q 96 636.4 135 636.2 Q 144 635.9 144 645.2 Q 143.9 657 144.2 669 Q 144 677.8 135.2 678.1 Q 96 677.6 56.9 678 Q 48.2 677.8 48 669 Q 47.8 657 47.8 644.9 Q 48.2 636.2 56.8 635.8 Z" fill="#E3F0FC" stroke="none" />
+  <path d="M 57.2 635.8 Q 96 636.4 135 636.2 Q 144 635.9 144 645.2 Q 143.9 657 144.2 669 Q 144 677.8 135.2 678.1 Q 96 677.6 56.9 678 Q 48.2 677.8 48 669 Q 47.8 657 47.8 644.9 Q 48.2 636.2 56.8 635.8 Z" fill="none" stroke="#2B5B84" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 57.1 635.9 Q 96 636.3 134.7 636 Q 144 636 144 644.8 Q 143.7 657 143.6 669.3 Q 144 678.3 134.8 678 Q 96 678.5 57 677.7 Q 48 677.9 48.4 669.1 Q 47.5 657 48.3 645.3 Q 47.9 635.9 56.7 636.1 Z" fill="none" stroke="#2B5B84" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="96" y="661.5" text-anchor="middle" font-size="12.5">A</text>
+  </g>
+  <g class="actor" data-id="B">
+  <rect x="306.8" y="38" width="96" height="48" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 312.8 34.2 Q 350.8 33.6 388.7 34.3 Q 399 33.9 398.6 44.1 Q 398.6 58 398.5 72.2 Q 398.7 81.8 388.9 81.7 Q 350.8 82.1 312.9 81.9 Q 303 81.8 302.8 71.8 Q 302.8 58 303.1 44.1 Q 302.8 34.3 312.7 34 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="312.8" y="37" width="76" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 312.8 34.2 Q 350.8 33.6 388.7 34.3 Q 399 33.9 398.6 44.1 Q 398.6 58 398.5 72.2 Q 398.7 81.8 388.9 81.7 Q 350.8 82.1 312.9 81.9 Q 303 81.8 302.8 71.8 Q 302.8 58 303.1 44.1 Q 302.8 34.3 312.7 34 Z" fill="none" stroke="#246A5A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 313 34.1 Q 350.8 34.5 389.1 33.7 Q 399.1 34.3 399.1 43.9 Q 399.3 58 399.1 71.7 Q 398.8 82 388.7 81.7 Q 350.8 82.8 312.6 81.9 Q 303.1 81.7 302.7 72.1 Q 303.5 58 303.2 44.3 Q 302.8 33.9 313.1 33.8 Z" fill="none" stroke="#246A5A" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="350.8" y="63" text-anchor="middle" font-size="13.5">B</text>
+  </g>
+  <g class="actor-bottom" data-id="B">
+  <rect x="305.8" y="639" width="96" height="42" rx="9" ry="9" fill="#B7E0D1" />
+  <path d="M 311.7 636.1 Q 350.8 635.5 390.1 635.9 Q 398.8 635.9 398.7 644.8 Q 398.4 657 399 669.1 Q 399 678.1 390 678.2 Q 350.8 678 311.8 677.7 Q 303 678 302.6 669 Q 302.4 657 303.1 645 Q 302.8 636.2 311.7 636.2 Z" fill="#DFF3EC" stroke="none" />
+  <path d="M 311.7 636.1 Q 350.8 635.5 390.1 635.9 Q 398.8 635.9 398.7 644.8 Q 398.4 657 399 669.1 Q 399 678.1 390 678.2 Q 350.8 678 311.8 677.7 Q 303 678 302.6 669 Q 302.4 657 303.1 645 Q 302.8 636.2 311.7 636.2 Z" fill="none" stroke="#246A5A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 311.8 636.2 Q 350.8 636.6 389.7 636 Q 399.1 635.8 398.9 644.8 Q 398.3 657 398.8 668.8 Q 398.6 678.2 389.9 677.8 Q 350.8 678.4 312.2 678.2 Q 302.7 677.7 302.7 668.8 Q 303.4 657 303.1 644.9 Q 302.9 635.8 311.8 635.9 Z" fill="none" stroke="#246A5A" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="350.8" y="661.5" text-anchor="middle" font-size="12.5">B</text>
+  </g>
+  <g class="actor" data-id="C">
+  <rect x="436.8" y="38" width="96" height="48" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 442.7 34.1 Q 480.8 34.4 518.7 34.1 Q 528.9 34.2 528.5 44 Q 528.9 58 528.7 71.8 Q 528.6 82.2 519.1 81.8 Q 480.8 81.8 442.9 82 Q 433 82 432.8 71.8 Q 433.3 58 432.6 43.7 Q 432.7 34.1 442.7 34.1 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="442.8" y="37" width="76" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 442.7 34.1 Q 480.8 34.4 518.7 34.1 Q 528.9 34.2 528.5 44 Q 528.9 58 528.7 71.8 Q 528.6 82.2 519.1 81.8 Q 480.8 81.8 442.9 82 Q 433 82 432.8 71.8 Q 433.3 58 432.6 43.7 Q 432.7 34.1 442.7 34.1 Z" fill="none" stroke="#9C6A0F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 442.7 34.1 Q 480.8 34.2 518.8 33.8 Q 528.9 34.1 529.1 44.1 Q 529.4 58 529.1 72.3 Q 528.7 81.8 519.1 81.9 Q 480.8 82.4 442.9 81.9 Q 432.9 81.9 433.2 71.7 Q 433.4 58 433 43.8 Q 433 33.9 442.9 34.2 Z" fill="none" stroke="#9C6A0F" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="480.8" y="63" text-anchor="middle" font-size="13.5">C</text>
+  </g>
+  <g class="actor-bottom" data-id="C">
+  <rect x="435.8" y="639" width="96" height="42" rx="9" ry="9" fill="#F2DC9B" />
+  <path d="M 441.6 636.3 Q 480.8 635.7 519.7 636.3 Q 528.9 636.2 529.1 644.9 Q 529.3 657 528.6 669.1 Q 528.9 677.8 519.9 677.8 Q 480.8 678.3 442 677.8 Q 433 677.8 433 668.8 Q 433.3 657 432.8 644.9 Q 433 636 442.1 636 Z" fill="#FFF3CE" stroke="none" />
+  <path d="M 441.6 636.3 Q 480.8 635.7 519.7 636.3 Q 528.9 636.2 529.1 644.9 Q 529.3 657 528.6 669.1 Q 528.9 677.8 519.9 677.8 Q 480.8 678.3 442 677.8 Q 433 677.8 433 668.8 Q 433.3 657 432.8 644.9 Q 433 636 442.1 636 Z" fill="none" stroke="#9C6A0F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 441.6 635.9 Q 480.8 636.4 519.8 635.9 Q 528.5 636.1 529.2 644.8 Q 528.3 657 528.9 669.1 Q 529 678.2 519.6 678.3 Q 480.8 677.9 442 678.1 Q 432.7 678.1 433.1 669.1 Q 432.8 657 432.8 645.2 Q 432.6 636.2 441.6 635.7 Z" fill="none" stroke="#9C6A0F" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="480.8" y="661.5" text-anchor="middle" font-size="12.5">C</text>
+  </g>
+  <g class="actor" data-id="D">
+  <rect x="812.2" y="38" width="96" height="48" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 818 34 Q 856.2 33.8 894.3 33.7 Q 904 34.2 904.3 44.2 Q 904.3 58 904.4 71.9 Q 904 82.2 894.4 81.7 Q 856.2 82.2 818.1 82.2 Q 808.3 82.2 808.2 71.7 Q 808.3 58 808 44.1 Q 808.1 33.8 818.3 34 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="818.2" y="37" width="76" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 818 34 Q 856.2 33.8 894.3 33.7 Q 904 34.2 904.3 44.2 Q 904.3 58 904.4 71.9 Q 904 82.2 894.4 81.7 Q 856.2 82.2 818.1 82.2 Q 808.3 82.2 808.2 71.7 Q 808.3 58 808 44.1 Q 808.1 33.8 818.3 34 Z" fill="none" stroke="#5F4294" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 817.9 33.7 Q 856.2 33.3 894 33.8 Q 903.8 34 904.4 43.7 Q 903.7 58 904.3 71.8 Q 904.2 82 894.1 81.7 Q 856.2 82.1 817.9 81.7 Q 807.9 82.2 808 72.1 Q 807.7 58 808 43.9 Q 808.2 33.9 818.5 33.8 Z" fill="none" stroke="#5F4294" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="856.2" y="63" text-anchor="middle" font-size="13.5">D</text>
+  </g>
+  <g class="actor-bottom" data-id="D">
+  <rect x="811.2" y="639" width="96" height="42" rx="9" ry="9" fill="#D8C6F0" />
+  <path d="M 816.9 635.7 Q 856.2 635.6 895.1 635.9 Q 904.2 635.8 904.2 645 Q 904.6 657 904.2 668.9 Q 904.2 678.2 894.9 678 Q 856.2 677.5 817.2 678.3 Q 808.2 678.1 808.4 668.9 Q 807.9 657 808.4 645 Q 808.1 635.8 817 636.2 Z" fill="#EFE7FA" stroke="none" />
+  <path d="M 816.9 635.7 Q 856.2 635.6 895.1 635.9 Q 904.2 635.8 904.2 645 Q 904.6 657 904.2 668.9 Q 904.2 678.2 894.9 678 Q 856.2 677.5 817.2 678.3 Q 808.2 678.1 808.4 668.9 Q 807.9 657 808.4 645 Q 808.1 635.8 817 636.2 Z" fill="none" stroke="#5F4294" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 817.1 635.7 Q 856.2 636.7 895.4 635.7 Q 903.9 636.2 904.3 645 Q 904.5 657 903.8 668.9 Q 904.4 677.7 895.1 678 Q 856.2 677.8 817.3 678.2 Q 808.2 678.1 807.9 668.9 Q 807.7 657 808.4 644.7 Q 808.4 636.1 817.3 636 Z" fill="none" stroke="#5F4294" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="856.2" y="661.5" text-anchor="middle" font-size="12.5">D</text>
+  </g>
+  <path d="M 100 181.1 Q 124.6 180.9 149.2 180.9 Q 173.8 180.9 198.3 181.3 Q 222.9 181.6 247.5 181 Q 272.1 181.6 296.7 180.9 Q 321.3 181.3 345.8 180.9" fill="none" stroke="#2B5B84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 337.3 185.9 L 345.8 181 L 337.3 176.1" fill="none" stroke="#2B5B84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="102" y="155" width="241.8" height="22" rx="11" fill="#FFFDF8" stroke="#8aa5bb" stroke-width="1.15" />
+  <circle cx="114" cy="166" r="9.5" fill="#2B5B84" />
+  <text x="114" y="169.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+  <text class="sk-edge-lbl" x="232.9" y="170" text-anchor="middle" font-size="12">打电话订机票：“帮我查下明天的票”</text>
+  <path d="M 96 227 Q 110.1 227.2 124 227 Q 132 227 132 235 Q 131.8 235.8 132 245 Q 132 253 124 253 Q 116.1 253.1 100 253" fill="none" stroke="#5C6B7E" stroke-width="1.9" stroke-linecap="round" stroke-dasharray="6 4" />
+  <path d="M 106.5 248.7 L 99 253 L 106.5 257.4" fill="none" stroke="#5C6B7E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="142" y="227" width="263.1" height="24" rx="6" fill="#FFFFFF" stroke="#5C6B7E" stroke-width="1.1" opacity="0.96" />
+  <text class="sk-edge-lbl" x="273.5" y="243" text-anchor="middle" font-size="11.8">举着手机干等 5 分钟（完全卡住，无法离开）</text>
+  <circle cx="132" cy="240" r="9.5" fill="#2B5B84" stroke="#FCF9F2" stroke-width="1.5" />
+  <text x="132" y="243.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+  <path d="M 346.9 291 Q 322.3 290.9 297.7 290.9 Q 273.1 290.4 248.5 290.8 Q 223.9 290.8 199.3 291 Q 174.8 291 150.2 291.1 Q 125.6 290.3 101 291.1" fill="none" stroke="#246A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 109.5 286.1 L 101 291 L 109.5 295.9" fill="none" stroke="#246A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="146.3" y="265" width="155.3" height="22" rx="11" fill="#FFFDF8" stroke="#87ada4" stroke-width="1.15" />
+  <circle cx="158.3" cy="276" r="9.5" fill="#246A5A" />
+  <text x="158.3" y="279.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+  <text class="sk-edge-lbl" x="233.9" y="280" text-anchor="middle" font-size="12">“查到了，给你出票”</text>
+  <path d="M 485 403.9 Q 507.7 403.7 530.6 403.9 Q 553.5 403.4 576.4 404 Q 599.3 404.4 622.2 404.1 Q 645.1 403.8 668 404.1 Q 690.9 404.7 713.8 403.9 Q 736.7 403.9 759.6 404 Q 782.5 404.3 805.4 404.1 Q 828.3 403.6 851.2 404" fill="none" stroke="#9C6A0F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 842.7 408.9 L 851.2 404 L 842.7 399.1" fill="none" stroke="#9C6A0F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="597.1" y="378" width="141.9" height="22" rx="11" fill="#FFFDF8" stroke="#c9ad7b" stroke-width="1.15" />
+  <circle cx="609.1" cy="389" r="9.5" fill="#9C6A0F" />
+  <text x="609.1" y="392.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">4</text>
+  <text class="sk-edge-lbl" x="678" y="393" text-anchor="middle" font-size="12">餐厅点餐扫码下单</text>
+  <path d="M 852.3 456 Q 829.3 455.6 806.4 455.8 Q 783.5 456.3 760.6 456.2 Q 737.7 456.3 714.8 455.8 Q 691.9 455.7 669 456.3 Q 646.1 455.9 623.2 456 Q 600.3 456.4 577.4 456.2 Q 554.5 456 531.6 456.1 Q 508.7 456.1 485.8 455.8" fill="none" stroke="#5F4294" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 494.3 451.1 L 485.8 456 L 494.3 460.9" fill="none" stroke="#5F4294" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="539.1" y="430" width="259.8" height="22" rx="11" fill="#FFFDF8" stroke="#a797c4" stroke-width="1.15" />
+  <circle cx="551.1" cy="441" r="9.5" fill="#5F4294" />
+  <text x="551.1" y="444.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">5</text>
+  <text class="sk-edge-lbl" x="679" y="445" text-anchor="middle" font-size="12">立刻返回：“已接单，你的排队号是 88”</text>
+  <path d="M 480.8 502 Q 494.9 502.2 508.8 502 Q 516.8 502 516.8 510 Q 516.6 511 516.8 520 Q 516.8 528 508.8 528 Q 500.6 527.7 484.8 528" fill="none" stroke="#5C6B7E" stroke-width="1.9" stroke-linecap="round" stroke-dasharray="6 4" />
+  <path d="M 491.3 523.7 L 483.8 528 L 491.3 532.4" fill="none" stroke="#5C6B7E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="526.8" y="502" width="273.2" height="24" rx="6" fill="#FFFFFF" stroke="#5C6B7E" stroke-width="1.1" opacity="0.96" />
+  <text class="sk-edge-lbl" x="663.5" y="518" text-anchor="middle" font-size="11.8">放心去隔壁买杯咖啡、看会手机（完全非阻塞）</text>
+  <circle cx="516.8" cy="515" r="9.5" fill="#9C6A0F" stroke="#FCF9F2" stroke-width="1.5" />
+  <text x="516.8" y="518.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">6</text>
+  <path d="M 852.2 566.2 Q 829.3 566.4 806.4 566.1 Q 783.5 566.6 760.6 565.9 Q 737.7 565.3 714.8 565.8 Q 691.9 566.1 669 565.9 Q 646.1 565.5 623.2 566.2 Q 600.3 566.4 577.4 565.8 Q 554.5 565.4 531.6 565.7 Q 508.7 566.7 485.8 566.1" fill="none" stroke="#5F4294" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 494.3 561.1 L 485.8 566 L 494.3 570.9" fill="none" stroke="#5F4294" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="487.8" y="540" width="362.3" height="22" rx="11" fill="#FFFDF8" stroke="#a797c4" stroke-width="1.15" />
+  <circle cx="499.8" cy="551" r="9.5" fill="#5F4294" />
+  <text x="499.8" y="554.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">7</text>
+  <text class="sk-edge-lbl" x="679" y="555" text-anchor="middle" font-size="12">手机弹窗推送通知：“您的 88 号餐品制作完成，请取餐！”</text>
+  <g class="seq-note">
+  <rect x="82.8" y="111" width="287.2" height="39" rx="8" ry="8" fill="#EFDDA0" />
+  <path d="M 87.8 107.9 Q 223.4 108.3 358.9 108.3 Q 367.3 108.2 367.2 116 Q 366.9 127.5 366.9 139 Q 367.2 147.1 358.9 147.1 Q 223.4 147.5 88.1 146.7 Q 79.7 146.7 79.8 139.2 Q 79.6 127.5 79.5 116 Q 79.8 108.1 87.6 108.2 Z" fill="#FFF7D1" stroke="none" />
+  <path d="M 87.8 107.9 Q 223.4 108.3 358.9 108.3 Q 367.3 108.2 367.2 116 Q 366.9 127.5 366.9 139 Q 367.2 147.1 358.9 147.1 Q 223.4 147.5 88.1 146.7 Q 79.7 146.7 79.8 139.2 Q 79.6 127.5 79.5 116 Q 79.8 108.1 87.6 108.2 Z" fill="none" stroke="#B07E15" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="223.4" y="128" text-anchor="middle" font-size="11.6" font-weight="500" fill="#6E4E0B">【同步模式】：必须死等结果，期间啥也不能干</text>
+  </g>
+  <g class="seq-note">
+  <rect x="527.9" y="334" width="287.2" height="39" rx="8" ry="8" fill="#EFDDA0" />
+  <path d="M 532.7 331 Q 668.5 330.4 804.2 331 Q 812 331 812.1 339.1 Q 812.1 350.5 812.3 362.1 Q 811.9 369.8 804 369.7 Q 668.5 370.1 532.7 369.9 Q 525.1 369.9 525.1 362 Q 524.7 350.5 524.6 339 Q 524.7 330.8 532.8 331.1 Z" fill="#FFF7D1" stroke="none" />
+  <path d="M 532.7 331 Q 668.5 330.4 804.2 331 Q 812 331 812.1 339.1 Q 812.1 350.5 812.3 362.1 Q 811.9 369.8 804 369.7 Q 668.5 370.1 532.7 369.9 Q 525.1 369.9 525.1 362 Q 524.7 350.5 524.6 339 Q 524.7 330.8 532.8 331.1 Z" fill="none" stroke="#B07E15" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="668.5" y="351" text-anchor="middle" font-size="11.6" font-weight="500" fill="#6E4E0B">【异步模式】：先拿凭证，各自忙碌，搞定通知</text>
+  </g>
 </svg>

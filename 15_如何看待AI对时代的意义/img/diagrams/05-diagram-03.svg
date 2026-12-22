@@ -1,59 +1,71 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 479.4 497.00000000000006" width="479.4" height="497.00000000000006" style="--bg:#282a36;--fg:#f8f8f2;--line:#6272a4;--accent:#bd93f9;--muted:#6272a4;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Principles" data-label="🛡️ AI 时代五条不变的红线心法">
-  <rect x="36" y="36" width="407.4" height="425.00000000000006" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="36" y="36" width="407.4" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="48" y="50" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">🛡️ AI 时代五条不变的红线心法</text>
-</g>
-<g class="node" data-id="P1" data-label="1. 违法的不碰
-(法律是最低底线，刑法/网安法/个保法/深合成规定)" data-shape="rectangle">
-  <rect x="63.11500000000001" y="157.8" width="371.69499999999994" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="248.96249999999998" y="184.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="248.96249999999998" dy="-3.9000000000000012">1. 违法的不碰</tspan><tspan x="248.96249999999998" dy="16.900000000000002">(法律是最低底线，刑法/网安法/个保法/深合成规定)</tspan></text>
-</g>
-<g class="node" data-id="P2" data-label="2. 害人的不碰
-(攻击他人系统、伤害他人身心的工具再强大也不用)" data-shape="rectangle">
-  <rect x="63.11500000000001" y="235.60000000000002" width="375.4" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="250.815" y="262.5" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="250.815" dy="-3.9000000000000012">2. 害人的不碰</tspan><tspan x="250.815" dy="16.900000000000002">(攻击他人系统、伤害他人身心的工具再强大也不用)</tspan></text>
-</g>
-<g class="node" data-id="P3" data-label="3. 骗人的不碰
-(造假、造谣、深度伪造误导，迟早反噬自己)" data-shape="rectangle">
-  <rect x="63.11500000000001" y="80" width="330.93999999999994" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="228.58499999999998" y="106.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="228.58499999999998" dy="-3.9000000000000012">3. 骗人的不碰</tspan><tspan x="228.58499999999998" dy="16.900000000000002">(造假、造谣、深度伪造误导，迟早反噬自己)</tspan></text>
-</g>
-<g class="node" data-id="P4" data-label="4. 让人上瘾/失控的不碰
-(成瘾设计、情感操纵，长期是双输)" data-shape="rectangle">
-  <rect x="103.87" y="313.40000000000003" width="271.65999999999997" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="239.7" y="340.3" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="239.7" dy="-3.9000000000000012">4. 让人上瘾/失控的不碰</tspan><tspan x="239.7" dy="16.900000000000002">(成瘾设计、情感操纵，长期是双输)</tspan></text>
-</g>
-<g class="node" data-id="P5" data-label="5. 拿不准时，先问、别先做
-(不确定是否越线，就是还没到该动手的时候)" data-shape="rectangle">
-  <rect x="63.11500000000001" y="391.20000000000005" width="330.93999999999994" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="228.58499999999998" y="418.1" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="228.58499999999998" dy="-3.9000000000000012">5. 拿不准时，先问、别先做</tspan><tspan x="228.58499999999998" dy="16.900000000000002">(不确定是否越线，就是还没到该动手的时候)</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 446 636" width="446" height="636" role="img" aria-label="05-diagram-03.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="446" height="636" fill="#FCF9F2" />
+  <rect width="446" height="636" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="430" height="620" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Principles">
+  <path d="M 56.2 52.1 Q 220 52.5 383.7 51.7 Q 398.2 51.9 398.2 65.7 Q 398.5 320 398.2 574.3 Q 397.8 588.3 384.1 588 Q 220 587.6 56.2 587.7 Q 41.9 587.8 41.7 573.8 Q 41.5 320 41.7 65.9 Q 41.7 52 56 52.3 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 56.2 52.1 Q 220 52.5 383.7 51.7 Q 398.2 51.9 398.2 65.7 Q 398.5 320 398.2 574.3 Q 397.8 588.3 384.1 588 Q 220 587.6 56.2 587.7 Q 41.9 587.8 41.7 573.8 Q 41.5 320 41.7 65.9 Q 41.7 52 56 52.3 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="node" data-id="P1" data-shape="rectangle">
+  <rect x="68" y="90" width="312" height="66" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 74 86.1 Q 220 86.1 365.9 86.3 Q 375.8 85.8 375.8 96.1 Q 376.5 119 375.7 141.8 Q 376.1 152.1 366.1 152.3 Q 220 152.3 73.9 152.3 Q 64 152.3 63.9 141.9 Q 64.1 119 64 96 Q 63.8 86.1 74.3 85.8 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="89" width="292" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74 86.1 Q 220 86.1 365.9 86.3 Q 375.8 85.8 375.8 96.1 Q 376.5 119 375.7 141.8 Q 376.1 152.1 366.1 152.3 Q 220 152.3 73.9 152.3 Q 64 152.3 63.9 141.9 Q 64.1 119 64 96 Q 63.8 86.1 74.3 85.8 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74 85.8 Q 220 85.6 366.1 85.6 Q 375.9 85.9 376.1 96.1 Q 376.3 119 375.9 142.3 Q 375.8 152.1 366 152.3 Q 220 151.4 74 152.1 Q 63.9 151.8 63.7 141.9 Q 64 119 63.7 96.1 Q 64.2 86 74.3 86.3 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="220" y="114" text-anchor="middle" font-size="13">1. 违法的不碰</text>
+    <text class="sk-sub" x="220" y="133" text-anchor="middle" font-size="11.4">(法律是最低底线，刑法/网安法/个保法/深合成规定)</text>
+  </g>
+  <g class="node" data-id="P2" data-shape="rectangle">
+  <rect x="68" y="194" width="305" height="66" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 74.1 189.9 Q 216.5 189.6 359 189.9 Q 368.8 190 369.2 200.2 Q 368.9 223 369.3 246.2 Q 368.9 256.2 358.9 256.2 Q 216.5 256.6 74.1 256.2 Q 63.8 255.8 63.8 246.2 Q 64.3 223 63.8 199.9 Q 63.9 190.2 73.9 190.2 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="193" width="285" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74.1 189.9 Q 216.5 189.6 359 189.9 Q 368.8 190 369.2 200.2 Q 368.9 223 369.3 246.2 Q 368.9 256.2 358.9 256.2 Q 216.5 256.6 74.1 256.2 Q 63.8 255.8 63.8 246.2 Q 64.3 223 63.8 199.9 Q 63.9 190.2 73.9 190.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.3 189.7 Q 216.5 190.6 359.1 189.6 Q 369.1 190.1 369.3 200.3 Q 368.6 223 369 245.9 Q 369 256 359 256.2 Q 216.5 256.7 74 256.1 Q 63.7 256.2 64 246.3 Q 63.8 223 63.7 199.9 Q 63.8 189.7 74.1 189.8 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="216.5" y="218" text-anchor="middle" font-size="13">2. 害人的不碰</text>
+    <text class="sk-sub" x="216.5" y="237" text-anchor="middle" font-size="11.4">(攻击他人系统、伤害他人身心的工具再强大也不用)</text>
+  </g>
+  <g class="node" data-id="P3" data-shape="rectangle">
+  <rect x="68" y="298" width="269" height="66" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 74 293.8 Q 198.5 294.3 323.1 294 Q 333.1 294 333.2 303.9 Q 332.7 327 332.8 349.7 Q 333.2 360.2 323 360.2 Q 198.5 360.4 74.1 360.2 Q 63.9 359.9 64.1 350 Q 63.9 327 63.8 304.1 Q 63.8 294.2 74 293.9 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="297" width="249" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74 293.8 Q 198.5 294.3 323.1 294 Q 333.1 294 333.2 303.9 Q 332.7 327 332.8 349.7 Q 333.2 360.2 323 360.2 Q 198.5 360.4 74.1 360.2 Q 63.9 359.9 64.1 350 Q 63.9 327 63.8 304.1 Q 63.8 294.2 74 293.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.2 294 Q 198.5 294.4 323 293.7 Q 332.9 294.2 333.2 304 Q 333.4 327 333 350.2 Q 332.7 359.9 323.3 360.1 Q 198.5 360.6 73.8 359.8 Q 63.8 360.3 63.9 350 Q 64.4 327 63.6 303.8 Q 64.2 293.9 74.1 294.3 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="198.5" y="322" text-anchor="middle" font-size="13">3. 骗人的不碰</text>
+    <text class="sk-sub" x="198.5" y="341" text-anchor="middle" font-size="11.4">(造假、造谣、深度伪造误导，迟早反噬自己)</text>
+  </g>
+  <g class="node" data-id="P4" data-shape="rectangle">
+  <rect x="68" y="402" width="222" height="66" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 73.9 397.8 Q 175 398.1 276.2 397.9 Q 286.2 398.1 286 408.2 Q 285.7 431 285.8 454.2 Q 286.1 463.8 276 463.7 Q 175 464.5 73.9 464.1 Q 64.1 463.9 64 454.3 Q 64.3 431 63.9 407.9 Q 64 398.2 74 397.9 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="401" width="202" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.9 397.8 Q 175 398.1 276.2 397.9 Q 286.2 398.1 286 408.2 Q 285.7 431 285.8 454.2 Q 286.1 463.8 276 463.7 Q 175 464.5 73.9 464.1 Q 64.1 463.9 64 454.3 Q 64.3 431 63.9 407.9 Q 64 398.2 74 397.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.1 398.3 Q 175 398.1 276.2 397.8 Q 286.1 398.2 285.6 408.1 Q 286.5 431 285.7 454.3 Q 285.8 464.2 276.2 464 Q 175 464.1 74.1 464 Q 63.8 464 63.9 453.8 Q 63.3 431 63.7 407.8 Q 63.7 398 73.8 398.1 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="175" y="426" text-anchor="middle" font-size="13">4. 让人上瘾/失控的不碰</text>
+    <text class="sk-sub" x="175" y="445" text-anchor="middle" font-size="11.4">(成瘾设计、情感操纵，长期是双输)</text>
+  </g>
+  <g class="node" data-id="P5" data-shape="rectangle">
+  <rect x="68" y="506" width="269" height="66" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 74 502.2 Q 198.5 501.4 323.1 501.9 Q 332.7 502 333 512.1 Q 332.8 535 333.2 558.1 Q 332.9 567.9 323.2 568.1 Q 198.5 568.3 73.8 568 Q 63.8 568.2 63.8 558 Q 63.4 535 64.1 512.2 Q 63.8 501.9 73.9 502.2 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="505" width="249" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74 502.2 Q 198.5 501.4 323.1 501.9 Q 332.7 502 333 512.1 Q 332.8 535 333.2 558.1 Q 332.9 567.9 323.2 568.1 Q 198.5 568.3 73.8 568 Q 63.8 568.2 63.8 558 Q 63.4 535 64.1 512.2 Q 63.8 501.9 73.9 502.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.9 501.8 Q 198.5 502.7 323 502.3 Q 333 501.9 332.8 512.3 Q 333.7 535 332.7 558.2 Q 332.9 568 323 568.2 Q 198.5 568.1 73.9 568 Q 63.7 568 63.8 558 Q 63.7 535 64.1 512.2 Q 64.2 501.7 74 501.8 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="198.5" y="530" text-anchor="middle" font-size="13">5. 拿不准时，先问、别先做</text>
+    <text class="sk-sub" x="198.5" y="549" text-anchor="middle" font-size="11.4">(不确定是否越线，就是还没到该动手的时候)</text>
+  </g>
+  <g class="subgraph-tape" data-id="Principles">
+    <rect x="60" y="41" width="235" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="235" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="175.5" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">🛡️ AI 时代五条不变的红线心法</text>
+  </g>
 </svg>

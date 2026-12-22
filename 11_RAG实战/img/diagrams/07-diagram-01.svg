@@ -1,84 +1,109 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 623.2859999999998 507.30000000000007" width="623.2859999999998" height="507.30000000000007" style="--bg:#1e1e2e;--fg:#cdd6f4;--line:#585b70;--accent:#cba6f7;--muted:#6c7086;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Fail" data-label="❌ 向量 RAG：孤岛便签，无法连接">
-  <rect x="36" y="36" width="248.82599999999994" height="282.70000000000005" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="36" y="36" width="248.82599999999994" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="48" y="50" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">❌ 向量 RAG：孤岛便签，无法连接</text>
-</g>
-<g class="subgraph" data-id="Ok" data-label="✅ 知识图谱：关系网一眼看穿">
-  <rect x="318.8259999999999" y="36" width="268.46" height="435.30000000000007" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="318.8259999999999" y="36" width="268.46" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="330.8259999999999" y="50" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">✅ 知识图谱：关系网一眼看穿</text>
-</g>
-<polyline class="edge" data-from="V1" data-to="V2" data-style="dotted" data-arrow-start="false" data-arrow-end="false" points="160.41299999999995,116.9 160.41299999999995,172.9" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" />
-<polyline class="edge" data-from="V2" data-to="V3" data-style="dotted" data-arrow-start="false" data-arrow-end="false" points="160.41299999999995,209.8 160.41299999999995,257.5" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" />
-<polyline class="edge" data-from="N1" data-to="N2" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="主导" points="455.6494999999999,116.9 455.6494999999999,257.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="N2" data-to="N3" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="弃用" points="434.70233333333323,294.40000000000003 434.70233333333323,298.1 388.03449999999987,298.1 388.03449999999987,418.40000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="N2" data-to="N4" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="迁移至" points="476.5966666666666,294.40000000000003 476.5966666666666,298.1 523.2644999999999,298.1 523.2644999999999,418.40000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="N1" data-to="N2" data-label="主导">
-  <rect x="434.64949999999993" y="167.9" width="41.41" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="455.3544999999999" y="183.05" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">主导</text>
-</g>
-<g class="edge-label" data-from="N2" data-to="N3" data-label="弃用">
-  <rect x="367.0344999999999" y="337.1" width="41.41" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="387.7394999999999" y="352.25" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">弃用</text>
-</g>
-<g class="edge-label" data-from="N2" data-to="N4" data-label="迁移至">
-  <rect x="496.2644999999999" y="337.1" width="53.29" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="522.9094999999999" y="352.25" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">迁移至</text>
-</g>
-<g class="node" data-id="V1" data-label="片段A: 张三主导支付重构" data-shape="rectangle">
-  <rect x="58.29849999999999" y="80" width="204.22899999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="160.41299999999995" y="98.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">片段A: 张三主导支付重构</text>
-</g>
-<g class="node" data-id="V2" data-label="片段B: 支付系统弃用 Oracle" data-shape="rectangle">
-  <rect x="52" y="172.9" width="216.82599999999994" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="160.41299999999995" y="191.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">片段B: 支付系统弃用 Oracle</text>
-</g>
-<g class="node" data-id="V3" data-label="片段C: 李四引入 TiDB" data-shape="rectangle">
-  <rect x="72.00699999999998" y="257.5" width="176.81199999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="160.41299999999995" y="275.95" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">片段C: 李四引入 TiDB</text>
-</g>
-<g class="node" data-id="N1" data-label="👤 张三" data-shape="rectangle">
-  <rect x="411.33299999999986" y="80" width="88.633" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="455.6494999999999" y="98.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">👤 张三</text>
-</g>
-<g class="node" data-id="N2" data-label="⚙️ 支付系统" data-shape="rectangle">
-  <rect x="392.8079999999999" y="257.5" width="125.68299999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="455.6494999999999" y="275.95" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">⚙️ 支付系统</text>
-</g>
-<g class="node" data-id="N3" data-label="🗄️ Oracle" data-shape="rectangle">
-  <rect x="334.8259999999999" y="418.40000000000003" width="106.41699999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="388.0344999999999" y="436.85" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">🗄️ Oracle</text>
-</g>
-<g class="node" data-id="N4" data-label="🗄️ TiDB" data-shape="rectangle">
-  <rect x="475.2429999999999" y="418.40000000000003" width="96.043" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="523.2644999999999" y="436.85" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">🗄️ TiDB</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1203 493" width="1203" height="493" role="img" aria-label="07-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="1203" height="493" fill="#FCF9F2" />
+  <rect width="1203" height="493" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="1187" height="477" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Fail">
+  <path d="M 55.7 52 Q 425.5 52 795.1 52 Q 809.1 52.2 809 65.8 Q 809.3 102.5 809.1 138.8 Q 808.8 153.2 795.1 152.9 Q 425.5 152.4 56 152.7 Q 42.2 152.9 41.7 138.9 Q 42.6 102.5 41.9 65.9 Q 41.9 51.9 55.7 52.1 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 55.7 52 Q 425.5 52 795.1 52 Q 809.1 52.2 809 65.8 Q 809.3 102.5 809.1 138.8 Q 808.8 153.2 795.1 152.9 Q 425.5 152.4 56 152.7 Q 42.2 152.9 41.7 138.9 Q 42.6 102.5 41.9 65.9 Q 41.9 51.9 55.7 52.1 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="Ok">
+  <path d="M 834.9 52.3 Q 988 51.9 1141 52 Q 1154.9 52.2 1155 66 Q 1154.6 248.5 1155.1 430.8 Q 1155.3 445.3 1140.9 444.9 Q 988 444.3 835 445.2 Q 820.9 444.9 820.9 431 Q 821.2 248.5 821.2 66.3 Q 821.1 51.8 835.1 52.3 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 834.9 52.3 Q 988 51.9 1141 52 Q 1154.9 52.2 1155 66 Q 1154.6 248.5 1155.1 430.8 Q 1155.3 445.3 1140.9 444.9 Q 988 444.3 835 445.2 Q 820.9 444.9 820.9 431 Q 821.2 248.5 821.2 66.3 Q 821.1 51.8 835.1 52.3 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 988 135 Q 988.1 189.6 988 245" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 983.1 236.5 L 988 245 L 992.9 236.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 988 298 Q 987.7 311.7 988 325 Q 988 337 976 337 Q 950.9 336.8 913 337 Q 901 337 901 349 Q 901.4 355.9 901 374" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 896.1 365.5 L 901 374 L 905.9 365.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 988 298 Q 987.7 311.5 988 325 Q 988 337 1000 337 Q 1027.1 336.8 1067 337 Q 1079 337 1079 349 Q 1079.3 355.2 1079 374" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1074.1 365.5 L 1079 374 L 1083.9 365.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="V1" data-shape="rectangle">
+  <rect x="68" y="90" width="197" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 73.8 86 Q 162.5 86 251 86.1 Q 260.8 86 260.8 96.3 Q 261.4 109.5 260.9 123.1 Q 261.3 133 251.2 133.1 Q 162.5 133.1 74.2 133 Q 64 133.2 63.9 122.8 Q 63.6 109.5 63.9 95.9 Q 64 86.1 74.2 86.2 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="89" width="177" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.8 86 Q 162.5 86 251 86.1 Q 260.8 86 260.8 96.3 Q 261.4 109.5 260.9 123.1 Q 261.3 133 251.2 133.1 Q 162.5 133.1 74.2 133 Q 64 133.2 63.9 122.8 Q 63.6 109.5 63.9 95.9 Q 64 86.1 74.2 86.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.2 86.3 Q 162.5 85.4 250.8 86.3 Q 261 86.1 261.2 95.9 Q 261 109.5 260.9 122.8 Q 260.9 133.1 250.7 132.8 Q 162.5 132.7 73.9 132.8 Q 64 132.9 63.6 122.8 Q 63.9 109.5 64.4 95.7 Q 64.1 86.3 73.7 86 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="162.5" y="114" text-anchor="middle" font-size="13">片段A: 张三主导支付重构</text>
+  </g>
+  <g class="node" data-id="V2" data-shape="rectangle">
+  <rect x="331" y="90" width="217" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 337.2 86 Q 435.5 86 533.9 85.9 Q 544.1 86.1 543.7 95.8 Q 544.1 109.5 543.9 123.1 Q 543.8 133.2 534 133.1 Q 435.5 132.9 336.9 133.2 Q 326.8 133.2 326.8 122.9 Q 327.4 109.5 327.3 96.2 Q 326.8 86 337 86.1 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="337" y="89" width="197" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 337.2 86 Q 435.5 86 533.9 85.9 Q 544.1 86.1 543.7 95.8 Q 544.1 109.5 543.9 123.1 Q 543.8 133.2 534 133.1 Q 435.5 132.9 336.9 133.2 Q 326.8 133.2 326.8 122.9 Q 327.4 109.5 327.3 96.2 Q 326.8 86 337 86.1 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 336.8 85.6 Q 435.5 85.7 534.3 85.7 Q 543.8 85.9 543.7 96.3 Q 544.6 109.5 543.7 122.7 Q 543.9 133 534.2 132.8 Q 435.5 132.2 336.9 133.3 Q 327.1 132.8 327.3 122.8 Q 327.1 109.5 327 95.9 Q 327.2 86 336.9 86 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="435.5" y="114" text-anchor="middle" font-size="13">片段B: 支付系统弃用 Oracle</text>
+  </g>
+  <g class="node" data-id="V3" data-shape="rectangle">
+  <rect x="614" y="90" width="177" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 620.1 86.2 Q 698.5 85.4 777 85.8 Q 787.2 86.1 786.8 95.8 Q 786.7 109.5 787 123.1 Q 787.2 132.8 777.1 133 Q 698.5 133.6 620.1 133.1 Q 610.2 132.8 609.8 123 Q 609.7 109.5 609.7 96.1 Q 610.1 85.8 619.9 86.3 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="620" y="89" width="157" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 620.1 86.2 Q 698.5 85.4 777 85.8 Q 787.2 86.1 786.8 95.8 Q 786.7 109.5 787 123.1 Q 787.2 132.8 777.1 133 Q 698.5 133.6 620.1 133.1 Q 610.2 132.8 609.8 123 Q 609.7 109.5 609.7 96.1 Q 610.1 85.8 619.9 86.3 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 620.3 85.8 Q 698.5 86.1 777 86.3 Q 786.8 86 787.3 96 Q 787 109.5 787 123.1 Q 787.2 132.9 777.2 133.2 Q 698.5 133.3 620.3 133.3 Q 609.9 132.9 610.4 122.7 Q 609.3 109.5 610.3 95.8 Q 610 85.9 620.3 86.1 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="698.5" y="114" text-anchor="middle" font-size="13">片段C: 李四引入 TiDB</text>
+  </g>
+  <g class="node" data-id="N1" data-shape="rectangle">
+  <rect x="938" y="90" width="108" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 944.3 86.1 Q 988 86.4 1032.2 86.1 Q 1042.2 86 1042 96 Q 1042.3 109.5 1041.7 122.8 Q 1041.8 132.8 1032.1 133 Q 988 133.6 944.2 133.2 Q 934 133.1 934.2 122.9 Q 933.8 109.5 933.9 95.7 Q 933.9 86.1 944.2 86 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="944" y="89" width="88" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 944.3 86.1 Q 988 86.4 1032.2 86.1 Q 1042.2 86 1042 96 Q 1042.3 109.5 1041.7 122.8 Q 1041.8 132.8 1032.1 133 Q 988 133.6 944.2 133.2 Q 934 133.1 934.2 122.9 Q 933.8 109.5 933.9 95.7 Q 933.9 86.1 944.2 86 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 944.2 86 Q 988 85.9 1032.1 86.1 Q 1041.7 85.8 1042 96.1 Q 1042.7 109.5 1042.1 122.9 Q 1042.2 133.3 1032.3 132.9 Q 988 133.4 943.7 133.1 Q 934.1 132.7 933.7 123.1 Q 933.5 109.5 933.7 95.8 Q 933.7 86 943.9 86.2 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="988" y="114" text-anchor="middle" font-size="13">👤 张三</text>
+  </g>
+  <g class="node" data-id="N2" data-shape="rectangle">
+  <rect x="928.5" y="253" width="127" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 934.6 249.2 Q 988 248.5 1041.5 248.9 Q 1051.4 249 1051.4 258.9 Q 1051.1 272.5 1051.8 286 Q 1051.5 296.2 1041.6 295.8 Q 988 296.3 934.5 296.3 Q 924.7 295.8 924.5 286.1 Q 925.1 272.5 924.4 259 Q 924.7 249.2 934.2 248.7 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="934.5" y="252" width="107" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 934.6 249.2 Q 988 248.5 1041.5 248.9 Q 1051.4 249 1051.4 258.9 Q 1051.1 272.5 1051.8 286 Q 1051.5 296.2 1041.6 295.8 Q 988 296.3 934.5 296.3 Q 924.7 295.8 924.5 286.1 Q 925.1 272.5 924.4 259 Q 924.7 249.2 934.2 248.7 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 934.6 249.4 Q 988 248.4 1041.4 248.8 Q 1051.7 248.8 1051.7 259 Q 1051.2 272.5 1051.3 285.8 Q 1051.5 296 1041.2 295.7 Q 988 296.3 934.4 296.3 Q 924.4 296.2 924.6 286 Q 923.9 272.5 924.7 259 Q 924.3 249.2 934.7 249 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="988" y="277" text-anchor="middle" font-size="13">⚙️ 支付系统</text>
+  </g>
+  <g class="node" data-id="N3" data-shape="rectangle">
+  <rect x="847" y="382" width="116" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 853 377.7 Q 901 378.1 948.9 377.9 Q 959 378.1 959.3 388.1 Q 958.8 401.5 958.9 414.8 Q 958.9 425 948.9 425.2 Q 901 425.4 853.2 424.8 Q 842.8 425.2 843 415.1 Q 843.3 401.5 842.7 388 Q 843 378.1 852.9 377.8 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="853" y="381" width="96" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 853 377.7 Q 901 378.1 948.9 377.9 Q 959 378.1 959.3 388.1 Q 958.8 401.5 958.9 414.8 Q 958.9 425 948.9 425.2 Q 901 425.4 853.2 424.8 Q 842.8 425.2 843 415.1 Q 843.3 401.5 842.7 388 Q 843 378.1 852.9 377.8 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 852.7 378.3 Q 901 377.6 949.3 378.1 Q 958.8 377.9 959.2 388.2 Q 959 401.5 958.6 414.9 Q 959 424.8 949.3 424.6 Q 901 425.3 853.2 424.6 Q 843.1 424.7 842.8 414.9 Q 843.7 401.5 843 387.7 Q 843.1 378.3 853.2 378.3 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="901" y="406" text-anchor="middle" font-size="13">🗄️ Oracle</text>
+  </g>
+  <g class="node" data-id="N4" data-shape="rectangle">
+  <rect x="1029" y="382" width="108" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 1035.1 377.9 Q 1079 378.4 1122.8 378.3 Q 1133.1 377.8 1132.9 388 Q 1133 401.5 1133 415 Q 1132.8 425.1 1122.8 425 Q 1079 425.1 1035.1 425.1 Q 1025.2 424.8 1025.3 414.9 Q 1024.7 401.5 1025.1 388.1 Q 1025.2 377.7 1035 378.1 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="1035" y="381" width="88" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 1035.1 377.9 Q 1079 378.4 1122.8 378.3 Q 1133.1 377.8 1132.9 388 Q 1133 401.5 1133 415 Q 1132.8 425.1 1122.8 425 Q 1079 425.1 1035.1 425.1 Q 1025.2 424.8 1025.3 414.9 Q 1024.7 401.5 1025.1 388.1 Q 1025.2 377.7 1035 378.1 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1035.2 377.6 Q 1079 377.5 1123 378.1 Q 1132.9 377.7 1133.1 388.2 Q 1133.3 401.5 1133.3 414.9 Q 1132.9 424.7 1123.2 425.2 Q 1079 424.4 1035.2 425.2 Q 1024.7 424.8 1025 415 Q 1024.7 401.5 1024.7 387.8 Q 1024.8 377.9 1034.9 378.3 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1079" y="406" text-anchor="middle" font-size="13">🗄️ TiDB</text>
+  </g>
+  <g class="subgraph-tape" data-id="Fail">
+    <rect x="60" y="41" width="243" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="243" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="179.5" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">❌ 向量 RAG：孤岛便签，无法连接</text>
+  </g>
+  <g class="subgraph-tape" data-id="Ok">
+    <rect x="839" y="41" width="211.8" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="837" y="39" width="211.8" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="942.9" y="55.8" text-anchor="middle" font-size="12.4" fill="#246A5A">✅ 知识图谱：关系网一眼看穿</text>
+  </g>
+  <g class="edge-label">
+    <rect x="967.2" y="179" width="41.7" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="988" y="194" text-anchor="middle" font-size="11.4">主导</text>
+  </g>
+  <g class="edge-label">
+    <rect x="923.7" y="326" width="41.7" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="944.5" y="341" text-anchor="middle" font-size="11.4">弃用</text>
+  </g>
+  <g class="edge-label">
+    <rect x="1006.7" y="326" width="53.5" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="1033.5" y="341" text-anchor="middle" font-size="11.4">迁移至</text>
+  </g>
 </svg>

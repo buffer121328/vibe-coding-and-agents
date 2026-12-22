@@ -13,7 +13,7 @@
 <!-- 图表源文件：img/diagrams/08-diagram-01.mmd；视觉风格：Linear 紫色科技感 -->
 <p align="center">
   <a href="img/diagrams/08-diagram-01.svg">
-    <img src="img/diagrams/08-diagram-01.svg" alt="💡 思路：三种“会思考”的 RAG 范式" width="760">
+    <img src="img/diagrams/08-diagram-01.svg" alt="💡 思路：三种“会思考”的 RAG 范式" width="898" style="max-width:100%;height:auto;">
   </a>
 </p>
 

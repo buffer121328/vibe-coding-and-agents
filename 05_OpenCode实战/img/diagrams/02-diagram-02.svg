@@ -1,113 +1,145 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 868.8780000000002 452.20000000000005" width="868.8780000000002" height="452.20000000000005" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<polyline class="edge" data-from="User" data-to="Orch" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="736.767,214.10000000000002 736.767,226.10000000000002 497.20300000000003,226.10000000000002 497.20300000000003,238.10000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Orch" data-to="Ora" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="遇到复杂架构/难点" points="322.3570000000001,238.10000000000002 322.3570000000001,226.10000000000002 94,226.10000000000002 94,181.8 118.68133333333344,181.8 118.68133333333344,135.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Orch" data-to="Lib" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="需要搜库/查文档" points="332.07066666666674,275 332.07066666666674,291.00000000000006 174.7500000000001,291.00000000000006 174.7500000000001,363.30000000000007 187.84183333333345,363.30000000000007 187.84183333333345,375.30000000000007" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Orch" data-to="Exp" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="需要摸清代码全貌" points="380.63900000000007,238.10000000000002 380.63900000000007,202.10000000000002 305.0900000000001,202.10000000000002 305.0900000000001,157.8 325.00233333333347,157.8 325.00233333333347,135.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Orch" data-to="Des" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="需要编写前端/测试 UI" points="438.92100000000005,238.10000000000002 438.92100000000005,202.10000000000002 521.71,202.10000000000002 521.71,157.8 546.3913333333335,157.8 546.3913333333335,76.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Orch" data-to="Fix" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="遇到报错/单测失败" points="409.78000000000003,275 409.78000000000003,303.00000000000006 381.4600000000001,303.00000000000006 381.4600000000001,363.30000000000007 403.9138333333334,363.30000000000007 403.9138333333334,375.30000000000007" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Ora" data-to="Orch" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="输出解题策略" points="174.16066666666677,135.8 174.16066666666677,169.8 200.16000000000008,169.8 200.16000000000008,214.10000000000002 351.49800000000005,214.10000000000002 351.49800000000005,238.10000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Lib" data-to="Orch" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="输出参考资料" points="252.21316666666678,375.30000000000007 252.21316666666678,363.30000000000007 275.0300000000001,363.30000000000007 275.0300000000001,303.00000000000006 370.92533333333336,303.00000000000006 370.92533333333336,275" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Exp" data-to="Orch" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="输出文件拓扑" points="389.86766666666676,135.8 389.86766666666676,157.8 409.7800000000001,157.8 409.7800000000001,238.10000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Des" data-to="Orch" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="输出设计方案" points="606.5636666666668,76.9 606.5636666666668,104.9 633.6560000000002,104.9 633.6560000000001,214.10000000000002 468.062,214.10000000000002 468.062,238.10000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Fix" data-to="Orch" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="输出修复补丁" points="455.44116666666673,375.30000000000007 455.44116666666673,363.30000000000007 487.6200000000001,363.30000000000007 487.6200000000001,303.00000000000006 448.6346666666667,303.00000000000006 448.6346666666667,275" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Orch" data-to="Result" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="487.4893333333334,275 487.4893333333334,287 654.5350000000001,287 654.5350000000001,299" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="Orch" data-to="Ora" data-label="遇到复杂架构/难点">
-  <rect x="36.00000000000001" y="188.8" width="115.66000000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="93.83000000000001" y="203.95000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">遇到复杂架构/难点</text>
-</g>
-<g class="edge-label" data-from="Orch" data-to="Lib" data-label="需要搜库/查文档">
-  <rect x="122.75000000000011" y="310.00000000000006" width="103.78000000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="174.64000000000013" y="325.15000000000003" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">需要搜库/查文档</text>
-</g>
-<g class="edge-label" data-from="Orch" data-to="Exp" data-label="需要摸清代码全貌">
-  <rect x="248.59000000000012" y="164.8" width="112.69000000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="304.9350000000001" y="179.95000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">需要摸清代码全貌</text>
-</g>
-<g class="edge-label" data-from="Orch" data-to="Des" data-label="需要编写前端/测试 UI">
-  <rect x="458.2100000000001" y="164.8" width="126.946" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="521.6830000000001" y="179.95000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">需要编写前端/测试 UI</text>
-</g>
-<g class="edge-label" data-from="Orch" data-to="Fix" data-label="遇到报错/单测失败">
-  <rect x="323.4600000000001" y="310.00000000000006" width="115.66000000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="381.2900000000001" y="325.15000000000003" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">遇到报错/单测失败</text>
-</g>
-<g class="edge-label" data-from="Ora" data-to="Orch" data-label="输出解题策略">
-  <rect x="155.66000000000008" y="176.8" width="88.93" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="200.12500000000009" y="191.95000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">输出解题策略</text>
-</g>
-<g class="edge-label" data-from="Lib" data-to="Orch" data-label="输出参考资料">
-  <rect x="230.53000000000011" y="310.00000000000006" width="88.93" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="274.9950000000001" y="325.15000000000003" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">输出参考资料</text>
-</g>
-<g class="edge-label" data-from="Exp" data-to="Orch" data-label="输出文件拓扑">
-  <rect x="365.2800000000001" y="164.8" width="88.93" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="409.7450000000001" y="179.95000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">输出文件拓扑</text>
-</g>
-<g class="edge-label" data-from="Des" data-to="Orch" data-label="输出设计方案">
-  <rect x="589.1560000000002" y="111.9" width="88.93" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="633.6210000000002" y="127.05000000000001" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">输出设计方案</text>
-</g>
-<g class="edge-label" data-from="Fix" data-to="Orch" data-label="输出修复补丁">
-  <rect x="443.1200000000001" y="310.00000000000006" width="88.93" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="487.58500000000015" y="325.15000000000003" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">输出修复补丁</text>
-</g>
-<g class="node" data-id="User" data-label="人类意图 (User Prompt)" data-shape="rectangle">
-  <rect x="644.6560000000001" y="177.2" width="184.22199999999998" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="736.767" y="195.64999999999998" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">人类意图 (User Prompt)</text>
-</g>
-<g class="node" data-id="Orch" data-label="🧙‍♂️ orchestrator (总指挥官)" data-shape="rectangle">
-  <rect x="293.21600000000007" y="238.10000000000002" width="233.128" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="409.7800000000001" y="256.55" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">🧙‍♂️ orchestrator (总指挥官)</text>
-</g>
-<g class="node" data-id="Ora" data-label="🔮 oracle (智囊顾问)" data-shape="rectangle">
-  <rect x="63.20200000000011" y="98.89999999999999" width="166.438" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="146.4210000000001" y="117.35" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">🔮 oracle (智囊顾问)</text>
-</g>
-<g class="node" data-id="Lib" data-label="📚 librarian (图书管理员)" data-shape="rectangle">
-  <rect x="123.47050000000013" y="375.30000000000007" width="193.11399999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="220.02750000000012" y="393.75000000000006" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">📚 librarian (图书管理员)</text>
-</g>
-<g class="node" data-id="Exp" data-label="🧭 explorer (代码探路者)" data-shape="rectangle">
-  <rect x="260.1370000000001" y="98.89999999999999" width="194.59599999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="357.4350000000001" y="117.35" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">🧭 explorer (代码探路者)</text>
-</g>
-<g class="node" data-id="Des" data-label="🎨 designer (UI 设计师)" data-shape="rectangle">
-  <rect x="486.2190000000001" y="40" width="180.517" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="576.4775000000001" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">🎨 designer (UI 设计师)</text>
-</g>
-<g class="node" data-id="Fix" data-label="🔧 fixer (修复专家)" data-shape="rectangle">
-  <rect x="352.38650000000007" y="375.30000000000007" width="154.582" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="429.67750000000007" y="393.75000000000006" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">🔧 fixer (修复专家)</text>
-</g>
-<g class="node" data-id="Result" data-label="交付最终代码与执行结果" data-shape="rectangle">
-  <rect x="552.0500000000002" y="299" width="204.96999999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="654.5350000000002" y="317.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">交付最终代码与执行结果</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1580 401" width="1580" height="401" role="img" aria-label="02-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="1580" height="401" fill="#FCF9F2" />
+  <rect width="1580" height="401" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="1564" height="385" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <path d="M 170.5 95 Q 170.5 132.9 170.5 171" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 165.6 162.5 L 170.5 171 L 175.4 162.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 170.5 224 Q 170.7 262.3 170.5 300" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 165.6 291.5 L 170.5 300 L 175.4 291.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 170.5 224 Q 170.4 237.2 170.5 251 Q 170.5 263 182.5 263 Q 307 263.4 444 263 Q 456 263 456 275 Q 455.8 281.6 456 300" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 451.1 291.5 L 456 300 L 460.9 291.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 170.5 224 Q 170.3 237.4 170.5 251 Q 170.5 263 182.5 263 Q 435.4 263 701 263 Q 713 263 713 275 Q 713.2 281.7 713 300" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 708.1 291.5 L 713 300 L 717.9 291.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 170.5 224 Q 170.4 237.2 170.5 251 Q 170.5 263 182.5 263 Q 562.3 263 954.5 263 Q 966.5 263 966.5 275 Q 966.9 281.4 966.5 300" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 961.6 291.5 L 966.5 300 L 971.4 291.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 170.5 224 Q 170.3 237.8 170.5 251 Q 170.5 263 182.5 263 Q 679.9 263.1 1189.5 263 Q 1201.5 263 1201.5 275 Q 1201.2 281.2 1201.5 300" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1196.6 291.5 L 1201.5 300 L 1206.4 291.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 255.5 327.5 Q 288 327.9 321 327.5 Q 333 327.5 333 315.5 Q 333.3 269.1 333 210.5 Q 333 198.5 321 198.5 Q 317.8 198.7 303 198.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 311.5 193.6 L 303 198.5 L 311.5 203.4" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 557 327.5 Q 580 327.7 603 327.5 Q 615 327.5 615 315.5 Q 615.1 269.2 615 210.5 Q 615 198.5 603 198.5 Q 458.9 198.7 303 198.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 311.5 193.6 L 303 198.5 L 311.5 203.4" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 813 327.5 Q 847.8 327.6 883 327.5 Q 895 327.5 895 315.5 Q 894.8 269 895 210.5 Q 895 198.5 883 198.5 Q 598.8 198.1 303 198.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 311.5 193.6 L 303 198.5 L 311.5 203.4" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1064 327.5 Q 1111.4 327.2 1158 327.5 Q 1170 327.5 1170 315.5 Q 1170.4 268.9 1170 210.5 Q 1170 198.5 1158 198.5 Q 736.7 198.8 303 198.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 311.5 193.6 L 303 198.5 L 311.5 203.4" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1283 327.5 Q 1341.8 327.6 1401 327.5 Q 1413 327.5 1413 315.5 Q 1412.9 269.1 1413 210.5 Q 1413 198.5 1401 198.5 Q 858.1 198.8 303 198.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 311.5 193.6 L 303 198.5 L 311.5 203.4" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 170.5 224 Q 170.5 237.2 170.5 251 Q 170.5 263 182.5 263 Q 797.2 263.1 1423.5 263 Q 1435.5 263 1435.5 275 Q 1435.7 281.1 1435.5 300" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1430.6 291.5 L 1435.5 300 L 1440.4 291.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="User" data-shape="rectangle">
+  <rect x="79" y="50" width="191" height="47" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 85.2 46.3 Q 170.5 46.4 255.9 45.7 Q 266.1 46.1 265.7 55.8 Q 266.3 69.5 266 82.8 Q 266.1 93 256.2 93.1 Q 170.5 93 85.2 93 Q 75 92.9 75.2 83.2 Q 75 69.5 74.8 55.9 Q 75.1 46.1 85.2 45.9 Z" fill="#eef4fa" stroke="none" />
+  <rect x="85" y="49" width="171" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 85.2 46.3 Q 170.5 46.4 255.9 45.7 Q 266.1 46.1 265.7 55.8 Q 266.3 69.5 266 82.8 Q 266.1 93 256.2 93.1 Q 170.5 93 85.2 93 Q 75 92.9 75.2 83.2 Q 75 69.5 74.8 55.9 Q 75.1 46.1 85.2 45.9 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 84.7 45.9 Q 170.5 45.9 256.3 45.9 Q 266.2 46 266.3 55.8 Q 266.7 69.5 265.8 82.8 Q 266.3 92.8 256.1 92.8 Q 170.5 92.2 84.7 92.9 Q 75.2 93 75 83 Q 75.5 69.5 74.9 55.8 Q 75.1 46.2 84.7 46.2 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="170.5" y="74" text-anchor="middle" font-size="13">人类意图 (User Prompt)</text>
+  </g>
+  <g class="node" data-id="Orch" data-shape="rectangle">
+  <rect x="46" y="179" width="257" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 52.3 174.8 Q 170.5 175.5 289 174.8 Q 299 175.1 298.9 185.2 Q 298.9 198.5 298.8 211.8 Q 298.8 222.1 288.8 221.8 Q 170.5 222.3 51.8 222.1 Q 42.2 222.2 41.8 211.8 Q 42.1 198.5 41.9 185.1 Q 42.1 174.9 52.1 174.9 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="52" y="178" width="237" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 52.3 174.8 Q 170.5 175.5 289 174.8 Q 299 175.1 298.9 185.2 Q 298.9 198.5 298.8 211.8 Q 298.8 222.1 288.8 221.8 Q 170.5 222.3 51.8 222.1 Q 42.2 222.2 41.8 211.8 Q 42.1 198.5 41.9 185.1 Q 42.1 174.9 52.1 174.9 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 51.8 175.1 Q 170.5 175.5 288.7 175.2 Q 298.9 175.2 299.2 185.3 Q 298.9 198.5 298.8 212.2 Q 298.8 221.9 289.2 222 Q 170.5 221.4 52.1 221.7 Q 41.8 221.9 41.9 211.8 Q 42.2 198.5 42 184.7 Q 41.8 174.7 51.9 174.8 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="170.5" y="203" text-anchor="middle" font-size="13">🧙‍♂️ orchestrator (总指挥官)</text>
+  </g>
+  <g class="node" data-id="Ora" data-shape="rectangle">
+  <rect x="89.5" y="308" width="170" height="47" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 95.4 304.2 Q 170.5 304.6 245.7 304.1 Q 255.3 304.2 255.7 314.3 Q 255.8 327.5 255.6 341.2 Q 255.7 351.2 245.8 350.8 Q 170.5 350.8 95.5 351.2 Q 85.6 350.8 85.4 341 Q 85.9 327.5 85.5 313.9 Q 85.3 304.3 95.7 304.1 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="95.5" y="307" width="150" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 95.4 304.2 Q 170.5 304.6 245.7 304.1 Q 255.3 304.2 255.7 314.3 Q 255.8 327.5 255.6 341.2 Q 255.7 351.2 245.8 350.8 Q 170.5 350.8 95.5 351.2 Q 85.6 350.8 85.4 341 Q 85.9 327.5 85.5 313.9 Q 85.3 304.3 95.7 304.1 Z" fill="none" stroke="#9C6A0F" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 95.8 303.8 Q 170.5 304.1 245.8 303.9 Q 255.6 303.8 255.5 314 Q 256 327.5 255.5 340.9 Q 255.8 350.9 245.6 351.1 Q 170.5 351 95.7 350.8 Q 85.4 350.9 85.2 341 Q 85.3 327.5 85.6 314.1 Q 85.8 303.9 95.7 303.9 Z" fill="none" stroke="#9C6A0F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="170.5" y="332" text-anchor="middle" font-size="13">🔮 oracle (智囊顾问)</text>
+  </g>
+  <g class="node" data-id="Lib" data-shape="rectangle">
+  <rect x="359" y="308" width="202" height="47" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 364.9 304.1 Q 456 304.1 547 303.8 Q 557.2 303.8 556.8 313.8 Q 557 327.5 557.1 341.1 Q 557 351.2 547.1 350.9 Q 456 351.2 364.8 351.2 Q 354.9 351.3 354.8 341 Q 354.8 327.5 355.1 314.2 Q 355.2 303.9 364.9 304.2 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="365" y="307" width="182" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 364.9 304.1 Q 456 304.1 547 303.8 Q 557.2 303.8 556.8 313.8 Q 557 327.5 557.1 341.1 Q 557 351.2 547.1 350.9 Q 456 351.2 364.8 351.2 Q 354.9 351.3 354.8 341 Q 354.8 327.5 355.1 314.2 Q 355.2 303.9 364.9 304.2 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 365.2 304.1 Q 456 304.3 547 304.4 Q 557.1 303.9 557.2 314.3 Q 556.3 327.5 556.9 341.1 Q 557 351 546.7 350.7 Q 456 350.7 365 350.7 Q 355.2 351.2 355.4 341 Q 354.4 327.5 355.2 314.2 Q 354.9 304.2 364.7 304.1 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="456" y="332" text-anchor="middle" font-size="13">📚 librarian (图书管理员)</text>
+  </g>
+  <g class="node" data-id="Exp" data-shape="rectangle">
+  <rect x="617" y="308" width="200" height="47" rx="10" ry="10" fill="#F2C5BB" />
+  <path d="M 623.1 303.9 Q 713 303.6 803.1 304.2 Q 813 304.2 812.9 313.8 Q 813 327.5 812.9 341.1 Q 812.8 350.9 803.2 351.3 Q 713 351.6 623.2 351 Q 612.8 351.3 613.1 340.8 Q 612.6 327.5 612.9 314 Q 613.2 304.1 623 303.9 Z" fill="#FDE6E1" stroke="none" />
+  <rect x="623" y="307" width="180" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 623.1 303.9 Q 713 303.6 803.1 304.2 Q 813 304.2 812.9 313.8 Q 813 327.5 812.9 341.1 Q 812.8 350.9 803.2 351.3 Q 713 351.6 623.2 351 Q 612.8 351.3 613.1 340.8 Q 612.6 327.5 612.9 314 Q 613.2 304.1 623 303.9 Z" fill="none" stroke="#A84232" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 623.2 303.6 Q 713 303.5 802.9 303.7 Q 812.7 303.7 812.8 313.8 Q 812.8 327.5 813.2 340.9 Q 813 351.2 802.9 350.7 Q 713 351.6 623.2 350.9 Q 612.7 351 612.8 341.2 Q 612.9 327.5 613.3 314.1 Q 612.7 304.1 622.8 304.2 Z" fill="none" stroke="#A84232" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="713" y="332" text-anchor="middle" font-size="13">🧭 explorer (代码探路者)</text>
+  </g>
+  <g class="node" data-id="Des" data-shape="rectangle">
+  <rect x="873" y="308" width="195" height="47" rx="10" ry="10" fill="#CFD7E2" />
+  <path d="M 878.9 303.9 Q 966.5 304.5 1054 303.8 Q 1064.2 304 1064 314 Q 1063.8 327.5 1064.3 341.2 Q 1064.1 351.3 1053.9 350.7 Q 966.5 351.4 879 351 Q 868.8 350.8 868.7 341.1 Q 869.3 327.5 868.7 314 Q 869.1 304 878.8 303.7 Z" fill="#EEF1F5" stroke="none" />
+  <rect x="879" y="307" width="175" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 878.9 303.9 Q 966.5 304.5 1054 303.8 Q 1064.2 304 1064 314 Q 1063.8 327.5 1064.3 341.2 Q 1064.1 351.3 1053.9 350.7 Q 966.5 351.4 879 351 Q 868.8 350.8 868.7 341.1 Q 869.3 327.5 868.7 314 Q 869.1 304 878.8 303.7 Z" fill="none" stroke="#475569" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 878.7 304.3 Q 966.5 303.4 1054.2 303.7 Q 1064.2 304.2 1064.1 313.7 Q 1064.5 327.5 1063.8 340.9 Q 1064.3 351.2 1054.2 350.6 Q 966.5 351.6 878.8 351.2 Q 869.1 351.2 868.9 340.9 Q 869.1 327.5 868.7 313.8 Q 868.8 303.8 878.8 304.1 Z" fill="none" stroke="#475569" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="966.5" y="332" text-anchor="middle" font-size="13">🎨 designer (UI 设计师)</text>
+  </g>
+  <g class="node" data-id="Fix" data-shape="rectangle">
+  <rect x="1124" y="308" width="163" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 1129.8 304 Q 1201.5 304.3 1272.8 304 Q 1282.8 304.1 1283.1 314.3 Q 1282.6 327.5 1283 340.8 Q 1282.8 351.1 1272.8 351.1 Q 1201.5 351.2 1130.1 351.1 Q 1120.2 351.3 1119.7 341.1 Q 1120.1 327.5 1119.9 313.8 Q 1119.8 304 1130.1 303.7 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="1130" y="307" width="143" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 1129.8 304 Q 1201.5 304.3 1272.8 304 Q 1282.8 304.1 1283.1 314.3 Q 1282.6 327.5 1283 340.8 Q 1282.8 351.1 1272.8 351.1 Q 1201.5 351.2 1130.1 351.1 Q 1120.2 351.3 1119.7 341.1 Q 1120.1 327.5 1119.9 313.8 Q 1119.8 304 1130.1 303.7 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1130.1 303.9 Q 1201.5 304.4 1272.7 304 Q 1283.3 303.7 1283.2 314 Q 1283.4 327.5 1283.2 340.7 Q 1283.2 351.1 1272.7 350.8 Q 1201.5 350.9 1129.9 350.6 Q 1119.7 351.2 1120 341.3 Q 1120 327.5 1119.9 313.8 Q 1120.3 304 1129.9 304 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1201.5" y="332" text-anchor="middle" font-size="13">🔧 fixer (修复专家)</text>
+  </g>
+  <g class="node" data-id="Result" data-shape="rectangle">
+  <rect x="1343" y="308" width="193" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 1349 304 Q 1435.5 303.8 1522.2 303.8 Q 1532.2 303.9 1532 314 Q 1531.8 327.5 1532.2 340.9 Q 1531.8 351 1522 351 Q 1435.5 351.1 1348.8 351.3 Q 1339.2 351.1 1339.1 341.2 Q 1339.4 327.5 1339.3 314.1 Q 1339.2 303.9 1349 303.8 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="1349" y="307" width="173" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 1349 304 Q 1435.5 303.8 1522.2 303.8 Q 1532.2 303.9 1532 314 Q 1531.8 327.5 1532.2 340.9 Q 1531.8 351 1522 351 Q 1435.5 351.1 1348.8 351.3 Q 1339.2 351.1 1339.1 341.2 Q 1339.4 327.5 1339.3 314.1 Q 1339.2 303.9 1349 303.8 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1348.8 303.8 Q 1435.5 304.2 1522.1 303.8 Q 1531.7 304 1532.3 314.1 Q 1531.5 327.5 1532.1 341 Q 1531.9 351.2 1521.9 351.3 Q 1435.5 350.6 1349.1 351.4 Q 1339 350.8 1338.9 341.1 Q 1339.4 327.5 1339.3 314.2 Q 1339.1 303.7 1348.8 304.1 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1435.5" y="332" text-anchor="middle" font-size="13">交付最终代码与执行结果</text>
+  </g>
+  <g class="edge-label">
+    <rect x="110.9" y="251" width="119.2" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="170.5" y="266" text-anchor="middle" font-size="11.4">遇到复杂架构/难点</text>
+  </g>
+  <g class="edge-label">
+    <rect x="259.6" y="252" width="107.4" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="313.3" y="267" text-anchor="middle" font-size="11.4">需要搜库/查文档</text>
+  </g>
+  <g class="edge-label">
+    <rect x="385.4" y="252" width="112.8" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="441.8" y="267" text-anchor="middle" font-size="11.4">需要摸清代码全貌</text>
+  </g>
+  <g class="edge-label">
+    <rect x="499.4" y="277" width="138.3" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="568.5" y="292" text-anchor="middle" font-size="11.4">需要编写前端/测试 UI</text>
+  </g>
+  <g class="edge-label">
+    <rect x="626.4" y="252" width="119.2" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="686" y="267" text-anchor="middle" font-size="11.4">遇到报错/单测失败</text>
+  </g>
+  <g class="edge-label">
+    <rect x="288.5" y="277" width="89.1" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="333" y="292" text-anchor="middle" font-size="11.4">输出解题策略</text>
+  </g>
+  <g class="edge-label">
+    <rect x="414.5" y="187.5" width="89.1" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="459" y="202.5" text-anchor="middle" font-size="11.4">输出参考资料</text>
+  </g>
+  <g class="edge-label">
+    <rect x="554.5" y="187.5" width="89.1" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="599" y="202.5" text-anchor="middle" font-size="11.4">输出文件拓扑</text>
+  </g>
+  <g class="edge-label">
+    <rect x="692" y="187.5" width="89.1" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="736.5" y="202.5" text-anchor="middle" font-size="11.4">输出设计方案</text>
+  </g>
+  <g class="edge-label">
+    <rect x="813.5" y="187.5" width="89.1" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="858" y="202.5" text-anchor="middle" font-size="11.4">输出修复补丁</text>
+  </g>
 </svg>

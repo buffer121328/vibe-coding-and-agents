@@ -34,7 +34,7 @@ LangGraph 的核心不是又一套 Chain，而是把一次运行变成**状态�
 <!-- 图表源文件：img/diagrams/01-diagram-01.mmd；视觉风格：Linear 紫色科技感 -->
 <p align="center">
   <a href="img/diagrams/01-diagram-01.svg">
-    <img src="img/diagrams/01-diagram-01.svg" alt="状态图：节点干活，边决定下一步" width="760">
+    <img src="img/diagrams/01-diagram-01.svg" alt="状态图：节点干活，边决定下一步" width="512" style="max-width:100%;height:auto;">
   </a>
 </p>
 

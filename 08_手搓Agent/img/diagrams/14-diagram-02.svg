@@ -1,74 +1,116 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 824.2539999999999 420.5" width="824.2539999999999" height="420.5" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="HangingDiagnosis" data-label="🚨 很久没反应的 5 大根因排查">
-  <rect x="40" y="40" width="744.2539999999999" height="340.5" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="40" width="744.2539999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">🚨 很久没反应的 5 大根因排查</text>
-</g>
-<polyline class="edge" data-from="H1" data-to="F1" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="363.228,224.25 383.221,224.25" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="H3" data-to="F3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="344.7029999999999,285.15 383.221,285.15" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="H4" data-to="F4" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="329.142,163.35000000000002 383.221,163.35000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="H5" data-to="F5" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="323.214,346.05 383.221,346.05" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="H1" data-label="1. 开启了『深度思考』或多角色协作？" data-shape="rectangle">
-  <rect x="76.00700000000002" y="205.8" width="287.221" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="219.6175" y="224.25" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">1. 开启了『深度思考』或多角色协作？</text>
-</g>
-<g class="node" data-id="F1" data-label="正常现象！CoT 推理需 10~30 秒，查看 Trace 折叠面板" data-shape="rectangle">
-  <rect x="383.221" y="205.8" width="385.03299999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="575.7375" y="224.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">正常现象！CoT 推理需 10~30 秒，查看 Trace 折叠面板</text>
-</g>
-<g class="node" data-id="H2" data-label="&quot;2. 终端在后台等待输入 [y/N" data-shape="rectangle">
-  <rect x="76.00700000000002" y="84" width="217.56699999999995" height="36.900000000000006" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="184.7905" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">&quot;2. 终端在后台等待输入 [y/N</text>
-</g>
-<g class="node" data-id="H3" data-label="3. 开启了全局科学上网代理 (VPN)？" data-shape="rectangle">
-  <rect x="76.00700000000002" y="266.7" width="268.6959999999999" height="36.900000000000006" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="210.35499999999996" y="285.15" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">3. 开启了全局科学上网代理 (VPN)？</text>
-</g>
-<g class="node" data-id="F3" data-label="将 open.bigmodel.cn 加为直连白名单或临时关闭 VPN" data-shape="rectangle">
-  <rect x="383.221" y="266.7" width="370.213" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="568.3275" y="285.15" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">将 open.bigmodel.cn 加为直连白名单或临时关闭 VPN</text>
-</g>
-<g class="node" data-id="H4" data-label="4. API Key 余额耗尽或 QPS 超限？" data-shape="rectangle">
-  <rect x="76.00700000000002" y="144.9" width="253.13499999999996" height="36.900000000000006" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="202.5745" y="163.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">4. API Key 余额耗尽或 QPS 超限？</text>
-</g>
-<g class="node" data-id="F4" data-label="登录智谱开放平台查额度，或配置火山方舟灾备 Key" data-shape="rectangle">
-  <rect x="383.221" y="144.9" width="379.10499999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="572.7735" y="163.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">登录智谱开放平台查额度，或配置火山方舟灾备 Key</text>
-</g>
-<g class="node" data-id="H5" data-label="5. 连续狂点发送导致队列堵塞？" data-shape="rectangle">
-  <rect x="76.00700000000002" y="327.6" width="247.20699999999997" height="36.900000000000006" rx="0" ry="0" fill="#FCE9E6" stroke="#B65C4A" stroke-width="0.75" />
-  <text x="199.6105" y="346.05" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">5. 连续狂点发送导致队列堵塞？</text>
-</g>
-<g class="node" data-id="F5" data-label="点击『清空重置』刷新 Session，避免并发连击" data-shape="rectangle">
-  <rect x="383.221" y="327.6" width="345.01899999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="555.7305" y="346.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">点击『清空重置』刷新 Session，避免并发连击</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 863 541" width="863" height="541" role="img" aria-label="14-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="863" height="541" fill="#FCF9F2" />
+  <rect width="863" height="541" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="847" height="525" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="HangingDiagnosis">
+  <path d="M 56.3 51.6 Q 428.5 52.5 801.2 52.2 Q 815.3 52.2 814.9 66.3 Q 815 272.5 814.7 479.2 Q 814.8 492.8 800.9 492.7 Q 428.5 492.8 56.1 492.7 Q 42.2 493 41.6 479.1 Q 42.5 272.5 41.9 66.3 Q 42 51.9 56.2 52.3 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 56.3 51.6 Q 428.5 52.5 801.2 52.2 Q 815.3 52.2 814.9 66.3 Q 815 272.5 814.7 479.2 Q 814.8 492.8 800.9 492.7 Q 428.5 492.8 56.1 492.7 Q 42.2 493 41.6 479.1 Q 42.5 272.5 41.9 66.3 Q 42 51.9 56.2 52.3 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 347 109.5 Q 372.3 109.3 397 109.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 388.5 114.4 L 397 109.5 L 388.5 104.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 300 194.5 Q 348.1 194.3 397 194.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 388.5 199.4 L 397 194.5 L 388.5 189.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 332 279.5 Q 364.5 279.2 397 279.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 388.5 284.4 L 397 279.5 L 388.5 274.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 331 364.5 Q 363.9 364.8 397 364.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 388.5 369.4 L 397 364.5 L 388.5 359.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 304 449.5 Q 350.7 449.1 397 449.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 388.5 454.4 L 397 449.5 L 388.5 444.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="H1" data-shape="rectangle">
+  <rect x="68" y="90" width="281" height="47" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 73.7 85.9 Q 204.5 86 335.2 85.7 Q 345 86.2 344.8 96.2 Q 345.5 109.5 345.1 123.1 Q 345.2 133.2 335.1 133 Q 204.5 132.7 73.8 133.1 Q 64.2 132.8 64 122.9 Q 64.4 109.5 64.1 95.9 Q 64 86 74.2 85.8 Z" fill="#eef4fa" stroke="none" />
+  <rect x="74" y="89" width="261" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.7 85.9 Q 204.5 86 335.2 85.7 Q 345 86.2 344.8 96.2 Q 345.5 109.5 345.1 123.1 Q 345.2 133.2 335.1 133 Q 204.5 132.7 73.8 133.1 Q 64.2 132.8 64 122.9 Q 64.4 109.5 64.1 95.9 Q 64 86 74.2 85.8 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.3 86.1 Q 204.5 86.5 334.8 86.3 Q 345 85.8 345 95.7 Q 344.5 109.5 344.8 123.1 Q 345.1 133 335 132.7 Q 204.5 133.3 74.2 133.3 Q 63.9 133.2 64.4 123.1 Q 63.3 109.5 64.2 96.1 Q 63.9 85.8 74 86 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="204.5" y="114" text-anchor="middle" font-size="13">1. 开启了『深度思考』或多角色协作？</text>
+  </g>
+  <g class="node" data-id="F1" data-shape="rectangle">
+  <rect x="405" y="90" width="392" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 410.8 86 Q 597 85.4 783.2 86 Q 793.1 86.1 793 96.1 Q 793.5 109.5 793.3 123 Q 792.8 133 782.9 133 Q 597 133.5 411.1 133.3 Q 401 132.8 400.8 123.1 Q 400.7 109.5 400.7 96.1 Q 401 86 410.8 86.2 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="411" y="89" width="372" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 410.8 86 Q 597 85.4 783.2 86 Q 793.1 86.1 793 96.1 Q 793.5 109.5 793.3 123 Q 792.8 133 782.9 133 Q 597 133.5 411.1 133.3 Q 401 132.8 400.8 123.1 Q 400.7 109.5 400.7 96.1 Q 401 86 410.8 86.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 411.2 86.1 Q 597 86.1 782.7 86 Q 793.1 86.2 792.9 95.9 Q 793.1 109.5 792.8 123.2 Q 793 133 782.8 132.6 Q 597 132.6 411.3 132.8 Q 400.9 133 400.7 123.3 Q 400.9 109.5 400.9 95.8 Q 400.9 85.9 410.7 86.1 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="597" y="114" text-anchor="middle" font-size="13">正常现象！CoT 推理需 10~30 秒，查看 Trace 折叠面板</text>
+  </g>
+  <g class="node" data-id="H2" data-shape="rectangle">
+  <rect x="68" y="175" width="234" height="47" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 74.1 171.1 Q 181 171.2 288.2 171.2 Q 297.9 171 298.1 181.2 Q 298 194.5 298.3 208.3 Q 297.8 218.1 288.1 218.1 Q 181 217.8 73.9 217.7 Q 63.9 218.2 63.9 208 Q 63.5 194.5 64 180.9 Q 63.9 171 74 171 Z" fill="#edf7f3" stroke="none" />
+  <rect x="74" y="174" width="214" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74.1 171.1 Q 181 171.2 288.2 171.2 Q 297.9 171 298.1 181.2 Q 298 194.5 298.3 208.3 Q 297.8 218.1 288.1 218.1 Q 181 217.8 73.9 217.7 Q 63.9 218.2 63.9 208 Q 63.5 194.5 64 180.9 Q 63.9 171 74 171 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74 171 Q 181 171.3 287.7 171 Q 298.2 171.1 298.3 181.1 Q 297.7 194.5 297.9 207.8 Q 297.8 218 287.7 217.9 Q 181 218.2 74 217.6 Q 63.9 218.2 64.3 208 Q 64 194.5 63.9 181.1 Q 64.2 170.7 73.8 170.8 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="181" y="199" text-anchor="middle" font-size="13">2. 终端在后台等待输入 [y/N]？</text>
+  </g>
+  <g class="node" data-id="F2" data-shape="rectangle">
+  <rect x="405" y="175" width="308" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 410.9 171.3 Q 555 170.4 699.1 171.1 Q 709.1 171.2 708.9 181.1 Q 708.6 194.5 708.8 208.2 Q 708.9 218.2 699.2 218.1 Q 555 218.3 411.1 218.3 Q 400.9 218.2 401.1 207.8 Q 401.5 194.5 400.9 180.9 Q 401.2 170.7 411.2 170.9 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="411" y="174" width="288" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 410.9 171.3 Q 555 170.4 699.1 171.1 Q 709.1 171.2 708.9 181.1 Q 708.6 194.5 708.8 208.2 Q 708.9 218.2 699.2 218.1 Q 555 218.3 411.1 218.3 Q 400.9 218.2 401.1 207.8 Q 401.5 194.5 400.9 180.9 Q 401.2 170.7 411.2 170.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 411.2 171.3 Q 555 170.4 698.9 171.1 Q 708.7 170.8 709.3 180.8 Q 708.4 194.5 708.7 208 Q 708.9 218.1 699.1 218 Q 555 217.5 411 217.9 Q 400.9 218.3 401 208.1 Q 400.5 194.5 400.7 180.8 Q 400.8 171.2 411.2 170.9 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="555" y="199" text-anchor="middle" font-size="13">切回运行终端，输入 y 按回车授权高危操作</text>
+  </g>
+  <g class="node" data-id="H3" data-shape="rectangle">
+  <rect x="68" y="260" width="266" height="47" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 74 255.7 Q 197 255.5 320.1 256.1 Q 330.2 256.2 330.2 266 Q 329.9 279.5 330.1 293.2 Q 329.8 303.2 320.2 303.2 Q 197 302.6 74 303 Q 63.8 303.2 63.8 292.8 Q 64.3 279.5 64.1 266 Q 64.1 256 74.1 255.7 Z" fill="#fff6e3" stroke="none" />
+  <rect x="74" y="259" width="246" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74 255.7 Q 197 255.5 320.1 256.1 Q 330.2 256.2 330.2 266 Q 329.9 279.5 330.1 293.2 Q 329.8 303.2 320.2 303.2 Q 197 302.6 74 303 Q 63.8 303.2 63.8 292.8 Q 64.3 279.5 64.1 266 Q 64.1 256 74.1 255.7 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74 256 Q 197 255.2 320.3 255.9 Q 329.9 256.1 329.9 265.7 Q 330.4 279.5 330.2 292.7 Q 330.2 302.9 319.8 303 Q 197 303 73.9 303.2 Q 63.9 302.7 64.2 292.9 Q 64.4 279.5 63.6 266.1 Q 63.9 256.2 74 256.3 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="197" y="284" text-anchor="middle" font-size="13">3. 开启了全局科学上网代理 (VPN)？</text>
+  </g>
+  <g class="node" data-id="F3" data-shape="rectangle">
+  <rect x="405" y="260" width="373" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 411.1 256 Q 587.5 255.5 764.2 256.2 Q 773.8 255.8 773.8 266.2 Q 774.3 279.5 774 292.8 Q 773.9 303.2 764 302.7 Q 587.5 302.9 410.9 302.9 Q 400.9 303.3 401 293.2 Q 401.3 279.5 401.3 266.1 Q 400.8 255.9 410.8 255.8 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="411" y="259" width="353" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 411.1 256 Q 587.5 255.5 764.2 256.2 Q 773.8 255.8 773.8 266.2 Q 774.3 279.5 774 292.8 Q 773.9 303.2 764 302.7 Q 587.5 302.9 410.9 302.9 Q 400.9 303.3 401 293.2 Q 401.3 279.5 401.3 266.1 Q 400.8 255.9 410.8 255.8 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 411 255.6 Q 587.5 256.6 763.8 255.9 Q 773.9 255.9 773.9 266 Q 774.2 279.5 773.8 292.9 Q 774.1 303.2 763.8 302.8 Q 587.5 302.7 410.9 303 Q 400.8 302.9 401.2 293.3 Q 401.6 279.5 401.3 266.1 Q 401.3 256.2 411.2 256.1 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="587.5" y="284" text-anchor="middle" font-size="13">将 open.bigmodel.cn 加为直连白名单或临时关闭 VPN</text>
+  </g>
+  <g class="node" data-id="H4" data-shape="rectangle">
+  <rect x="68" y="345" width="265" height="47" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 73.9 341 Q 196.5 341 319.1 341 Q 328.7 341 328.7 350.8 Q 329.1 364.5 329.2 378 Q 328.9 387.9 319.1 387.7 Q 196.5 387.6 73.9 388.3 Q 63.8 387.8 63.7 378.1 Q 63.8 364.5 64.2 350.8 Q 63.8 341.1 74.1 340.7 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="74" y="344" width="245" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.9 341 Q 196.5 341 319.1 341 Q 328.7 341 328.7 350.8 Q 329.1 364.5 329.2 378 Q 328.9 387.9 319.1 387.7 Q 196.5 387.6 73.9 388.3 Q 63.8 387.8 63.7 378.1 Q 63.8 364.5 64.2 350.8 Q 63.8 341.1 74.1 340.7 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.7 341 Q 196.5 340.8 318.8 341.2 Q 329 341.3 328.6 351.2 Q 329.5 364.5 328.8 377.7 Q 329 388.2 319.1 388.1 Q 196.5 387.9 73.9 388.3 Q 63.9 388.3 64 377.8 Q 63.8 364.5 64.3 351.3 Q 64.2 341 74.1 341.2 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="196.5" y="369" text-anchor="middle" font-size="13">4. API Key 余额耗尽或 QPS 超限？</text>
+  </g>
+  <g class="node" data-id="F4" data-shape="rectangle">
+  <rect x="405" y="345" width="363" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 410.9 341 Q 582.5 341.2 754.2 340.7 Q 764 341.2 763.7 350.9 Q 763.5 364.5 763.9 377.8 Q 763.9 387.8 754 388 Q 582.5 387.5 411.2 388.2 Q 400.9 387.9 401 377.8 Q 400.9 364.5 401 351 Q 401.1 341 411 340.7 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="411" y="344" width="343" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 410.9 341 Q 582.5 341.2 754.2 340.7 Q 764 341.2 763.7 350.9 Q 763.5 364.5 763.9 377.8 Q 763.9 387.8 754 388 Q 582.5 387.5 411.2 388.2 Q 400.9 387.9 401 377.8 Q 400.9 364.5 401 351 Q 401.1 341 411 340.7 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 411.1 341 Q 582.5 341.7 754.3 341.3 Q 764 341.1 764 350.9 Q 764.6 364.5 763.9 378.1 Q 764.3 388.1 754.2 387.7 Q 582.5 387.5 410.7 388.2 Q 400.8 387.9 400.9 377.7 Q 401.4 364.5 401.3 350.9 Q 401.3 341 410.9 341.4 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="582.5" y="369" text-anchor="middle" font-size="13">登录智谱开放平台查额度，或配置火山方舟灾备 Key</text>
+  </g>
+  <g class="node" data-id="H5" data-shape="rectangle">
+  <rect x="68" y="430" width="238" height="47" rx="10" ry="10" fill="#e0cecb" />
+  <path d="M 74 426 Q 183 426.2 292.1 426.3 Q 301.8 426.1 301.7 436 Q 302.2 449.5 302 463.2 Q 301.8 473 292.1 472.9 Q 183 473.6 73.9 472.8 Q 63.8 473 63.9 462.8 Q 64.6 449.5 63.8 436.3 Q 63.8 426.2 73.9 426.3 Z" fill="#fdeeeb" stroke="none" />
+  <rect x="74" y="429" width="218" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74 426 Q 183 426.2 292.1 426.3 Q 301.8 426.1 301.7 436 Q 302.2 449.5 302 463.2 Q 301.8 473 292.1 472.9 Q 183 473.6 73.9 472.8 Q 63.8 473 63.9 462.8 Q 64.6 449.5 63.8 436.3 Q 63.8 426.2 73.9 426.3 Z" fill="none" stroke="#8f5046" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.2 426.2 Q 183 425.4 291.7 425.7 Q 302.3 426.1 301.7 436 Q 301.7 449.5 302.1 462.7 Q 301.7 473 292.1 472.8 Q 183 472.4 73.9 473.1 Q 64.1 473 63.8 462.8 Q 64.7 449.5 64 436.2 Q 63.9 425.8 73.9 425.7 Z" fill="none" stroke="#8f5046" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="183" y="454" text-anchor="middle" font-size="13">5. 连续狂点发送导致队列堵塞？</text>
+  </g>
+  <g class="node" data-id="F5" data-shape="rectangle">
+  <rect x="405" y="430" width="335" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 411 426.1 Q 568.5 426.1 725.8 426.2 Q 735.8 425.8 736 436.2 Q 736.6 449.5 736.2 463.2 Q 735.8 472.9 725.9 473 Q 568.5 472.4 410.9 472.8 Q 400.7 473 401.1 462.9 Q 400.7 449.5 401.2 436 Q 401.1 426.2 410.8 425.9 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="411" y="429" width="315" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 411 426.1 Q 568.5 426.1 725.8 426.2 Q 735.8 425.8 736 436.2 Q 736.6 449.5 736.2 463.2 Q 735.8 472.9 725.9 473 Q 568.5 472.4 410.9 472.8 Q 400.7 473 401.1 462.9 Q 400.7 449.5 401.2 436 Q 401.1 426.2 410.8 425.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 411.1 425.9 Q 568.5 426.2 725.8 426 Q 735.9 426.2 735.9 435.7 Q 736.6 449.5 736.4 462.9 Q 736 473 725.7 473 Q 568.5 473.6 410.9 472.9 Q 401.2 473 400.9 463 Q 400.5 449.5 401 436.2 Q 401.3 425.8 410.9 426.3 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="568.5" y="454" text-anchor="middle" font-size="13">点击『清空重置』刷新 Session，避免并发连击</text>
+  </g>
+  <g class="subgraph-tape" data-id="HangingDiagnosis">
+    <rect x="60" y="41" width="215.1" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="215.1" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="165.6" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">🚨 很久没反应的 5 大根因排查</text>
+  </g>
 </svg>

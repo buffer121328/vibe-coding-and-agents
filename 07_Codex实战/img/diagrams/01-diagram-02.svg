@@ -1,62 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 583.7299999999999 542.3" width="583.7299999999999" height="542.3" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="StandardArsenal" data-label="2026 现代 AI 编程智能体的七大标准军火库">
-  <rect x="40" y="40" width="503.7299999999999" height="462.29999999999995" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="40" width="503.7299999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">2026 现代 AI 编程智能体的七大标准军火库</text>
-</g>
-<g class="node" data-id="F1" data-label="🔌 MCP 万能协议支持 (Model Context Protocol 挂载数据库与工具)" data-shape="rectangle">
-  <rect x="86.7515" y="144.89999999999998" width="445.0539999999999" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="309.27849999999995" y="163.34999999999997" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">🔌 MCP 万能协议支持 (Model Context Protocol 挂载数据库与工具)</text>
-</g>
-<g class="node" data-id="F2" data-label="🧩 插件与技能扩展体系 (Skills / Plugins 动态加载)" data-shape="rectangle">
-  <rect x="86.7515" y="327.6" width="348.72399999999993" height="36.900000000000006" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="261.11349999999993" y="346.05" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">🧩 插件与技能扩展体系 (Skills / Plugins 动态加载)</text>
-</g>
-<g class="node" data-id="F3" data-label="🪝 Hooks 生命周期机制 (Pre/Post 切面安全门禁与拦截)" data-shape="rectangle">
-  <rect x="86.7515" y="84" width="386.515" height="36.900000000000006" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="280.009" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">🪝 Hooks 生命周期机制 (Pre/Post 切面安全门禁与拦截)</text>
-</g>
-<g class="node" data-id="F4" data-label="🌿 原生 Git 版本控制与分支树 (Diff 审查、Worktree 并行、PR)" data-shape="rectangle">
-  <rect x="86.7515" y="388.5" width="420.6009999999999" height="36.900000000000006" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="297.0519999999999" y="406.95" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">🌿 原生 Git 版本控制与分支树 (Diff 审查、Worktree 并行、PR)</text>
-</g>
-<g class="node" data-id="F5" data-label="🖥️ 电脑操控与系统级交互 (Computer Use / Terminal 命令直发)" data-shape="rectangle">
-  <rect x="86.7515" y="449.4" width="428.0109999999999" height="36.900000000000006" rx="0" ry="0" fill="#FCE9E6" stroke="#B65C4A" stroke-width="0.75" />
-  <text x="300.75699999999995" y="467.84999999999997" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">🖥️ 电脑操控与系统级交互 (Computer Use / Terminal 命令直发)</text>
-</g>
-<g class="node" data-id="F6" data-label="🌐 内置浏览器与实时热重载 (In-App Live Preview 实时预览与 UI 审查)" data-shape="rectangle">
-  <rect x="86.7515" y="205.79999999999998" width="471.7299999999999" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="322.6165" y="224.25" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">🌐 内置浏览器与实时热重载 (In-App Live Preview 实时预览与 UI 审查)</text>
-</g>
-<g class="node" data-id="F7" data-label="📱 多端远程与云端运行 (Local / Worktree / Cloud / 手机 Remote)" data-shape="rectangle">
-  <rect x="86.7515" y="266.7" width="425.0469999999999" height="36.900000000000006" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="299.275" y="285.15" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">📱 多端远程与云端运行 (Local / Worktree / Cloud / 手机 Remote)</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 631 711" width="631" height="711" role="img" aria-label="01-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="631" height="711" fill="#FCF9F2" />
+  <rect width="631" height="711" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="615" height="695" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="StandardArsenal">
+  <path d="M 55.7 51.8 Q 312.5 51.4 569 52.1 Q 583 52 582.7 66.2 Q 583.4 357.5 583.2 649 Q 583.1 663.3 569 663.2 Q 312.5 663.6 55.8 663.2 Q 42 662.9 42.2 649.2 Q 42.2 357.5 41.9 66.2 Q 42.2 52.2 56.3 52.2 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 55.7 51.8 Q 312.5 51.4 569 52.1 Q 583 52 582.7 66.2 Q 583.4 357.5 583.2 649 Q 583.1 663.3 569 663.2 Q 312.5 663.6 55.8 663.2 Q 42 662.9 42.2 649.2 Q 42.2 357.5 41.9 66.2 Q 42.2 52.2 56.3 52.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="node" data-id="F1" data-shape="rectangle">
+  <rect x="68" y="90" width="472" height="47" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 73.8 86 Q 300 85.4 526.2 86 Q 536.1 86.1 536 96.1 Q 536.5 109.5 536.3 123 Q 535.8 133 525.9 133 Q 300 133.5 74.1 133.3 Q 64 132.8 63.8 123.1 Q 63.7 109.5 63.7 96.1 Q 64 86 73.8 86.2 Z" fill="#eef4fa" stroke="none" />
+  <rect x="74" y="89" width="452" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.8 86 Q 300 85.4 526.2 86 Q 536.1 86.1 536 96.1 Q 536.5 109.5 536.3 123 Q 535.8 133 525.9 133 Q 300 133.5 74.1 133.3 Q 64 132.8 63.8 123.1 Q 63.7 109.5 63.7 96.1 Q 64 86 73.8 86.2 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.2 86.1 Q 300 86.1 525.7 86 Q 536.1 86.2 535.9 95.9 Q 536.1 109.5 535.8 123.2 Q 536 133 525.8 132.6 Q 300 132.6 74.3 132.8 Q 63.9 133 63.7 123.3 Q 63.9 109.5 63.9 95.8 Q 63.9 85.9 73.7 86.1 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="300" y="114" text-anchor="middle" font-size="13">🔌 MCP 万能协议支持 (Model Context Protocol 挂载数据库与工具)</text>
+  </g>
+  <g class="node" data-id="F2" data-shape="rectangle">
+  <rect x="68" y="175" width="363" height="47" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 73.9 171.3 Q 245.5 170.4 417.1 171.1 Q 427.1 171.2 426.9 181.1 Q 426.6 194.5 426.8 208.2 Q 426.9 218.2 417.2 218.1 Q 245.5 218.3 74.1 218.3 Q 63.9 218.2 64.1 207.8 Q 64.5 194.5 63.9 180.9 Q 64.2 170.7 74.2 170.9 Z" fill="#edf7f3" stroke="none" />
+  <rect x="74" y="174" width="343" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.9 171.3 Q 245.5 170.4 417.1 171.1 Q 427.1 171.2 426.9 181.1 Q 426.6 194.5 426.8 208.2 Q 426.9 218.2 417.2 218.1 Q 245.5 218.3 74.1 218.3 Q 63.9 218.2 64.1 207.8 Q 64.5 194.5 63.9 180.9 Q 64.2 170.7 74.2 170.9 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.2 171.3 Q 245.5 170.4 416.9 171.1 Q 426.7 170.8 427.3 180.8 Q 426.4 194.5 426.7 208 Q 426.9 218.1 417.1 218 Q 245.5 217.5 74 217.9 Q 63.9 218.3 64 208.1 Q 63.5 194.5 63.7 180.8 Q 63.8 171.2 74.2 170.9 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="245.5" y="199" text-anchor="middle" font-size="13">🧩 插件与技能扩展体系 (Skills / Plugins 动态加载)</text>
+  </g>
+  <g class="node" data-id="F3" data-shape="rectangle">
+  <rect x="68" y="260" width="397" height="47" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 74.1 256 Q 262.5 255.5 451.2 256.2 Q 460.8 255.8 460.8 266.2 Q 461.3 279.5 461 292.8 Q 460.9 303.2 451 302.7 Q 262.5 302.9 73.9 302.9 Q 63.9 303.3 64 293.2 Q 64.3 279.5 64.3 266.1 Q 63.8 255.9 73.8 255.8 Z" fill="#fff6e3" stroke="none" />
+  <rect x="74" y="259" width="377" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74.1 256 Q 262.5 255.5 451.2 256.2 Q 460.8 255.8 460.8 266.2 Q 461.3 279.5 461 292.8 Q 460.9 303.2 451 302.7 Q 262.5 302.9 73.9 302.9 Q 63.9 303.3 64 293.2 Q 64.3 279.5 64.3 266.1 Q 63.8 255.9 73.8 255.8 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74 255.6 Q 262.5 256.6 450.8 255.9 Q 460.9 255.9 460.9 266 Q 461.2 279.5 460.8 292.9 Q 461.1 303.2 450.8 302.8 Q 262.5 302.7 73.9 303 Q 63.8 302.9 64.2 293.3 Q 64.6 279.5 64.3 266.1 Q 64.3 256.2 74.2 256.1 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="262.5" y="284" text-anchor="middle" font-size="13">🪝 Hooks 生命周期机制 (Pre/Post 切面安全门禁与拦截)</text>
+  </g>
+  <g class="node" data-id="F4" data-shape="rectangle">
+  <rect x="68" y="345" width="450" height="47" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 73.9 341 Q 289 341.2 504.2 340.7 Q 514 341.2 513.7 350.9 Q 513.5 364.5 513.9 377.8 Q 513.9 387.8 504 388 Q 289 387.5 74.2 388.2 Q 63.9 387.9 64 377.8 Q 63.9 364.5 64 351 Q 64.1 341 74 340.7 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="74" y="344" width="430" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.9 341 Q 289 341.2 504.2 340.7 Q 514 341.2 513.7 350.9 Q 513.5 364.5 513.9 377.8 Q 513.9 387.8 504 388 Q 289 387.5 74.2 388.2 Q 63.9 387.9 64 377.8 Q 63.9 364.5 64 351 Q 64.1 341 74 340.7 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.1 341 Q 289 341.7 504.3 341.3 Q 514 341.1 514 350.9 Q 514.6 364.5 513.9 378.1 Q 514.3 388.1 504.2 387.7 Q 289 387.5 73.7 388.2 Q 63.8 387.9 63.9 377.7 Q 64.4 364.5 64.3 350.9 Q 64.3 341 73.9 341.4 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="289" y="369" text-anchor="middle" font-size="13">🌿 原生 Git 版本控制与分支树 (Diff 审查、Worktree 并行、PR)</text>
+  </g>
+  <g class="node" data-id="F5" data-shape="rectangle">
+  <rect x="68" y="430" width="453" height="47" rx="10" ry="10" fill="#e0cecb" />
+  <path d="M 74 426.1 Q 290.5 426.1 506.8 426.2 Q 516.8 425.8 517 436.2 Q 517.6 449.5 517.2 463.2 Q 516.8 472.9 506.9 473 Q 290.5 472.4 73.9 472.8 Q 63.7 473 64.1 462.9 Q 63.7 449.5 64.2 436 Q 64.1 426.2 73.8 425.9 Z" fill="#fdeeeb" stroke="none" />
+  <rect x="74" y="429" width="433" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74 426.1 Q 290.5 426.1 506.8 426.2 Q 516.8 425.8 517 436.2 Q 517.6 449.5 517.2 463.2 Q 516.8 472.9 506.9 473 Q 290.5 472.4 73.9 472.8 Q 63.7 473 64.1 462.9 Q 63.7 449.5 64.2 436 Q 64.1 426.2 73.8 425.9 Z" fill="none" stroke="#8f5046" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.1 425.9 Q 290.5 426.2 506.8 426 Q 516.9 426.2 516.9 435.7 Q 517.6 449.5 517.4 462.9 Q 517 473 506.7 473 Q 290.5 473.6 73.9 472.9 Q 64.2 473 63.9 463 Q 63.5 449.5 64 436.2 Q 64.3 425.8 73.9 426.3 Z" fill="none" stroke="#8f5046" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="290.5" y="454" text-anchor="middle" font-size="13">🖥️ 电脑操控与系统级交互 (Computer Use / Terminal 命令直发)</text>
+  </g>
+  <g class="node" data-id="F6" data-shape="rectangle">
+  <rect x="68" y="515" width="497" height="47" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 74.2 511.1 Q 312.5 510.4 550.8 511.2 Q 560.9 511.2 561.1 521 Q 561.1 534.5 561 548.1 Q 560.7 558.1 551.2 557.9 Q 312.5 558 74 558 Q 63.8 557.9 64.1 548.1 Q 64.1 534.5 63.8 520.8 Q 63.9 510.9 73.8 510.9 Z" fill="#eef4fa" stroke="none" />
+  <rect x="74" y="514" width="477" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74.2 511.1 Q 312.5 510.4 550.8 511.2 Q 560.9 511.2 561.1 521 Q 561.1 534.5 561 548.1 Q 560.7 558.1 551.2 557.9 Q 312.5 558 74 558 Q 63.8 557.9 64.1 548.1 Q 64.1 534.5 63.8 520.8 Q 63.9 510.9 73.8 510.9 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74 511.3 Q 312.5 510.4 551.1 511.1 Q 561.1 511 560.9 521.2 Q 560.6 534.5 561.3 548.3 Q 561.1 557.8 551 557.9 Q 312.5 558.7 74 557.9 Q 63.9 557.9 64.1 547.9 Q 64.5 534.5 63.7 521.2 Q 63.7 510.7 73.9 510.9 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="312.5" y="539" text-anchor="middle" font-size="13">🌐 内置浏览器与实时热重载 (In-App Live Preview 实时预览与 UI 审查)</text>
+  </g>
+  <g class="node" data-id="F7" data-shape="rectangle">
+  <rect x="68" y="600" width="467" height="47" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 74.2 595.9 Q 297.5 596.4 521.1 595.8 Q 530.8 595.9 531.1 606.1 Q 531.1 619.5 531.2 632.9 Q 531.1 642.9 520.9 642.7 Q 297.5 643.5 73.9 643 Q 63.8 642.9 63.9 633.2 Q 64.1 619.5 63.9 606.2 Q 63.8 595.8 74.2 596 Z" fill="#edf7f3" stroke="none" />
+  <rect x="74" y="599" width="447" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74.2 595.9 Q 297.5 596.4 521.1 595.8 Q 530.8 595.9 531.1 606.1 Q 531.1 619.5 531.2 632.9 Q 531.1 642.9 520.9 642.7 Q 297.5 643.5 73.9 643 Q 63.8 642.9 63.9 633.2 Q 64.1 619.5 63.9 606.2 Q 63.8 595.8 74.2 596 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.9 596 Q 297.5 596.8 521.1 596 Q 531.1 595.9 530.6 605.7 Q 530.4 619.5 530.8 632.8 Q 531.1 643 521 643 Q 297.5 642.7 74.1 642.7 Q 64.2 643.1 64 633 Q 64.5 619.5 64 606.2 Q 64 596.2 74 596 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="297.5" y="624" text-anchor="middle" font-size="13">📱 多端远程与云端运行 (Local / Worktree / Cloud / 手机 Remote)</text>
+  </g>
+  <g class="subgraph-tape" data-id="StandardArsenal">
+    <rect x="60" y="41" width="296.6" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="296.6" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="206.3" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">2026 现代 AI 编程智能体的七大标准军火库</text>
+  </g>
 </svg>

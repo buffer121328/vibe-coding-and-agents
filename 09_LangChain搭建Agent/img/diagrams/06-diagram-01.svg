@@ -1,63 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 554.3245 436.5" width="554.3245" height="436.5" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="CheckpointStore" data-label="🗄️ Checkpointer 会话隔离存储库">
-  <rect x="82.9095" y="122.9" width="409.62399999999997" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="82.9095" y="122.9" width="409.62399999999997" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="94.9095" y="136.9" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">🗄️ Checkpointer 会话隔离存储库</text>
-</g>
-<polyline class="edge" data-from="Trim" data-to="Agent" data-style="thick" data-arrow-start="false" data-arrow-end="true" points="188.7975,319.6 188.7975,359.6" fill="none" stroke="var(--_line)" stroke-width="2" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="U1" data-to="H1" data-style="thick" data-arrow-start="false" data-arrow-end="true" points="169.161,76.9 169.161,104.9 188.7975,104.9 188.7975,166.9" fill="none" stroke="var(--_line)" stroke-width="2" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="U2" data-to="H2" data-style="thick" data-arrow-start="false" data-arrow-end="true" points="409.246,76.9 409.246,104.9 389.6095,104.9 389.6095,166.9" fill="none" stroke="var(--_line)" stroke-width="2" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="H1" data-to="Trim" data-style="thick" data-arrow-start="false" data-arrow-end="true" points="188.79749999999999,203.8 188.7975,265.8" fill="none" stroke="var(--_line)" stroke-width="2" marker-end="url(#arrowhead)" />
-<g class="node" data-id="U1" data-label="👤 用户 Alice (thread_id=alice)" data-shape="rectangle">
-  <rect x="58.154500000000034" y="40" width="222.01299999999995" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="169.161" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">👤 用户 Alice (thread_id=alice)</text>
-</g>
-<g class="node" data-id="U2" data-label="👤 用户 Bob (thread_id=bob)" data-shape="rectangle">
-  <rect x="304.1675" y="40" width="210.15699999999998" height="36.900000000000006" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="409.246" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">👤 用户 Bob (thread_id=bob)</text>
-</g>
-<g class="node" data-id="Trim" data-label="✂️ trim_messages 智能滑动窗口裁剪
-(保留 System 指令 + 裁剪最早多余 Token)" data-shape="rectangle">
-  <rect x="40" y="265.8" width="297.59499999999997" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="188.79749999999999" y="292.7" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="188.79749999999999" dy="-3.9000000000000012">✂️ trim_messages 智能滑动窗口裁剪</tspan><tspan x="188.79749999999999" dy="16.900000000000002">(保留 System 指令 + 裁剪最早多余 Token)</tspan></text>
-</g>
-<g class="node" data-id="Agent" data-label="🤖 create_agent + LangGraph 运行时" data-shape="rectangle">
-  <rect x="56.672499999999985" y="359.6" width="264.25" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="188.79749999999999" y="378.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">🤖 create_agent + LangGraph 运行时</text>
-</g>
-<g class="node" data-id="H1" data-label="📁 Alice 专属对话卷宗" data-shape="rectangle">
-  <rect x="98.9095" y="166.9" width="179.77599999999998" height="36.900000000000006" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="188.79749999999999" y="185.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">📁 Alice 专属对话卷宗</text>
-</g>
-<g class="node" data-id="H2" data-label="📁 Bob 专属对话卷宗" data-shape="rectangle">
-  <rect x="302.6855" y="166.9" width="173.84799999999998" height="36.900000000000006" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="389.60949999999997" y="185.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">📁 Bob 专属对话卷宗</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 782 539" width="782" height="539" role="img" aria-label="06-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="782" height="539" fill="#FCF9F2" />
+  <rect width="782" height="539" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="766" height="523" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="CheckpointStore">
+  <path d="M 55.7 164.7 Q 258.5 164.6 460.8 165.2 Q 474.9 164.8 475.1 179.2 Q 474.6 215.5 474.8 252 Q 475.2 266 461.1 266.2 Q 258.5 266.5 55.8 265.9 Q 41.8 266 41.8 252.2 Q 42.5 215.5 41.7 178.9 Q 41.9 164.7 56.2 164.9 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 55.7 164.7 Q 258.5 164.6 460.8 165.2 Q 474.9 164.8 475.1 179.2 Q 474.6 215.5 474.8 252 Q 475.2 266 461.1 266.2 Q 258.5 266.5 55.8 265.9 Q 41.8 266 41.8 252.2 Q 42.5 215.5 41.7 178.9 Q 41.9 164.7 56.2 164.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 258.5 95 Q 258.5 114.9 258.5 134 Q 258.5 146 246.5 146 Q 212.3 146.2 166 146 Q 154 146 154 158 Q 154.4 170.6 154 195" fill="none" stroke="#475061" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 149.1 186.5 L 154 195 L 158.9 186.5" fill="none" stroke="#475061" stroke-width="2.3000000000000003" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 621.5 95 Q 621.8 114.2 621.5 134 Q 621.5 146 609.5 146 Q 500.8 145.6 379.5 146 Q 367.5 146 367.5 158 Q 367.3 170.5 367.5 195" fill="none" stroke="#475061" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 362.6 186.5 L 367.5 195 L 372.4 186.5" fill="none" stroke="#475061" stroke-width="2.3000000000000003" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 154 248 Q 154.4 261.4 154 275 Q 154 287 166 287 Q 200.4 286.9 246.5 287 Q 258.5 287 258.5 299 Q 258.6 305.7 258.5 324" fill="none" stroke="#475061" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 253.6 315.5 L 258.5 324 L 263.4 315.5" fill="none" stroke="#475061" stroke-width="2.3000000000000003" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 258.5 396 Q 258.9 416.7 258.5 438" fill="none" stroke="#475061" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 253.6 429.5 L 258.5 438 L 263.4 429.5" fill="none" stroke="#475061" stroke-width="2.3000000000000003" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="U1" data-shape="rectangle">
+  <rect x="140.5" y="50" width="244" height="47" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 146.3 45.8 Q 258.5 46.5 370.3 46.1 Q 380.7 46 380.7 56 Q 380 69.5 380.7 82.9 Q 380.6 93 370.6 93.1 Q 258.5 92.5 146.4 92.8 Q 136.5 92.9 136.6 83.2 Q 136.4 69.5 136.2 55.9 Q 136.6 46 146.3 46.2 Z" fill="#eef4fa" stroke="none" />
+  <rect x="146.5" y="49" width="224" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 146.3 45.8 Q 258.5 46.5 370.3 46.1 Q 380.7 46 380.7 56 Q 380 69.5 380.7 82.9 Q 380.6 93 370.6 93.1 Q 258.5 92.5 146.4 92.8 Q 136.5 92.9 136.6 83.2 Q 136.4 69.5 136.2 55.9 Q 136.6 46 146.3 46.2 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 146.3 45.7 Q 258.5 46.1 370.8 46.3 Q 380.7 46 380.3 55.8 Q 379.8 69.5 380.5 83.3 Q 380.8 93.2 370.5 92.7 Q 258.5 92.8 146.4 93.3 Q 136.5 93.3 136.1 82.9 Q 135.8 69.5 136.1 55.8 Q 136.3 45.9 146.8 46.1 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="258.5" y="74" text-anchor="middle" font-size="13">👤 用户 Alice (thread_id=alice)</text>
+  </g>
+  <g class="node" data-id="U2" data-shape="rectangle">
+  <rect x="513" y="50" width="225" height="47" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 519 45.7 Q 621.5 46.1 724.2 45.8 Q 734.2 46 734.3 56.2 Q 733.8 69.5 733.8 83.1 Q 733.8 93.2 724.3 93.2 Q 621.5 93.5 518.8 92.7 Q 509.2 92.8 508.7 83 Q 509.3 69.5 509 56 Q 509 45.8 519 45.7 Z" fill="#edf7f3" stroke="none" />
+  <rect x="519" y="49" width="205" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 519 45.7 Q 621.5 46.1 724.2 45.8 Q 734.2 46 734.3 56.2 Q 733.8 69.5 733.8 83.1 Q 733.8 93.2 724.3 93.2 Q 621.5 93.5 518.8 92.7 Q 509.2 92.8 508.7 83 Q 509.3 69.5 509 56 Q 509 45.8 519 45.7 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 519.3 46 Q 621.5 46 723.7 46.3 Q 734.1 46.3 733.8 55.7 Q 733.6 69.5 734.3 83 Q 734.1 92.7 723.7 93.4 Q 621.5 93.3 518.9 93 Q 508.9 92.9 508.8 83 Q 508.8 69.5 509.4 56.2 Q 509.1 45.7 519.1 45.9 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="621.5" y="74" text-anchor="middle" font-size="13">👤 用户 Bob (thread_id=bob)</text>
+  </g>
+  <g class="node" data-id="H1" data-shape="rectangle">
+  <rect x="68" y="203" width="180" height="47" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 73.7 198.9 Q 154 199 234.2 198.7 Q 244 199.2 243.8 209.2 Q 244.5 222.5 244.1 236.1 Q 244.2 246.2 234.1 246 Q 154 245.7 73.8 246.1 Q 64.2 245.8 64 235.9 Q 64.4 222.5 64.1 208.9 Q 64 199 74.2 198.8 Z" fill="#fff6e3" stroke="none" />
+  <rect x="74" y="202" width="160" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.7 198.9 Q 154 199 234.2 198.7 Q 244 199.2 243.8 209.2 Q 244.5 222.5 244.1 236.1 Q 244.2 246.2 234.1 246 Q 154 245.7 73.8 246.1 Q 64.2 245.8 64 235.9 Q 64.4 222.5 64.1 208.9 Q 64 199 74.2 198.8 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.3 199.1 Q 154 199.5 233.8 199.3 Q 244 198.8 244 208.7 Q 243.5 222.5 243.8 236.1 Q 244.1 246 234 245.7 Q 154 246.3 74.2 246.3 Q 63.9 246.2 64.4 236.1 Q 63.3 222.5 64.2 209.1 Q 63.9 198.8 74 199 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="154" y="227" text-anchor="middle" font-size="13">📁 Alice 专属对话卷宗</text>
+  </g>
+  <g class="node" data-id="H2" data-shape="rectangle">
+  <rect x="286" y="203" width="171" height="47" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 292.1 199.1 Q 367.5 199.2 443.2 199.2 Q 452.9 199 453.1 209.2 Q 453 222.5 453.3 236.3 Q 452.8 246.1 443.1 246.1 Q 367.5 245.8 291.9 245.7 Q 281.9 246.2 281.9 236 Q 281.5 222.5 282 208.9 Q 281.9 199 292 199 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="292" y="202" width="151" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 292.1 199.1 Q 367.5 199.2 443.2 199.2 Q 452.9 199 453.1 209.2 Q 453 222.5 453.3 236.3 Q 452.8 246.1 443.1 246.1 Q 367.5 245.8 291.9 245.7 Q 281.9 246.2 281.9 236 Q 281.5 222.5 282 208.9 Q 281.9 199 292 199 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 292 199 Q 367.5 199.3 442.7 199 Q 453.2 199.1 453.3 209.1 Q 452.7 222.5 452.9 235.8 Q 452.8 246 442.7 245.9 Q 367.5 246.2 292 245.6 Q 281.9 246.2 282.3 236 Q 282 222.5 281.9 209.1 Q 282.2 198.7 291.8 198.8 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="367.5" y="227" text-anchor="middle" font-size="13">📁 Bob 专属对话卷宗</text>
+  </g>
+  <g class="node" data-id="Trim" data-shape="rectangle">
+  <rect x="120" y="332" width="285" height="66" rx="10" ry="10" fill="#F2C5BB" />
+  <path d="M 126.1 327.7 Q 258.5 327.8 390.8 328.3 Q 401.2 328.3 401 337.8 Q 401.5 361 401.2 384.2 Q 400.8 394.2 391.1 394 Q 258.5 393.8 126.1 394.1 Q 115.8 393.8 116 383.7 Q 115.5 361 115.8 338 Q 116.3 327.9 126.2 327.8 Z" fill="#FDE6E1" stroke="none" />
+  <rect x="126" y="331" width="265" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 126.1 327.7 Q 258.5 327.8 390.8 328.3 Q 401.2 328.3 401 337.8 Q 401.5 361 401.2 384.2 Q 400.8 394.2 391.1 394 Q 258.5 393.8 126.1 394.1 Q 115.8 393.8 116 383.7 Q 115.5 361 115.8 338 Q 116.3 327.9 126.2 327.8 Z" fill="none" stroke="#A84232" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 125.9 328 Q 258.5 328.1 391.2 327.8 Q 401.3 328.1 400.9 338.2 Q 401 361 400.7 383.9 Q 401.2 394.2 391.2 393.7 Q 258.5 394.7 126 394.1 Q 116.1 394.1 115.6 383.9 Q 116.1 361 116 337.8 Q 116 327.7 125.8 327.7 Z" fill="none" stroke="#A84232" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="258.5" y="356" text-anchor="middle" font-size="13">✂️ trim_messages 智能滑动窗口裁剪</text>
+    <text class="sk-sub" x="258.5" y="375" text-anchor="middle" font-size="11.4">(保留 System 指令 + 裁剪最早多余 Token)</text>
+  </g>
+  <g class="node" data-id="Agent" data-shape="rectangle">
+  <rect x="120" y="446" width="285" height="47" rx="10" ry="10" fill="#CFD7E2" />
+  <path d="M 125.9 441.7 Q 258.5 441.9 390.8 441.7 Q 401.2 441.8 401.2 452.2 Q 401.1 465.5 400.9 478.8 Q 401.1 488.9 391.1 488.7 Q 258.5 489.2 126.1 489.1 Q 116.2 488.8 116.1 479.2 Q 115.5 465.5 116.1 452.3 Q 116.1 441.9 125.9 441.9 Z" fill="#EEF1F5" stroke="none" />
+  <rect x="126" y="445" width="265" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 125.9 441.7 Q 258.5 441.9 390.8 441.7 Q 401.2 441.8 401.2 452.2 Q 401.1 465.5 400.9 478.8 Q 401.1 488.9 391.1 488.7 Q 258.5 489.2 126.1 489.1 Q 116.2 488.8 116.1 479.2 Q 115.5 465.5 116.1 452.3 Q 116.1 441.9 125.9 441.9 Z" fill="none" stroke="#475569" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 125.7 441.7 Q 258.5 441.5 391.1 441.8 Q 401.1 442.2 400.7 451.9 Q 400.6 465.5 400.8 478.9 Q 401.2 488.9 391.3 488.6 Q 258.5 489.1 126 488.9 Q 115.7 489.3 116.3 479.1 Q 116.2 465.5 115.7 452.1 Q 115.7 442.3 125.8 441.9 Z" fill="none" stroke="#475569" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="258.5" y="470" text-anchor="middle" font-size="13">🤖 create_agent + LangGraph 运行时</text>
+  </g>
+  <g class="subgraph-tape" data-id="CheckpointStore">
+    <rect x="60" y="154" width="250.2" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="152" width="250.2" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="183.1" y="168.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">🗄️ Checkpointer 会话隔离存储库</text>
+  </g>
 </svg>

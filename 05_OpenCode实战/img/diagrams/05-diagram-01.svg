@@ -1,93 +1,132 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 443.681 976.6" width="443.681" height="976.6" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Foundation" data-label="1. 基建与规则中枢 (Infrastructure &amp; Brain)">
-  <rect x="47.41" y="40" width="348.861" height="335.20000000000005" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="47.41" y="40" width="348.861" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="59.41" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">1. 基建与规则中枢 (Infrastructure &amp; Brain)</text>
-</g>
-<g class="subgraph" data-id="PhaseStrategy" data-label="2. 阶段拆分推进体系 (docs/ 阶段蓝图)">
-  <rect x="40" y="415.20000000000005" width="363.681" height="327.6" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="415.20000000000005" width="363.681" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="429.20000000000005" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">2. 阶段拆分推进体系 (docs/ 阶段蓝图)</text>
-</g>
-<g class="subgraph" data-id="Deliverables" data-label="3. 全栈交付物 (Full-Stack Application)">
-  <rect x="74.08600000000004" y="782.8000000000001" width="295.5089999999999" height="153.8" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="74.08600000000004" y="782.8000000000001" width="295.5089999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="86.08600000000004" y="796.8000000000001" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">3. 全栈交付物 (Full-Stack Application)</text>
-</g>
-<polyline class="edge" data-from="Foundation" data-to="PhaseStrategy" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="221.8405,375.20000000000005 221.8405,415.20000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="PhaseStrategy" data-to="Deliverables" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="221.8405,742.8000000000001 221.8405,782.8000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Phase1" data-to="Phase2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="221.8405,496.1 221.8405,536.1" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Phase2" data-to="Phase3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="221.8405,573 221.8405,613" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Phase3" data-to="Phase4" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="221.8405,649.9000000000001 221.8405,689.9000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="AgentsMD" data-label="📜 AGENTS.md 规则大脑
-(统一技术栈 / 红线纪律 / Skills 按需加载)" data-shape="rectangle">
-  <rect x="63.41" y="231.60000000000002" width="293.149" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="209.9845" y="258.5" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="209.9845" dy="-3.9000000000000012">📜 AGENTS.md 规则大脑</tspan><tspan x="209.9845" dy="16.900000000000002">(统一技术栈 / 红线纪律 / Skills 按需加载)</tspan></text>
-</g>
-<g class="node" data-id="OpenSpecTool" data-label="📐 OpenSpec 规格驱动框架
-(施工蓝图与阶段规程 / 规划四件套)" data-shape="rectangle">
-  <rect x="63.41" y="84" width="264.991" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="195.9055" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="195.9055" dy="-3.9000000000000012">📐 OpenSpec 规格驱动框架</tspan><tspan x="195.9055" dy="16.900000000000002">(施工蓝图与阶段规程 / 规划四件套)</tspan></text>
-</g>
-<g class="node" data-id="CodeGraphTool" data-label="🛰️ CodeGraph 语义图谱
-(高精度代码雷达 / 命中符号即已读)" data-shape="rectangle">
-  <rect x="63.41" y="157.8" width="264.991" height="53.800000000000004" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="195.9055" y="184.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="195.9055" dy="-3.9000000000000012">🛰️ CodeGraph 语义图谱</tspan><tspan x="195.9055" dy="16.900000000000002">(高精度代码雷达 / 命中符号即已读)</tspan></text>
-</g>
-<g class="node" data-id="UVTool" data-label="⚡ uv 极速包管理器
-(Rust 驱动 / 秒级依赖装配 / 零配置虚拟环境)" data-shape="rectangle">
-  <rect x="63.41" y="305.40000000000003" width="316.861" height="53.800000000000004" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="221.8405" y="332.3" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="221.8405" dy="-3.9000000000000012">⚡ uv 极速包管理器</tspan><tspan x="221.8405" dy="16.900000000000002">(Rust 驱动 / 秒级依赖装配 / 零配置虚拟环境)</tspan></text>
-</g>
-<g class="node" data-id="Phase1" data-label="📐 Phase 1: 极简目录结构与 API 契约" data-shape="rectangle">
-  <rect x="88.60400000000001" y="459.20000000000005" width="266.47299999999996" height="36.900000000000006" rx="0" ry="0" fill="#FCE9E6" stroke="#B65C4A" stroke-width="0.75" />
-  <text x="221.8405" y="477.65000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">📐 Phase 1: 极简目录结构与 API 契约</text>
-</g>
-<g class="node" data-id="Phase2" data-label="🐍 Phase 2: 后端 CRUD 与 SQLite 持久化" data-shape="rectangle">
-  <rect x="78.97100000000003" y="536.1" width="285.7389999999999" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="221.8405" y="554.5500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">🐍 Phase 2: 后端 CRUD 与 SQLite 持久化</text>
-</g>
-<g class="node" data-id="Phase3" data-label="🎨 Phase 3: TailwindCSS 前端与 Markdown 渲染" data-shape="rectangle">
-  <rect x="56" y="613" width="331.681" height="36.900000000000006" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="221.8405" y="631.45" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">🎨 Phase 3: TailwindCSS 前端与 Markdown 渲染</text>
-</g>
-<g class="node" data-id="Phase4" data-label="🚀 Phase 4: 全链路联调与功能自测" data-shape="rectangle">
-  <rect x="91.56800000000001" y="689.9000000000001" width="260.54499999999996" height="36.900000000000006" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="221.8405" y="708.3500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">🚀 Phase 4: 全链路联调与功能自测</text>
-</g>
-<g class="node" data-id="Backend" data-label="🐍 FastAPI + SQLite (blog.db)" data-shape="rectangle">
-  <rect x="90.08600000000004" y="826.8000000000001" width="210.89799999999997" height="36.900000000000006" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="195.53500000000003" y="845.2500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">🐍 FastAPI + SQLite (blog.db)</text>
-</g>
-<g class="node" data-id="Frontend" data-label="🎨 TailwindCSS 暗黑单页 (index.html)" data-shape="rectangle">
-  <rect x="90.08600000000004" y="883.7" width="263.5089999999999" height="36.900000000000006" rx="0" ry="0" fill="#FCE9E6" stroke="#B65C4A" stroke-width="0.75" />
-  <text x="221.8405" y="902.1500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">🎨 TailwindCSS 暗黑单页 (index.html)</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1442 470" width="1442" height="470" role="img" aria-label="05-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="1442" height="470" fill="#FCF9F2" />
+  <rect width="1442" height="470" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="1426" height="454" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Foundation">
+  <path d="M 50.1 38 Q 721 37.9 1392 37.6 Q 1406.3 38 1405.8 51.7 Q 1406.5 98 1406.3 144 Q 1405.8 157.9 1392.3 158 Q 721 157.9 50 158 Q 36 157.9 36.4 144 Q 35.4 98 35.9 52.2 Q 36.3 37.9 49.9 38.1 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 50.1 38 Q 721 37.9 1392 37.6 Q 1406.3 38 1405.8 51.7 Q 1406.5 98 1406.3 144 Q 1405.8 157.9 1392.3 158 Q 721 157.9 50 158 Q 36 157.9 36.4 144 Q 35.4 98 35.9 52.2 Q 36.3 37.9 49.9 38.1 Z" fill="none" stroke="#5d7b99" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="27" width="318.3" height="26" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="54" y="25" width="318.3" height="26" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="213.2" y="42.2" text-anchor="middle" font-size="12.6" fill="#2B5B84">1. 基建与规则中枢 (Infrastructure &amp; Brain)</text>
+  </g>
+  <g class="subgraph" data-id="PhaseStrategy">
+  <path d="M 49.9 196.3 Q 721 195.5 1392.1 195.8 Q 1406.1 195.7 1406 209.7 Q 1405.6 246.5 1406.1 282.9 Q 1406 296.9 1391.7 296.7 Q 721 297.2 50 296.7 Q 36.3 297.1 36.3 282.8 Q 36.5 246.5 35.9 209.9 Q 36.3 195.8 50.1 195.8 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 49.9 196.3 Q 721 195.5 1392.1 195.8 Q 1406.1 195.7 1406 209.7 Q 1405.6 246.5 1406.1 282.9 Q 1406 296.9 1391.7 296.7 Q 721 297.2 50 296.7 Q 36.3 297.1 36.3 282.8 Q 36.5 246.5 35.9 209.9 Q 36.3 195.8 50.1 195.8 Z" fill="none" stroke="#598482" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="185" width="269.9" height="26" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="54" y="183" width="269.9" height="26" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="188.9" y="200.2" text-anchor="middle" font-size="12.6" fill="#246A5A">2. 阶段拆分推进体系 (docs/ 阶段蓝图)</text>
+  </g>
+  <g class="subgraph" data-id="Deliverables">
+  <path d="M 50 334.9 Q 721 334.5 1391.8 334.7 Q 1405.8 334.7 1406 349 Q 1406.2 385.5 1405.9 422.1 Q 1406.3 435.9 1392.1 435.7 Q 721 436.3 49.7 436.4 Q 35.8 436.1 36.2 421.7 Q 35.7 385.5 36.1 349 Q 35.7 334.8 49.7 335.3 Z" fill="#fdf6e3" stroke="none" />
+  <path d="M 50 334.9 Q 721 334.5 1391.8 334.7 Q 1405.8 334.7 1406 349 Q 1406.2 385.5 1405.9 422.1 Q 1406.3 435.9 1392.1 435.7 Q 721 436.3 49.7 436.4 Q 35.8 436.1 36.2 421.7 Q 35.7 385.5 36.1 349 Q 35.7 334.8 49.7 335.3 Z" fill="none" stroke="#9b8458" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="324" width="283.6" height="26" rx="7" fill="#F2DC9B" opacity="0.65" />
+    <rect x="54" y="322" width="283.6" height="26" rx="7" fill="#FCE9B1" stroke="#9C6A0F" stroke-width="1.4" />
+    <text class="sk-title" x="195.8" y="339.2" text-anchor="middle" font-size="12.6" fill="#9C6A0F">3. 全栈交付物 (Full-Stack Application)</text>
+  </g>
+  <path d="M 343 254.5 Q 361.5 254.2 380 254.4" fill="none" stroke="#246A5A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 372 259.1 L 380 254.5 L 372 249.9" fill="none" stroke="#246A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 691.1 254.4 Q 709.5 254.9 728 254.4" fill="none" stroke="#246A5A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 720 259.1 L 728 254.5 L 720 249.9" fill="none" stroke="#246A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1082.9 254.5 Q 1101.5 254.6 1120 254.5" fill="none" stroke="#246A5A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 1112 259.1 L 1120 254.5 L 1112 249.9" fill="none" stroke="#246A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 721.1 159.9 Q 721.6 171.5 721 183" fill="none" stroke="#2B5B84" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 715.5 173.5 L 721 183 L 726.5 173.5" fill="none" stroke="#2B5B84" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 721 298.9 Q 720.7 310.5 720.9 322" fill="none" stroke="#246A5A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 715.5 312.5 L 721 322 L 726.5 312.5" fill="none" stroke="#246A5A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="AgentsMD">
+  <rect x="170" y="76" width="259" height="68" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 176.1 72.3 Q 295.5 71.4 414.9 71.9 Q 424.8 72 425.3 81.9 Q 424.9 106 424.8 130 Q 424.8 140.2 415.1 140.2 Q 295.5 139.5 176.2 139.8 Q 166.3 139.9 166 130 Q 165.8 106 166.1 81.8 Q 165.8 72.2 175.9 71.8 Z" fill="#eef4fa" stroke="none" />
+  <rect x="176" y="75" width="239" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 176.1 72.3 Q 295.5 71.4 414.9 71.9 Q 424.8 72 425.3 81.9 Q 424.9 106 424.8 130 Q 424.8 140.2 415.1 140.2 Q 295.5 139.5 176.2 139.8 Q 166.3 139.9 166 130 Q 165.8 106 166.1 81.8 Q 165.8 72.2 175.9 71.8 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 175.9 71.9 Q 295.5 71.5 415 72.3 Q 425.1 72.2 424.7 82.1 Q 424.8 106 425.1 129.9 Q 425.1 139.9 415.2 140.3 Q 295.5 140.2 175.7 140 Q 166.1 140.1 166.4 130.3 Q 165.3 106 165.8 81.8 Q 166.2 72.1 176.3 72.1 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="295.5" y="101" text-anchor="middle" font-size="13">📜 AGENTS.md 规则大脑</text>
+    <text class="sk-sub" x="295.5" y="120" text-anchor="middle" font-size="11.4">(统一技术栈 / 红线纪律 / Skills 按需加载)</text>
+  </g>
+  <g class="node" data-id="OpenSpecTool">
+  <rect x="473" y="76" width="221" height="68" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 479 71.9 Q 579.5 72.2 680.1 71.8 Q 689.9 72 690 82.2 Q 690.1 106 690 129.9 Q 689.8 139.9 679.8 139.8 Q 579.5 140.3 479 140.1 Q 469 139.8 469.1 130 Q 468.9 106 469.1 82.2 Q 469.1 72.2 478.9 71.9 Z" fill="#edf7f3" stroke="none" />
+  <rect x="479" y="75" width="201" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 479 71.9 Q 579.5 72.2 680.1 71.8 Q 689.9 72 690 82.2 Q 690.1 106 690 129.9 Q 689.8 139.9 679.8 139.8 Q 579.5 140.3 479 140.1 Q 469 139.8 469.1 130 Q 468.9 106 469.1 82.2 Q 469.1 72.2 478.9 71.9 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 478.8 72.1 Q 579.5 72.1 679.8 72.2 Q 690 72.3 690.1 82.3 Q 690.5 106 690.4 130 Q 689.8 139.7 680.3 139.6 Q 579.5 140.8 479.2 140.4 Q 468.7 140 469.1 130 Q 468.9 106 468.7 82.1 Q 468.9 71.8 478.9 71.6 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="579.5" y="101" text-anchor="middle" font-size="13">📐 OpenSpec 规格驱动框架</text>
+    <text class="sk-sub" x="579.5" y="120" text-anchor="middle" font-size="11.4">(施工蓝图与阶段规程 / 规划四件套)</text>
+  </g>
+  <g class="node" data-id="CodeGraphTool">
+  <rect x="738" y="76" width="221" height="68" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 743.9 71.8 Q 844.5 72 944.8 71.8 Q 955.2 72 954.7 82 Q 955.4 106 955.1 130.2 Q 955.3 140.2 944.8 140.2 Q 844.5 139.6 744 140 Q 733.9 139.8 734 130.2 Q 733.8 106 734 82 Q 734.2 71.8 744 72.2 Z" fill="#fff6e3" stroke="none" />
+  <rect x="744" y="75" width="201" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 743.9 71.8 Q 844.5 72 944.8 71.8 Q 955.2 72 954.7 82 Q 955.4 106 955.1 130.2 Q 955.3 140.2 944.8 140.2 Q 844.5 139.6 744 140 Q 733.9 139.8 734 130.2 Q 733.8 106 734 82 Q 734.2 71.8 744 72.2 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 743.8 71.6 Q 844.5 71.9 944.8 71.9 Q 955.1 72.3 955.2 82.3 Q 955.6 106 954.9 130 Q 955.3 139.8 945.3 139.9 Q 844.5 139.6 744.2 139.7 Q 733.8 140.3 734.4 130.2 Q 733.4 106 734.3 82 Q 734 71.7 744 72.1 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="844.5" y="101" text-anchor="middle" font-size="13">🛰️ CodeGraph 语义图谱</text>
+    <text class="sk-sub" x="844.5" y="120" text-anchor="middle" font-size="11.4">(高精度代码雷达 / 命中符号即已读)</text>
+  </g>
+  <g class="node" data-id="UVTool">
+  <rect x="1003" y="76" width="277" height="68" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 1009.1 72.3 Q 1137.5 71.8 1266.2 72.3 Q 1276.2 72.2 1275.9 82.2 Q 1275.7 106 1275.7 129.9 Q 1275.9 140.1 1265.9 140 Q 1137.5 139.6 1008.8 140 Q 999.2 140.2 999.2 130 Q 998.4 106 999.3 82.2 Q 998.8 71.9 1008.9 72.1 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="1009" y="75" width="257" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 1009.1 72.3 Q 1137.5 71.8 1266.2 72.3 Q 1276.2 72.2 1275.9 82.2 Q 1275.7 106 1275.7 129.9 Q 1275.9 140.1 1265.9 140 Q 1137.5 139.6 1008.8 140 Q 999.2 140.2 999.2 130 Q 998.4 106 999.3 82.2 Q 998.8 71.9 1008.9 72.1 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1009.2 72 Q 1137.5 72.3 1265.8 71.6 Q 1275.8 72.1 1275.8 81.9 Q 1275.4 106 1276 130.1 Q 1276 139.9 1265.8 140.1 Q 1137.5 139.8 1008.8 140.2 Q 999 140.2 999.4 130.1 Q 998.7 106 998.8 81.8 Q 999.2 72.1 1009.1 72.2 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1137.5" y="101" text-anchor="middle" font-size="13">⚡ uv 极速包管理器</text>
+    <text class="sk-sub" x="1137.5" y="120" text-anchor="middle" font-size="11.4">(Rust 驱动 / 秒级依赖装配 / 零配置虚拟环境)</text>
+  </g>
+  <g class="node" data-id="Phase1">
+  <rect x="64" y="234" width="280" height="49" rx="10" ry="10" fill="#e0cecb" />
+  <path d="M 70.1 229.7 Q 200 230 330.2 229.9 Q 339.9 230 339.9 240 Q 339.7 254.5 340.3 269.1 Q 340.1 279 329.8 278.8 Q 200 279.2 70.2 279 Q 59.8 279 60.2 269 Q 59.6 254.5 60.3 240.3 Q 60.2 229.9 69.9 230 Z" fill="#fdeeeb" stroke="none" />
+  <rect x="70" y="233" width="260" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 70.1 229.7 Q 200 230 330.2 229.9 Q 339.9 230 339.9 240 Q 339.7 254.5 340.3 269.1 Q 340.1 279 329.8 278.8 Q 200 279.2 70.2 279 Q 59.8 279 60.2 269 Q 59.6 254.5 60.3 240.3 Q 60.2 229.9 69.9 230 Z" fill="none" stroke="#8f5046" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 70.1 230.3 Q 200 230.5 330.2 230.3 Q 339.7 229.9 339.6 239.7 Q 340.5 254.5 340.3 268.9 Q 339.9 279.1 329.7 279.2 Q 200 279.4 70.2 279 Q 60 278.7 59.8 269.3 Q 60.4 254.5 60.2 240.2 Q 60.3 230.2 69.8 230 Z" fill="none" stroke="#8f5046" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="200" y="259" text-anchor="middle" font-size="13">📐 Phase 1: 极简目录结构与 API 契约</text>
+  </g>
+  <g class="node" data-id="Phase2">
+  <rect x="388" y="234" width="304" height="49" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 393.9 229.8 Q 536 230.4 677.8 230 Q 688.1 229.8 688 240.2 Q 688.1 254.5 688.1 269.2 Q 688.2 278.9 678.2 279.2 Q 536 279.6 394.1 279.2 Q 384.1 279.2 383.7 269.1 Q 384.2 254.5 383.7 239.8 Q 384.1 230.2 393.9 229.7 Z" fill="#eef4fa" stroke="none" />
+  <rect x="394" y="233" width="284" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 393.9 229.8 Q 536 230.4 677.8 230 Q 688.1 229.8 688 240.2 Q 688.1 254.5 688.1 269.2 Q 688.2 278.9 678.2 279.2 Q 536 279.6 394.1 279.2 Q 384.1 279.2 383.7 269.1 Q 384.2 254.5 383.7 239.8 Q 384.1 230.2 393.9 229.7 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 394.1 230.2 Q 536 229.9 677.8 229.7 Q 688 229.7 688 240.2 Q 688.4 254.5 688.4 269.2 Q 687.9 278.8 678.2 279.4 Q 536 278.4 393.8 279.4 Q 384 279.2 384.1 269.3 Q 384.4 254.5 384.2 239.7 Q 384.1 230.1 393.8 229.9 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="536" y="259" text-anchor="middle" font-size="13">🐍 Phase 2: 后端 CRUD 与 SQLite 持久化</text>
+  </g>
+  <g class="node" data-id="Phase3">
+  <rect x="736" y="234" width="348" height="49" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 742.1 229.9 Q 906 229.5 1069.8 230 Q 1079.8 230.2 1079.8 239.8 Q 1080 254.5 1080.1 268.8 Q 1080.2 279.1 1070.1 279.2 Q 906 278.8 741.8 279 Q 732.2 279.2 732.1 268.8 Q 732.5 254.5 731.9 240.3 Q 732.2 230 741.9 229.9 Z" fill="#edf7f3" stroke="none" />
+  <rect x="742" y="233" width="328" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 742.1 229.9 Q 906 229.5 1069.8 230 Q 1079.8 230.2 1079.8 239.8 Q 1080 254.5 1080.1 268.8 Q 1080.2 279.1 1070.1 279.2 Q 906 278.8 741.8 279 Q 732.2 279.2 732.1 268.8 Q 732.5 254.5 731.9 240.3 Q 732.2 230 741.9 229.9 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 741.9 229.9 Q 906 230.2 1070 230.3 Q 1080.1 230 1080 240.1 Q 1079.6 254.5 1080.2 269.3 Q 1080.1 278.8 1069.7 279.3 Q 906 279 741.8 279 Q 731.7 278.8 732.3 269.1 Q 732.3 254.5 732.2 240 Q 731.8 230.1 741.9 230.2 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="906" y="259" text-anchor="middle" font-size="13">🎨 Phase 3: TailwindCSS 前端与 Markdown 渲染</text>
+  </g>
+  <g class="node" data-id="Phase4">
+  <rect x="1128" y="234" width="258" height="49" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 1133.9 229.7 Q 1253 230.1 1372.2 230.2 Q 1382.1 229.8 1382.2 240.3 Q 1382 254.5 1382 269 Q 1382 278.8 1371.9 278.9 Q 1253 278.6 1134.2 278.8 Q 1123.9 279.1 1123.8 269.1 Q 1124.2 254.5 1124.1 240.3 Q 1124.2 230 1134 230.3 Z" fill="#fff6e3" stroke="none" />
+  <rect x="1134" y="233" width="238" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 1133.9 229.7 Q 1253 230.1 1372.2 230.2 Q 1382.1 229.8 1382.2 240.3 Q 1382 254.5 1382 269 Q 1382 278.8 1371.9 278.9 Q 1253 278.6 1134.2 278.8 Q 1123.9 279.1 1123.8 269.1 Q 1124.2 254.5 1124.1 240.3 Q 1124.2 230 1134 230.3 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1134.1 230 Q 1253 229.5 1372.3 229.9 Q 1382.2 229.7 1382.1 240.1 Q 1382.7 254.5 1382 268.7 Q 1381.8 279.1 1372 279.4 Q 1253 278.5 1134.3 278.7 Q 1123.7 279.3 1124.3 269.1 Q 1123.3 254.5 1123.9 239.9 Q 1124.1 229.9 1134.1 229.8 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1253" y="259" text-anchor="middle" font-size="13">🚀 Phase 4: 全链路联调与功能自测</text>
+  </g>
+  <g class="node" data-id="Backend">
+  <rect x="442.5" y="373" width="241" height="49" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 448.4 368.9 Q 559 369 669.6 369.1 Q 679.6 369.2 679.2 379.1 Q 679.8 393.5 679.6 407.9 Q 679.5 418 669.7 418.1 Q 559 417.8 448.5 418.3 Q 438.7 418.1 438.2 407.9 Q 438.9 393.5 438.7 379 Q 438.6 369.1 448.7 369.1 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="448.5" y="372" width="221" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 448.4 368.9 Q 559 369 669.6 369.1 Q 679.6 369.2 679.2 379.1 Q 679.8 393.5 679.6 407.9 Q 679.5 418 669.7 418.1 Q 559 417.8 448.5 418.3 Q 438.7 418.1 438.2 407.9 Q 438.9 393.5 438.7 379 Q 438.6 369.1 448.7 369.1 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 448.7 369.2 Q 559 369.8 669.5 369.3 Q 679.5 368.9 679.6 378.8 Q 679.4 393.5 679.3 407.7 Q 679.4 418.2 669.3 417.7 Q 559 418.7 448.6 418.1 Q 438.6 417.9 438.1 407.8 Q 439 393.5 438.5 379 Q 438.6 368.7 448.5 369.3 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="559" y="398" text-anchor="middle" font-size="13">🐍 FastAPI + SQLite (blog.db)</text>
+  </g>
+  <g class="node" data-id="Frontend">
+  <rect x="727.5" y="373" width="280" height="49" rx="10" ry="10" fill="#e0cecb" />
+  <path d="M 733.7 368.8 Q 863.5 369.6 993.4 369 Q 1003.6 369.2 1003.8 378.9 Q 1003.2 393.5 1003.6 407.8 Q 1003.4 418.2 993.5 418.3 Q 863.5 418 733.7 418.1 Q 723.5 418.1 723.4 407.9 Q 723.7 393.5 723.6 378.8 Q 723.4 369 733.5 369.2 Z" fill="#fdeeeb" stroke="none" />
+  <rect x="733.5" y="372" width="260" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 733.7 368.8 Q 863.5 369.6 993.4 369 Q 1003.6 369.2 1003.8 378.9 Q 1003.2 393.5 1003.6 407.8 Q 1003.4 418.2 993.5 418.3 Q 863.5 418 733.7 418.1 Q 723.5 418.1 723.4 407.9 Q 723.7 393.5 723.6 378.8 Q 723.4 369 733.5 369.2 Z" fill="none" stroke="#8f5046" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 733.3 369.3 Q 863.5 368.6 993.3 368.8 Q 1003.2 368.7 1003.5 379.2 Q 1002.8 393.5 1003.2 407.8 Q 1003.7 418 993.2 418.3 Q 863.5 417.3 733.4 417.8 Q 723.3 418.3 723.7 408.3 Q 723.9 393.5 723.7 378.7 Q 723.3 369.2 733.8 369.1 Z" fill="none" stroke="#8f5046" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="863.5" y="398" text-anchor="middle" font-size="13">🎨 TailwindCSS 暗黑单页 (index.html)</text>
+  </g>
 </svg>

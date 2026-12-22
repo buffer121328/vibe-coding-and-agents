@@ -1,52 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 334.738 278.1" width="334.738" height="278.1" style="--bg:#0d1117;--fg:#e6edf3;--line:#3d444d;--accent:#4493f8;--muted:#9198a1;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<polyline class="edge" data-from="Generate" data-to="Judge" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="79.62333333333333,205.2 79.62333333333333,193.2 78.435,193.2 78.435,193.2 82.0845,193.2 82.0845,72.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Judge" data-to="Generate" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="no，不合格" points="124.435,72.9 124.435,193.2 123.24666666666667,193.2 123.24666666666667,205.2" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Judge" data-to="END" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="yes，合格" points="166.7855,72.9 166.7855,116.9 235.183,116.9 235.183,205.2" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="Judge" data-to="Generate" data-label="no，不合格">
-  <rect x="85.435" y="123.9" width="77.05000000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="123.96000000000001" y="139.05" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">no，不合格</text>
-</g>
-<g class="edge-label" data-from="Judge" data-to="END" data-label="yes，合格">
-  <rect x="199.183" y="123.9" width="71.11" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="234.738" y="139.05" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">yes，合格</text>
-</g>
-<g class="node" data-id="Generate" data-label="内容生成节点" data-shape="rectangle">
-  <rect x="36" y="205.2" width="130.87" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="101.435" y="223.64999999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">内容生成节点</text>
-</g>
-<g class="node" data-id="Judge" data-label="质量裁判节点 (LLM)" data-shape="rectangle">
-  <rect x="39.73400000000001" y="36" width="169.402" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="124.435" y="54.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">质量裁判节点 (LLM)</text>
-</g>
-<g class="node" data-id="END" data-label="END" data-shape="rectangle">
-  <rect x="200.87" y="205.2" width="68.62599999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="235.183" y="223.64999999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">END</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 316 333" width="316" height="333" role="img" aria-label="03-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="316" height="333" fill="#FCF9F2" />
+  <rect width="316" height="333" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="300" height="317" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <path d="M 125 95 Q 125.3 116 125 137" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 120.1 128.5 L 125 137 L 129.9 128.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 208 164.5 Q 218.8 164.5 230 164.5 Q 242 164.5 242 152.5 Q 242 123.4 242 81.5 Q 242 69.5 230 69.5 Q 216 69.5 190 69.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 198.5 64.6 L 190 69.5 L 198.5 74.4" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 125 190 Q 125.1 210.8 125 232" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 120.1 223.5 L 125 232 L 129.9 223.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="Generate" data-shape="rectangle">
+  <rect x="68" y="50" width="122" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 74.2 45.9 Q 125 46.4 176.1 45.9 Q 186.2 46 186.3 55.9 Q 186.2 69.5 186.2 82.8 Q 186 92.9 176.1 93.2 Q 125 92.4 73.8 93.3 Q 63.9 92.9 63.9 82.8 Q 63.6 69.5 63.9 56 Q 63.9 46.1 74.2 46.2 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="49" width="102" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74.2 45.9 Q 125 46.4 176.1 45.9 Q 186.2 46 186.3 55.9 Q 186.2 69.5 186.2 82.8 Q 186 92.9 176.1 93.2 Q 125 92.4 73.8 93.3 Q 63.9 92.9 63.9 82.8 Q 63.6 69.5 63.9 56 Q 63.9 46.1 74.2 46.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.2 45.8 Q 125 46.3 175.8 46.3 Q 186.2 46.1 185.7 55.7 Q 185.6 69.5 186.3 82.9 Q 186.2 92.7 176 92.7 Q 125 92.9 73.7 93 Q 63.8 92.7 64.3 82.9 Q 63.9 69.5 63.6 56 Q 64.2 46 74 46.1 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="125" y="74" text-anchor="middle" font-size="13">内容生成节点</text>
+  </g>
+  <g class="node" data-id="Judge" data-shape="rectangle">
+  <rect x="46" y="145" width="166" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 52 140.7 Q 125 140.7 197.8 140.7 Q 208.1 141.1 207.9 150.9 Q 207.5 164.5 208.2 177.8 Q 207.9 188.1 198 188 Q 125 188.6 52 187.7 Q 41.9 188.1 41.7 178.2 Q 42 164.5 42.1 151.2 Q 42.1 140.7 51.8 141.1 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="52" y="144" width="146" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 52 140.7 Q 125 140.7 197.8 140.7 Q 208.1 141.1 207.9 150.9 Q 207.5 164.5 208.2 177.8 Q 207.9 188.1 198 188 Q 125 188.6 52 187.7 Q 41.9 188.1 41.7 178.2 Q 42 164.5 42.1 151.2 Q 42.1 140.7 51.8 141.1 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 52 141.2 Q 125 141.5 197.9 141.3 Q 208.1 140.7 207.7 150.7 Q 208.6 164.5 208.2 177.8 Q 207.7 187.7 198.1 188.3 Q 125 187.6 51.8 188 Q 41.9 188.1 42.3 178.3 Q 41.5 164.5 41.9 150.8 Q 42.2 140.9 51.9 141.2 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="125" y="169" text-anchor="middle" font-size="13">质量裁判节点 (LLM)</text>
+  </g>
+  <g class="node" data-id="END" data-shape="rectangle">
+  <rect x="75" y="240" width="108" height="47" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 81.1 236.2 Q 125 235.9 169 235.8 Q 179.2 236 179.2 245.9 Q 179.1 259.5 179.3 273 Q 178.9 283.3 168.9 283.2 Q 125 283.3 81.1 283 Q 70.9 283.1 71.1 273.1 Q 71.3 259.5 71 246.1 Q 71.2 236 81 235.7 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="81" y="239" width="88" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 81.1 236.2 Q 125 235.9 169 235.8 Q 179.2 236 179.2 245.9 Q 179.1 259.5 179.3 273 Q 178.9 283.3 168.9 283.2 Q 125 283.3 81.1 283 Q 70.9 283.1 71.1 273.1 Q 71.3 259.5 71 246.1 Q 71.2 236 81 235.7 Z" fill="none" stroke="#9C6A0F" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 81 235.7 Q 125 235.9 168.9 235.8 Q 178.7 235.9 178.6 246 Q 178.9 259.5 179.2 273.1 Q 178.8 283.2 169 282.9 Q 125 283.3 81 282.8 Q 70.7 283.2 70.6 273.2 Q 70.4 259.5 70.6 245.9 Q 71.2 235.8 80.9 236.2 Z" fill="none" stroke="#9C6A0F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="125" y="264" text-anchor="middle" font-size="13">END</text>
+  </g>
+  <g class="edge-label">
+    <rect x="202.9" y="106" width="78.3" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="242" y="121" text-anchor="middle" font-size="11.4">no，不合格</text>
+  </g>
+  <g class="edge-label">
+    <rect x="88.6" y="200" width="72.9" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="125" y="215" text-anchor="middle" font-size="11.4">yes，合格</text>
+  </g>
 </svg>

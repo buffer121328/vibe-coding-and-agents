@@ -1,51 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 761.579 218.70000000000002" width="761.579" height="218.70000000000002" style="--bg:#1e1e2e;--fg:#cdd6f4;--line:#585b70;--accent:#cba6f7;--muted:#6c7086;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<polyline class="edge" data-from="ANN" data-to="H" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="404.87199999999996,72.9 404.87199999999996,84.9 154.78699999999998,84.9 154.78699999999998,96.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="ANN" data-to="I" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="404.87199999999996,72.9 404.87199999999996,84.9 404.87199999999996,84.9 404.87199999999996,128.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="ANN" data-to="F" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="404.87199999999996,72.9 404.87199999999996,84.9 630.8744999999999,84.9 630.8744999999999,96.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="ANN" data-label="⚡ 主流 ANN 索引家族" data-shape="rectangle">
-  <rect x="315.3545" y="36" width="179.03499999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="404.87199999999996" y="54.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">⚡ 主流 ANN 索引家族</text>
-</g>
-<g class="node" data-id="H" data-label="HNSW (层次化可导航小世界图)
-快 + 准，内存友好" data-shape="rectangle">
-  <rect x="36" y="96.9" width="237.57399999999996" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="154.78699999999998" y="123.80000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="154.78699999999998" dy="-3.9000000000000012">HNSW (层次化可导航小世界图)</tspan><tspan x="154.78699999999998" dy="16.900000000000002">快 + 准，内存友好</tspan></text>
-</g>
-<g class="node" data-id="I" data-label="IVF-PQ (倒排 + 乘积量化)
-省内存，适合十亿级" data-shape="rectangle">
-  <rect x="307.57399999999996" y="128.9" width="194.59599999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="404.87199999999996" y="155.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="404.87199999999996" dy="-3.9000000000000012">IVF-PQ (倒排 + 乘积量化)</tspan><tspan x="404.87199999999996" dy="16.900000000000002">省内存，适合十亿级</tspan></text>
-</g>
-<g class="node" data-id="F" data-label="暴力扫描 KNN
-100% 精确但慢，当基线" data-shape="rectangle">
-  <rect x="536.17" y="96.9" width="189.40899999999996" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="630.8744999999999" y="123.80000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="630.8744999999999" dy="-3.9000000000000012">暴力扫描 KNN</tspan><tspan x="630.8744999999999" dy="16.900000000000002">100% 精确但慢，当基线</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 805 257" width="805" height="257" role="img" aria-label="04-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="805" height="257" fill="#FCF9F2" />
+  <rect width="805" height="257" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="789" height="241" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <path d="M 158 95 Q 157.8 116.3 158 137" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 153.1 128.5 L 158 137 L 162.9 128.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 158 95 Q 158.4 101.5 158 107.8 Q 158 117 167.2 117 Q 291.5 116.9 424.6 117 Q 433 117 433 125.4 Q 432.7 127.3 433 137" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 428.1 128.5 L 433 137 L 437.9 128.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 158 95 Q 157.9 101 158 107.8 Q 158 117 167.2 117 Q 412 116.6 666.1 117 Q 674.5 117 674.5 125.4 Q 674.4 127.1 674.5 137" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 669.6 128.5 L 674.5 137 L 679.4 128.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="ANN" data-shape="rectangle">
+  <rect x="73.5" y="50" width="177" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 79.4 46.3 Q 158 45.7 236.4 46.2 Q 246.4 46 246.4 56 Q 246.5 69.5 246.8 83.2 Q 246.4 93.1 236.4 93 Q 158 93.5 79.3 92.9 Q 69.4 93 69.6 83.1 Q 69.7 69.5 69.6 55.9 Q 69.4 45.8 79.3 45.8 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="79.5" y="49" width="157" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 79.4 46.3 Q 158 45.7 236.4 46.2 Q 246.4 46 246.4 56 Q 246.5 69.5 246.8 83.2 Q 246.4 93.1 236.4 93 Q 158 93.5 79.3 92.9 Q 69.4 93 69.6 83.1 Q 69.7 69.5 69.6 55.9 Q 69.4 45.8 79.3 45.8 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 79.3 45.9 Q 158 46.2 236.4 45.7 Q 246.2 45.8 246.6 55.9 Q 246.6 69.5 246.9 83.2 Q 246.5 93.2 236.4 93.2 Q 158 93.4 79.4 92.7 Q 69.3 92.9 69.3 83.2 Q 68.9 69.5 69.5 56.3 Q 69.3 46.3 79.6 45.8 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="158" y="74" text-anchor="middle" font-size="13">⚡ 主流 ANN 索引家族</text>
+  </g>
+  <g class="node" data-id="H" data-shape="rectangle">
+  <rect x="46" y="145" width="232" height="66" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 51.9 140.8 Q 158 141.2 264.1 141 Q 273.9 140.8 274.1 150.9 Q 273.9 174 273.9 196.9 Q 273.9 207.1 264.1 206.7 Q 158 206.9 52.1 206.9 Q 42.2 207.1 42.2 197.1 Q 42.1 174 42.3 151 Q 41.8 140.9 52 140.7 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="52" y="144" width="212" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 51.9 140.8 Q 158 141.2 264.1 141 Q 273.9 140.8 274.1 150.9 Q 273.9 174 273.9 196.9 Q 273.9 207.1 264.1 206.7 Q 158 206.9 52.1 206.9 Q 42.2 207.1 42.2 197.1 Q 42.1 174 42.3 151 Q 41.8 140.9 52 140.7 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 52 141.2 Q 158 141.7 264.1 141.2 Q 273.7 141.3 274.3 151.1 Q 273.5 174 273.9 196.8 Q 274.2 207.1 263.7 207 Q 158 206.8 52 206.8 Q 42.2 207.2 42 197.1 Q 42.4 174 41.8 150.9 Q 41.8 141.1 52.1 141 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="158" y="169" text-anchor="middle" font-size="13">HNSW (层次化可导航小世界图)</text>
+    <text class="sk-sub" x="158" y="188" text-anchor="middle" font-size="11.4">快 + 准，内存友好</text>
+  </g>
+  <g class="node" data-id="I" data-shape="rectangle">
+  <rect x="334" y="145" width="206" height="66" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 340.2 141 Q 433 141.4 526.2 141.1 Q 535.9 140.8 536.1 151 Q 535.7 174 536.2 196.9 Q 536.1 206.8 526.2 206.7 Q 433 206.6 339.9 207.3 Q 329.8 207.3 330 197.1 Q 329.6 174 330 150.7 Q 330 140.7 339.8 141.3 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="340" y="144" width="186" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 340.2 141 Q 433 141.4 526.2 141.1 Q 535.9 140.8 536.1 151 Q 535.7 174 536.2 196.9 Q 536.1 206.8 526.2 206.7 Q 433 206.6 339.9 207.3 Q 329.8 207.3 330 197.1 Q 329.6 174 330 150.7 Q 330 140.7 339.8 141.3 Z" fill="none" stroke="#9C6A0F" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 340 140.9 Q 433 140.9 525.7 141.1 Q 536.1 141 535.8 150.8 Q 536.4 174 536.3 197.2 Q 536.1 207.2 526.1 206.7 Q 433 206.7 340.3 207.3 Q 330 206.9 330.2 197.2 Q 330.3 174 330.3 150.8 Q 330.2 141.3 340.3 141.3 Z" fill="none" stroke="#9C6A0F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="433" y="169" text-anchor="middle" font-size="13">IVF-PQ (倒排 + 乘积量化)</text>
+    <text class="sk-sub" x="433" y="188" text-anchor="middle" font-size="11.4">省内存，适合十亿级</text>
+  </g>
+  <g class="node" data-id="F" data-shape="rectangle">
+  <rect x="596" y="145" width="165" height="66" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 602.2 141.2 Q 674.5 141.6 747 141 Q 756.7 141.2 756.9 151 Q 757.3 174 756.8 196.8 Q 757.1 207 747.1 207.1 Q 674.5 207.6 601.8 207 Q 591.9 206.8 592.3 197.1 Q 592.5 174 591.8 151 Q 592 140.9 601.8 141.2 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="602" y="144" width="145" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 602.2 141.2 Q 674.5 141.6 747 141 Q 756.7 141.2 756.9 151 Q 757.3 174 756.8 196.8 Q 757.1 207 747.1 207.1 Q 674.5 207.6 601.8 207 Q 591.9 206.8 592.3 197.1 Q 592.5 174 591.8 151 Q 592 140.9 601.8 141.2 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 601.9 141.2 Q 674.5 140.6 747 141.3 Q 757.1 140.8 757.2 151.1 Q 757.1 174 757.3 196.9 Q 756.8 206.8 747.2 206.6 Q 674.5 206.8 602.3 206.6 Q 591.9 207 591.8 197.2 Q 592.3 174 591.7 151.2 Q 591.7 141 601.9 140.9 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="674.5" y="169" text-anchor="middle" font-size="13">暴力扫描 KNN</text>
+    <text class="sk-sub" x="674.5" y="188" text-anchor="middle" font-size="11.4">100% 精确但慢，当基线</text>
+  </g>
 </svg>

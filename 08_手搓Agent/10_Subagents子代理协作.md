@@ -15,7 +15,7 @@
 <!-- 图表源文件：img/diagrams/10-diagram-01.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/10-diagram-01.svg">
-    <img src="img/diagrams/10-diagram-01.svg" alt="👥 为什么单 Agent 会遇到瓶颈？Subagent 的核心价值" width="760">
+    <img src="img/diagrams/10-diagram-01.svg" alt="👥 为什么单 Agent 会遇到瓶颈？Subagent 的核心价值" width="608" style="max-width:100%;height:auto;">
   </a>
 </p>
 

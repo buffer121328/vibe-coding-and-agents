@@ -1,62 +1,81 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930.9579999999999 297.8" width="930.9579999999999" height="297.8" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="FirstRound" data-label="第 1 轮对话 (大厨初次备菜)">
-  <rect x="40" y="40" width="831.3909999999998" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="40" width="831.3909999999998" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">第 1 轮对话 (大厨初次备菜)</text>
-</g>
-<g class="subgraph" data-id="SecondRound" data-label="第 2 轮对话 (秒级极速出餐)">
-  <rect x="40" y="160.9" width="850.9579999999999" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="160.9" width="850.9579999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="174.9" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">第 2 轮对话 (秒级极速出餐)</text>
-</g>
-<polyline class="edge" data-from="Raw" data-to="Calc" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="236.51699999999997,102.45 276.51699999999994,102.45" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Calc" data-to="Cached" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="549.6589999999999,102.45 589.6589999999999,102.45" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="NewQ" data-to="Fast" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="326.178,223.35000000000002 366.178,223.35000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="Raw" data-label="1 万字项目背景与代码" data-shape="rectangle">
-  <rect x="56" y="84" width="180.51699999999997" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="146.25849999999997" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">1 万字项目背景与代码</text>
-</g>
-<g class="node" data-id="Calc" data-label="GPU 完整计算注意力矩阵 (耗时较长)" data-shape="rectangle">
-  <rect x="276.51699999999994" y="84" width="273.14199999999994" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="413.0879999999999" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">GPU 完整计算注意力矩阵 (耗时较长)</text>
-</g>
-<g class="node" data-id="Cached" data-label="存入极速内存：KV Cache 预制菜包" data-shape="rectangle">
-  <rect x="589.6589999999999" y="84" width="265.73199999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="722.5249999999999" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">存入极速内存：KV Cache 预制菜包</text>
-</g>
-<g class="node" data-id="NewQ" data-label="你追加问了一句：'把按钮改成蓝色'" data-shape="rectangle">
-  <rect x="56" y="204.9" width="270.178" height="36.900000000000006" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="191.089" y="223.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">你追加问了一句：&#39;把按钮改成蓝色&#39;</text>
-</g>
-<g class="node" data-id="Fast" data-label="直接复用现成 KV 缓存，只需计算新的一句话！(毫秒级响应，费用打 1 折)" data-shape="rectangle">
-  <rect x="366.178" y="204.9" width="508.77999999999986" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="620.568" y="223.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">直接复用现成 KV 缓存，只需计算新的一句话！(毫秒级响应，费用打 1 折)</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1316 304" width="1316" height="304" role="img" aria-label="05-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="1316" height="304" fill="#FCF9F2" />
+  <rect width="1316" height="304" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="1300" height="288" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="FirstRound">
+  <path d="M 56.2 52.3 Q 655 52.4 1253.8 52.1 Q 1268.2 51.9 1267.9 66.1 Q 1267.3 102.5 1267.8 139.3 Q 1267.9 153 1253.8 152.6 Q 655 152.5 55.7 152.6 Q 42.1 153.1 41.7 138.7 Q 42.2 102.5 41.6 65.8 Q 41.7 52.2 56.2 52.3 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 56.2 52.3 Q 655 52.4 1253.8 52.1 Q 1268.2 51.9 1267.9 66.1 Q 1267.3 102.5 1267.8 139.3 Q 1267.9 153 1253.8 152.6 Q 655 152.5 55.7 152.6 Q 42.1 153.1 41.7 138.7 Q 42.2 102.5 41.6 65.8 Q 41.7 52.2 56.2 52.3 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="SecondRound">
+  <path d="M 55.7 155.3 Q 472 155.3 887.9 154.7 Q 901.8 154.8 902 169.2 Q 901.6 205.5 902.2 241.9 Q 902.2 255.7 888 255.7 Q 472 256.3 55.9 256.3 Q 42.3 255.7 42.2 241.9 Q 41.4 205.5 42.3 168.9 Q 42.3 155.2 55.9 154.8 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 55.7 155.3 Q 472 155.3 887.9 154.7 Q 901.8 154.8 902 169.2 Q 901.6 205.5 902.2 241.9 Q 902.2 255.7 888 255.7 Q 472 256.3 55.9 256.3 Q 42.3 255.7 42.2 241.9 Q 41.4 205.5 42.3 168.9 Q 42.3 155.2 55.9 154.8 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 243 109.5 Q 309.3 109.9 375 109.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 366.5 114.4 L 375 109.5 L 366.5 104.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 648 109.5 Q 814.6 109.4 982 109.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 973.5 114.4 L 982 109.5 L 973.5 104.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 325 212.5 Q 350 212.5 375 212.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 366.5 217.4 L 375 212.5 L 366.5 207.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="Raw" data-shape="rectangle">
+  <rect x="68" y="90" width="177" height="47" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 74 86.2 Q 152.5 86.4 231.3 86.1 Q 241.1 86.1 240.9 96.3 Q 240.4 109.5 241 123.1 Q 241.2 132.9 230.9 132.8 Q 152.5 132.9 73.9 133.2 Q 64.1 132.8 63.8 123.3 Q 64 109.5 63.9 96 Q 64.2 86 74.2 86.2 Z" fill="#eef4fa" stroke="none" />
+  <rect x="74" y="89" width="157" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74 86.2 Q 152.5 86.4 231.3 86.1 Q 241.1 86.1 240.9 96.3 Q 240.4 109.5 241 123.1 Q 241.2 132.9 230.9 132.8 Q 152.5 132.9 73.9 133.2 Q 64.1 132.8 63.8 123.3 Q 64 109.5 63.9 96 Q 64.2 86 74.2 86.2 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.1 86.1 Q 152.5 85.7 231.3 85.8 Q 240.8 85.7 241.2 96.1 Q 241.5 109.5 241.1 122.8 Q 240.7 133.2 231.1 132.8 Q 152.5 132.7 74.3 133 Q 63.7 132.8 63.9 123.2 Q 63.8 109.5 63.8 96.1 Q 64.2 86.1 73.7 85.7 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="152.5" y="114" text-anchor="middle" font-size="13">1 万字项目背景与代码</text>
+  </g>
+  <g class="node" data-id="Calc" data-shape="rectangle">
+  <rect x="383" y="90" width="267" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 388.8 86.2 Q 512.5 86 635.9 85.8 Q 645.9 85.7 646.3 96.2 Q 646.1 109.5 646.1 122.9 Q 646.2 133 636 133.3 Q 512.5 132.7 388.9 133.2 Q 379 133.1 379 123.1 Q 378.8 109.5 379.1 96.1 Q 378.8 85.9 389.2 86 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="389" y="89" width="247" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 388.8 86.2 Q 512.5 86 635.9 85.8 Q 645.9 85.7 646.3 96.2 Q 646.1 109.5 646.1 122.9 Q 646.2 133 636 133.3 Q 512.5 132.7 388.9 133.2 Q 379 133.1 379 123.1 Q 378.8 109.5 379.1 96.1 Q 378.8 85.9 389.2 86 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 388.8 85.9 Q 512.5 86.7 635.9 86.3 Q 646 86.2 646 96 Q 645.9 109.5 646.4 122.8 Q 646.1 133.1 636.2 133 Q 512.5 133.6 389.2 133.2 Q 379.1 132.9 378.7 123 Q 379.3 109.5 379 96 Q 379.2 86.3 388.8 86.4 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="512.5" y="114" text-anchor="middle" font-size="13">GPU 完整计算注意力矩阵 (耗时较长)</text>
+  </g>
+  <g class="node" data-id="Cached" data-shape="rectangle">
+  <rect x="990" y="90" width="260" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 996.2 86 Q 1116 86.1 1236.1 85.8 Q 1246.2 86 1245.7 95.8 Q 1245.6 109.5 1245.8 122.8 Q 1245.8 133.2 1236.1 133.2 Q 1116 133.5 995.8 132.9 Q 986 132.8 986.3 122.8 Q 985.8 109.5 986 95.8 Q 986.2 85.9 996.1 86.2 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="996" y="89" width="240" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 996.2 86 Q 1116 86.1 1236.1 85.8 Q 1246.2 86 1245.7 95.8 Q 1245.6 109.5 1245.8 122.8 Q 1245.8 133.2 1236.1 133.2 Q 1116 133.5 995.8 132.9 Q 986 132.8 986.3 122.8 Q 985.8 109.5 986 95.8 Q 986.2 85.9 996.1 86.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 995.7 86 Q 1116 86.2 1236.2 86 Q 1246 85.7 1245.7 96.2 Q 1246.5 109.5 1246 123.2 Q 1245.9 132.8 1236.2 133.2 Q 1116 132.3 996.3 133.3 Q 985.7 133.1 985.7 123 Q 986.5 109.5 986.3 96 Q 986.3 86 995.7 86 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1116" y="114" text-anchor="middle" font-size="13">存入极速内存：KV Cache 预制菜包</text>
+  </g>
+  <g class="node" data-id="NewQ" data-shape="rectangle">
+  <rect x="68" y="193" width="259" height="47" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 73.9 189.3 Q 193.5 188.7 313 188.8 Q 322.8 188.8 323 199.2 Q 323.1 212.5 323 226 Q 323 236.2 313 236.3 Q 193.5 236 74 236 Q 63.9 235.8 64.3 226 Q 64 212.5 63.9 198.9 Q 63.9 188.9 74.2 189 Z" fill="#edf7f3" stroke="none" />
+  <rect x="74" y="192" width="239" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.9 189.3 Q 193.5 188.7 313 188.8 Q 322.8 188.8 323 199.2 Q 323.1 212.5 323 226 Q 323 236.2 313 236.3 Q 193.5 236 74 236 Q 63.9 235.8 64.3 226 Q 64 212.5 63.9 198.9 Q 63.9 188.9 74.2 189 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.9 188.7 Q 193.5 188.2 312.8 188.8 Q 322.8 188.7 323.2 198.8 Q 322.3 212.5 322.9 225.8 Q 322.7 236.1 313.1 235.8 Q 193.5 236.5 74.3 235.6 Q 64 236.3 64.1 225.7 Q 63.7 212.5 64.3 199 Q 64 189.3 74.2 188.9 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="193.5" y="217" text-anchor="middle" font-size="13">你追加问了一句：'把按钮改成蓝色'</text>
+  </g>
+  <g class="node" data-id="Fast" data-shape="rectangle">
+  <rect x="383" y="193" width="501" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 388.8 189.2 Q 629.5 188.7 869.9 188.7 Q 880 188.8 880.3 199.1 Q 879.7 212.5 879.8 226.2 Q 880.1 236 870.2 236.1 Q 629.5 235.9 389.2 235.8 Q 378.8 236 379.1 225.9 Q 378.8 212.5 379.1 198.8 Q 378.8 188.8 389.2 189.1 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="389" y="192" width="481" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 388.8 189.2 Q 629.5 188.7 869.9 188.7 Q 880 188.8 880.3 199.1 Q 879.7 212.5 879.8 226.2 Q 880.1 236 870.2 236.1 Q 629.5 235.9 389.2 235.8 Q 378.8 236 379.1 225.9 Q 378.8 212.5 379.1 198.8 Q 378.8 188.8 389.2 189.1 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 388.7 189.1 Q 629.5 189.8 869.7 189.3 Q 880 189.1 879.9 198.9 Q 880.6 212.5 880.4 225.7 Q 880.2 236.3 869.7 236.1 Q 629.5 235.6 388.9 235.7 Q 379 235.7 378.9 226.3 Q 379.4 212.5 378.6 199.1 Q 379.1 189 389.3 189 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="629.5" y="217" text-anchor="middle" font-size="13">直接复用现成 KV 缓存，只需计算新的一句话！(毫秒级响应，费用打 1 折)</text>
+  </g>
+  <g class="subgraph-tape" data-id="FirstRound">
+    <rect x="60" y="41" width="194.7" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="194.7" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="155.3" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">第 1 轮对话 (大厨初次备菜)</text>
+  </g>
+  <g class="subgraph-tape" data-id="SecondRound">
+    <rect x="60" y="144" width="194.7" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="58" y="142" width="194.7" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="155.3" y="158.8" text-anchor="middle" font-size="12.4" fill="#246A5A">第 2 轮对话 (秒级极速出餐)</text>
+  </g>
 </svg>

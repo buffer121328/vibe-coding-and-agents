@@ -1,53 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 999.808 201.8" width="999.808" height="201.8" style="--bg:#1e1e2e;--fg:#cdd6f4;--line:#585b70;--accent:#cba6f7;--muted:#6c7086;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<polyline class="edge" data-from="Q" data-to="H" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="462.66875000000005,72.9 462.66875000000005,84.9 115.14349999999999,84.9 115.14349999999999,96.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Q" data-to="M" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="462.66875000000005,72.9 462.66875000000005,84.9 334.1065,84.9 334.1065,128.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Q" data-to="S" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="462.66875000000005,72.9 462.66875000000005,84.9 591.231,84.9 591.231,128.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Q" data-to="C" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="462.66875000000005,72.9 462.66875000000005,84.9 853.172,84.9 853.172,96.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="Q" data-label="❓ 用户原话" data-shape="rectangle">
-  <rect x="403.53225000000003" y="36" width="118.273" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="462.66875000000005" y="54.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">❓ 用户原话</text>
-</g>
-<g class="node" data-id="H" data-label="1. HyDE：以答搜答" data-shape="rectangle">
-  <rect x="36" y="96.9" width="158.28699999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="115.14349999999999" y="115.35000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">1. HyDE：以答搜答</text>
-</g>
-<g class="node" data-id="M" data-label="2. Multi-Query：多角度并发" data-shape="rectangle">
-  <rect x="228.287" y="128.9" width="211.639" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="334.1065" y="147.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">2. Multi-Query：多角度并发</text>
-</g>
-<g class="node" data-id="S" data-label="3. Step-Back：先退一步问原理" data-shape="rectangle">
-  <rect x="473.926" y="128.9" width="234.60999999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="591.231" y="147.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">3. Step-Back：先退一步问原理</text>
-</g>
-<g class="node" data-id="C" data-label="4. 指代消解：补全主语/代词" data-shape="rectangle">
-  <rect x="742.5360000000001" y="96.9" width="221.27199999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="853.172" y="115.35000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">4. 指代消解：补全主语/代词</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1098 238" width="1098" height="238" role="img" aria-label="06-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="1098" height="238" fill="#FCF9F2" />
+  <rect width="1098" height="238" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="1082" height="222" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <path d="M 122 95 Q 122.3 115.8 122 137" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 117.1 128.5 L 122 137 L 126.9 128.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 122 95 Q 121.7 101.6 122 107.8 Q 122 117 131.2 117 Q 241.6 117.1 361.1 117 Q 369.5 117 369.5 125.4 Q 369.7 127.2 369.5 137" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 364.6 128.5 L 369.5 137 L 374.4 128.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 122 95 Q 122.2 101.6 122 107.8 Q 122 117 131.2 117 Q 385.1 117 648.6 117 Q 657 117 657 125.4 Q 657 127.1 657 137" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 652.1 128.5 L 657 137 L 661.9 128.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 122 95 Q 122.4 101 122 107.8 Q 122 117 131.2 117 Q 527.5 116.6 933.1 117 Q 941.5 117 941.5 125.4 Q 941.3 127.3 941.5 137" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 936.6 128.5 L 941.5 137 L 946.4 128.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="Q" data-shape="rectangle">
+  <rect x="69.5" y="50" width="113" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 75.8 46 Q 122 45.9 168.4 46.2 Q 178.3 45.8 178.4 55.9 Q 178.5 69.5 178.6 83.1 Q 178.8 92.9 168.7 92.8 Q 122 93.4 75.5 93 Q 65.4 93.2 65.2 83 Q 65.1 69.5 65.4 55.8 Q 65.4 46 75.5 45.7 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="75.5" y="49" width="93" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 75.8 46 Q 122 45.9 168.4 46.2 Q 178.3 45.8 178.4 55.9 Q 178.5 69.5 178.6 83.1 Q 178.8 92.9 168.7 92.8 Q 122 93.4 75.5 93 Q 65.4 93.2 65.2 83 Q 65.1 69.5 65.4 55.8 Q 65.4 46 75.5 45.7 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 75.7 45.8 Q 122 45.7 168.2 46.1 Q 178.7 46.2 178.7 55.8 Q 178.2 69.5 178.5 83.3 Q 178.6 92.9 168.3 92.9 Q 122 92.7 75.4 93 Q 65.7 93 65.7 82.9 Q 65.6 69.5 65.9 56.2 Q 65.5 46.2 75.2 45.9 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="122" y="74" text-anchor="middle" font-size="13">❓ 用户原话</text>
+  </g>
+  <g class="node" data-id="H" data-shape="rectangle">
+  <rect x="46" y="145" width="160" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 51.9 140.8 Q 122 141.2 192.1 141 Q 201.9 140.8 202.1 150.9 Q 201.9 164.5 201.9 177.9 Q 201.9 188.1 192.1 187.7 Q 122 187.9 52.1 187.9 Q 42.2 188.1 42.2 178.1 Q 42.1 164.5 42.3 151 Q 41.8 140.9 52 140.7 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="52" y="144" width="140" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 51.9 140.8 Q 122 141.2 192.1 141 Q 201.9 140.8 202.1 150.9 Q 201.9 164.5 201.9 177.9 Q 201.9 188.1 192.1 187.7 Q 122 187.9 52.1 187.9 Q 42.2 188.1 42.2 178.1 Q 42.1 164.5 42.3 151 Q 41.8 140.9 52 140.7 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 52 141.2 Q 122 141.7 192.1 141.2 Q 201.7 141.3 202.3 151.1 Q 201.5 164.5 201.9 177.8 Q 202.2 188.1 191.7 188 Q 122 187.8 52 187.8 Q 42.2 188.2 42 178.1 Q 42.4 164.5 41.8 150.9 Q 41.8 141.1 52.1 141 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="122" y="169" text-anchor="middle" font-size="13">1. HyDE：以答搜答</text>
+  </g>
+  <g class="node" data-id="M" data-shape="rectangle">
+  <rect x="262" y="145" width="223" height="47" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 268.2 140.7 Q 369.5 140.6 471 140.8 Q 480.8 141 480.7 151.1 Q 480.6 164.5 480.9 177.9 Q 480.8 188.1 470.7 187.9 Q 369.5 188.1 267.8 187.8 Q 258.3 187.9 257.8 177.8 Q 258 164.5 258.1 150.9 Q 257.8 141.2 268.2 141 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="268" y="144" width="203" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 268.2 140.7 Q 369.5 140.6 471 140.8 Q 480.8 141 480.7 151.1 Q 480.6 164.5 480.9 177.9 Q 480.8 188.1 470.7 187.9 Q 369.5 188.1 267.8 187.8 Q 258.3 187.9 257.8 177.8 Q 258 164.5 258.1 150.9 Q 257.8 141.2 268.2 141 Z" fill="none" stroke="#9C6A0F" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 267.9 140.9 Q 369.5 140.3 471.1 141.1 Q 480.8 140.7 481.1 151.2 Q 481.4 164.5 481.1 178.3 Q 480.9 187.8 470.8 187.9 Q 369.5 188.5 267.7 188.2 Q 258.1 188.2 258 177.8 Q 258 164.5 258.1 150.7 Q 258.3 141.1 268.1 141.3 Z" fill="none" stroke="#9C6A0F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="369.5" y="169" text-anchor="middle" font-size="13">2. Multi-Query：多角度并发</text>
+  </g>
+  <g class="node" data-id="S" data-shape="rectangle">
+  <rect x="541" y="145" width="240" height="47" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 547 140.9 Q 657 141.6 766.9 140.8 Q 776.8 141.2 777.1 150.9 Q 777.2 164.5 777.2 178 Q 777.2 187.8 766.8 188.3 Q 657 187.7 546.9 188.2 Q 537.2 188.2 536.7 178.2 Q 537.3 164.5 536.9 150.8 Q 536.7 141.2 546.9 140.7 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="547" y="144" width="220" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 547 140.9 Q 657 141.6 766.9 140.8 Q 776.8 141.2 777.1 150.9 Q 777.2 164.5 777.2 178 Q 777.2 187.8 766.8 188.3 Q 657 187.7 546.9 188.2 Q 537.2 188.2 536.7 178.2 Q 537.3 164.5 536.9 150.8 Q 536.7 141.2 546.9 140.7 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 547 141.4 Q 657 141.3 767.2 141.3 Q 777.1 141.3 777.2 151.1 Q 776.5 164.5 777 178.3 Q 777 187.8 767 187.8 Q 657 188 547.3 188.1 Q 537 188 537.3 177.9 Q 536.8 164.5 537.4 151.3 Q 537.1 141.3 547.1 141.2 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="657" y="169" text-anchor="middle" font-size="13">3. Step-Back：先退一步问原理</text>
+  </g>
+  <g class="node" data-id="C" data-shape="rectangle">
+  <rect x="837" y="145" width="217" height="47" rx="10" ry="10" fill="#F2C5BB" />
+  <path d="M 842.9 141.2 Q 941.5 141.2 1040.1 140.7 Q 1049.9 140.9 1049.8 151 Q 1049.5 164.5 1049.9 178.1 Q 1050.2 187.9 1040.2 188.2 Q 941.5 187.9 843.1 188.1 Q 832.9 188 832.8 178.2 Q 833.2 164.5 833.2 150.9 Q 833 141 843 140.8 Z" fill="#FDE6E1" stroke="none" />
+  <rect x="843" y="144" width="197" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 842.9 141.2 Q 941.5 141.2 1040.1 140.7 Q 1049.9 140.9 1049.8 151 Q 1049.5 164.5 1049.9 178.1 Q 1050.2 187.9 1040.2 188.2 Q 941.5 187.9 843.1 188.1 Q 832.9 188 832.8 178.2 Q 833.2 164.5 833.2 150.9 Q 833 141 843 140.8 Z" fill="none" stroke="#A84232" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 842.9 141 Q 941.5 140.6 1039.7 140.8 Q 1050.1 141.2 1050 150.7 Q 1049.5 164.5 1049.8 177.9 Q 1049.8 188 1039.9 188 Q 941.5 187.7 842.8 187.6 Q 832.7 187.9 833.2 177.9 Q 832.8 164.5 833.2 151 Q 833.2 140.9 842.9 140.8 Z" fill="none" stroke="#A84232" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="941.5" y="169" text-anchor="middle" font-size="13">4. 指代消解：补全主语/代词</text>
+  </g>
 </svg>

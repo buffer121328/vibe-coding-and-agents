@@ -1,79 +1,109 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 926.6510000000001 347" width="926.6510000000001" height="347" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Pain" data-label="❌ 一次性全量生成痛点">
-  <rect x="40" y="40" width="680.2269999999999" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="40" width="680.2269999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">❌ 一次性全量生成痛点</text>
-</g>
-<g class="subgraph" data-id="Solution" data-label="✅ 阶段拆分推进优势">
-  <rect x="40" y="177.8" width="846.6510000000001" height="129.2" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="177.8" width="846.6510000000001" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="191.8" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">✅ 阶段拆分推进优势</text>
-</g>
-<polyline class="edge" data-from="P1" data-to="P2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="223.92,110.9 262.438,110.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="P2" data-to="P3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="502.23499999999996,110.9 543.7169999999999,110.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="S1" data-to="S2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="220.95600000000002,272.55 262.438,272.55" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="S2" data-to="S3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="419.984,272.55 458.502,272.55" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="S3" data-to="S4" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="661.249,272.55 701.249,272.55" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="S2" data-to="S2" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="独立验收/秒级回滚" points="314.9533333333333,254.10000000000002 314.9533333333333,244.10000000000002 367.46866666666665,244.10000000000002 367.46866666666665,254.10000000000002" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="S2" data-to="S2" data-label="独立验收/秒级回滚">
-  <rect x="281.899" y="216.8" width="115.66000000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="339.729" y="231.95000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">独立验收/秒级回滚</text>
-</g>
-<g class="node" data-id="P1" data-label="一次性生成 10+ 文件" data-shape="rectangle">
-  <rect x="56" y="92.45" width="167.92" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="139.95999999999998" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">一次性生成 10+ 文件</text>
-</g>
-<g class="node" data-id="P2" data-label="Bug 混杂交织
-(不知道是DB/CORS还是前端错)" data-shape="rectangle">
-  <rect x="262.438" y="84" width="239.79699999999994" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="382.33649999999994" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="382.33649999999994" dy="-3.9000000000000012">Bug 混杂交织</tspan><tspan x="382.33649999999994" dy="16.900000000000002">(不知道是DB/CORS还是前端错)</tspan></text>
-</g>
-<g class="node" data-id="P3" data-label="排查极其困难
-无法精确定位回滚" data-shape="rectangle">
-  <rect x="543.7169999999999" y="84" width="160.51" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="623.9719999999999" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="623.9719999999999" dy="-3.9000000000000012">排查极其困难</tspan><tspan x="623.9719999999999" dy="16.900000000000002">无法精确定位回滚</tspan></text>
-</g>
-<g class="node" data-id="S1" data-label="Phase 1: 规格与目录" data-shape="rectangle">
-  <rect x="56" y="254.10000000000002" width="164.95600000000002" height="36.900000000000006" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="138.478" y="272.55" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">Phase 1: 规格与目录</text>
-</g>
-<g class="node" data-id="S2" data-label="Phase 2: 后端与DB" data-shape="rectangle">
-  <rect x="262.438" y="254.10000000000002" width="157.546" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="341.211" y="272.55" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Phase 2: 后端与DB</text>
-</g>
-<g class="node" data-id="S3" data-label="Phase 3: 前端与Markdown" data-shape="rectangle">
-  <rect x="458.502" y="254.10000000000002" width="202.74699999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="559.8755" y="272.55" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Phase 3: 前端与Markdown</text>
-</g>
-<g class="node" data-id="S4" data-label="Phase 4: 联调与自测" data-shape="rectangle">
-  <rect x="701.249" y="254.10000000000002" width="169.402" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="785.95" y="272.55" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Phase 4: 联调与自测</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 343" width="1100" height="343" role="img" aria-label="05-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="1100" height="343" fill="#FCF9F2" />
+  <rect width="1100" height="343" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="1084" height="327" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Pain">
+  <path d="M 55.7 52.1 Q 372 51.4 688.3 51.7 Q 702 52.1 701.8 66 Q 702.7 112 701.7 158.2 Q 701.8 172.1 688 171.9 Q 372 171.8 56.2 172.2 Q 42.2 171.9 42.1 158 Q 41.3 112 42.1 65.8 Q 42.1 52 55.8 52.1 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 55.7 52.1 Q 372 51.4 688.3 51.7 Q 702 52.1 701.8 66 Q 702.7 112 701.7 158.2 Q 701.8 172.1 688 171.9 Q 372 171.8 56.2 172.2 Q 42.2 171.9 42.1 158 Q 41.3 112 42.1 65.8 Q 42.1 52 55.8 52.1 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="Solution">
+  <path d="M 56.3 174.2 Q 547 173.3 1038.2 174.2 Q 1052.1 173.8 1051.8 188.1 Q 1052.1 224.5 1051.9 261.1 Q 1052.2 275 1038 274.9 Q 547 275 55.9 274.7 Q 41.9 275.3 41.6 261.1 Q 42.4 224.5 42 188.2 Q 41.7 173.8 56.1 174.1 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 56.3 174.2 Q 547 173.3 1038.2 174.2 Q 1052.1 173.8 1051.8 188.1 Q 1052.1 224.5 1051.9 261.1 Q 1052.2 275 1038 274.9 Q 547 275 55.9 274.7 Q 41.9 275.3 41.6 261.1 Q 42.4 224.5 42 188.2 Q 41.7 173.8 56.1 174.1 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 234 119 Q 259.2 118.6 285 119" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 276.5 123.9 L 285 119 L 276.5 114.1" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 495 119 Q 520 119.1 545 119" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 536.5 123.9 L 545 119 L 536.5 114.1" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 235 231.5 Q 259.8 231.7 285 231.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 276.5 236.4 L 285 231.5 L 276.5 226.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 450 231.5 Q 497.4 231.5 545 231.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 536.5 236.4 L 545 231.5 L 536.5 226.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 757 231.5 Q 807.4 231.1 857 231.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 848.5 236.4 L 857 231.5 L 848.5 226.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 368.5 255 Q 368.5 284.2 368.5 259" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" />
+  <path d="M 373.4 267.5 L 368.5 259 L 363.6 267.5" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="P1" data-shape="rectangle">
+  <rect x="68" y="99.5" width="168" height="47" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 74 95.6 Q 148 95.6 221.9 95.8 Q 231.8 95.3 231.8 105.6 Q 232.5 119 231.7 132.3 Q 232.1 142.6 222.1 142.8 Q 148 142.8 73.9 142.8 Q 64 142.8 63.9 132.4 Q 64.1 119 64 105.5 Q 63.8 95.6 74.3 95.3 Z" fill="#eef4fa" stroke="none" />
+  <rect x="74" y="98.5" width="148" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74 95.6 Q 148 95.6 221.9 95.8 Q 231.8 95.3 231.8 105.6 Q 232.5 119 231.7 132.3 Q 232.1 142.6 222.1 142.8 Q 148 142.8 73.9 142.8 Q 64 142.8 63.9 132.4 Q 64.1 119 64 105.5 Q 63.8 95.6 74.3 95.3 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74 95.3 Q 148 95.1 222.1 95.1 Q 231.9 95.4 232.1 105.6 Q 232.3 119 231.9 132.8 Q 231.8 142.6 222 142.8 Q 148 141.9 74 142.6 Q 63.9 142.3 63.7 132.4 Q 64 119 63.7 105.6 Q 64.2 95.5 74.3 95.8 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="148" y="123.5" text-anchor="middle" font-size="13">一次性生成 10+ 文件</text>
+  </g>
+  <g class="node" data-id="P2" data-shape="rectangle">
+  <rect x="293" y="90" width="204" height="66" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 299.1 85.9 Q 391 85.6 483 85.9 Q 492.8 86 493.2 96.2 Q 492.9 119 493.3 142.2 Q 492.9 152.2 482.9 152.2 Q 391 152.6 299.1 152.2 Q 288.8 151.8 288.8 142.2 Q 289.3 119 288.8 95.9 Q 288.9 86.2 298.9 86.2 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="299" y="89" width="184" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 299.1 85.9 Q 391 85.6 483 85.9 Q 492.8 86 493.2 96.2 Q 492.9 119 493.3 142.2 Q 492.9 152.2 482.9 152.2 Q 391 152.6 299.1 152.2 Q 288.8 151.8 288.8 142.2 Q 289.3 119 288.8 95.9 Q 288.9 86.2 298.9 86.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 299.3 85.7 Q 391 86.6 483.1 85.6 Q 493.1 86.1 493.3 96.3 Q 492.6 119 493 141.9 Q 493 152 483 152.2 Q 391 152.7 299 152.1 Q 288.7 152.2 289 142.3 Q 288.8 119 288.7 95.9 Q 288.8 85.7 299.1 85.8 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="391" y="114" text-anchor="middle" font-size="13">Bug 混杂交织</text>
+    <text class="sk-sub" x="391" y="133" text-anchor="middle" font-size="11.4">(不知道是DB/CORS还是前端错)</text>
+  </g>
+  <g class="node" data-id="P3" data-shape="rectangle">
+  <rect x="553" y="90" width="131" height="66" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 559 85.8 Q 614.5 86.3 670.1 86 Q 680.1 86 680.2 95.9 Q 679.7 119 679.8 141.7 Q 680.2 152.2 670 152.2 Q 614.5 152.4 559.1 152.2 Q 548.9 151.9 549.1 142 Q 548.9 119 548.8 96.1 Q 548.8 86.2 559 85.9 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="559" y="89" width="111" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 559 85.8 Q 614.5 86.3 670.1 86 Q 680.1 86 680.2 95.9 Q 679.7 119 679.8 141.7 Q 680.2 152.2 670 152.2 Q 614.5 152.4 559.1 152.2 Q 548.9 151.9 549.1 142 Q 548.9 119 548.8 96.1 Q 548.8 86.2 559 85.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 559.2 86 Q 614.5 86.4 670 85.7 Q 679.9 86.2 680.2 96 Q 680.4 119 680 142.2 Q 679.7 151.9 670.3 152.1 Q 614.5 152.6 558.8 151.8 Q 548.8 152.3 548.9 142 Q 549.4 119 548.6 95.8 Q 549.2 85.9 559.1 86.3 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="614.5" y="114" text-anchor="middle" font-size="13">排查极其困难</text>
+    <text class="sk-sub" x="614.5" y="133" text-anchor="middle" font-size="11.4">无法精确定位回滚</text>
+  </g>
+  <g class="node" data-id="S1" data-shape="rectangle">
+  <rect x="68" y="212" width="169" height="47" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 73.8 207.8 Q 148.5 208.1 223.1 208.1 Q 233 207.9 232.8 218.2 Q 233.3 231.5 233.1 245.1 Q 232.8 255.2 223.2 254.8 Q 148.5 255.5 74.2 255.3 Q 64 255.2 63.8 245.1 Q 63.8 231.5 64 218.2 Q 64.2 208.2 74.1 207.8 Z" fill="#edf7f3" stroke="none" />
+  <rect x="74" y="211" width="149" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.8 207.8 Q 148.5 208.1 223.1 208.1 Q 233 207.9 232.8 218.2 Q 233.3 231.5 233.1 245.1 Q 232.8 255.2 223.2 254.8 Q 148.5 255.5 74.2 255.3 Q 64 255.2 63.8 245.1 Q 63.8 231.5 64 218.2 Q 64.2 208.2 74.1 207.8 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.8 208.3 Q 148.5 207.5 223 207.7 Q 233 208 233 218 Q 232.8 231.5 233 245.1 Q 233 255.1 223.3 254.6 Q 148.5 255.4 74.2 254.7 Q 64 255.3 63.7 245.3 Q 63.6 231.5 63.6 217.9 Q 63.9 208.3 74 208.1 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="148.5" y="236" text-anchor="middle" font-size="13">Phase 1: 规格与目录</text>
+  </g>
+  <g class="node" data-id="S2" data-shape="rectangle">
+  <rect x="293" y="212" width="159" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 299.2 208.1 Q 368.5 208 438.1 208.1 Q 447.8 208.2 448.1 218 Q 448.1 231.5 448 244.8 Q 447.9 254.9 438.1 255.2 Q 368.5 255.1 299 255 Q 288.7 254.9 289.2 244.9 Q 288.8 231.5 289.3 218 Q 289 208.1 298.9 208.2 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="299" y="211" width="139" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 299.2 208.1 Q 368.5 208 438.1 208.1 Q 447.8 208.2 448.1 218 Q 448.1 231.5 448 244.8 Q 447.9 254.9 438.1 255.2 Q 368.5 255.1 299 255 Q 288.7 254.9 289.2 244.9 Q 288.8 231.5 289.3 218 Q 289 208.1 298.9 208.2 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 299 207.8 Q 368.5 207.3 438.2 208.2 Q 448 208.2 448.3 218.2 Q 447.7 231.5 448.3 244.9 Q 448.3 254.7 437.8 255.1 Q 368.5 254.6 299.2 254.7 Q 289.1 255.3 289 245.1 Q 289.2 231.5 289.3 217.7 Q 289.1 207.8 299.3 208 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="368.5" y="236" text-anchor="middle" font-size="13">Phase 2: 后端与DB</text>
+  </g>
+  <g class="node" data-id="S3" data-shape="rectangle">
+  <rect x="553" y="212" width="206" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 558.8 208 Q 652 207.5 745.2 208 Q 754.8 208.1 755.3 217.9 Q 754.7 231.5 755 245 Q 754.9 255.2 744.8 254.9 Q 652 254.6 559 254.9 Q 549 255.1 549.1 245.1 Q 548.5 231.5 549 218.2 Q 548.9 207.8 559.1 207.7 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="559" y="211" width="186" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 558.8 208 Q 652 207.5 745.2 208 Q 754.8 208.1 755.3 217.9 Q 754.7 231.5 755 245 Q 754.9 255.2 744.8 254.9 Q 652 254.6 559 254.9 Q 549 255.1 549.1 245.1 Q 548.5 231.5 549 218.2 Q 548.9 207.8 559.1 207.7 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 558.8 207.8 Q 652 208.8 745.2 208.3 Q 755 208.1 754.8 217.9 Q 755 231.5 755.3 245.1 Q 755.1 255.3 744.8 254.9 Q 652 254.8 559.1 255.4 Q 549.2 255 548.7 244.8 Q 548.6 231.5 548.8 217.9 Q 549.1 207.8 559.2 208.3 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="652" y="236" text-anchor="middle" font-size="13">Phase 3: 前端与Markdown</text>
+  </g>
+  <g class="node" data-id="S4" data-shape="rectangle">
+  <rect x="865" y="212" width="169" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 871.2 207.7 Q 945.5 207.6 1019.9 208.3 Q 1029.8 208.2 1030.2 217.9 Q 1030.4 231.5 1030.3 244.8 Q 1030.1 255.2 1020.2 254.8 Q 945.5 254.6 870.8 255.2 Q 861.1 254.9 861.1 244.8 Q 861.5 231.5 860.8 217.9 Q 861.1 208.1 870.8 207.7 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="871" y="211" width="149" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 871.2 207.7 Q 945.5 207.6 1019.9 208.3 Q 1029.8 208.2 1030.2 217.9 Q 1030.4 231.5 1030.3 244.8 Q 1030.1 255.2 1020.2 254.8 Q 945.5 254.6 870.8 255.2 Q 861.1 254.9 861.1 244.8 Q 861.5 231.5 860.8 217.9 Q 861.1 208.1 870.8 207.7 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 871.2 208.4 Q 945.5 207.5 1019.8 208.1 Q 1030.3 208.3 1030.1 218 Q 1030.5 231.5 1030 245 Q 1030.3 254.8 1020.1 255.1 Q 945.5 254.7 870.7 255.2 Q 861 254.8 860.9 244.8 Q 860.3 231.5 861.3 218.2 Q 860.9 207.9 871.2 207.8 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="945.5" y="236" text-anchor="middle" font-size="13">Phase 4: 联调与自测</text>
+  </g>
+  <g class="subgraph-tape" data-id="Pain">
+    <rect x="60" y="41" width="170.5" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="170.5" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="143.3" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">❌ 一次性全量生成痛点</text>
+  </g>
+  <g class="subgraph-tape" data-id="Solution">
+    <rect x="60" y="163" width="156.8" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="58" y="161" width="156.8" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="136.4" y="177.8" text-anchor="middle" font-size="12.4" fill="#246A5A">✅ 阶段拆分推进优势</text>
+  </g>
+  <g class="edge-label">
+    <rect x="308.9" y="271" width="119.2" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="368.5" y="286" text-anchor="middle" font-size="11.4">独立验收/秒级回滚</text>
+  </g>
 </svg>

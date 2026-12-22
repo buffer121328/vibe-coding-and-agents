@@ -1,93 +1,145 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1047.7579999999998 418" width="1047.7579999999998" height="418" style="--bg:#eff1f5;--fg:#4c4f69;--line:#9ca0b0;--accent:#8839ef;--muted:#9ca0b0;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="seq-arrow" markerWidth="8" markerHeight="5" refX="8" refY="2.5" orient="auto-start-reverse">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" />
-  </marker>
-  <marker id="seq-arrow-open" markerWidth="8" markerHeight="5" refX="8" refY="2.5" orient="auto-start-reverse">
-    <polyline points="0 0, 8 2.5, 0 5" fill="none" stroke="var(--_arrow)" stroke-width="1" />
-  </marker>
-</defs>
-<g class="block" data-type="alt" data-label="遇上极端复杂推理需求 (如编写 1000 字定制营销文案)">
-  <rect x="182.87" y="268" width="688.6869999999999" height="100" rx="0" ry="0" fill="none" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="182.87" y="268" width="337.09" height="18" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="188.87" y="277" font-size="11" font-weight="600" fill="var(--_text-sec)" dy="3.8499999999999996">alt [遇上极端复杂推理需求 (如编写 1000 字定制营销文案)]</text>
-</g>
-<line class="lifeline" data-actor="User" x1="91.435" y1="70" x2="91.435" y2="388" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<line class="lifeline" data-actor="Gateway" x1="239.48499999999999" y1="70" x2="239.48499999999999" y2="388" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<line class="lifeline" data-actor="SLM" x1="449.03799999999995" y1="70" x2="449.03799999999995" y2="388" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<line class="lifeline" data-actor="BigLLM" x1="736.7665" y1="70" x2="736.7665" y2="388" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<line class="lifeline" data-actor="DB" x1="959.6574999999999" y1="70" x2="959.6574999999999" y2="388" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<g class="message" data-from="User" data-to="Gateway" data-label="发送请求：&quot;帮我查下上周五买的耳机发货没&quot;" data-line-style="solid" data-arrow-head="filled" data-self="false">
-  <line x1="91.435" y1="90" x2="239.48499999999999" y2="90" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="165.45999999999998" y="80" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">发送请求：&quot;帮我查下上周五买的耳机发货没&quot;</text>
-</g>
-<g class="message" data-from="Gateway" data-to="SLM" data-label="1. 毫秒级意图识别与参数抽取" data-line-style="solid" data-arrow-head="filled" data-self="false">
-  <line x1="239.48499999999999" y1="130" x2="449.03799999999995" y2="130" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="344.26149999999996" y="120" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">1. 毫秒级意图识别与参数抽取</text>
-</g>
-<g class="message" data-from="SLM" data-to="Gateway" data-label="返回结构化 JSON: {&quot;intent&quot;: &quot;query_logistics&quot;, &quot;keyword&quot;: &quot;耳机&quot;}" data-line-style="dashed" data-arrow-head="filled" data-self="false">
-  <line x1="449.03799999999995" y1="185" x2="239.48499999999999" y2="185" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
-  <text x="344.26149999999996" y="175" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">返回结构化 JSON: {&quot;intent&quot;: &quot;query_logistics&quot;, &quot;keyword&quot;: &quot;耳机&quot;}</text>
-</g>
-<g class="message" data-from="Gateway" data-to="DB" data-label="2. 直接命中数据库查出运单状态" data-line-style="solid" data-arrow-head="filled" data-self="false">
-  <line x1="239.48499999999999" y1="225" x2="959.6574999999999" y2="225" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="599.57125" y="215" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">2. 直接命中数据库查出运单状态</text>
-</g>
-<g class="message" data-from="Gateway" data-to="BigLLM" data-label="3. 仅在需要深度创造时才调用通用大模型" data-line-style="solid" data-arrow-head="filled" data-self="false">
-  <line x1="239.48499999999999" y1="308" x2="736.7665" y2="308" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="488.12575" y="298" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">3. 仅在需要深度创造时才调用通用大模型</text>
-</g>
-<g class="message" data-from="BigLLM" data-to="Gateway" data-label="返回高质量长篇回复" data-line-style="dashed" data-arrow-head="filled" data-self="false">
-  <line x1="736.7665" y1="348" x2="239.48499999999999" y2="348" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
-  <text x="488.12575" y="338" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">返回高质量长篇回复</text>
-</g>
-<g class="note" data-position="over" data-actors="SLM">
-  <polygon points="296.91999999999996,138 595.156,138 601.156,144 601.156,161 296.91999999999996,161" fill="var(--bg)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <polygon points="595.156,138 601.156,144 595.156,144" fill="var(--_inner-stroke)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="449.03799999999995" y="149.5" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">本地 GPU/端侧耗时仅 40ms，精准识别为【物流查询】</text>
-</g>
-<g class="note" data-position="over" data-actors="Gateway">
-  <polygon points="113.79999999999997,233 359.17,233 365.17,239 365.17,256 113.79999999999997,256" fill="var(--bg)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <polygon points="359.17,233 365.17,239 359.17,239" fill="var(--_inner-stroke)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="239.48499999999999" y="244.5" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">无需惊动昂贵的超大模型，直接完成闭环！</text>
-</g>
-<g class="actor" data-id="User" data-label="用户发起请求" data-type="participant">
-  <rect x="30.000000000000007" y="30" width="122.86999999999999" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="91.435" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">用户发起请求</text>
-</g>
-<g class="actor" data-id="Gateway" data-label="业务网关" data-type="participant">
-  <rect x="192.87" y="30" width="93.22999999999999" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="239.48499999999999" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">业务网关</text>
-</g>
-<g class="actor" data-id="SLM" data-label="1.7B 端侧小模型 (Qwen3-1.7B-LoRA)" data-type="participant">
-  <rect x="326.09999999999997" y="30" width="245.87599999999995" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="449.03799999999995" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">1.7B 端侧小模型 (Qwen3-1.7B-LoRA)</text>
-</g>
-<g class="actor" data-id="BigLLM" data-label="超大推理模型 (DeepSeek-V4 / GPT)" data-type="participant">
-  <rect x="611.976" y="30" width="249.58099999999993" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="736.7665" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">超大推理模型 (DeepSeek-V4 / GPT)</text>
-</g>
-<g class="actor" data-id="DB" data-label="业务系统 API" data-type="participant">
-  <rect x="901.5569999999999" y="30" width="116.20099999999998" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="959.6574999999999" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">业务系统 API</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1532 650" width="1532" height="650" role="img" aria-label="04-diagram-04.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="1532" height="650" fill="#FCF9F2" />
+  <rect width="1532" height="650" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="1516" height="634" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <path d="M 109.5 85.9 Q 109.8 116.1 109.4 146.3 Q 109.1 176.4 109.8 206.5 Q 109 236.6 109.7 266.8 Q 109.5 296.9 109.3 327 Q 109.2 357.1 109.4 387.3 Q 109.6 417.4 109.6 447.5 Q 109.3 477.6 109.3 507.8 Q 109.3 537.9 109.6 568" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <path d="M 413.7 86 Q 413.7 116.1 413.7 146.3 Q 413.7 176.4 413.9 206.5 Q 413.4 236.6 413.6 266.8 Q 413.9 296.9 413.6 327 Q 414.5 357.1 413.9 387.3 Q 414.2 417.4 413.7 447.5 Q 414.3 477.6 413.9 507.8 Q 414.1 537.9 413.7 568" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <path d="M 868.2 85.9 Q 868.4 116.1 868.2 146.3 Q 868.6 176.4 867.8 206.5 Q 868 236.6 867.8 266.8 Q 867.6 296.9 868.2 327 Q 868.5 357.1 868.1 387.3 Q 867.9 417.4 867.8 447.5 Q 868.1 477.6 868 507.8 Q 867.7 537.9 867.9 568" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <path d="M 1183.5 86 Q 1183.5 116.1 1183.5 146.3 Q 1183.6 176.4 1183.3 206.5 Q 1183 236.6 1183.6 266.8 Q 1183.2 296.9 1183.9 327 Q 1184.1 357.1 1183.4 387.3 Q 1184 417.4 1183.4 447.5 Q 1184.2 477.6 1183.7 507.8 Q 1183.1 537.9 1183.6 568" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <path d="M 1419.7 86 Q 1419 116.1 1419.6 146.3 Q 1420.2 176.4 1419.6 206.5 Q 1419.8 236.6 1419.3 266.8 Q 1420 296.9 1419.5 327 Q 1419.3 357.1 1419.5 387.3 Q 1419.6 417.4 1419.7 447.5 Q 1420 477.6 1419.7 507.8 Q 1420.1 537.9 1419.5 568" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <g class="actor" data-id="User">
+  <rect x="52" y="38" width="123" height="48" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 58 34.1 Q 109.5 34.2 160.9 33.7 Q 171 34.2 171.1 43.8 Q 171.3 58 170.9 71.9 Q 171.2 82 161 82.2 Q 109.5 81.5 57.7 82.1 Q 47.7 82.1 48.2 71.9 Q 48.2 58 48.2 43.9 Q 47.8 33.9 57.8 34.1 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="58" y="37" width="103" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 58 34.1 Q 109.5 34.2 160.9 33.7 Q 171 34.2 171.1 43.8 Q 171.3 58 170.9 71.9 Q 171.2 82 161 82.2 Q 109.5 81.5 57.7 82.1 Q 47.7 82.1 48.2 71.9 Q 48.2 58 48.2 43.9 Q 47.8 33.9 57.8 34.1 Z" fill="none" stroke="#2B5B84" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 58 33.9 Q 109.5 33.9 161.3 33.9 Q 171.1 34.2 171 43.9 Q 170.6 58 171.1 71.8 Q 171.2 81.7 161.2 81.7 Q 109.5 82.3 57.7 82.1 Q 48.3 81.8 48.3 71.9 Q 47.3 58 47.9 44 Q 48 33.9 58 34 Z" fill="none" stroke="#2B5B84" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="109.5" y="63" text-anchor="middle" font-size="13.5">用户发起请求</text>
+  </g>
+  <g class="actor-bottom" data-id="User">
+  <rect x="51" y="575" width="123" height="42" rx="9" ry="9" fill="#C3D9F0" />
+  <path d="M 56.8 572.2 Q 109.5 572.1 162.2 571.8 Q 170.9 571.8 171.3 580.9 Q 170.5 593 171.3 605 Q 170.8 613.9 162.2 613.8 Q 109.5 614.2 56.8 613.9 Q 47.9 614 47.8 604.9 Q 48.3 593 47.9 580.8 Q 48.1 571.9 56.9 572.2 Z" fill="#E3F0FC" stroke="none" />
+  <path d="M 56.8 572.2 Q 109.5 572.1 162.2 571.8 Q 170.9 571.8 171.3 580.9 Q 170.5 593 171.3 605 Q 170.8 613.9 162.2 613.8 Q 109.5 614.2 56.8 613.9 Q 47.9 614 47.8 604.9 Q 48.3 593 47.9 580.8 Q 48.1 571.9 56.9 572.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 57 572 Q 109.5 572.1 162.2 571.9 Q 171.3 572.3 171.1 581.3 Q 170.3 593 170.8 605.3 Q 170.9 613.8 161.9 614.1 Q 109.5 613.4 57.2 614.2 Q 47.8 613.9 47.7 604.7 Q 47.4 593 47.6 581 Q 48.1 571.7 57.2 571.7 Z" fill="none" stroke="#2B5B84" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="109.5" y="597.5" text-anchor="middle" font-size="12.5">用户发起请求</text>
+  </g>
+  <g class="actor" data-id="Gateway">
+  <rect x="369.8" y="38" width="96" height="48" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 375.9 34.2 Q 413.8 33.9 451.8 34 Q 461.8 33.9 461.5 43.9 Q 461.8 58 461.8 72.2 Q 461.6 81.8 451.6 81.8 Q 413.8 82.2 375.8 81.7 Q 365.8 81.8 365.8 72 Q 365.3 58 365.6 44.2 Q 365.8 34.2 375.6 34.1 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="375.8" y="37" width="76" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 375.9 34.2 Q 413.8 33.9 451.8 34 Q 461.8 33.9 461.5 43.9 Q 461.8 58 461.8 72.2 Q 461.6 81.8 451.6 81.8 Q 413.8 82.2 375.8 81.7 Q 365.8 81.8 365.8 72 Q 365.3 58 365.6 44.2 Q 365.8 34.2 375.6 34.1 Z" fill="none" stroke="#246A5A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 375.8 33.9 Q 413.8 34.4 451.8 34.3 Q 461.6 34.3 461.5 44.1 Q 462.4 58 462 71.8 Q 461.6 82.1 451.8 81.6 Q 413.8 82.8 375.5 82 Q 366 82 365.5 72.2 Q 365.9 58 366 44.1 Q 366 33.9 375.6 34.3 Z" fill="none" stroke="#246A5A" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="413.8" y="63" text-anchor="middle" font-size="13.5">业务网关</text>
+  </g>
+  <g class="actor-bottom" data-id="Gateway">
+  <rect x="368.8" y="575" width="96" height="42" rx="9" ry="9" fill="#B7E0D1" />
+  <path d="M 374.6 572.2 Q 413.8 572.1 453 572.2 Q 461.9 572 461.9 580.8 Q 461.8 593 461.7 604.8 Q 461.5 614.1 452.5 613.9 Q 413.8 614.6 375 614.1 Q 365.9 613.8 365.7 604.8 Q 366.2 593 365.9 580.8 Q 365.9 571.9 375 571.8 Z" fill="#DFF3EC" stroke="none" />
+  <path d="M 374.6 572.2 Q 413.8 572.1 453 572.2 Q 461.9 572 461.9 580.8 Q 461.8 593 461.7 604.8 Q 461.5 614.1 452.5 613.9 Q 413.8 614.6 375 614.1 Q 365.9 613.8 365.7 604.8 Q 366.2 593 365.9 580.8 Q 365.9 571.9 375 571.8 Z" fill="none" stroke="#246A5A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 374.9 571.7 Q 413.8 572.7 452.9 571.6 Q 462 571.8 461.9 581 Q 462.2 593 461.8 605.2 Q 461.5 613.7 452.5 614.4 Q 413.8 613.2 375.1 613.9 Q 366 614.1 365.9 605.1 Q 365.2 593 365.4 581.3 Q 366.1 572.1 374.5 572.1 Z" fill="none" stroke="#246A5A" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="413.8" y="597.5" text-anchor="middle" font-size="12.5">业务网关</text>
+  </g>
+  <g class="actor" data-id="SLM">
+  <rect x="729.1" y="38" width="286" height="48" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 735 33.8 Q 868.1 34.6 1001.2 33.9 Q 1010.9 33.9 1010.9 44 Q 1010.7 58 1011 71.9 Q 1011.1 81.9 1001.1 82.1 Q 868.1 82.1 734.8 81.8 Q 724.8 82.2 725.3 71.8 Q 724.8 58 724.8 43.9 Q 725.1 34.1 735.3 34.2 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="735.1" y="37" width="266" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 735 33.8 Q 868.1 34.6 1001.2 33.9 Q 1010.9 33.9 1010.9 44 Q 1010.7 58 1011 71.9 Q 1011.1 81.9 1001.1 82.1 Q 868.1 82.1 734.8 81.8 Q 724.8 82.2 725.3 71.8 Q 724.8 58 724.8 43.9 Q 725.1 34.1 735.3 34.2 Z" fill="none" stroke="#9C6A0F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 735.3 33.8 Q 868.1 34.3 1001.3 33.9 Q 1011.1 34.2 1011.4 43.9 Q 1011.8 58 1011.4 72.3 Q 1010.7 82 1000.8 81.6 Q 868.1 81.7 735 81.6 Q 725.3 82.3 725.2 72.2 Q 725.4 58 725 43.7 Q 724.7 34 735.4 33.9 Z" fill="none" stroke="#9C6A0F" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="868.1" y="63" text-anchor="middle" font-size="13.5">1.7B 端侧小模型 (Qwen3-1.7B-LoRA)</text>
+  </g>
+  <g class="actor-bottom" data-id="SLM">
+  <rect x="728.1" y="575" width="286" height="42" rx="9" ry="9" fill="#F2DC9B" />
+  <path d="M 733.8 572.1 Q 868.1 572.5 1001.9 571.8 Q 1011.1 572 1010.9 580.7 Q 1011.1 593 1010.9 605.2 Q 1010.8 614.2 1002.3 614 Q 868.1 613.5 733.8 613.7 Q 725 613.9 725.3 605.1 Q 724.6 593 725.4 580.9 Q 725.3 572.2 734.2 571.9 Z" fill="#FFF3CE" stroke="none" />
+  <path d="M 733.8 572.1 Q 868.1 572.5 1001.9 571.8 Q 1011.1 572 1010.9 580.7 Q 1011.1 593 1010.9 605.2 Q 1010.8 614.2 1002.3 614 Q 868.1 613.5 733.8 613.7 Q 725 613.9 725.3 605.1 Q 724.6 593 725.4 580.9 Q 725.3 572.2 734.2 571.9 Z" fill="none" stroke="#9C6A0F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 733.9 571.8 Q 868.1 571.8 1002 571.9 Q 1011.4 571.7 1010.8 581.1 Q 1010.6 593 1010.9 605 Q 1011.3 614.1 1002.4 613.8 Q 868.1 613.8 733.8 613.7 Q 724.8 614 725.5 604.7 Q 725.3 593 724.8 581 Q 725.3 572.3 734.3 572.1 Z" fill="none" stroke="#9C6A0F" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="868.1" y="597.5" text-anchor="middle" font-size="12.5">1.7B 端侧小模型 (Qwen3-1.7B-LoRA)</text>
+  </g>
+  <g class="actor" data-id="BigLLM">
+  <rect x="1049.1" y="38" width="277" height="48" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 1055.1 33.7 Q 1183.6 34.2 1311.8 34.2 Q 1322.2 34.1 1322.1 44.1 Q 1321.5 58 1322.3 71.9 Q 1322.1 81.9 1312.1 82.1 Q 1183.6 82.2 1055.1 82 Q 1045 81.9 1044.9 72 Q 1045 58 1045.3 44.1 Q 1045.1 34.1 1054.8 34.3 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="1055.1" y="37" width="257" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 1055.1 33.7 Q 1183.6 34.2 1311.8 34.2 Q 1322.2 34.1 1322.1 44.1 Q 1321.5 58 1322.3 71.9 Q 1322.1 81.9 1312.1 82.1 Q 1183.6 82.2 1055.1 82 Q 1045 81.9 1044.9 72 Q 1045 58 1045.3 44.1 Q 1045.1 34.1 1054.8 34.3 Z" fill="none" stroke="#5F4294" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1055.2 33.8 Q 1183.6 34.3 1312 33.9 Q 1321.8 33.9 1321.7 43.9 Q 1321.5 58 1322.4 71.8 Q 1322.4 81.8 1312.3 82.3 Q 1183.6 82.5 1055.3 81.9 Q 1045 82 1045.2 72.2 Q 1044.9 58 1045.1 44.3 Q 1045.1 33.7 1055.2 34.1 Z" fill="none" stroke="#5F4294" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1183.6" y="63" text-anchor="middle" font-size="13.5">超大推理模型 (DeepSeek-V4 / GPT)</text>
+  </g>
+  <g class="actor-bottom" data-id="BigLLM">
+  <rect x="1048.1" y="575" width="277" height="42" rx="9" ry="9" fill="#D8C6F0" />
+  <path d="M 1054.2 572.2 Q 1183.6 571.9 1313.1 571.9 Q 1322.2 571.8 1322.1 580.9 Q 1321.6 593 1322.1 605.1 Q 1322.1 614.2 1313 613.9 Q 1183.6 613.7 1054.2 614.3 Q 1044.8 614.1 1045.2 605.1 Q 1044.5 593 1044.8 581.1 Q 1045.2 571.7 1054.2 572 Z" fill="#EFE7FA" stroke="none" />
+  <path d="M 1054.2 572.2 Q 1183.6 571.9 1313.1 571.9 Q 1322.2 571.8 1322.1 580.9 Q 1321.6 593 1322.1 605.1 Q 1322.1 614.2 1313 613.9 Q 1183.6 613.7 1054.2 614.3 Q 1044.8 614.1 1045.2 605.1 Q 1044.5 593 1044.8 581.1 Q 1045.2 571.7 1054.2 572 Z" fill="none" stroke="#5F4294" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1054.1 571.8 Q 1183.6 571.4 1313.3 571.9 Q 1322.3 571.7 1322.1 581 Q 1322.3 593 1322.2 605.1 Q 1322.4 614.2 1313.4 614.4 Q 1183.6 614.4 1054.1 614.1 Q 1045.2 613.9 1045.3 605 Q 1045.7 593 1044.7 581.1 Q 1044.7 571.9 1054 572.3 Z" fill="none" stroke="#5F4294" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1183.6" y="597.5" text-anchor="middle" font-size="12.5">超大推理模型 (DeepSeek-V4 / GPT)</text>
+  </g>
+  <g class="actor" data-id="DB">
+  <rect x="1360.1" y="38" width="127" height="48" rx="10" ry="10" fill="#F2C5BB" />
+  <path d="M 1366 33.8 Q 1419.6 34.5 1472.9 34.2 Q 1483.1 34.2 1483.3 44.1 Q 1483.4 58 1483.3 72.1 Q 1483.1 81.8 1472.8 82 Q 1419.6 81.5 1366.1 82.1 Q 1356 81.8 1356.2 72.1 Q 1355.7 58 1356.2 43.8 Q 1355.8 34.1 1366.1 34.2 Z" fill="#FDE6E1" stroke="none" />
+  <rect x="1366.1" y="37" width="107" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 1366 33.8 Q 1419.6 34.5 1472.9 34.2 Q 1483.1 34.2 1483.3 44.1 Q 1483.4 58 1483.3 72.1 Q 1483.1 81.8 1472.8 82 Q 1419.6 81.5 1366.1 82.1 Q 1356 81.8 1356.2 72.1 Q 1355.7 58 1356.2 43.8 Q 1355.8 34.1 1366.1 34.2 Z" fill="none" stroke="#A84232" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1365.9 33.9 Q 1419.6 33.9 1473 34 Q 1483.2 34.1 1483 44 Q 1483.1 58 1483.1 72 Q 1483.4 82.2 1473.4 81.9 Q 1419.6 82.4 1366.1 82.1 Q 1355.8 82.3 1355.8 72.2 Q 1355.8 58 1355.9 43.7 Q 1355.9 34.2 1365.9 34.2 Z" fill="none" stroke="#A84232" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1419.6" y="63" text-anchor="middle" font-size="13.5">业务系统 API</text>
+  </g>
+  <g class="actor-bottom" data-id="DB">
+  <rect x="1359.1" y="575" width="127" height="42" rx="9" ry="9" fill="#F2C5BB" />
+  <path d="M 1364.9 571.9 Q 1419.6 572 1473.9 571.7 Q 1483.1 572.1 1482.9 581 Q 1482.7 593 1483.2 605.2 Q 1483.1 613.7 1473.9 614.1 Q 1419.6 614.3 1365.1 614.3 Q 1355.8 613.9 1356 605.1 Q 1355.6 593 1355.8 581.1 Q 1356.2 571.7 1364.8 571.9 Z" fill="#FDE6E1" stroke="none" />
+  <path d="M 1364.9 571.9 Q 1419.6 572 1473.9 571.7 Q 1483.1 572.1 1482.9 581 Q 1482.7 593 1483.2 605.2 Q 1483.1 613.7 1473.9 614.1 Q 1419.6 614.3 1365.1 614.3 Q 1355.8 613.9 1356 605.1 Q 1355.6 593 1355.8 581.1 Q 1356.2 571.7 1364.8 571.9 Z" fill="none" stroke="#A84232" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1365 571.9 Q 1419.6 571.5 1474.1 572.1 Q 1482.7 572 1482.8 581.3 Q 1482.6 593 1483 604.7 Q 1482.9 614 1473.9 614.3 Q 1419.6 614.8 1365 614.4 Q 1356 613.8 1355.8 604.8 Q 1356.4 593 1355.7 581.1 Q 1356 572.2 1365 571.7 Z" fill="none" stroke="#A84232" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1419.6" y="597.5" text-anchor="middle" font-size="12.5">业务系统 API</text>
+  </g>
+  <path d="M 113.5 120.1 Q 138.1 119.9 162.7 119.9 Q 187.3 119.9 211.9 120.3 Q 236.5 120.6 261.1 120 Q 285.7 120.6 310.4 119.9 Q 335 120.3 359.6 119.8 Q 384.2 120.1 408.8 119.9" fill="none" stroke="#2B5B84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 400.3 124.9 L 408.8 120 L 400.3 115.1" fill="none" stroke="#2B5B84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="115.5" y="94" width="291.3" height="22" rx="11" fill="#FFFDF8" stroke="#8aa5bb" stroke-width="1.15" />
+  <circle cx="127.5" cy="105" r="9.5" fill="#2B5B84" />
+  <text x="127.5" y="108.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+  <text class="sk-edge-lbl" x="271.1" y="109" text-anchor="middle" font-size="12">发送请求：&quot;帮我查下上周五买的耳机发货没&quot;</text>
+  <path d="M 417.8 172.1 Q 445.6 171.6 473.4 171.8 Q 501.3 172.2 529.1 172 Q 556.9 171.4 584.8 171.9 Q 612.6 171.6 640.4 172.3 Q 668.3 172.2 696.1 171.7 Q 723.9 172 751.7 171.8 Q 779.6 171.4 807.4 171.9 Q 835.2 172.4 863.1 172" fill="none" stroke="#246A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 854.6 176.9 L 863.1 172 L 854.6 167.1" fill="none" stroke="#246A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="537.3" y="146" width="206.2" height="22" rx="11" fill="#FFFDF8" stroke="#87ada4" stroke-width="1.15" />
+  <circle cx="549.3" cy="157" r="9.5" fill="#246A5A" />
+  <text x="549.3" y="160.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+  <text class="sk-edge-lbl" x="650.4" y="161" text-anchor="middle" font-size="12">1. 毫秒级意图识别与参数抽取</text>
+  <path d="M 864.1 285 Q 836.2 284.9 808.4 284.9 Q 780.6 284.4 752.7 284.8 Q 724.9 284.8 697.1 285 Q 669.3 285 641.4 285.1 Q 613.6 284.3 585.8 285.1 Q 557.9 285.3 530.1 284.8 Q 502.3 284.5 474.4 285.3 Q 446.6 284.4 418.8 285.1" fill="none" stroke="#5C6B7E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" opacity="1" />
+  <path d="M 427.3 280.1 L 418.8 285 L 427.3 289.9" fill="none" stroke="#5C6B7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="420.8" y="259" width="441.3" height="22" rx="11" fill="#FFFDF8" stroke="#a5aeb8" stroke-width="1.15" />
+  <circle cx="432.8" cy="270" r="9.5" fill="#9C6A0F" />
+  <text x="432.8" y="273.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+  <text class="sk-edge-lbl" x="651.4" y="274" text-anchor="middle" font-size="12">返回结构化 JSON: {&quot;intent&quot;: &quot;query_logistics&quot;, &quot;keyword&quot;: &quot;耳机&quot;}</text>
+  <path d="M 417.9 336.9 Q 480.1 336.7 542.4 336.9 Q 604.7 336.4 667 337 Q 729.3 337.4 791.6 337.1 Q 853.9 336.8 916.2 337.1 Q 978.5 337.7 1040.8 336.9 Q 1103.1 336.9 1165.4 337 Q 1227.7 337.3 1290 337.1 Q 1352.3 336.6 1414.6 337" fill="none" stroke="#246A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 1406.1 341.9 L 1414.6 337 L 1406.1 332.1" fill="none" stroke="#246A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="806.9" y="311" width="218.6" height="22" rx="11" fill="#FFFDF8" stroke="#87ada4" stroke-width="1.15" />
+  <circle cx="818.9" cy="322" r="9.5" fill="#246A5A" />
+  <text x="818.9" y="325.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">4</text>
+  <text class="sk-edge-lbl" x="926.2" y="326" text-anchor="middle" font-size="12">2. 直接命中数据库查出运单状态</text>
+  <path d="M 417.9 450 Q 465.3 450.4 512.9 450.2 Q 560.4 449.7 608 449.8 Q 655.5 449.7 703.1 450.2 Q 750.6 450.3 798.2 449.7 Q 845.7 450.1 893.3 450 Q 940.8 449.6 988.4 449.8 Q 1035.9 450 1083.5 449.9 Q 1131 449.9 1178.6 450.2" fill="none" stroke="#246A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 1170.1 454.9 L 1178.6 450 L 1170.1 445.1" fill="none" stroke="#246A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="664.2" y="424" width="268" height="22" rx="11" fill="#FFFDF8" stroke="#87ada4" stroke-width="1.15" />
+  <circle cx="676.2" cy="435" r="9.5" fill="#246A5A" />
+  <text x="676.2" y="438.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">5</text>
+  <text class="sk-edge-lbl" x="808.2" y="439" text-anchor="middle" font-size="12">3. 仅在需要深度创造时才调用通用大模型</text>
+  <path d="M 1179.6 502.1 Q 1132 502.5 1084.5 502 Q 1036.9 502.4 989.4 502.3 Q 941.8 501.5 894.3 501.9 Q 846.7 502.2 799.2 502.1 Q 751.6 501.6 704.1 501.8 Q 656.5 502.5 609 501.9 Q 561.4 501.6 513.9 501.9 Q 466.3 502.1 418.8 502" fill="none" stroke="#5C6B7E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" opacity="1" />
+  <path d="M 427.3 497.1 L 418.8 502 L 427.3 506.9" fill="none" stroke="#5C6B7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="722.1" y="476" width="154.2" height="22" rx="11" fill="#FFFDF8" stroke="#a5aeb8" stroke-width="1.15" />
+  <circle cx="734.1" cy="487" r="9.5" fill="#5F4294" />
+  <text x="734.1" y="490.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">6</text>
+  <text class="sk-edge-lbl" x="809.2" y="491" text-anchor="middle" font-size="12">返回高质量长篇回复</text>
+  <g class="seq-note">
+  <rect x="707" y="215" width="328.1" height="39" rx="8" ry="8" fill="#EFDDA0" />
+  <path d="M 712 211.9 Q 868.1 212.3 1023.9 212.3 Q 1032.3 212.2 1032.3 220 Q 1031.9 231.5 1031.9 243 Q 1032.3 251.1 1024 251.1 Q 868.1 251.5 712.3 250.7 Q 704 250.7 704 243.2 Q 703.8 231.5 703.8 220 Q 704 212.1 711.8 212.2 Z" fill="#FFF7D1" stroke="none" />
+  <path d="M 712 211.9 Q 868.1 212.3 1023.9 212.3 Q 1032.3 212.2 1032.3 220 Q 1031.9 231.5 1031.9 243 Q 1032.3 251.1 1024 251.1 Q 868.1 251.5 712.3 250.7 Q 704 250.7 704 243.2 Q 703.8 231.5 703.8 220 Q 704 212.1 711.8 212.2 Z" fill="none" stroke="#B07E15" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="868.1" y="232" text-anchor="middle" font-size="11.6" font-weight="500" fill="#6E4E0B">本地 GPU/端侧耗时仅 40ms，精准识别为【物流查询】</text>
+  </g>
+  <g class="seq-note">
+  <rect x="285.3" y="380" width="262.9" height="39" rx="8" ry="8" fill="#EFDDA0" />
+  <path d="M 290.1 377 Q 413.8 376.4 537.4 377 Q 545.1 377 545.2 385.1 Q 545.3 396.5 545.4 408.1 Q 545 415.8 537.1 415.7 Q 413.8 416.1 290.1 415.9 Q 282.6 415.9 282.5 408 Q 282.2 396.5 282.1 385 Q 282.1 376.8 290.2 377.1 Z" fill="#FFF7D1" stroke="none" />
+  <path d="M 290.1 377 Q 413.8 376.4 537.4 377 Q 545.1 377 545.2 385.1 Q 545.3 396.5 545.4 408.1 Q 545 415.8 537.1 415.7 Q 413.8 416.1 290.1 415.9 Q 282.6 415.9 282.5 408 Q 282.2 396.5 282.1 385 Q 282.1 376.8 290.2 377.1 Z" fill="none" stroke="#B07E15" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="413.8" y="397" text-anchor="middle" font-size="11.6" font-weight="500" fill="#6E4E0B">无需惊动昂贵的超大模型，直接完成闭环！</text>
+  </g>
 </svg>

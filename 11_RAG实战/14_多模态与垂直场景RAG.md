@@ -22,7 +22,7 @@
 <!-- 图表源文件：img/diagrams/14-diagram-01.mmd；视觉风格：House 统一风格 -->
 <p align="center">
   <a href="img/diagrams/14-diagram-01.svg">
-    <img src="img/diagrams/14-diagram-01.svg" alt="💡 思路：多模态 RAG 的三条技术路线" width="960">
+    <img src="img/diagrams/14-diagram-01.svg" alt="💡 思路：多模态 RAG 的三条技术路线" width="550" style="max-width:100%;height:auto;">
   </a>
 </p>
 

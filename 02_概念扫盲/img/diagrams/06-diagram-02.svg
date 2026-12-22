@@ -1,64 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1269.4409999999998 359.6" width="1269.4409999999998" height="359.6" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="SkillPack" data-label="一个标准 Agent Skill 技能包的内部构成">
-  <rect x="485.92799999999994" y="40" width="314.034" height="279.6" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="485.92799999999994" y="40" width="314.034" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="497.92799999999994" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">一个标准 Agent Skill 技能包的内部构成</text>
-</g>
-<polyline class="edge" data-from="User" data-to="SkillPack" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="动态按需加载" points="324.99799999999993,179.8 485.92799999999994,179.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="SkillPack" data-to="Output" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="799.962,179.8 839.962,179.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="User" data-to="SkillPack" data-label="动态按需加载">
-  <rect x="360.99799999999993" y="163.8" width="88.93" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="405.46299999999997" y="178.95000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">动态按需加载</text>
-</g>
-<g class="node" data-id="User" data-label="用户说：'对网站做一次安全渗透排查'" data-shape="rectangle">
-  <rect x="40" y="161.35000000000002" width="284.99799999999993" height="36.900000000000006" rx="0" ry="0" fill="#FCE9E6" stroke="#B65C4A" stroke-width="0.75" />
-  <text x="182.49899999999997" y="179.8" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">用户说：&#39;对网站做一次安全渗透排查&#39;</text>
-</g>
-<g class="node" data-id="Output" data-label="Agent 像顶级黑客一样严格按规范完成排查并出具报告" data-shape="rectangle">
-  <rect x="839.962" y="161.35000000000002" width="389.4789999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="1034.7015" y="179.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">Agent 像顶级黑客一样严格按规范完成排查并出具报告</text>
-</g>
-<g class="node" data-id="D" data-label="1. 元数据与触发条件 (何时唤醒此技能)" data-shape="rectangle">
-  <rect x="511.5609999999999" y="144.9" width="282.034" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="652.578" y="163.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">1. 元数据与触发条件 (何时唤醒此技能)</text>
-</g>
-<g class="node" data-id="S" data-label="2. 专家级 SOP 规范文档 (SKILL.md)" data-shape="rectangle">
-  <rect x="511.5609999999999" y="205.8" width="256.8399999999999" height="36.900000000000006" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="639.9809999999999" y="224.25" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">2. 专家级 SOP 规范文档 (SKILL.md)</text>
-</g>
-<g class="node" data-id="E" data-label="3. 自动化执行脚本 (Python / Bash 脚本)" data-shape="rectangle">
-  <rect x="511.5609999999999" y="84" width="280.552" height="36.900000000000006" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="651.837" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">3. 自动化执行脚本 (Python / Bash 脚本)</text>
-</g>
-<g class="node" data-id="T" data-label="4. 标准产出报告模版 (Templates)" data-shape="rectangle">
-  <rect x="511.5609999999999" y="266.70000000000005" width="243.50199999999995" height="36.900000000000006" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="633.3119999999999" y="285.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">4. 标准产出报告模版 (Templates)</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1253 456" width="1253" height="456" role="img" aria-label="06-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="1253" height="456" fill="#FCF9F2" />
+  <rect width="1253" height="456" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="1237" height="440" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="SkillPack">
+  <path d="M 416.9 52.1 Q 572.5 51.4 728 52.2 Q 742.3 52.2 741.9 66.2 Q 741.6 230 741.7 393.8 Q 741.7 408.3 727.8 408.3 Q 572.5 408.4 417.3 408.2 Q 403 407.7 403 393.7 Q 403.5 230 403 66.2 Q 402.8 52 417.3 52.3 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 416.9 52.1 Q 572.5 51.4 728 52.2 Q 742.3 52.2 741.9 66.2 Q 741.6 230 741.7 393.8 Q 741.7 408.3 727.8 408.3 Q 572.5 408.4 417.3 408.2 Q 403 407.7 403 393.7 Q 403.5 230 403 66.2 Q 402.8 52 417.3 52.3 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 317 237 Q 336.2 237.1 356.1 237 Q 359 237 359 234.1 Q 359.4 235.4 359 232.9 Q 359 230 361.9 230 Q 378.6 230.2 399 230" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 390.5 234.9 L 399 230 L 390.5 225.1" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 744 230 Q 762.4 229.6 781.1 230 Q 784 230 784 232.9 Q 783.7 231.7 784 234.1 Q 784 237 786.9 237 Q 802.8 237.2 822 237" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 813.5 241.9 L 822 237 L 813.5 232.1" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="D" data-shape="rectangle">
+  <rect x="429" y="90" width="280" height="47" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 434.8 86.1 Q 565 85.7 694.8 86.1 Q 704.8 85.8 705.2 96.2 Q 705.2 109.5 704.8 123.1 Q 705 132.8 695.2 133.2 Q 565 132.8 434.8 132.8 Q 425 133 425.3 122.8 Q 425.2 109.5 425 95.8 Q 425.2 86 435.3 85.9 Z" fill="#eef4fa" stroke="none" />
+  <rect x="435" y="89" width="260" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 434.8 86.1 Q 565 85.7 694.8 86.1 Q 704.8 85.8 705.2 96.2 Q 705.2 109.5 704.8 123.1 Q 705 132.8 695.2 133.2 Q 565 132.8 434.8 132.8 Q 425 133 425.3 122.8 Q 425.2 109.5 425 95.8 Q 425.2 86 435.3 85.9 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 435.1 85.8 Q 565 85.7 695.3 86 Q 704.7 85.7 705.1 95.8 Q 705.5 109.5 704.8 123.2 Q 705.3 133.1 694.9 133.2 Q 565 133 435.3 133.2 Q 425.1 133.2 424.6 122.8 Q 425.6 109.5 424.9 96.1 Q 425.3 86 434.8 85.7 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="565" y="114" text-anchor="middle" font-size="13">1. 元数据与触发条件 (何时唤醒此技能)</text>
+  </g>
+  <g class="node" data-id="S" data-shape="rectangle">
+  <rect x="429" y="175" width="270" height="47" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 435 170.9 Q 560 171.6 684.9 170.8 Q 694.8 171.2 695.1 180.9 Q 695.2 194.5 695.2 208 Q 695.2 217.8 684.8 218.3 Q 560 217.7 434.9 218.2 Q 425.2 218.2 424.7 208.2 Q 425.3 194.5 424.9 180.8 Q 424.7 171.2 434.9 170.7 Z" fill="#edf7f3" stroke="none" />
+  <rect x="435" y="174" width="250" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 435 170.9 Q 560 171.6 684.9 170.8 Q 694.8 171.2 695.1 180.9 Q 695.2 194.5 695.2 208 Q 695.2 217.8 684.8 218.3 Q 560 217.7 434.9 218.2 Q 425.2 218.2 424.7 208.2 Q 425.3 194.5 424.9 180.8 Q 424.7 171.2 434.9 170.7 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 435 171.4 Q 560 171.3 685.2 171.3 Q 695.1 171.3 695.2 181.1 Q 694.5 194.5 695 208.3 Q 695 217.8 685 217.8 Q 560 218 435.3 218.1 Q 425 218 425.3 207.9 Q 424.8 194.5 425.4 181.3 Q 425.1 171.3 435.1 171.2 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="560" y="199" text-anchor="middle" font-size="13">2. 专家级 SOP 规范文档 (SKILL.md)</text>
+  </g>
+  <g class="node" data-id="E" data-shape="rectangle">
+  <rect x="429" y="260" width="295" height="47" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 435 255.9 Q 572.5 255.7 709.8 255.9 Q 720.1 256.1 720 266.1 Q 719.7 279.5 719.9 292.9 Q 720.2 303.1 710 303.3 Q 572.5 303 435.1 303.1 Q 425 302.8 425.2 293.1 Q 425.4 279.5 425.3 266.2 Q 425.2 256.1 434.8 255.8 Z" fill="#fff6e3" stroke="none" />
+  <rect x="435" y="259" width="275" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 435 255.9 Q 572.5 255.7 709.8 255.9 Q 720.1 256.1 720 266.1 Q 719.7 279.5 719.9 292.9 Q 720.2 303.1 710 303.3 Q 572.5 303 435.1 303.1 Q 425 302.8 425.2 293.1 Q 425.4 279.5 425.3 266.2 Q 425.2 256.1 434.8 255.8 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 435.1 256.3 Q 572.5 256.4 710.1 255.8 Q 720.2 255.7 720.3 266 Q 720.7 279.5 720.2 292.7 Q 720.1 302.8 710.1 302.8 Q 572.5 303.3 435 303.3 Q 424.8 303.2 424.8 292.8 Q 424.9 279.5 425.1 265.8 Q 425.1 255.9 434.9 256.3 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="572.5" y="284" text-anchor="middle" font-size="13">3. 自动化执行脚本 (Python / Bash 脚本)</text>
+  </g>
+  <g class="node" data-id="T" data-shape="rectangle">
+  <rect x="429" y="345" width="249" height="47" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 434.9 341 Q 549.5 340.4 663.8 341.2 Q 673.9 341.2 674.3 350.9 Q 673.4 364.5 673.9 378.1 Q 673.8 388 663.7 388.2 Q 549.5 388 435.1 388.2 Q 425.2 387.8 424.8 378 Q 424.5 364.5 425.1 351.2 Q 425.2 341 434.8 341.1 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="435" y="344" width="229" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 434.9 341 Q 549.5 340.4 663.8 341.2 Q 673.9 341.2 674.3 350.9 Q 673.4 364.5 673.9 378.1 Q 673.8 388 663.7 388.2 Q 549.5 388 435.1 388.2 Q 425.2 387.8 424.8 378 Q 424.5 364.5 425.1 351.2 Q 425.2 341 434.8 341.1 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 434.7 340.8 Q 549.5 341.6 664 341 Q 674.3 340.8 673.8 350.9 Q 673.6 364.5 673.6 377.9 Q 674.1 388.1 664.1 387.7 Q 549.5 387.3 435 388.3 Q 424.7 388.1 424.7 377.7 Q 425.1 364.5 425 350.8 Q 425.3 341.3 434.8 341 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="549.5" y="369" text-anchor="middle" font-size="13">4. 标准产出报告模版 (Templates)</text>
+  </g>
+  <g class="node" data-id="User" data-shape="rectangle">
+  <rect x="46" y="217.5" width="273" height="47" rx="10" ry="10" fill="#e0cecb" />
+  <path d="M 52.2 213.8 Q 178.5 213.9 304.9 213.2 Q 315.1 213.6 314.7 223.3 Q 315.3 237 315 250.3 Q 315.1 260.5 305.2 260.6 Q 178.5 260.5 52.2 260.5 Q 42 260.4 42.2 250.7 Q 42 237 41.8 223.4 Q 42.1 213.6 52.2 213.4 Z" fill="#fdeeeb" stroke="none" />
+  <rect x="52" y="216.5" width="253" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 52.2 213.8 Q 178.5 213.9 304.9 213.2 Q 315.1 213.6 314.7 223.3 Q 315.3 237 315 250.3 Q 315.1 260.5 305.2 260.6 Q 178.5 260.5 52.2 260.5 Q 42 260.4 42.2 250.7 Q 42 237 41.8 223.4 Q 42.1 213.6 52.2 213.4 Z" fill="none" stroke="#8f5046" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 51.7 213.4 Q 178.5 213.4 305.3 213.4 Q 315.2 213.5 315.3 223.3 Q 315.7 237 314.8 250.3 Q 315.3 260.3 305.1 260.3 Q 178.5 259.7 51.7 260.4 Q 42.2 260.5 42 250.5 Q 42.5 237 41.9 223.3 Q 42.1 213.7 51.7 213.7 Z" fill="none" stroke="#8f5046" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="178.5" y="241.5" text-anchor="middle" font-size="13">用户说：'对网站做一次安全渗透排查'</text>
+  </g>
+  <g class="node" data-id="Output" data-shape="rectangle">
+  <rect x="830" y="217.5" width="379" height="47" rx="10" ry="10" fill="#CFD7E2" />
+  <path d="M 835.9 213.2 Q 1015.5 213.4 1195 213.8 Q 1205.1 213.4 1205.1 223.3 Q 1205.6 237 1205.2 250.2 Q 1205.2 260.6 1195.2 260.6 Q 1015.5 260.2 836.1 260.3 Q 826 260.4 825.8 250.7 Q 825.6 237 826.3 223.4 Q 826.2 213.2 836.1 213.6 Z" fill="#EEF1F5" stroke="none" />
+  <rect x="836" y="216.5" width="359" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 835.9 213.2 Q 1015.5 213.4 1195 213.8 Q 1205.1 213.4 1205.1 223.3 Q 1205.6 237 1205.2 250.2 Q 1205.2 260.6 1195.2 260.6 Q 1015.5 260.2 836.1 260.3 Q 826 260.4 825.8 250.7 Q 825.6 237 826.3 223.4 Q 826.2 213.2 836.1 213.6 Z" fill="none" stroke="#475569" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 836.3 213.5 Q 1015.5 213 1194.8 213.6 Q 1204.8 213.4 1205.4 223.3 Q 1205.1 237 1205.3 250.4 Q 1205 260.6 1195.2 260.2 Q 1015.5 260.5 835.7 260.7 Q 826.3 260.8 826.3 250.5 Q 825.4 237 826.4 223.5 Q 825.7 213.2 836.2 213.1 Z" fill="none" stroke="#475569" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1015.5" y="241.5" text-anchor="middle" font-size="13">Agent 像顶级黑客一样严格按规范完成排查并出具报告</text>
+  </g>
+  <g class="subgraph-tape" data-id="SkillPack">
+    <rect x="421" y="41" width="274.3" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="419" y="39" width="274.3" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="556.1" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">一个标准 Agent Skill 技能包的内部构成</text>
+  </g>
+  <g class="edge-label">
+    <rect x="293.5" y="226" width="89.1" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="338" y="241" text-anchor="middle" font-size="11.4">动态按需加载</text>
+  </g>
 </svg>

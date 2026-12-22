@@ -11,7 +11,7 @@
 <!-- 图表源文件：img/diagrams/03-diagram-01.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/03-diagram-01.svg">
-    <img src="img/diagrams/03-diagram-01.svg" alt="概念与流程示意图" width="860">
+    <img src="img/diagrams/03-diagram-01.svg" alt="概念与流程示意图" width="564" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -34,7 +34,7 @@
 <!-- 图表源文件：img/diagrams/03-diagram-02.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/03-diagram-02.svg">
-    <img src="img/diagrams/03-diagram-02.svg" alt="概念与流程示意图" width="760">
+    <img src="img/diagrams/03-diagram-02.svg" alt="概念与流程示意图" width="670" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -51,7 +51,7 @@
 <!-- 图表源文件：img/diagrams/03-diagram-03.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/03-diagram-03.svg">
-    <img src="img/diagrams/03-diagram-03.svg" alt="概念与流程示意图" width="760">
+    <img src="img/diagrams/03-diagram-03.svg" alt="概念与流程示意图" width="854" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -84,7 +84,7 @@ embedding_of_car = [-0.90, 0.44, 0.10, -0.77, ...]  # “汽车”（和猫狗�
 <!-- 图表源文件：img/diagrams/03-diagram-04.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/03-diagram-04.svg">
-    <img src="img/diagrams/03-diagram-04.svg" alt="概念与流程示意图" width="860">
+    <img src="img/diagrams/03-diagram-04.svg" alt="概念与流程示意图" width="446" style="max-width:100%;height:auto;">
   </a>
 </p>
 

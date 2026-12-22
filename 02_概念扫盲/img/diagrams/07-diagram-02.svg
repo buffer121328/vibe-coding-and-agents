@@ -1,49 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 467.393 349.40000000000003" width="467.393" height="349.40000000000003" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="MCPStructure" data-label="MCP 协议标准的三大核心能力">
-  <rect x="40" y="40" width="387.393" height="269.40000000000003" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="40" width="387.393" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">MCP 协议标准的三大核心能力</text>
-</g>
-<g class="node" data-id="P" data-label="1. Prompts (预设任务菜谱)
-如：'一键代码安全审查模版'" data-shape="rectangle">
-  <rect x="120.8375" y="161.8" width="225.71799999999996" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="233.6965" y="188.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="233.6965" dy="-3.9000000000000012">1. Prompts (预设任务菜谱)</tspan><tspan x="233.6965" dy="16.900000000000002">如：&#39;一键代码安全审查模版&#39;</tspan></text>
-</g>
-<g class="node" data-id="R" data-label="2. Resources (只读参考资料)
-如：数据库只读快照、Git 提交日志、产品设计图" data-shape="rectangle">
-  <rect x="59.890249999999995" y="239.60000000000002" width="355.393" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="237.58675" y="266.5" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="237.58675" dy="-3.9000000000000012">2. Resources (只读参考资料)</tspan><tspan x="237.58675" dy="16.900000000000002">如：数据库只读快照、Git 提交日志、产品设计图</tspan></text>
-</g>
-<g class="node" data-id="T" data-label="3. Tools (可执行动作手脚)
-如：发送邮件、重启云服务器、执行 SQL 写入" data-shape="rectangle">
-  <rect x="59.890249999999995" y="84" width="339.832" height="53.800000000000004" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="229.80624999999998" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="229.80624999999998" dy="-3.9000000000000012">3. Tools (可执行动作手脚)</tspan><tspan x="229.80624999999998" dy="16.900000000000002">如：发送邮件、重启云服务器、执行 SQL 写入</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 429 428" width="429" height="428" role="img" aria-label="07-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="429" height="428" fill="#FCF9F2" />
+  <rect width="429" height="428" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="413" height="412" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="MCPStructure">
+  <path d="M 56.2 52.2 Q 211.5 51.3 366.8 52 Q 381 52.3 380.6 65.9 Q 381.1 216 381 366.2 Q 381 379.7 367.1 379.7 Q 211.5 379.4 56.2 380.2 Q 42.3 379.8 42.3 366.2 Q 42.5 216 42.4 66 Q 42.1 51.9 56.1 51.7 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 56.2 52.2 Q 211.5 51.3 366.8 52 Q 381 52.3 380.6 65.9 Q 381.1 216 381 366.2 Q 381 379.7 367.1 379.7 Q 211.5 379.4 56.2 380.2 Q 42.3 379.8 42.3 366.2 Q 42.5 216 42.4 66 Q 42.1 51.9 56.1 51.7 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="node" data-id="P" data-shape="rectangle">
+  <rect x="68" y="90" width="208" height="66" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 73.8 86.2 Q 168 85.5 262.2 86.3 Q 272.2 85.8 271.8 96.2 Q 271.6 119 271.7 142.2 Q 272.2 152 262.1 152.2 Q 168 152.4 73.8 151.8 Q 63.8 152.1 63.7 141.9 Q 64.5 119 64.2 96.2 Q 64 85.9 73.8 86.3 Z" fill="#eef4fa" stroke="none" />
+  <rect x="74" y="89" width="188" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.8 86.2 Q 168 85.5 262.2 86.3 Q 272.2 85.8 271.8 96.2 Q 271.6 119 271.7 142.2 Q 272.2 152 262.1 152.2 Q 168 152.4 73.8 151.8 Q 63.8 152.1 63.7 141.9 Q 64.5 119 64.2 96.2 Q 64 85.9 73.8 86.3 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.3 86.4 Q 168 86.1 261.9 86.1 Q 272.3 85.7 271.9 96.3 Q 271.4 119 272 142.1 Q 272 151.9 262.2 152 Q 168 152.3 74 152.1 Q 64.3 151.7 64.3 142.1 Q 63.5 119 63.6 96.2 Q 63.9 86.2 74.1 86 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="168" y="114" text-anchor="middle" font-size="13">1. Prompts (预设任务菜谱)</text>
+    <text class="sk-sub" x="168" y="133" text-anchor="middle" font-size="11.4">如：'一键代码安全审查模版'</text>
+  </g>
+  <g class="node" data-id="R" data-shape="rectangle">
+  <rect x="68" y="194" width="295" height="66" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 74.2 189.9 Q 211.5 190.5 349.2 190.2 Q 359.2 190.2 358.8 199.9 Q 359.1 223 358.7 246.1 Q 359.1 255.9 349.2 256.1 Q 211.5 255.9 73.9 256.2 Q 63.8 256 63.9 246.2 Q 64.3 223 63.9 200 Q 63.9 189.9 73.8 189.9 Z" fill="#edf7f3" stroke="none" />
+  <rect x="74" y="193" width="275" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74.2 189.9 Q 211.5 190.5 349.2 190.2 Q 359.2 190.2 358.8 199.9 Q 359.1 223 358.7 246.1 Q 359.1 255.9 349.2 256.1 Q 211.5 255.9 73.9 256.2 Q 63.8 256 63.9 246.2 Q 64.3 223 63.9 200 Q 63.9 189.9 73.8 189.9 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.7 189.9 Q 211.5 190.6 349 189.8 Q 358.9 189.8 359.1 199.7 Q 359.2 223 358.8 246 Q 359.2 256.2 348.8 256.4 Q 211.5 255.4 74.1 255.8 Q 63.7 255.8 63.9 246.2 Q 63.3 223 64.3 199.9 Q 64 189.9 73.8 189.6 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="211.5" y="218" text-anchor="middle" font-size="13">2. Resources (只读参考资料)</text>
+    <text class="sk-sub" x="211.5" y="237" text-anchor="middle" font-size="11.4">如：数据库只读快照、Git 提交日志、产品设计图</text>
+  </g>
+  <g class="node" data-id="T" data-shape="rectangle">
+  <rect x="68" y="298" width="280" height="66" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 73.9 294 Q 204 293.4 333.8 294.2 Q 343.9 294.2 344.3 303.9 Q 343.4 327 343.9 350.1 Q 343.8 360 333.7 360.2 Q 204 360 74.1 360.2 Q 64.2 359.8 63.8 350 Q 63.5 327 64.1 304.2 Q 64.2 294 73.8 294.1 Z" fill="#fff6e3" stroke="none" />
+  <rect x="74" y="297" width="260" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.9 294 Q 204 293.4 333.8 294.2 Q 343.9 294.2 344.3 303.9 Q 343.4 327 343.9 350.1 Q 343.8 360 333.7 360.2 Q 204 360 74.1 360.2 Q 64.2 359.8 63.8 350 Q 63.5 327 64.1 304.2 Q 64.2 294 73.8 294.1 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.7 293.8 Q 204 294.6 334 294 Q 344.3 293.8 343.8 303.9 Q 343.6 327 343.6 349.9 Q 344.1 360.1 334.1 359.7 Q 204 359.3 74 360.3 Q 63.7 360.1 63.7 349.7 Q 64.1 327 64 303.8 Q 64.3 294.3 73.8 294 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="204" y="322" text-anchor="middle" font-size="13">3. Tools (可执行动作手脚)</text>
+    <text class="sk-sub" x="204" y="341" text-anchor="middle" font-size="11.4">如：发送邮件、重启云服务器、执行 SQL 写入</text>
+  </g>
+  <g class="subgraph-tape" data-id="MCPStructure">
+    <rect x="60" y="41" width="212.8" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="212.8" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="164.4" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">MCP 协议标准的三大核心能力</text>
+  </g>
 </svg>

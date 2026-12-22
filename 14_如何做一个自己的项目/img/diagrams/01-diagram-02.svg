@@ -1,73 +1,93 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 326.0129999999999 720.8" width="326.0129999999999" height="720.8" style="--bg:#eff1f5;--fg:#4c4f69;--line:#9ca0b0;--accent:#8839ef;--muted:#9ca0b0;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="D1" data-label="1. README 与文档质量">
-  <rect x="36" y="36" width="247.34399999999997" height="130.7" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="36" y="36" width="247.34399999999997" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="48" y="50" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">1. README 与文档质量</text>
-</g>
-<g class="subgraph" data-id="D2" data-label="2. 社区活性与健康度">
-  <rect x="36" y="208.69999999999996" width="244.37999999999997" height="130.7" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="36" y="208.69999999999996" width="244.37999999999997" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="48" y="222.69999999999996" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">2. 社区活性与健康度</text>
-</g>
-<g class="subgraph" data-id="D3" data-label="3. 架构分层与解耦度">
-  <rect x="36" y="381.4" width="254.01299999999995" height="130.7" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="36" y="381.4" width="254.01299999999995" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="48" y="395.4" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">3. 架构分层与解耦度</text>
-</g>
-<g class="subgraph" data-id="D4" data-label="4. 测试与现代工具链">
-  <rect x="36" y="554.0999999999999" width="251.78999999999996" height="130.7" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="36" y="554.0999999999999" width="251.78999999999996" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="48" y="568.0999999999999" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">4. 测试与现代工具链</text>
-</g>
-<g class="node" data-id="A1" data-label="保姆级一键启动脚本
-环境变量 .env.example 说明
-系统架构拓扑图与 API 契约" data-shape="rectangle">
-  <rect x="52" y="80" width="215.34399999999997" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="159.67199999999997" y="115.35" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="159.67199999999997" dy="-12.350000000000001">保姆级一键启动脚本</tspan><tspan x="159.67199999999997" dy="16.900000000000002">环境变量 .env.example 说明</tspan><tspan x="159.67199999999997" dy="16.900000000000002">系统架构拓扑图与 API 契约</tspan></text>
-</g>
-<g class="node" data-id="A2" data-label="最近 Commit &lt; 1-2 个月
-Issue / PR 闭环速度快
-Star 历史平稳增长 (非刷量)" data-shape="rectangle">
-  <rect x="52" y="252.69999999999996" width="212.37999999999997" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="158.19" y="288.04999999999995" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="158.19" dy="-12.350000000000001">最近 Commit &lt; 1-2 个月</tspan><tspan x="158.19" dy="16.900000000000002">Issue / PR 闭环速度快</tspan><tspan x="158.19" dy="16.900000000000002">Star 历史平稳增长 (非刷量)</tspan></text>
-</g>
-<g class="node" data-id="A3" data-label="模块化目录划分 (MVC/Clean)
-非面条式单文件臃肿代码
-依赖注入与统一配置中心" data-shape="rectangle">
-  <rect x="52" y="425.4" width="222.01299999999995" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="163.00649999999996" y="460.75" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="163.00649999999996" dy="-12.350000000000001">模块化目录划分 (MVC/Clean)</tspan><tspan x="163.00649999999996" dy="16.900000000000002">非面条式单文件臃肿代码</tspan><tspan x="163.00649999999996" dy="16.900000000000002">依赖注入与统一配置中心</tspan></text>
-</g>
-<g class="node" data-id="A4" data-label="具备自动化单元测试
-现代化包管理器 (uv/pnpm)
-Docker Compose 一键容器化" data-shape="rectangle">
-  <rect x="52" y="598.0999999999999" width="219.78999999999996" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="161.89499999999998" y="633.4499999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="161.89499999999998" dy="-12.350000000000001">具备自动化单元测试</tspan><tspan x="161.89499999999998" dy="16.900000000000002">现代化包管理器 (uv/pnpm)</tspan><tspan x="161.89499999999998" dy="16.900000000000002">Docker Compose 一键容器化</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 359 662" width="359" height="662" role="img" aria-label="01-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="359" height="662" fill="#FCF9F2" />
+  <rect width="359" height="662" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="343" height="646" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="D1">
+  <path d="M 56.1 51.9 Q 156.5 51.3 257.3 52 Q 271 52.2 270.9 66 Q 271.4 121.5 271.1 177.1 Q 270.9 191.1 256.9 191 Q 156.5 190.7 56 191 Q 41.8 191.2 42.3 177.1 Q 41.9 121.5 41.7 66.2 Q 41.8 52 56.2 52 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 56.1 51.9 Q 156.5 51.3 257.3 52 Q 271 52.2 270.9 66 Q 271.4 121.5 271.1 177.1 Q 270.9 191.1 256.9 191 Q 156.5 190.7 56 191 Q 41.8 191.2 42.3 177.1 Q 41.9 121.5 41.7 66.2 Q 41.8 52 56.2 52 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="D2">
+  <path d="M 55.9 193.1 Q 157.5 193 258.9 193 Q 272.8 193.1 273 206.9 Q 272.4 262.5 273 317.7 Q 273 331.8 259.3 332.3 Q 157.5 332.6 56.3 332.1 Q 42.3 332.3 41.7 318 Q 42.3 262.5 41.8 207.2 Q 42.1 193.2 56.2 193.2 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 55.9 193.1 Q 157.5 193 258.9 193 Q 272.8 193.1 273 206.9 Q 272.4 262.5 273 317.7 Q 273 331.8 259.3 332.3 Q 157.5 332.6 56.3 332.1 Q 42.3 332.3 41.7 318 Q 42.3 262.5 41.8 207.2 Q 42.1 193.2 56.2 193.2 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="D3">
+  <path d="M 55.8 334.1 Q 176.5 334 296.9 334.3 Q 311.2 333.8 311.2 348.2 Q 311.5 403.5 311.1 459 Q 311 473 297.1 473.3 Q 176.5 473.6 56.2 472.6 Q 41.8 473.2 41.9 459.3 Q 42.3 403.5 41.8 348 Q 41.7 334.1 55.9 334 Z" fill="#fdf6e3" stroke="none" />
+  <path d="M 55.8 334.1 Q 176.5 334 296.9 334.3 Q 311.2 333.8 311.2 348.2 Q 311.5 403.5 311.1 459 Q 311 473 297.1 473.3 Q 176.5 473.6 56.2 472.6 Q 41.8 473.2 41.9 459.3 Q 42.3 403.5 41.8 348 Q 41.7 334.1 55.9 334 Z" fill="none" stroke="#9C6A0F" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="D4">
+  <path d="M 56.3 475.2 Q 158.5 474.5 260.9 475 Q 275.2 475 274.9 489 Q 275.3 544.5 274.7 600 Q 275.3 613.7 260.8 613.8 Q 158.5 613.5 56 614 Q 42.3 614 42.3 600 Q 42.5 544.5 42.1 488.7 Q 42.1 475 55.9 474.7 Z" fill="#f7f1f5" stroke="none" />
+  <path d="M 56.3 475.2 Q 158.5 474.5 260.9 475 Q 275.2 475 274.9 489 Q 275.3 544.5 274.7 600 Q 275.3 613.7 260.8 613.8 Q 158.5 613.5 56 614 Q 42.3 614 42.3 600 Q 42.5 544.5 42.1 488.7 Q 42.1 475 55.9 474.7 Z" fill="none" stroke="#5F4294" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="node" data-id="A1" data-shape="rectangle">
+  <rect x="68" y="90" width="185" height="85" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 73.9 86.2 Q 156.5 86 238.8 85.8 Q 248.8 85.9 248.9 96.2 Q 249.5 128.5 249.1 161.2 Q 249.2 171 238.9 171 Q 156.5 171.2 73.8 171.3 Q 64 171.3 64.1 161 Q 64.2 128.5 63.9 95.9 Q 64.1 86.2 73.8 85.9 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="89" width="165" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.9 86.2 Q 156.5 86 238.8 85.8 Q 248.8 85.9 248.9 96.2 Q 249.5 128.5 249.1 161.2 Q 249.2 171 238.9 171 Q 156.5 171.2 73.8 171.3 Q 64 171.3 64.1 161 Q 64.2 128.5 63.9 95.9 Q 64.1 86.2 73.8 85.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.7 86.3 Q 156.5 85.6 238.9 86.1 Q 248.8 86.1 249.4 96 Q 248.6 128.5 248.9 161 Q 249.3 170.9 239.1 171.3 Q 156.5 170.6 74.3 171.3 Q 64.1 171 64.3 160.9 Q 64 128.5 63.6 96.2 Q 64.2 86.1 74.3 85.8 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="156.5" y="114" text-anchor="middle" font-size="13">保姆级一键启动脚本</text>
+    <text class="sk-sub" x="156.5" y="133" text-anchor="middle" font-size="11.4">环境变量 .env.example 说明</text>
+    <text class="sk-sub" x="156.5" y="152" text-anchor="middle" font-size="11.4">系统架构拓扑图与 API 契约</text>
+  </g>
+  <g class="node" data-id="A2" data-shape="rectangle">
+  <rect x="68" y="231" width="187" height="85" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 73.8 227 Q 157.5 226.4 240.9 227.1 Q 251.1 227 251.2 237 Q 251.2 269.5 250.9 302.2 Q 251.1 311.8 241 311.9 Q 157.5 312 73.8 311.7 Q 64.1 311.9 64.2 302.1 Q 64.6 269.5 64 237.2 Q 64.2 226.9 74.2 227.1 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="74" y="230" width="167" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.8 227 Q 157.5 226.4 240.9 227.1 Q 251.1 227 251.2 237 Q 251.2 269.5 250.9 302.2 Q 251.1 311.8 241 311.9 Q 157.5 312 73.8 311.7 Q 64.1 311.9 64.2 302.1 Q 64.6 269.5 64 237.2 Q 64.2 226.9 74.2 227.1 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.9 226.9 Q 157.5 227.5 241.3 227.1 Q 251.2 226.8 251.2 237.1 Q 251.7 269.5 251.1 301.9 Q 250.7 311.8 240.7 312.1 Q 157.5 312.2 74.1 311.7 Q 64.2 312.3 63.8 302 Q 63.9 269.5 63.8 237.3 Q 64 226.8 74.3 227.2 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="157.5" y="255" text-anchor="middle" font-size="13">最近 Commit &lt; 1-2 个月</text>
+    <text class="sk-sub" x="157.5" y="274" text-anchor="middle" font-size="11.4">Issue / PR 闭环速度快</text>
+    <text class="sk-sub" x="157.5" y="293" text-anchor="middle" font-size="11.4">Star 历史平稳增长 (非刷量)</text>
+  </g>
+  <g class="node" data-id="A3" data-shape="rectangle">
+  <rect x="68" y="372" width="225" height="85" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 74 368.2 Q 176.5 367.4 279.1 368.3 Q 289.1 368.1 289.3 378 Q 289 410.5 289 442.8 Q 288.7 453 279 452.8 Q 176.5 453.6 73.9 453.1 Q 64.3 453.1 63.9 443.2 Q 63.7 410.5 64.2 378.1 Q 64 368 73.8 367.7 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="74" y="371" width="205" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74 368.2 Q 176.5 367.4 279.1 368.3 Q 289.1 368.1 289.3 378 Q 289 410.5 289 442.8 Q 288.7 453 279 452.8 Q 176.5 453.6 73.9 453.1 Q 64.3 453.1 63.9 443.2 Q 63.7 410.5 64.2 378.1 Q 64 368 73.8 367.7 Z" fill="none" stroke="#9C6A0F" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74 367.7 Q 176.5 367.6 278.8 367.9 Q 289 368.2 289 378.2 Q 288.8 410.5 289.3 443 Q 289.1 452.7 278.8 453 Q 176.5 452.5 74 453 Q 64 452.7 64.1 443.2 Q 64.1 410.5 64.3 377.7 Q 64.1 368 74.2 367.7 Z" fill="none" stroke="#9C6A0F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="176.5" y="396" text-anchor="middle" font-size="13">模块化目录划分 (MVC/Clean)</text>
+    <text class="sk-sub" x="176.5" y="415" text-anchor="middle" font-size="11.4">非面条式单文件臃肿代码</text>
+    <text class="sk-sub" x="176.5" y="434" text-anchor="middle" font-size="11.4">依赖注入与统一配置中心</text>
+  </g>
+  <g class="node" data-id="A4" data-shape="rectangle">
+  <rect x="68" y="513" width="189" height="85" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 73.8 509.3 Q 158.5 508.5 243 509.2 Q 253.3 509.1 252.9 519 Q 252.5 551.5 253 584.1 Q 253.1 594 242.8 594.2 Q 158.5 593.5 73.9 594 Q 64 594 63.9 583.8 Q 63.8 551.5 64 518.8 Q 63.8 509.2 73.8 509.2 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="74" y="512" width="169" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.8 509.3 Q 158.5 508.5 243 509.2 Q 253.3 509.1 252.9 519 Q 252.5 551.5 253 584.1 Q 253.1 594 242.8 594.2 Q 158.5 593.5 73.9 594 Q 64 594 63.9 583.8 Q 63.8 551.5 64 518.8 Q 63.8 509.2 73.8 509.2 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74 508.7 Q 158.5 509.7 243.1 508.6 Q 252.7 508.8 252.8 518.9 Q 252.7 551.5 252.9 584 Q 252.7 593.8 243.1 594.2 Q 158.5 594.1 74.1 593.9 Q 63.9 594.3 64.1 583.7 Q 63.8 551.5 63.9 519.2 Q 64.1 509.3 73.8 509.3 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="158.5" y="537" text-anchor="middle" font-size="13">具备自动化单元测试</text>
+    <text class="sk-sub" x="158.5" y="556" text-anchor="middle" font-size="11.4">现代化包管理器 (uv/pnpm)</text>
+    <text class="sk-sub" x="158.5" y="575" text-anchor="middle" font-size="11.4">Docker Compose 一键容器化</text>
+  </g>
+  <g class="subgraph-tape" data-id="D1">
+    <rect x="60" y="41" width="174.1" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="174.1" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="145.1" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">1. README 与文档质量</text>
+  </g>
+  <g class="subgraph-tape" data-id="D2">
+    <rect x="60" y="182" width="154.6" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="58" y="180" width="154.6" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="135.3" y="196.8" text-anchor="middle" font-size="12.4" fill="#246A5A">2. 社区活性与健康度</text>
+  </g>
+  <g class="subgraph-tape" data-id="D3">
+    <rect x="60" y="323" width="154.6" height="25" rx="7" fill="#F2DC9B" opacity="0.65" />
+    <rect x="58" y="321" width="154.6" height="25" rx="7" fill="#FCE9B1" stroke="#9C6A0F" stroke-width="1.4" />
+    <text class="sk-title" x="135.3" y="337.8" text-anchor="middle" font-size="12.4" fill="#9C6A0F">3. 架构分层与解耦度</text>
+  </g>
+  <g class="subgraph-tape" data-id="D4">
+    <rect x="60" y="464" width="154.6" height="25" rx="7" fill="#D8C6F0" opacity="0.65" />
+    <rect x="58" y="462" width="154.6" height="25" rx="7" fill="#E4D6F6" stroke="#5F4294" stroke-width="1.4" />
+    <text class="sk-title" x="135.3" y="478.8" text-anchor="middle" font-size="12.4" fill="#5F4294">4. 测试与现代工具链</text>
+  </g>
 </svg>

@@ -1,113 +1,148 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 741.5941666666666 830.0999999999999" width="741.5941666666666" height="830.0999999999999" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Client" data-label="前端客户端 (浏览器)">
-  <rect x="96" y="450.20000000000005" width="348.121" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="96" y="450.20000000000005" width="348.121" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="108" y="464.20000000000005" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">前端客户端 (浏览器)</text>
-</g>
-<g class="subgraph" data-id="SecurityLayer" data-label="安全中枢 (security.py)">
-  <rect x="96" y="70" width="488.16999999999996" height="267.90000000000003" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="96" y="70" width="488.16999999999996" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="108" y="84" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">安全中枢 (security.py)</text>
-</g>
-<g class="subgraph" data-id="BackendEngine" data-label="后端业务引擎 (main.py)">
-  <rect x="169.70516666666674" y="676.3" width="531.8889999999999" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="169.70516666666674" y="676.3" width="531.8889999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="181.70516666666674" y="690.3" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">后端业务引擎 (main.py)</text>
-</g>
-<polyline class="edge" data-from="User" data-to="BcryptEngine" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="输入账密" points="386.72066666666666,536.7333333333333 386.7206666666666,658.3 528.2072499999999,658.3 528.2072499999999,553.7 594.17,553.7 594.17,40 225.59999999999997,40 225.59999999999997,114" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="JWTIssuer" data-to="TokenStore" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="颁发 Token" points="225.59999999999997,321.90000000000003 225.59999999999997,371.90000000000003 210.77999999999997,371.90000000000003 210.77999999999997,432.20000000000005 195.95999999999998,432.20000000000005 195.96000000000004,499.83333333333337" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="TokenStore" data-to="Guard" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="携带 Token 请求" points="195.95999999999998,553.6333333333333 195.95999999999998,658.3 85.99999999999999,658.3 85.99999999999999,52 454.56999999999994,52 454.57,114" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Guard" data-to="ProtectedAPI" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="放行" points="492.4366666666666,167.8 492.4366666666666,565.7 566.37725,565.7 566.37725,658.3 553.8396666666666,658.3 553.8396666666666,720.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Guard" data-to="User" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="未登录 401 / 越权 403" points="416.7033333333333,167.8 416.70333333333326,371.90000000000003 391.3619166666666,371.90000000000003 391.3619166666666,432.20000000000005 366.02049999999997,432.20000000000005 366.0205,499.83333333333337" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="User" data-to="PublicAPI" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="直接访问" points="345.32033333333334,536.7333333333333 345.32033333333334,658.3 291.8951666666667,658.3 291.8951666666667,720.3" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="BcryptEngine" data-to="JWTIssuer" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="验证通过" points="225.59999999999997,167.8 225.59999999999997,268.1" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="User" data-to="BcryptEngine" data-label="输入账密">
-  <rect x="495.20725" y="572.7" width="65.17" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="527.79225" y="587.85" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">输入账密</text>
-</g>
-<g class="edge-label" data-from="JWTIssuer" data-to="TokenStore" data-label="颁发 Token">
-  <rect x="173.27999999999997" y="378.90000000000003" width="74.08000000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="210.32" y="394.05" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">颁发 Token</text>
-</g>
-<g class="edge-label" data-from="TokenStore" data-to="Guard" data-label="携带 Token 请求">
-  <rect x="35.999999999999986" y="378.90000000000003" width="99.62200000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="85.81099999999999" y="394.05" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">携带 Token 请求</text>
-</g>
-<g class="edge-label" data-from="Guard" data-to="ProtectedAPI" data-label="放行">
-  <rect x="545.3772499999999" y="605" width="41.41" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="566.0822499999999" y="620.15" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">放行</text>
-</g>
-<g class="edge-label" data-from="Guard" data-to="User" data-label="未登录 401 / 越权 403">
-  <rect x="331.3619166666666" y="378.90000000000003" width="119.22400000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="390.97391666666664" y="394.05" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">未登录 401 / 越权 403</text>
-</g>
-<g class="edge-label" data-from="User" data-to="PublicAPI" data-label="直接访问">
-  <rect x="312.32033333333334" y="605" width="65.17" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="344.9053333333333" y="620.15" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">直接访问</text>
-</g>
-<g class="edge-label" data-from="BcryptEngine" data-to="JWTIssuer" data-label="验证通过">
-  <rect x="192.59999999999997" y="202.8" width="65.17" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="225.18499999999997" y="217.95000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">验证通过</text>
-</g>
-<g class="node" data-id="User" data-label="访客 / 管理员" data-shape="rectangle">
-  <rect x="303.92" y="499.83333333333337" width="124.20099999999998" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="366.0205" y="518.2833333333334" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">访客 / 管理员</text>
-</g>
-<g class="node" data-id="TokenStore" data-label="localStorage
-(暂存加密数字手环)" data-shape="rectangle">
-  <rect x="112" y="499.83333333333337" width="167.92" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="195.95999999999998" y="526.7333333333333" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="195.95999999999998" dy="-3.9000000000000012">localStorage</tspan><tspan x="195.95999999999998" dy="16.900000000000002">(暂存加密数字手环)</tspan></text>
-</g>
-<g class="node" data-id="BcryptEngine" data-label="Bcrypt 加盐哈希
-(单向不可逆防伪印泥)" data-shape="rectangle">
-  <rect x="134.23" y="114" width="182.73999999999998" height="53.800000000000004" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="225.59999999999997" y="140.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="225.59999999999997" dy="-3.9000000000000012">Bcrypt 加盐哈希</tspan><tspan x="225.59999999999997" dy="16.900000000000002">(单向不可逆防伪印泥)</tspan></text>
-</g>
-<g class="node" data-id="JWTIssuer" data-label="JWT 颁发中心
-(生成带过期时间的防伪手环)" data-shape="rectangle">
-  <rect x="112" y="268.1" width="227.19999999999996" height="53.800000000000004" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="225.59999999999997" y="295" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="225.59999999999997" dy="-3.9000000000000012">JWT 颁发中心</tspan><tspan x="225.59999999999997" dy="16.900000000000002">(生成带过期时间的防伪手环)</tspan></text>
-</g>
-<g class="node" data-id="Guard" data-label="Depends 权限守卫
-(扫描手环角色: admin / reader)" data-shape="rectangle">
-  <rect x="340.96999999999997" y="114" width="227.20000000000002" height="53.800000000000004" rx="0" ry="0" fill="#FCE9E6" stroke="#B65C4A" stroke-width="0.75" />
-  <text x="454.57" y="140.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="454.57" dy="-3.9000000000000012">Depends 权限守卫</tspan><tspan x="454.57" dy="16.900000000000002">(扫描手环角色: admin / reader)</tspan></text>
-</g>
-<g class="node" data-id="PublicAPI" data-label="公开读接口 (GET /api/posts)
-(无需手环，人人可读)" data-shape="rectangle">
-  <rect x="185.70516666666674" y="720.3" width="212.37999999999994" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="291.8951666666667" y="747.1999999999999" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="291.8951666666667" dy="-3.9000000000000012">公开读接口 (GET /api/posts)</tspan><tspan x="291.8951666666667" dy="16.900000000000002">(无需手环，人人可读)</tspan></text>
-</g>
-<g class="node" data-id="ProtectedAPI" data-label="受保护写接口 (POST/PUT/DELETE)
-(必须出示 admin 手环)" data-shape="rectangle">
-  <rect x="422.0851666666667" y="720.3" width="263.5089999999999" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="553.8396666666666" y="747.1999999999999" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="553.8396666666666" dy="-3.9000000000000012">受保护写接口 (POST/PUT/DELETE)</tspan><tspan x="553.8396666666666" dy="16.900000000000002">(必须出示 admin 手环)</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 1447" width="880" height="1447" role="img" aria-label="03-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="880" height="1447" fill="#FCF9F2" />
+  <rect width="880" height="1447" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="864" height="1431" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Client">
+  <path d="M 55.9 52.1 Q 133.5 51.6 211.3 51.8 Q 224.9 51.9 224.7 66 Q 224.8 459.5 225.1 852.7 Q 224.9 866.9 211.3 867.2 Q 133.5 867.5 56.3 867.1 Q 42.1 866.8 41.7 853 Q 41.8 459.5 42.4 66.2 Q 42.1 51.8 56 52 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 55.9 52.1 Q 133.5 51.6 211.3 51.8 Q 224.9 51.9 224.7 66 Q 224.8 459.5 225.1 852.7 Q 224.9 866.9 211.3 867.2 Q 133.5 867.5 56.3 867.1 Q 42.1 866.8 41.7 853 Q 41.8 459.5 42.4 66.2 Q 42.1 51.8 56 52 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="SecurityLayer">
+  <path d="M 269.3 298.9 Q 379.1 299 488.9 298.8 Q 503 298.7 503 313.1 Q 503.4 716 502.8 1119.2 Q 503.2 1133.1 489.1 1133 Q 379.1 1133 268.8 1132.7 Q 255.1 1133.2 255.3 1119.2 Q 255.2 716 255.4 313.1 Q 254.9 299 268.9 298.9 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 269.3 298.9 Q 379.1 299 488.9 298.8 Q 503 298.7 503 313.1 Q 503.4 716 502.8 1119.2 Q 503.2 1133.1 489.1 1133 Q 379.1 1133 268.8 1132.7 Q 255.1 1133.2 255.3 1119.2 Q 255.2 716 255.4 313.1 Q 254.9 299 268.9 298.9 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="BackendEngine">
+  <path d="M 529.1 299 Q 673.1 298.9 817.2 299.1 Q 831.4 298.9 831 312.8 Q 831.4 849 830.9 1384.8 Q 830.9 1399.1 816.8 1399 Q 673.1 1398.9 528.9 1399.1 Q 515.3 1399 515.5 1384.7 Q 515.5 849 515 312.9 Q 515.2 298.7 529.3 298.9 Z" fill="#fdf6e3" stroke="none" />
+  <path d="M 529.1 299 Q 673.1 298.9 817.2 299.1 Q 831.4 298.9 831 312.8 Q 831.4 849 830.9 1384.8 Q 830.9 1399.1 816.8 1399 Q 673.1 1398.9 528.9 1399.1 Q 515.3 1399 515.5 1384.7 Q 515.5 849 515 312.9 Q 515.2 298.7 529.3 298.9 Z" fill="none" stroke="#9C6A0F" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 133.5 135 Q 133.8 178.1 133.5 221 Q 133.5 233 145.5 233 Q 250.1 232.7 367.1 233 Q 379.1 233 379.1 245 Q 379.2 280.9 379.1 329" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 374.1 320.5 L 379.1 329 L 384 320.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 379.1 401 Q 379.1 455.8 379.1 511" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 374.1 502.5 L 379.1 511 L 384 502.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 379.1 583 Q 379 626.2 379.1 669 Q 379.1 681 367.1 681 Q 261.9 681.2 145.5 681 Q 133.5 681 133.5 693 Q 133.5 728.9 133.5 777" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 128.6 768.5 L 133.5 777 L 138.4 768.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 133.5 849 Q 133.5 892 133.5 935 Q 133.5 947 145.5 947 Q 250.3 946.9 367.1 947 Q 379.1 947 379.1 959 Q 378.9 994.7 379.1 1043" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 374.1 1034.5 L 379.1 1043 L 384 1034.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 379.1 1115 Q 379.5 1158.2 379.1 1201 Q 379.1 1213 391.1 1213 Q 519.7 1212.6 661.1 1213 Q 673.1 1213 673.1 1225 Q 673 1261.4 673.1 1309" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 668.1 1300.5 L 673.1 1309 L 678 1300.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 481.1 1080 Q 503.2 1080.4 525.1 1080 Q 537.1 1080 537.1 1068 Q 537.3 600.4 537.1 121.5 Q 537.1 109.5 525.1 109.5 Q 368.3 109.8 199 109.5" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" />
+  <path d="M 207.5 104.6 L 199 109.5 L 207.5 114.4" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 133.5 135 Q 133.5 178.2 133.5 221 Q 133.5 233 145.5 233 Q 397.3 233.2 661.1 233 Q 673.1 233 673.1 245 Q 672.8 281.1 673.1 329" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 668.1 320.5 L 673.1 329 L 678 320.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="User" data-shape="rectangle">
+  <rect x="76" y="90" width="123" height="47" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 82.2 86.3 Q 133.5 86.4 184.9 85.7 Q 195.1 86.1 194.7 95.8 Q 195.3 109.5 195 122.8 Q 195.1 133 185.2 133.1 Q 133.5 133 82.2 133 Q 72 132.9 72.2 123.2 Q 72 109.5 71.8 95.9 Q 72.1 86.1 82.2 85.9 Z" fill="#eef4fa" stroke="none" />
+  <rect x="82" y="89" width="103" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 82.2 86.3 Q 133.5 86.4 184.9 85.7 Q 195.1 86.1 194.7 95.8 Q 195.3 109.5 195 122.8 Q 195.1 133 185.2 133.1 Q 133.5 133 82.2 133 Q 72 132.9 72.2 123.2 Q 72 109.5 71.8 95.9 Q 72.1 86.1 82.2 85.9 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 81.7 85.9 Q 133.5 85.9 185.3 85.9 Q 195.2 86 195.3 95.8 Q 195.7 109.5 194.8 122.8 Q 195.3 132.8 185.1 132.8 Q 133.5 132.2 81.7 132.9 Q 72.2 133 72 123 Q 72.5 109.5 71.9 95.8 Q 72.1 86.2 81.7 86.2 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="133.5" y="114" text-anchor="middle" font-size="13">访客 / 管理员</text>
+  </g>
+  <g class="node" data-id="TokenStore" data-shape="rectangle">
+  <rect x="68" y="785" width="139" height="66" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 74.1 781.2 Q 133.5 781.2 192.9 780.7 Q 203.1 780.9 203.3 790.8 Q 203.4 814 203.1 837.2 Q 203 847.1 193.2 846.8 Q 133.5 847.4 74 847 Q 64 846.7 63.7 836.9 Q 64.4 814 63.7 790.9 Q 63.8 781.2 73.8 781.3 Z" fill="#edf7f3" stroke="none" />
+  <rect x="74" y="784" width="119" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74.1 781.2 Q 133.5 781.2 192.9 780.7 Q 203.1 780.9 203.3 790.8 Q 203.4 814 203.1 837.2 Q 203 847.1 193.2 846.8 Q 133.5 847.4 74 847 Q 64 846.7 63.7 836.9 Q 64.4 814 63.7 790.9 Q 63.8 781.2 73.8 781.3 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.2 781.4 Q 133.5 781 192.9 781.3 Q 203.3 781.3 202.9 790.8 Q 203 814 202.7 837.1 Q 202.9 847.1 192.7 847.3 Q 133.5 847.2 74.3 847 Q 63.8 847 63.7 836.8 Q 64.6 814 64.2 790.9 Q 64.3 781.1 74.1 781.2 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="133.5" y="809" text-anchor="middle" font-size="13">localStorage</text>
+    <text class="sk-sub" x="133.5" y="828" text-anchor="middle" font-size="11.4">(暂存加密数字手环)</text>
+  </g>
+  <g class="node" data-id="BcryptEngine" data-shape="rectangle">
+  <rect x="307.6" y="337" width="151" height="66" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 313.7 333.1 Q 379.1 332.5 444.7 332.7 Q 454.5 332.8 454.6 343 Q 454.6 366 454.3 389.2 Q 454.7 398.9 444.5 399 Q 379.1 398.7 313.6 398.9 Q 303.4 399 303.7 389.3 Q 304.1 366 303.3 343 Q 303.5 333.1 313.6 332.7 Z" fill="#fff6e3" stroke="none" />
+  <rect x="313.6" y="336" width="131" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 313.7 333.1 Q 379.1 332.5 444.7 332.7 Q 454.5 332.8 454.6 343 Q 454.6 366 454.3 389.2 Q 454.7 398.9 444.5 399 Q 379.1 398.7 313.6 398.9 Q 303.4 399 303.7 389.3 Q 304.1 366 303.3 343 Q 303.5 333.1 313.6 332.7 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 313.5 333.2 Q 379.1 333 444.7 333.2 Q 454.8 333 454.8 343.2 Q 455 366 454.4 389 Q 454.3 399.1 444.5 399.1 Q 379.1 398.7 313.5 399.3 Q 303.7 399.2 303.8 388.8 Q 303.3 366 303.2 342.9 Q 303.8 332.8 313.9 333.1 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="379.1" y="361" text-anchor="middle" font-size="13">Bcrypt 加盐哈希</text>
+    <text class="sk-sub" x="379.1" y="380" text-anchor="middle" font-size="11.4">(单向不可逆防伪印泥)</text>
+  </g>
+  <g class="node" data-id="JWTIssuer" data-shape="rectangle">
+  <rect x="290.1" y="519" width="186" height="66" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 296.3 514.8 Q 379.1 515.2 461.9 515.1 Q 471.8 515.1 472.1 525.2 Q 472.2 548 471.9 570.8 Q 472.3 581.1 461.9 580.9 Q 379.1 580.5 295.9 581.2 Q 286.1 581.1 286.3 571.1 Q 286.2 548 285.9 525 Q 286.2 514.9 296.1 515.3 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="296.1" y="518" width="166" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 296.3 514.8 Q 379.1 515.2 461.9 515.1 Q 471.8 515.1 472.1 525.2 Q 472.2 548 471.9 570.8 Q 472.3 581.1 461.9 580.9 Q 379.1 580.5 295.9 581.2 Q 286.1 581.1 286.3 571.1 Q 286.2 548 285.9 525 Q 286.2 514.9 296.1 515.3 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 296 514.8 Q 379.1 515.7 462 515.2 Q 472.2 515.3 472.3 524.8 Q 472.3 548 472.2 571.3 Q 472.2 580.7 462.2 581.2 Q 379.1 581.2 296.2 581.1 Q 286.4 580.7 286.2 570.8 Q 285.7 548 286.2 524.8 Q 286.4 514.9 296.2 514.6 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="379.1" y="543" text-anchor="middle" font-size="13">JWT 颁发中心</text>
+    <text class="sk-sub" x="379.1" y="562" text-anchor="middle" font-size="11.4">(生成带过期时间的防伪手环)</text>
+  </g>
+  <g class="node" data-id="Guard" data-shape="rectangle">
+  <rect x="281.1" y="1051" width="204" height="66" rx="10" ry="10" fill="#e0cecb" />
+  <path d="M 286.8 1046.9 Q 379.1 1047.2 471.2 1046.7 Q 481.3 1047 481.2 1057 Q 480.6 1080 481.4 1103.3 Q 480.9 1112.8 471 1113.2 Q 379.1 1113.5 286.8 1112.8 Q 277 1112.8 276.8 1102.9 Q 277.6 1080 277 1057 Q 276.8 1047.1 287.1 1047.3 Z" fill="#fdeeeb" stroke="none" />
+  <rect x="287.1" y="1050" width="184" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 286.8 1046.9 Q 379.1 1047.2 471.2 1046.7 Q 481.3 1047 481.2 1057 Q 480.6 1080 481.4 1103.3 Q 480.9 1112.8 471 1113.2 Q 379.1 1113.5 286.8 1112.8 Q 277 1112.8 276.8 1102.9 Q 277.6 1080 277 1057 Q 276.8 1047.1 287.1 1047.3 Z" fill="none" stroke="#8f5046" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 287.2 1046.8 Q 379.1 1046.7 471.2 1046.9 Q 480.9 1046.8 481.3 1057 Q 480.7 1080 481.3 1102.7 Q 480.8 1113.2 471.2 1112.7 Q 379.1 1113.4 287.1 1113.1 Q 277.2 1112.9 276.7 1103.1 Q 277 1080 277.1 1057 Q 276.8 1046.9 286.9 1046.9 Z" fill="none" stroke="#8f5046" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="379.1" y="1075" text-anchor="middle" font-size="13">Depends 权限守卫</text>
+    <text class="sk-sub" x="379.1" y="1094" text-anchor="middle" font-size="11.4">(扫描手环角色: admin / reader)</text>
+  </g>
+  <g class="node" data-id="PublicAPI" data-shape="rectangle">
+  <rect x="563.6" y="337" width="227" height="66" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 569.7 333 Q 673.1 333 776.7 333.2 Q 786.6 332.9 786.3 343.2 Q 787.1 366 786.3 389 Q 786.7 399.1 776.4 399.2 Q 673.1 399.6 569.4 399.3 Q 559.4 399.1 559.5 389.2 Q 560.1 366 559.5 343.2 Q 559.6 332.8 569.7 332.9 Z" fill="#eef4fa" stroke="none" />
+  <rect x="569.6" y="336" width="207" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 569.7 333 Q 673.1 333 776.7 333.2 Q 786.6 332.9 786.3 343.2 Q 787.1 366 786.3 389 Q 786.7 399.1 776.4 399.2 Q 673.1 399.6 569.4 399.3 Q 559.4 399.1 559.5 389.2 Q 560.1 366 559.5 343.2 Q 559.6 332.8 569.7 332.9 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 569.4 332.6 Q 673.1 332.8 776.8 333.1 Q 786.4 332.8 786.2 343.3 Q 786.2 366 786.8 388.8 Q 786.6 398.9 776.8 398.9 Q 673.1 398.4 569.7 398.6 Q 559.5 398.8 559.3 389 Q 560 366 559.2 343.1 Q 559.6 332.8 569.7 332.7 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="673.1" y="361" text-anchor="middle" font-size="13">公开读接口 (GET /api/posts)</text>
+    <text class="sk-sub" x="673.1" y="380" text-anchor="middle" font-size="11.4">(无需手环，人人可读)</text>
+  </g>
+  <g class="node" data-id="ProtectedAPI" data-shape="rectangle">
+  <rect x="541.1" y="1317" width="272" height="66" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 546.8 1312.8 Q 673.1 1313.3 799.1 1313.3 Q 809.2 1313.1 809 1323.1 Q 809.4 1346 809.3 1368.9 Q 809.3 1378.8 799.1 1379.2 Q 673.1 1379.5 547 1378.9 Q 537.1 1379.2 536.9 1368.8 Q 537.5 1346 537 1323.1 Q 537.3 1313.1 547 1313 Z" fill="#edf7f3" stroke="none" />
+  <rect x="547.1" y="1316" width="252" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 546.8 1312.8 Q 673.1 1313.3 799.1 1313.3 Q 809.2 1313.1 809 1323.1 Q 809.4 1346 809.3 1368.9 Q 809.3 1378.8 799.1 1379.2 Q 673.1 1379.5 547 1378.9 Q 537.1 1379.2 536.9 1368.8 Q 537.5 1346 537 1323.1 Q 537.3 1313.1 547 1313 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 547.4 1313 Q 673.1 1312.4 799.3 1313.1 Q 808.8 1313.3 809.1 1323.1 Q 809.5 1346 809 1369 Q 808.8 1379.2 799.1 1379.2 Q 673.1 1378.3 547.3 1379.2 Q 537.2 1378.8 537.1 1368.7 Q 536.6 1346 536.8 1322.8 Q 536.8 1312.8 546.7 1313.2 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="673.1" y="1341" text-anchor="middle" font-size="13">受保护写接口 (POST/PUT/DELETE)</text>
+    <text class="sk-sub" x="673.1" y="1360" text-anchor="middle" font-size="11.4">(必须出示 admin 手环)</text>
+  </g>
+  <g class="subgraph-tape" data-id="Client">
+    <rect x="60" y="41" width="151.1" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="151.1" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="133.6" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">前端客户端 (浏览器)</text>
+  </g>
+  <g class="subgraph-tape" data-id="SecurityLayer">
+    <rect x="273.1" y="288" width="172.5" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="271.1" y="286" width="172.5" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="357.3" y="302.8" text-anchor="middle" font-size="12.4" fill="#246A5A">安全中枢 (security.py)</text>
+  </g>
+  <g class="subgraph-tape" data-id="BackendEngine">
+    <rect x="533.1" y="288" width="170.1" height="25" rx="7" fill="#F2DC9B" opacity="0.65" />
+    <rect x="531.1" y="286" width="170.1" height="25" rx="7" fill="#FCE9B1" stroke="#9C6A0F" stroke-width="1.4" />
+    <text class="sk-title" x="616.1" y="302.8" text-anchor="middle" font-size="12.4" fill="#9C6A0F">后端业务引擎 (main.py)</text>
+  </g>
+  <g class="edge-label">
+    <rect x="223.6" y="222" width="65.4" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="256.3" y="237" text-anchor="middle" font-size="11.4">输入账密</text>
+  </g>
+  <g class="edge-label">
+    <rect x="346.4" y="445" width="65.4" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="379.1" y="460" text-anchor="middle" font-size="11.4">验证通过</text>
+  </g>
+  <g class="edge-label">
+    <rect x="216.9" y="670" width="78.7" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="256.3" y="685" text-anchor="middle" font-size="11.4">颁发 Token</text>
+  </g>
+  <g class="edge-label">
+    <rect x="203.4" y="936" width="105.9" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="256.3" y="951" text-anchor="middle" font-size="11.4">携带 Token 请求</text>
+  </g>
+  <g class="edge-label">
+    <rect x="505.2" y="1202" width="41.7" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="526.1" y="1217" text-anchor="middle" font-size="11.4">放行</text>
+  </g>
+  <g class="edge-label">
+    <rect x="467.6" y="583.8" width="138.9" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="537.1" y="598.8" text-anchor="middle" font-size="11.4">未登录 401 / 越权 403</text>
+  </g>
+  <g class="edge-label">
+    <rect x="370.6" y="222" width="65.4" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="403.3" y="237" text-anchor="middle" font-size="11.4">直接访问</text>
+  </g>
 </svg>

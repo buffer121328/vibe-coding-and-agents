@@ -1,73 +1,102 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280.108 314.70000000000005" width="1280.108" height="314.70000000000005" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Myth" data-label="新手误区: 永远停留在玩具 Demo">
-  <rect x="40" y="40" width="620.2059999999999" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="40" width="620.2059999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">新手误区: 永远停留在玩具 Demo</text>
-</g>
-<g class="subgraph" data-id="Reality" data-label="工业界真实开发模式: 持续二次开发">
-  <rect x="40" y="160.9" width="1200.108" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="160.9" width="1200.108" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="174.9" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">工业界真实开发模式: 持续二次开发</text>
-</g>
-<polyline class="edge" data-from="M1" data-to="M2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="228.36599999999999,102.45 268.366,102.45" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="M2" data-to="M3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="414.056,102.45 454.056,102.45" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="R1" data-to="R2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="287.64599999999996,231.8 327.64599999999996,231.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="R2" data-to="R3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="591.155,231.8 631.155,231.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="R3" data-to="R4" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="948.016,231.8 988.016,231.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="M1" data-label="从 0 搭建简单单文件" data-shape="rectangle">
-  <rect x="56" y="84" width="172.36599999999999" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="142.183" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">从 0 搭建简单单文件</text>
-</g>
-<g class="node" data-id="M2" data-label="语法跑通即丢弃" data-shape="rectangle">
-  <rect x="268.366" y="84" width="145.69" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="341.211" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">语法跑通即丢弃</text>
-</g>
-<g class="node" data-id="M3" data-label="无法应对真实复杂工程" data-shape="rectangle">
-  <rect x="454.056" y="84" width="190.14999999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="549.131" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">无法应对真实复杂工程</text>
-</g>
-<g class="node" data-id="R1" data-label="接入已有工程代码基线
-(如 05 章已有的个人博客系统)" data-shape="rectangle">
-  <rect x="56" y="204.9" width="231.646" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="171.82299999999998" y="231.8" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="171.82299999999998" dy="-3.9000000000000012">接入已有工程代码基线</tspan><tspan x="171.82299999999998" dy="16.900000000000002">(如 05 章已有的个人博客系统)</tspan></text>
-</g>
-<g class="node" data-id="R2" data-label="AI 快速阅读索引并理解项目上下文" data-shape="rectangle">
-  <rect x="327.64599999999996" y="213.35000000000002" width="263.50899999999996" height="36.900000000000006" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="459.40049999999997" y="231.8" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">AI 快速阅读索引并理解项目上下文</text>
-</g>
-<g class="node" data-id="R3" data-label="在 Trae Code 中精准重构接口与扩展新模块" data-shape="rectangle">
-  <rect x="631.155" y="213.35000000000002" width="316.861" height="36.900000000000006" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="789.5854999999999" y="231.8" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">在 Trae Code 中精准重构接口与扩展新模块</text>
-</g>
-<g class="node" data-id="R4" data-label="利用 Solo 模式自动自测与交付" data-shape="rectangle">
-  <rect x="988.016" y="213.35000000000002" width="236.09199999999998" height="36.900000000000006" rx="0" ry="0" fill="#FCE9E6" stroke="#B65C4A" stroke-width="0.75" />
-  <text x="1106.062" y="231.8" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">利用 Solo 模式自动自测与交付</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1348 323" width="1348" height="323" role="img" aria-label="01-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="1348" height="323" fill="#FCF9F2" />
+  <rect width="1348" height="323" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="1332" height="307" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Myth">
+  <path d="M 55.8 52.3 Q 435.5 52.7 815.2 52 Q 828.8 51.9 828.8 65.9 Q 829.3 102.5 828.7 139.2 Q 828.7 153.2 815 153.2 Q 435.5 153.6 56.2 153 Q 41.7 152.7 41.9 139.1 Q 41.6 102.5 42 66.2 Q 42.3 52 55.9 52 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 55.8 52.3 Q 435.5 52.7 815.2 52 Q 828.8 51.9 828.8 65.9 Q 829.3 102.5 828.7 139.2 Q 828.7 153.2 815 153.2 Q 435.5 153.6 56.2 153 Q 41.7 152.7 41.9 139.1 Q 41.6 102.5 42 66.2 Q 42.3 52 55.9 52 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="Reality">
+  <path d="M 56.2 154.8 Q 671 155.1 1286.2 155 Q 1300.1 155.3 1300.3 168.9 Q 1299.4 215 1300.1 260.7 Q 1300.3 274.7 1285.7 275.4 Q 671 275 55.9 274.7 Q 41.8 274.8 41.9 261.2 Q 42.3 215 41.9 168.8 Q 42 154.7 56.3 155 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 56.2 154.8 Q 671 155.1 1286.2 155 Q 1300.1 155.3 1300.3 168.9 Q 1299.4 215 1300.1 260.7 Q 1300.3 274.7 1285.7 275.4 Q 671 275 55.9 274.7 Q 41.8 274.8 41.9 261.2 Q 42.3 215 41.9 168.8 Q 42 154.7 56.3 155 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 233 109.5 Q 272 109.6 311 109.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 302.5 114.4 L 311 109.5 L 302.5 104.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 453 109.5 Q 538.7 109.8 625 109.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 616.5 114.4 L 625 109.5 L 616.5 104.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 261 222 Q 286.2 222 311 222" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 302.5 226.9 L 311 222 L 302.5 217.1" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 575 222 Q 600.4 222.2 625 222" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 616.5 226.9 L 625 222 L 616.5 217.1" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 944 222 Q 994.2 221.9 1044 222" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1035.5 226.9 L 1044 222 L 1035.5 217.1" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="M1" data-shape="rectangle">
+  <rect x="68" y="90" width="167" height="47" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 74 86 Q 147.5 85.8 221.1 85.8 Q 230.9 85.9 230.9 96.2 Q 230.5 109.5 231.2 123 Q 230.9 133.3 220.9 133.1 Q 147.5 132.5 74 133 Q 63.9 132.8 63.8 123.1 Q 63.7 109.5 63.7 95.9 Q 64.1 86.2 74 85.7 Z" fill="#eef4fa" stroke="none" />
+  <rect x="74" y="89" width="147" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74 86 Q 147.5 85.8 221.1 85.8 Q 230.9 85.9 230.9 96.2 Q 230.5 109.5 231.2 123 Q 230.9 133.3 220.9 133.1 Q 147.5 132.5 74 133 Q 63.9 132.8 63.8 123.1 Q 63.7 109.5 63.7 95.9 Q 64.1 86.2 74 85.7 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.8 86 Q 147.5 85.5 221 86.1 Q 230.9 86.1 231.2 95.9 Q 230.8 109.5 231.2 123.3 Q 230.7 132.8 221.1 132.8 Q 147.5 133.5 74.3 132.9 Q 63.9 133.3 64.1 122.9 Q 63.6 109.5 64.4 95.8 Q 64.1 86.3 74.2 86.4 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="147.5" y="114" text-anchor="middle" font-size="13">从 0 搭建简单单文件</text>
+  </g>
+  <g class="node" data-id="M2" data-shape="rectangle">
+  <rect x="319" y="90" width="136" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 324.9 85.9 Q 383 85.6 441.1 86.2 Q 451.2 86.2 451.2 96.2 Q 450.8 109.5 450.8 123.1 Q 450.9 133.1 440.8 132.7 Q 383 133.1 325.2 132.7 Q 315 132.8 315 123 Q 314.6 109.5 315.1 96.2 Q 315.2 85.9 325.2 85.8 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="325" y="89" width="116" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 324.9 85.9 Q 383 85.6 441.1 86.2 Q 451.2 86.2 451.2 96.2 Q 450.8 109.5 450.8 123.1 Q 450.9 133.1 440.8 132.7 Q 383 133.1 325.2 132.7 Q 315 132.8 315 123 Q 314.6 109.5 315.1 96.2 Q 315.2 85.9 325.2 85.8 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 325.2 86.4 Q 383 85.7 440.7 85.7 Q 451.2 86.3 451.4 96.2 Q 451.1 109.5 451.4 122.9 Q 450.8 133 441.2 132.7 Q 383 133.4 325.3 133.3 Q 314.8 133.1 315.4 122.8 Q 315.2 109.5 314.9 96.1 Q 315.1 85.9 325.2 86 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="383" y="114" text-anchor="middle" font-size="13">语法跑通即丢弃</text>
+  </g>
+  <g class="node" data-id="M3" data-shape="rectangle">
+  <rect x="633" y="90" width="178" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 638.8 85.9 Q 718 86.6 797.2 85.8 Q 807.2 86.1 807.2 95.9 Q 806.5 109.5 807.2 123.1 Q 806.9 133.3 796.9 133.3 Q 718 132.8 638.9 133.2 Q 629.1 132.8 629.1 122.8 Q 629.1 109.5 629 96.1 Q 628.8 86.2 639.1 85.9 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="639" y="89" width="158" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 638.8 85.9 Q 718 86.6 797.2 85.8 Q 807.2 86.1 807.2 95.9 Q 806.5 109.5 807.2 123.1 Q 806.9 133.3 796.9 133.3 Q 718 132.8 638.9 133.2 Q 629.1 132.8 629.1 122.8 Q 629.1 109.5 629 96.1 Q 628.8 86.2 639.1 85.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 638.9 85.8 Q 718 86.7 796.8 85.9 Q 807 85.7 806.7 96.2 Q 806.3 109.5 807 122.7 Q 807 133.1 796.7 133 Q 718 133.2 639.3 132.9 Q 628.8 133 629.4 122.9 Q 628.6 109.5 628.7 95.7 Q 628.8 85.8 638.8 85.8 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="718" y="114" text-anchor="middle" font-size="13">无法应对真实复杂工程</text>
+  </g>
+  <g class="node" data-id="R1" data-shape="rectangle">
+  <rect x="68" y="193" width="195" height="66" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 74 189.1 Q 161.5 188.9 249 189.2 Q 258.8 189.1 258.9 199 Q 259.4 222 259 245.1 Q 259 254.9 249 254.8 Q 161.5 255.3 74 254.7 Q 64 255.3 64.2 244.8 Q 64 222 64.2 199 Q 63.8 188.7 73.8 189.1 Z" fill="#edf7f3" stroke="none" />
+  <rect x="74" y="192" width="175" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74 189.1 Q 161.5 188.9 249 189.2 Q 258.8 189.1 258.9 199 Q 259.4 222 259 245.1 Q 259 254.9 249 254.8 Q 161.5 255.3 74 254.7 Q 64 255.3 64.2 244.8 Q 64 222 64.2 199 Q 63.8 188.7 73.8 189.1 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.8 188.6 Q 161.5 188.8 249 188.9 Q 259.3 188.7 259.3 199.3 Q 259.7 222 258.9 245.1 Q 259.3 254.7 248.7 255.2 Q 161.5 255.6 73.8 254.8 Q 64.3 254.9 63.6 245.1 Q 64 222 63.9 199 Q 64.1 188.7 73.7 188.9 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="161.5" y="217" text-anchor="middle" font-size="13">接入已有工程代码基线</text>
+    <text class="sk-sub" x="161.5" y="236" text-anchor="middle" font-size="11.4">(如 05 章已有的个人博客系统)</text>
+  </g>
+  <g class="node" data-id="R2" data-shape="rectangle">
+  <rect x="319" y="202.5" width="258" height="47" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 325 198.8 Q 444 198.6 563.2 198.7 Q 573 198.6 573.2 208.7 Q 573.1 222 573.1 235.7 Q 573.2 245.7 562.8 245.3 Q 444 245.9 325.2 245.6 Q 314.8 245.4 315.2 235.8 Q 314.7 222 315.2 208.5 Q 314.9 198.3 325.1 198.5 Z" fill="#fff6e3" stroke="none" />
+  <rect x="325" y="201.5" width="238" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 325 198.8 Q 444 198.6 563.2 198.7 Q 573 198.6 573.2 208.7 Q 573.1 222 573.1 235.7 Q 573.2 245.7 562.8 245.3 Q 444 245.9 325.2 245.6 Q 314.8 245.4 315.2 235.8 Q 314.7 222 315.2 208.5 Q 314.9 198.3 325.1 198.5 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 324.7 198.9 Q 444 198.9 562.7 198.4 Q 573.1 198.2 573.3 208.4 Q 572.3 222 572.9 235.3 Q 573.2 245.5 563 245.5 Q 444 245 325.1 245.8 Q 314.7 245.5 315 235.5 Q 315.5 222 315 208.4 Q 314.9 198.8 325.1 198.8 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="444" y="226.5" text-anchor="middle" font-size="13">AI 快速阅读索引并理解项目上下文</text>
+  </g>
+  <g class="node" data-id="R3" data-shape="rectangle">
+  <rect x="633" y="202.5" width="313" height="47" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 638.9 198.6 Q 785.5 198.6 931.9 198.4 Q 942.2 198.6 942.1 208.7 Q 941.8 222 941.9 235.7 Q 942.1 245.7 932.1 245.4 Q 785.5 245.5 639.1 245.3 Q 629 245.3 628.8 235.3 Q 628.8 222 628.8 208.6 Q 629.1 198.4 639.1 198.3 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="639" y="201.5" width="293" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 638.9 198.6 Q 785.5 198.6 931.9 198.4 Q 942.2 198.6 942.1 208.7 Q 941.8 222 941.9 235.7 Q 942.1 245.7 932.1 245.4 Q 785.5 245.5 639.1 245.3 Q 629 245.3 628.8 235.3 Q 628.8 222 628.8 208.6 Q 629.1 198.4 639.1 198.3 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 638.7 198.4 Q 785.5 198.7 932.2 198.5 Q 941.7 198.8 942.3 208.7 Q 941.8 222 942 235.8 Q 941.9 245.4 932 245.7 Q 785.5 245.5 638.7 245.6 Q 628.8 245.8 629 235.5 Q 628.8 222 629 208.7 Q 628.7 198.2 639 198.2 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="785.5" y="226.5" text-anchor="middle" font-size="13">在 Trae Code 中精准重构接口与扩展新模块</text>
+  </g>
+  <g class="node" data-id="R4" data-shape="rectangle">
+  <rect x="1052" y="202.5" width="230" height="47" rx="10" ry="10" fill="#e0cecb" />
+  <path d="M 1058 198.5 Q 1163 199.1 1268 198.6 Q 1277.8 198.6 1278.1 208.4 Q 1277.8 222 1277.7 235.3 Q 1277.9 245.4 1267.8 245.4 Q 1163 245.5 1058.1 245.6 Q 1048.1 245.3 1048.2 235.7 Q 1048.1 222 1048 208.5 Q 1048.2 198.6 1058.1 198.3 Z" fill="#fdeeeb" stroke="none" />
+  <rect x="1058" y="201.5" width="210" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 1058 198.5 Q 1163 199.1 1268 198.6 Q 1277.8 198.6 1278.1 208.4 Q 1277.8 222 1277.7 235.3 Q 1277.9 245.4 1267.8 245.4 Q 1163 245.5 1058.1 245.6 Q 1048.1 245.3 1048.2 235.7 Q 1048.1 222 1048 208.5 Q 1048.2 198.6 1058.1 198.3 Z" fill="none" stroke="#8f5046" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1057.9 198.4 Q 1163 199.3 1267.9 198.6 Q 1278 198.3 1278 208.2 Q 1277.8 222 1277.9 235.8 Q 1277.7 245.6 1268.3 245.9 Q 1163 245.8 1057.7 245.2 Q 1048.2 245.2 1048 235.6 Q 1047.6 222 1047.8 208.6 Q 1047.8 198.4 1057.8 198.5 Z" fill="none" stroke="#8f5046" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1163" y="226.5" text-anchor="middle" font-size="13">利用 Solo 模式自动自测与交付</text>
+  </g>
+  <g class="subgraph-tape" data-id="Myth">
+    <rect x="60" y="41" width="223.4" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="223.4" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="169.7" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">新手误区: 永远停留在玩具 Demo</text>
+  </g>
+  <g class="subgraph-tape" data-id="Reality">
+    <rect x="60" y="144" width="242.9" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="58" y="142" width="242.9" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="179.4" y="158.8" text-anchor="middle" font-size="12.4" fill="#246A5A">工业界真实开发模式: 持续二次开发</text>
+  </g>
 </svg>

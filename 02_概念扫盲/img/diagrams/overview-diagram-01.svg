@@ -1,117 +1,176 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1990.8939999999998 655.2" width="1990.8939999999998" height="655.2" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Part1" data-label="第一部分：传统软件工程基建">
-  <rect x="634.6544999999999" y="40" width="721.585" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="634.6544999999999" y="40" width="721.585" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="646.6544999999999" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">第一部分：传统软件工程基建</text>
-</g>
-<g class="subgraph" data-id="Part2" data-label="第二部分：大模型底层与认知进化">
-  <rect x="525.3565" y="193.8" width="940.1809999999998" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="525.3565" y="193.8" width="940.1809999999998" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="537.3565" y="207.8" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">第二部分：大模型底层与认知进化</text>
-</g>
-<g class="subgraph" data-id="Part3" data-label="第三部分：AI Agent 智能体与前沿范式">
-  <rect x="40" y="347.6" width="1910.8939999999998" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="347.6" width="1910.8939999999998" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="361.6" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">第三部分：AI Agent 智能体与前沿范式</text>
-</g>
-<g class="subgraph" data-id="Part4" data-label="第四部分：实战框架、前沿开源项目与生态大市场">
-  <rect x="557.5905" y="501.40000000000003" width="875.7129999999997" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="557.5905" y="501.40000000000003" width="875.7129999999997" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="569.5905" y="515.4000000000001" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">第四部分：实战框架、前沿开源项目与生态大市场</text>
-</g>
-<polyline class="edge" data-from="Part1" data-to="Part2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="995.4469999999999,153.8 995.4469999999999,193.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Part2" data-to="Part3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="995.4469999999999,307.6 995.4469999999999,347.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Part3" data-to="Part4" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="995.4469999999999,461.40000000000003 995.4469999999999,501.40000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="A1" data-label="01 软件架构基础
-(计算机/网络/前端/后端/数据库/中间件/微服务/同步异步)" data-shape="rectangle">
-  <rect x="650.6544999999999" y="84" width="401.335" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="851.3219999999999" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="851.3219999999999" dy="-3.9000000000000012">01 软件架构基础</tspan><tspan x="851.3219999999999" dy="16.900000000000002">(计算机/网络/前端/后端/数据库/中间件/微服务/同步异步)</tspan></text>
-</g>
-<g class="node" data-id="A2" data-label="02 Git 与 GitHub 极速入门
-(版本控制/注册流程/代理网络配置)" data-shape="rectangle">
-  <rect x="1075.9895" y="84" width="264.25" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="1208.1145" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="1208.1145" dy="-3.9000000000000012">02 Git 与 GitHub 极速入门</tspan><tspan x="1208.1145" dy="16.900000000000002">(版本控制/注册流程/代理网络配置)</tspan></text>
-</g>
-<g class="node" data-id="B1" data-label="03 大模型本质与 Transformer
-(概率接龙/本质压缩/注意力机制)" data-shape="rectangle">
-  <rect x="871.8435" y="237.8" width="249.42999999999998" height="53.800000000000004" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="996.5585" y="264.7" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="996.5585" dy="-3.9000000000000012">03 大模型本质与 Transformer</tspan><tspan x="996.5585" dy="16.900000000000002">(概率接龙/本质压缩/注意力机制)</tspan></text>
-</g>
-<g class="node" data-id="B2" data-label="05 提示词与上下文工程
-(Prompt Engineering vs Context Engineering)" data-shape="rectangle">
-  <rect x="1145.2734999999998" y="237.8" width="304.26399999999995" height="53.800000000000004" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="1297.4054999999998" y="264.7" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="1297.4054999999998" dy="-3.9000000000000012">05 提示词与上下文工程</tspan><tspan x="1297.4054999999998" dy="16.900000000000002">(Prompt Engineering vs Context Engineering)</tspan></text>
-</g>
-<g class="node" data-id="B3" data-label="10 模型微调与量化技术
-(SFT/LoRA 专项深造 vs GGUF 轻量化压缩)" data-shape="rectangle">
-  <rect x="541.3565" y="237.8" width="306.48699999999997" height="53.800000000000004" rx="0" ry="0" fill="#FCE9E6" stroke="#B65C4A" stroke-width="0.75" />
-  <text x="694.5999999999999" y="264.7" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="694.5999999999999" dy="-3.9000000000000012">10 模型微调与量化技术</tspan><tspan x="694.5999999999999" dy="16.900000000000002">(SFT/LoRA 专项深造 vs GGUF 轻量化压缩)</tspan></text>
-</g>
-<g class="node" data-id="C1" data-label="04 Agent 机制与运行原理
-(大模型大脑 + 工具手脚 + ReAct 闭环)" data-shape="rectangle">
-  <rect x="421.3139999999999" y="391.6" width="273.883" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="558.2554999999999" y="418.5" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="558.2554999999999" dy="-3.9000000000000012">04 Agent 机制与运行原理</tspan><tspan x="558.2554999999999" dy="16.900000000000002">(大模型大脑 + 工具手脚 + ReAct 闭环)</tspan></text>
-</g>
-<g class="node" data-id="C2" data-label="06 记忆管理与 Agent Skills
-(短期窗口/长期记忆/技能包封装)" data-shape="rectangle">
-  <rect x="1023.0079999999998" y="391.6" width="249.42999999999998" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="1147.7229999999997" y="418.5" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="1147.7229999999997" dy="-3.9000000000000012">06 记忆管理与 Agent Skills</tspan><tspan x="1147.7229999999997" dy="16.900000000000002">(短期窗口/长期记忆/技能包封装)</tspan></text>
-</g>
-<g class="node" data-id="C3" data-label="07 工具调用、MCP 与 A2A 协议
-(Function Calling / 万能 Type-C 接口 / 智能体协作)" data-shape="rectangle">
-  <rect x="56" y="391.6" width="341.31399999999996" height="53.800000000000004" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="226.65699999999998" y="418.5" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="226.65699999999998" dy="-3.9000000000000012">07 工具调用、MCP 与 A2A 协议</tspan><tspan x="226.65699999999998" dy="16.900000000000002">(Function Calling / 万能 Type-C 接口 / 智能体协作)</tspan></text>
-</g>
-<g class="node" data-id="C4" data-label="08 RAG 知识库与向量存储
-(开卷考试/Embedding 相似度检索)" data-shape="rectangle">
-  <rect x="1296.4379999999999" y="391.6" width="253.87599999999995" height="53.800000000000004" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="1423.3759999999997" y="418.5" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="1423.3759999999997" dy="-3.9000000000000012">08 RAG 知识库与向量存储</tspan><tspan x="1423.3759999999997" dy="16.900000000000002">(开卷考试/Embedding 相似度检索)</tspan></text>
-</g>
-<g class="node" data-id="C5" data-label="09 Multi-Agent 多智能体范式
-(团队作战：监工/流水线/层级/辩论/蜂群五大范式)" data-shape="rectangle">
-  <rect x="1574.3139999999999" y="391.6" width="360.58" height="53.800000000000004" rx="0" ry="0" fill="#FCE9E6" stroke="#B65C4A" stroke-width="0.75" />
-  <text x="1754.6039999999998" y="418.5" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="1754.6039999999998" dy="-3.9000000000000012">09 Multi-Agent 多智能体范式</tspan><tspan x="1754.6039999999998" dy="16.900000000000002">(团队作战：监工/流水线/层级/辩论/蜂群五大范式)</tspan></text>
-</g>
-<g class="node" data-id="C6" data-label="11 Harness 工程与 Loop 工程
-(沙箱评测底盘 / 自主迭代与熔断防护)" data-shape="rectangle">
-  <rect x="719.1969999999999" y="391.6" width="279.811" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="859.1024999999998" y="418.5" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="859.1024999999998" dy="-3.9000000000000012">11 Harness 工程与 Loop 工程</tspan><tspan x="859.1024999999998" dy="16.900000000000002">(沙箱评测底盘 / 自主迭代与熔断防护)</tspan></text>
-</g>
-<g class="node" data-id="D1" data-label="12 主流开发框架全景
-(LangChain / LangGraph / AutoGen / CrewAI / LlamaIndex)" data-shape="rectangle">
-  <rect x="573.5905" y="545.4000000000001" width="376.88199999999995" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="762.0315" y="572.3000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="762.0315" dy="-3.9000000000000012">12 主流开发框架全景</tspan><tspan x="762.0315" dy="16.900000000000002">(LangChain / LangGraph / AutoGen / CrewAI / LlamaIndex)</tspan></text>
-</g>
-<g class="node" data-id="D2" data-label="13 论文/项目/Skills市场/MCP教程
-(8 篇里程碑论文 + DeerFlow/DeepAgents + Skills 市场 + MCP 实战)" data-shape="rectangle">
-  <rect x="974.4725" y="545.4000000000001" width="442.8309999999998" height="53.800000000000004" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="1195.888" y="572.3000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="1195.888" dy="-3.9000000000000012">13 论文/项目/Skills市场/MCP教程</tspan><tspan x="1195.888" dy="16.900000000000002">(8 篇里程碑论文 + DeerFlow/DeepAgents + Skills 市场 + MCP 实战)</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1859 838" width="1859" height="838" role="img" aria-label="overview-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="1859" height="838" fill="#FCF9F2" />
+  <rect width="1859" height="838" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="1843" height="822" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Part1">
+  <path d="M 613.3 52.2 Q 926.5 52.3 1240.3 52 Q 1254.2 51.9 1253.9 66.3 Q 1254 112 1254 158.3 Q 1253.8 172 1239.9 172.1 Q 926.5 171.6 612.7 172.2 Q 599 171.8 599.3 158.2 Q 598.3 112 598.7 65.8 Q 599.2 52 612.7 52.2 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 613.3 52.2 Q 926.5 52.3 1240.3 52 Q 1254.2 51.9 1253.9 66.3 Q 1254 112 1254 158.3 Q 1253.8 172 1239.9 172.1 Q 926.5 171.6 612.7 172.2 Q 599 171.8 599.3 158.2 Q 598.3 112 598.7 65.8 Q 599.2 52 612.7 52.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="Part2">
+  <path d="M 483.6 257.8 Q 926.5 257.9 1369.4 257.9 Q 1383.3 257.8 1383.9 272 Q 1383.1 318 1383.9 364.3 Q 1383.7 378.2 1369.2 378.1 Q 926.5 377.7 483.8 377.9 Q 469.7 378.3 469.9 364.1 Q 470.2 318 469.8 271.8 Q 469.7 258.2 483.7 258.3 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 483.6 257.8 Q 926.5 257.9 1369.4 257.9 Q 1383.3 257.8 1383.9 272 Q 1383.1 318 1383.9 364.3 Q 1383.7 378.2 1369.2 378.1 Q 926.5 377.7 483.8 377.9 Q 469.7 378.3 469.9 364.1 Q 470.2 318 469.8 271.8 Q 469.7 258.2 483.7 258.3 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="Part3">
+  <path d="M 55.8 463.9 Q 926.5 463.5 1797.2 464.3 Q 1811.2 463.8 1810.6 478.2 Q 1811 524 1811.3 569.8 Q 1811.2 584.3 1796.7 584.3 Q 926.5 583.5 56.3 584.1 Q 42 584.1 41.8 570.3 Q 41.6 524 41.9 477.9 Q 42 464.1 55.9 464.2 Z" fill="#fdf6e3" stroke="none" />
+  <path d="M 55.8 463.9 Q 926.5 463.5 1797.2 464.3 Q 1811.2 463.8 1810.6 478.2 Q 1811 524 1811.3 569.8 Q 1811.2 584.3 1796.7 584.3 Q 926.5 583.5 56.3 584.1 Q 42 584.1 41.8 570.3 Q 41.6 524 41.9 477.9 Q 42 464.1 55.9 464.2 Z" fill="none" stroke="#9C6A0F" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="Part4">
+  <path d="M 512 669.7 Q 926.5 669.7 1341.1 669.9 Q 1354.8 669.8 1355.1 684.3 Q 1354.6 730 1354.8 775.9 Q 1355 790.1 1341.1 789.7 Q 926.5 790.1 512.2 790 Q 498.2 789.9 498 776 Q 497.6 730 498.3 684.3 Q 497.7 670.1 511.8 669.8 Z" fill="#f7f1f5" stroke="none" />
+  <path d="M 512 669.7 Q 926.5 669.7 1341.1 669.9 Q 1354.8 669.8 1355.1 684.3 Q 1354.6 730 1354.8 775.9 Q 1355 790.1 1341.1 789.7 Q 926.5 790.1 512.2 790 Q 498.2 789.9 498 776 Q 497.6 730 498.3 684.3 Q 497.7 670.1 511.8 669.8 Z" fill="none" stroke="#5F4294" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 926.5 174 Q 926.3 213.9 926.5 254" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 921.6 245.5 L 926.5 254 L 931.4 245.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 926.5 380 Q 926.8 420 926.5 460" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 921.6 451.5 L 926.5 460 L 931.4 451.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 926.5 586 Q 926.2 626.3 926.5 666" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 921.6 657.5 L 926.5 666 L 931.4 657.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="A1" data-shape="rectangle">
+  <rect x="625" y="90" width="350" height="66" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 630.9 86.2 Q 796 86 960.8 85.8 Q 970.8 85.9 970.9 96.2 Q 971.5 119 971.1 142.2 Q 971.2 152 960.9 152 Q 796 152.2 630.8 152.3 Q 621 152.3 621.1 142 Q 621.2 119 620.9 95.9 Q 621.1 86.2 630.8 85.9 Z" fill="#eef4fa" stroke="none" />
+  <rect x="631" y="89" width="330" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 630.9 86.2 Q 796 86 960.8 85.8 Q 970.8 85.9 970.9 96.2 Q 971.5 119 971.1 142.2 Q 971.2 152 960.9 152 Q 796 152.2 630.8 152.3 Q 621 152.3 621.1 142 Q 621.2 119 620.9 95.9 Q 621.1 86.2 630.8 85.9 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 630.7 86.3 Q 796 85.6 960.9 86.1 Q 970.8 86.1 971.4 96 Q 970.6 119 970.9 142 Q 971.3 151.9 961.1 152.3 Q 796 151.6 631.3 152.3 Q 621.1 152 621.3 141.9 Q 621 119 620.6 96.2 Q 621.2 86.1 631.3 85.8 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="796" y="114" text-anchor="middle" font-size="13">01 软件架构基础</text>
+    <text class="sk-sub" x="796" y="133" text-anchor="middle" font-size="11.4">(计算机/网络/前端/后端/数据库/中间件/微服务/同步异步)</text>
+  </g>
+  <g class="node" data-id="A2" data-shape="rectangle">
+  <rect x="1013" y="90" width="223" height="66" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 1018.8 86 Q 1120.5 85.4 1221.9 86.1 Q 1232.1 86 1232.2 96 Q 1232.2 119 1231.9 142.2 Q 1232.1 151.8 1222 151.9 Q 1120.5 152 1018.8 151.7 Q 1009.1 151.9 1009.2 142.1 Q 1009.6 119 1009 96.2 Q 1009.2 85.9 1019.2 86.1 Z" fill="#edf7f3" stroke="none" />
+  <rect x="1019" y="89" width="203" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 1018.8 86 Q 1120.5 85.4 1221.9 86.1 Q 1232.1 86 1232.2 96 Q 1232.2 119 1231.9 142.2 Q 1232.1 151.8 1222 151.9 Q 1120.5 152 1018.8 151.7 Q 1009.1 151.9 1009.2 142.1 Q 1009.6 119 1009 96.2 Q 1009.2 85.9 1019.2 86.1 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1018.9 85.9 Q 1120.5 86.5 1222.3 86.1 Q 1232.2 85.8 1232.2 96.1 Q 1232.7 119 1232.1 141.9 Q 1231.7 151.8 1221.7 152.1 Q 1120.5 152.2 1019.1 151.7 Q 1009.2 152.3 1008.8 142 Q 1008.9 119 1008.8 96.3 Q 1009 85.8 1019.3 86.2 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1120.5" y="114" text-anchor="middle" font-size="13">02 Git 与 GitHub 极速入门</text>
+    <text class="sk-sub" x="1120.5" y="133" text-anchor="middle" font-size="11.4">(版本控制/注册流程/代理网络配置)</text>
+  </g>
+  <g class="node" data-id="B1" data-shape="rectangle">
+  <rect x="495.5" y="296" width="233" height="66" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 501.5 292.1 Q 608 292.1 714.4 291.9 Q 724.6 291.8 724.6 302.1 Q 724.9 325 724.6 348 Q 724.4 357.8 714.6 357.8 Q 608 357.9 501.7 357.8 Q 491.4 358.3 491.7 348.2 Q 491 325 491.3 302 Q 491.4 292.1 501.6 291.9 Z" fill="#fff6e3" stroke="none" />
+  <rect x="501.5" y="295" width="213" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 501.5 292.1 Q 608 292.1 714.4 291.9 Q 724.6 291.8 724.6 302.1 Q 724.9 325 724.6 348 Q 724.4 357.8 714.6 357.8 Q 608 357.9 501.7 357.8 Q 491.4 358.3 491.7 348.2 Q 491 325 491.3 302 Q 491.4 292.1 501.6 291.9 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 501.7 291.8 Q 608 292.7 714.6 291.9 Q 724.3 292.1 724.2 301.8 Q 724.8 325 724.5 348 Q 724.8 358.2 714.4 357.9 Q 608 357.6 501.4 357.7 Q 491.5 358.2 491.7 347.8 Q 491 325 491.6 301.8 Q 491.5 291.8 501.8 292 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="608" y="320" text-anchor="middle" font-size="13">03 大模型本质与 Transformer</text>
+    <text class="sk-sub" x="608" y="339" text-anchor="middle" font-size="11.4">(概率接龙/本质压缩/注意力机制)</text>
+  </g>
+  <g class="node" data-id="B2" data-shape="rectangle">
+  <rect x="766.5" y="296" width="292" height="66" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 772.5 291.9 Q 908.5 292.5 1044.6 292.1 Q 1054.7 292 1054.6 302.3 Q 1054 325 1054.8 347.9 Q 1054.3 358 1044.3 357.8 Q 908.5 357.5 772.6 357.8 Q 762.7 358.1 762.3 347.9 Q 762.2 325 762.7 301.9 Q 762.3 291.8 772.7 292.2 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="772.5" y="295" width="272" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 772.5 291.9 Q 908.5 292.5 1044.6 292.1 Q 1054.7 292 1054.6 302.3 Q 1054 325 1054.8 347.9 Q 1054.3 358 1044.3 357.8 Q 908.5 357.5 772.6 357.8 Q 762.7 358.1 762.3 347.9 Q 762.2 325 762.7 301.9 Q 762.3 291.8 772.7 292.2 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 772.5 292 Q 908.5 292.8 1044.6 291.7 Q 1054.5 292.2 1054.6 302.1 Q 1054 325 1054.8 347.7 Q 1054.6 358.2 1044.8 357.8 Q 908.5 357.2 772.3 357.8 Q 762.7 357.8 762.6 348 Q 762 325 762.3 302 Q 762.7 292.3 772.6 292.1 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="908.5" y="320" text-anchor="middle" font-size="13">05 提示词与上下文工程</text>
+    <text class="sk-sub" x="908.5" y="339" text-anchor="middle" font-size="11.4">(Prompt Engineering vs Context Engineering)</text>
+  </g>
+  <g class="node" data-id="B3" data-shape="rectangle">
+  <rect x="1096.5" y="296" width="269" height="66" rx="10" ry="10" fill="#e0cecb" />
+  <path d="M 1102.6 292.3 Q 1227 292.4 1351.5 292.1 Q 1361.3 292.2 1361.6 301.8 Q 1361.3 325 1361.2 348.2 Q 1361.3 358 1351.3 358 Q 1227 358.4 1102.7 358.2 Q 1092.4 358.1 1092.6 348.2 Q 1093 325 1092.5 301.9 Q 1092.4 292.1 1102.7 292.2 Z" fill="#fdeeeb" stroke="none" />
+  <rect x="1102.5" y="295" width="249" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 1102.6 292.3 Q 1227 292.4 1351.5 292.1 Q 1361.3 292.2 1361.6 301.8 Q 1361.3 325 1361.2 348.2 Q 1361.3 358 1351.3 358 Q 1227 358.4 1102.7 358.2 Q 1092.4 358.1 1092.6 348.2 Q 1093 325 1092.5 301.9 Q 1092.4 292.1 1102.7 292.2 Z" fill="none" stroke="#8f5046" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1102.3 292 Q 1227 292.1 1351.2 291.7 Q 1361.4 292.1 1361.8 301.7 Q 1362.1 325 1361.6 347.7 Q 1361.6 357.9 1351.3 357.9 Q 1227 357.5 1102.4 358.3 Q 1092.3 358 1092.9 348.2 Q 1091.8 325 1092.9 302.2 Q 1092.6 292.1 1102.2 292.3 Z" fill="none" stroke="#8f5046" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1227" y="320" text-anchor="middle" font-size="13">10 模型微调与量化技术</text>
+    <text class="sk-sub" x="1227" y="339" text-anchor="middle" font-size="11.4">(SFT/LoRA 专项深造 vs GGUF 轻量化压缩)</text>
+  </g>
+  <g class="node" data-id="C1" data-shape="rectangle">
+  <rect x="68" y="502" width="240" height="66" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 73.9 497.8 Q 184 498.2 294.2 498.2 Q 304 498.1 304.1 507.9 Q 303.5 531 304.3 553.9 Q 303.8 563.8 294 563.9 Q 184 563.4 74.1 564.1 Q 64.2 563.8 63.7 553.9 Q 63.6 531 63.9 508.1 Q 64.3 497.8 74.1 497.7 Z" fill="#eef4fa" stroke="none" />
+  <rect x="74" y="501" width="220" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.9 497.8 Q 184 498.2 294.2 498.2 Q 304 498.1 304.1 507.9 Q 303.5 531 304.3 553.9 Q 303.8 563.8 294 563.9 Q 184 563.4 74.1 564.1 Q 64.2 563.8 63.7 553.9 Q 63.6 531 63.9 508.1 Q 64.3 497.8 74.1 497.7 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.2 498.2 Q 184 498 294.2 498.1 Q 303.8 497.8 304.1 508.3 Q 303.9 531 304.1 554 Q 303.7 563.9 294 564.4 Q 184 564.8 74 564 Q 63.8 564.2 64.3 554.3 Q 64.2 531 64.3 508 Q 64.3 497.9 74.2 498 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="184" y="526" text-anchor="middle" font-size="13">04 Agent 机制与运行原理</text>
+    <text class="sk-sub" x="184" y="545" text-anchor="middle" font-size="11.4">(大模型大脑 + 工具手脚 + ReAct 闭环)</text>
+  </g>
+  <g class="node" data-id="C2" data-shape="rectangle">
+  <rect x="346" y="502" width="216" height="66" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 351.8 497.9 Q 450 498 547.9 497.8 Q 558.1 498.1 558.2 507.9 Q 557.4 531 557.7 554.3 Q 558.2 564.1 547.9 564.2 Q 450 563.7 352.2 564.2 Q 342.1 563.9 342.2 553.8 Q 341.7 531 341.9 508 Q 342 497.8 352.2 498.2 Z" fill="#edf7f3" stroke="none" />
+  <rect x="352" y="501" width="196" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 351.8 497.9 Q 450 498 547.9 497.8 Q 558.1 498.1 558.2 507.9 Q 557.4 531 557.7 554.3 Q 558.2 564.1 547.9 564.2 Q 450 563.7 352.2 564.2 Q 342.1 563.9 342.2 553.8 Q 341.7 531 341.9 508 Q 342 497.8 352.2 498.2 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 352 497.8 Q 450 498.1 548.3 498.3 Q 557.7 497.8 557.8 508.1 Q 558.5 531 558 554 Q 558.1 563.8 547.9 564 Q 450 564.6 352 563.8 Q 341.7 564 341.8 553.8 Q 342.1 531 342.1 507.7 Q 342.1 497.8 351.8 498 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="450" y="526" text-anchor="middle" font-size="13">06 记忆管理与 Agent Skills</text>
+    <text class="sk-sub" x="450" y="545" text-anchor="middle" font-size="11.4">(短期窗口/长期记忆/技能包封装)</text>
+  </g>
+  <g class="node" data-id="C3" data-shape="rectangle">
+  <rect x="600" y="502" width="319" height="66" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 606.2 498.1 Q 755.5 498.3 904.8 498.2 Q 914.8 497.9 914.9 508.2 Q 915.5 531 915.1 554.2 Q 915 564 905.1 564.3 Q 755.5 564.5 605.8 564.3 Q 596 563.8 596.3 554 Q 596.4 531 596.2 507.8 Q 595.9 498.1 606 497.7 Z" fill="#fff6e3" stroke="none" />
+  <rect x="606" y="501" width="299" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 606.2 498.1 Q 755.5 498.3 904.8 498.2 Q 914.8 497.9 914.9 508.2 Q 915.5 531 915.1 554.2 Q 915 564 905.1 564.3 Q 755.5 564.5 605.8 564.3 Q 596 563.8 596.3 554 Q 596.4 531 596.2 507.8 Q 595.9 498.1 606 497.7 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 606.1 498.3 Q 755.5 497.4 904.9 497.7 Q 915.3 498.2 915.2 507.9 Q 914.9 531 914.7 553.7 Q 914.8 564.2 905.1 563.6 Q 755.5 564.4 606 564.2 Q 596.2 564.3 595.8 554 Q 596.4 531 595.7 508.1 Q 596 497.7 605.8 498 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="755.5" y="526" text-anchor="middle" font-size="13">07 工具调用、MCP 与 A2A 协议</text>
+    <text class="sk-sub" x="755.5" y="545" text-anchor="middle" font-size="11.4">(Function Calling / 万能 Type-C 接口 / 智能体协作)</text>
+  </g>
+  <g class="node" data-id="C4" data-shape="rectangle">
+  <rect x="957" y="502" width="218" height="66" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 962.8 498.2 Q 1062 498.2 1160.9 497.9 Q 1171.2 498 1170.7 507.9 Q 1170.7 531 1170.7 553.9 Q 1171.1 563.8 1161.2 564.2 Q 1062 563.8 963.2 563.7 Q 952.8 563.8 953.2 553.9 Q 952.7 531 952.8 508.2 Q 953 498.1 963 498.3 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="963" y="501" width="198" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 962.8 498.2 Q 1062 498.2 1160.9 497.9 Q 1171.2 498 1170.7 507.9 Q 1170.7 531 1170.7 553.9 Q 1171.1 563.8 1161.2 564.2 Q 1062 563.8 963.2 563.7 Q 952.8 563.8 953.2 553.9 Q 952.7 531 952.8 508.2 Q 953 498.1 963 498.3 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 962.9 497.7 Q 1062 497.6 1160.9 498.3 Q 1170.9 497.8 1171 508 Q 1171.5 531 1171.3 554.2 Q 1171.3 563.8 1160.8 564.4 Q 1062 563.8 963.3 563.9 Q 952.9 564 953.2 553.8 Q 953.3 531 953.1 508.3 Q 952.9 498.3 963 497.7 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1062" y="526" text-anchor="middle" font-size="13">08 RAG 知识库与向量存储</text>
+    <text class="sk-sub" x="1062" y="545" text-anchor="middle" font-size="11.4">(开卷考试/Embedding 相似度检索)</text>
+  </g>
+  <g class="node" data-id="C5" data-shape="rectangle">
+  <rect x="1213" y="502" width="307" height="66" rx="10" ry="10" fill="#e0cecb" />
+  <path d="M 1219 498.2 Q 1362.5 498.1 1505.7 497.8 Q 1516.2 498.2 1516 508.1 Q 1516 531 1516.1 553.8 Q 1515.9 563.8 1506.2 564 Q 1362.5 564 1219.2 564.1 Q 1208.9 564.2 1208.9 554.1 Q 1208.7 531 1209 508 Q 1209 498.1 1219 498.3 Z" fill="#fdeeeb" stroke="none" />
+  <rect x="1219" y="501" width="287" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 1219 498.2 Q 1362.5 498.1 1505.7 497.8 Q 1516.2 498.2 1516 508.1 Q 1516 531 1516.1 553.8 Q 1515.9 563.8 1506.2 564 Q 1362.5 564 1219.2 564.1 Q 1208.9 564.2 1208.9 554.1 Q 1208.7 531 1209 508 Q 1209 498.1 1219 498.3 Z" fill="none" stroke="#8f5046" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1218.8 498.2 Q 1362.5 498.2 1505.8 498 Q 1515.7 498.1 1516.3 508 Q 1516.3 531 1515.8 553.9 Q 1516.2 564 1505.8 564.1 Q 1362.5 563.3 1219.1 563.8 Q 1208.9 564.2 1209.3 553.8 Q 1208.4 531 1208.7 507.7 Q 1209 497.8 1218.7 498.1 Z" fill="none" stroke="#8f5046" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1362.5" y="526" text-anchor="middle" font-size="13">09 Multi-Agent 多智能体范式</text>
+    <text class="sk-sub" x="1362.5" y="545" text-anchor="middle" font-size="11.4">(团队作战：监工/流水线/层级/辩论/蜂群五大范式)</text>
+  </g>
+  <g class="node" data-id="C6" data-shape="rectangle">
+  <rect x="1558" y="502" width="235" height="66" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 1564.1 498.1 Q 1671.5 498.4 1779.2 498.1 Q 1789.1 498.3 1789 508 Q 1788.8 531 1789.3 554 Q 1788.9 563.7 1778.7 564.2 Q 1671.5 563.6 1563.9 563.8 Q 1554.2 564.2 1553.8 553.9 Q 1553.5 531 1553.7 508.2 Q 1554.1 498 1564.1 498.3 Z" fill="#eef4fa" stroke="none" />
+  <rect x="1564" y="501" width="215" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 1564.1 498.1 Q 1671.5 498.4 1779.2 498.1 Q 1789.1 498.3 1789 508 Q 1788.8 531 1789.3 554 Q 1788.9 563.7 1778.7 564.2 Q 1671.5 563.6 1563.9 563.8 Q 1554.2 564.2 1553.8 553.9 Q 1553.5 531 1553.7 508.2 Q 1554.1 498 1564.1 498.3 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1564.1 498.4 Q 1671.5 498.3 1779.2 498 Q 1789.3 498.3 1789.2 508.3 Q 1788.9 531 1789.1 554.2 Q 1789.2 564 1779.2 564.2 Q 1671.5 563.6 1564 564.2 Q 1553.9 563.7 1553.8 554 Q 1554.3 531 1554.1 508.3 Q 1554 498.3 1563.9 497.8 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1671.5" y="526" text-anchor="middle" font-size="13">11 Harness 工程与 Loop 工程</text>
+    <text class="sk-sub" x="1671.5" y="545" text-anchor="middle" font-size="11.4">(沙箱评测底盘 / 自主迭代与熔断防护)</text>
+  </g>
+  <g class="node" data-id="D1" data-shape="rectangle">
+  <rect x="524" y="708" width="372" height="66" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 530.1 703.9 Q 706 703.5 882.1 704.1 Q 892.1 703.9 892 714.3 Q 891.8 737 891.9 760.1 Q 891.9 770.3 882.1 769.7 Q 706 770.4 529.9 769.7 Q 520.2 769.9 520.3 759.9 Q 519.4 737 520.2 714 Q 519.8 704.1 529.9 703.9 Z" fill="#edf7f3" stroke="none" />
+  <rect x="530" y="707" width="352" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 530.1 703.9 Q 706 703.5 882.1 704.1 Q 892.1 703.9 892 714.3 Q 891.8 737 891.9 760.1 Q 891.9 770.3 882.1 769.7 Q 706 770.4 529.9 769.7 Q 520.2 769.9 520.3 759.9 Q 519.4 737 520.2 714 Q 519.8 704.1 529.9 703.9 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 530.3 703.8 Q 706 704.7 882.1 704 Q 891.8 704.2 891.8 714.2 Q 892 737 892.2 760 Q 892.2 769.7 882.2 770 Q 706 770.3 530.1 770.2 Q 519.9 769.9 519.8 760 Q 519.9 737 520.3 714.1 Q 520.2 703.9 529.9 703.8 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="706" y="732" text-anchor="middle" font-size="13">12 主流开发框架全景</text>
+    <text class="sk-sub" x="706" y="751" text-anchor="middle" font-size="11.4">(LangChain / LangGraph / AutoGen / CrewAI / LlamaIndex)</text>
+  </g>
+  <g class="node" data-id="D2" data-shape="rectangle">
+  <rect x="934" y="708" width="403" height="66" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 939.9 704.1 Q 1131.5 704.6 1322.8 704.2 Q 1333 704.2 1333.1 714 Q 1333.3 737 1333.3 759.8 Q 1333.1 770.2 1322.8 769.7 Q 1131.5 769.7 939.8 769.9 Q 929.8 769.9 929.9 759.8 Q 930.1 737 929.9 713.8 Q 930 704.1 939.8 704.1 Z" fill="#fff6e3" stroke="none" />
+  <rect x="940" y="707" width="383" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 939.9 704.1 Q 1131.5 704.6 1322.8 704.2 Q 1333 704.2 1333.1 714 Q 1333.3 737 1333.3 759.8 Q 1333.1 770.2 1322.8 769.7 Q 1131.5 769.7 939.8 769.9 Q 929.8 769.9 929.9 759.8 Q 930.1 737 929.9 713.8 Q 930 704.1 939.8 704.1 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 939.7 704.2 Q 1131.5 704.5 1323.2 704.1 Q 1333 703.7 1332.6 713.9 Q 1332.3 737 1332.9 760.1 Q 1332.9 770.1 1322.8 770.3 Q 1131.5 770.3 939.7 769.7 Q 929.9 769.9 929.6 760.2 Q 930.5 737 929.9 714.2 Q 929.8 704.2 940.3 703.6 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1131.5" y="732" text-anchor="middle" font-size="13">13 论文/项目/Skills市场/MCP教程</text>
+    <text class="sk-sub" x="1131.5" y="751" text-anchor="middle" font-size="11.4">(8 篇里程碑论文 + DeerFlow/DeepAgents + Skills 市场 + MCP 实战)</text>
+  </g>
+  <g class="subgraph-tape" data-id="Part1">
+    <rect x="617" y="41" width="206.8" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="615" y="39" width="206.8" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="718.4" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">第一部分：传统软件工程基建</text>
+  </g>
+  <g class="subgraph-tape" data-id="Part2">
+    <rect x="487.5" y="247" width="234.4" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="485.5" y="245" width="234.4" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="602.7" y="261.8" text-anchor="middle" font-size="12.4" fill="#246A5A">第二部分：大模型底层与认知进化</text>
+  </g>
+  <g class="subgraph-tape" data-id="Part3">
+    <rect x="60" y="453" width="272" height="25" rx="7" fill="#F2DC9B" opacity="0.65" />
+    <rect x="58" y="451" width="272" height="25" rx="7" fill="#FCE9B1" stroke="#9C6A0F" stroke-width="1.4" />
+    <text class="sk-title" x="194" y="467.8" text-anchor="middle" font-size="12.4" fill="#9C6A0F">第三部分：AI Agent 智能体与前沿范式</text>
+  </g>
+  <g class="subgraph-tape" data-id="Part4">
+    <rect x="516" y="659" width="330.6" height="25" rx="7" fill="#D8C6F0" opacity="0.65" />
+    <rect x="514" y="657" width="330.6" height="25" rx="7" fill="#E4D6F6" stroke="#5F4294" stroke-width="1.4" />
+    <text class="sk-title" x="679.3" y="673.8" text-anchor="middle" font-size="12.4" fill="#5F4294">第四部分：实战框架、前沿开源项目与生态大市场</text>
+  </g>
 </svg>

@@ -1,79 +1,123 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 554.4939804077148 435.20000000000005" width="554.4939804077148" height="435.20000000000005" style="--bg:#eff1f5;--fg:#4c4f69;--line:#9ca0b0;--accent:#8839ef;--muted:#9ca0b0;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Wind" data-label="🌪️ 抓风口派：涨得快，散得也快">
-  <rect x="41.49799346923828" y="-8" width="210.99598693847656" height="419.20000000000005" rx="0" ry="0" fill="#fff1e3" stroke="#fe640b" stroke-width="1" />
-  <rect x="41.49799346923828" y="-8" width="210.99598693847656" height="28" rx="0" ry="0" fill="#ffe2c8" stroke="#fe640b" stroke-width="1" />
-  <text x="53.49799346923828" y="6" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.2">🌪️ 抓风口派：涨得快，散得也快</text>
-</g>
-<g class="subgraph" data-id="Core" data-label="🪨 修内功派：慢，但一直在涨">
-  <rect x="290.49398040771484" y="-8" width="224" height="419.20000000000005" rx="0" ry="0" fill="#e8efff" stroke="#1e66f5" stroke-width="1" />
-  <rect x="290.49398040771484" y="-8" width="224" height="28" rx="0" ry="0" fill="#cfdcff" stroke="#1e66f5" stroke-width="1" />
-  <text x="302.49398040771484" y="6" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.2">🪨 修内功派：慢，但一直在涨</text>
-</g>
-<polyline class="edge" data-from="W1" data-to="W2" data-style="normal" data-arrow-start="false" data-arrow-end="true" points="141.49799346923828,89.8 141.49799346923828,137.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="W2" data-to="W3" data-style="normal" data-arrow-start="false" data-arrow-end="true" points="141.49799346923828,191.60000000000002 141.49799346923828,239.60000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="W3" data-to="W4" data-style="normal" data-arrow-start="false" data-arrow-end="true" points="141.49799346923828,293.40000000000003 141.49799346923828,341.40000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="W4" data-to="W1" data-style="dotted" data-arrow-start="false" data-arrow-end="true" points="211.49799346923828,368.3 268.49398040771484,368.3 268.49398040771484,62.9 225.49799346923828,62.9" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="C1" data-to="C2" data-style="normal" data-arrow-start="false" data-arrow-end="true" points="402.49398040771484,89.8 402.49398040771484,137.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="C2" data-to="C3" data-style="normal" data-arrow-start="false" data-arrow-end="true" points="402.49398040771484,191.60000000000002 402.49398040771484,239.60000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="C3" data-to="C4" data-style="normal" data-arrow-start="false" data-arrow-end="true" points="402.49398040771484,293.40000000000003 402.49398040771484,341.40000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="C4" data-to="C1" data-style="dotted" data-arrow-start="false" data-arrow-end="true" points="465.49398040771484,368.3 530.4939804077148,368.3 530.4939804077148,62.9 498.49398040771484,62.9" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#arrowhead)" />
-<g class="node" data-id="W1" data-label="风口出现\n三个月速成冲进新赛道" data-shape="rectangle">
-  <rect x="57.49799346923828" y="36" width="168" height="53.8" rx="0" ry="0" fill="#ffe2c8" stroke="#fe640b" stroke-width="0.75" />
-  <text x="141.49799346923828" y="62.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="141.49799346923828" dy="-3.8999999999999995">风口出现</tspan><tspan x="141.49799346923828" dy="16.9">三个月速成冲进新赛道</tspan></text>
-</g>
-<g class="node" data-id="W2" data-label="吃到第一波红利\n薪资与热度一起飙升" data-shape="rectangle">
-  <rect x="64.49799346923828" y="137.8" width="154" height="53.8" rx="0" ry="0" fill="#ffe2c8" stroke="#fe640b" stroke-width="0.75" />
-  <text x="141.49799346923828" y="164.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="141.49799346923828" dy="-3.8999999999999995">吃到第一波红利</tspan><tspan x="141.49799346923828" dy="16.9">薪资与热度一起飙升</tspan></text>
-</g>
-<g class="node" data-id="W3" data-label="潮水退去\n技能随平台一同贬值" data-shape="rectangle">
-  <rect x="64.49799346923828" y="239.60000000000002" width="154" height="53.8" rx="0" ry="0" fill="#ffe2c8" stroke="#fe640b" stroke-width="0.75" />
-  <text x="141.49799346923828" y="266.5" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="141.49799346923828" dy="-3.8999999999999995">潮水退去</tspan><tspan x="141.49799346923828" dy="16.9">技能随平台一同贬值</tspan></text>
-</g>
-<g class="node" data-id="W4" data-label="重新归零\n再去追下一个风口" data-shape="rectangle">
-  <rect x="71.49799346923828" y="341.40000000000003" width="140" height="53.8" rx="0" ry="0" fill="#ffe2c8" stroke="#fe640b" stroke-width="0.75" />
-  <text x="141.49799346923828" y="368.3" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="141.49799346923828" dy="-3.8999999999999995">重新归零</tspan><tspan x="141.49799346923828" dy="16.9">再去追下一个风口</tspan></text>
-</g>
-<g class="node" data-id="C1" data-label="吃透一门基本功\nWeb 全栈 / 数据库 / 网络" data-shape="rectangle">
-  <rect x="306.49398040771484" y="36" width="192" height="53.8" rx="0" ry="0" fill="#cfdcff" stroke="#1e66f5" stroke-width="0.75" />
-  <text x="402.49398040771484" y="62.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="402.49398040771484" dy="-3.8999999999999995">吃透一门基本功</tspan><tspan x="402.49398040771484" dy="16.9">Web 全栈 / 数据库 / 网络</tspan></text>
-</g>
-<g class="node" data-id="C2" data-label="用 AI 提效\n决策与验收握在自己手里" data-shape="rectangle">
-  <rect x="311.49398040771484" y="137.8" width="182" height="53.8" rx="0" ry="0" fill="#cfdcff" stroke="#1e66f5" stroke-width="0.75" />
-  <text x="402.49398040771484" y="164.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="402.49398040771484" dy="-3.8999999999999995">用 AI 提效</tspan><tspan x="402.49398040771484" dy="16.9">决策与验收握在自己手里</tspan></text>
-</g>
-<g class="node" data-id="C3" data-label="维护复杂系统\n沉淀架构与故障经验" data-shape="rectangle">
-  <rect x="325.49398040771484" y="239.60000000000002" width="154" height="53.8" rx="0" ry="0" fill="#cfdcff" stroke="#1e66f5" stroke-width="0.75" />
-  <text x="402.49398040771484" y="266.5" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="402.49398040771484" dy="-3.8999999999999995">维护复杂系统</tspan><tspan x="402.49398040771484" dy="16.9">沉淀架构与故障经验</tspan></text>
-</g>
-<g class="node" data-id="C4" data-label="新框架来了\n也只是换一层皮" data-shape="rectangle">
-  <rect x="339.49398040771484" y="341.40000000000003" width="126" height="53.8" rx="0" ry="0" fill="#cfdcff" stroke="#1e66f5" stroke-width="0.75" />
-  <text x="402.49398040771484" y="368.3" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="402.49398040771484" dy="-3.8999999999999995">新框架来了</tspan><tspan x="402.49398040771484" dy="16.9">也只是换一层皮</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 686 562" width="686" height="562" role="img" aria-label="05-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="686" height="562" fill="#FCF9F2" />
+  <rect width="686" height="562" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="670" height="546" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Wind">
+  <path d="M 55.9 51.9 Q 171.2 52.7 286.4 51.7 Q 300.2 52.1 300 65.8 Q 300.8 283 300 499.7 Q 300.5 513.7 286.2 514.3 Q 171.2 513.8 56.2 514.3 Q 42.1 513.9 41.7 499.8 Q 41.6 283 42.2 65.8 Q 42.2 52 56.2 52.4 Z" fill="#fef4e9" stroke="none" />
+  <path d="M 55.9 51.9 Q 171.2 52.7 286.4 51.7 Q 300.2 52.1 300 65.8 Q 300.8 283 300 499.7 Q 300.5 513.7 286.2 514.3 Q 171.2 513.8 56.2 514.3 Q 42.1 513.9 41.7 499.8 Q 41.6 283 42.2 65.8 Q 42.2 52 56.2 52.4 Z" fill="none" stroke="#c35518" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="Core">
+  <path d="M 376.2 52 Q 477.8 51.9 579.3 52.1 Q 593.5 52.1 592.9 65.9 Q 593.6 283 593.5 499.8 Q 593.1 513.7 579.5 513.8 Q 477.8 514.3 376.6 513.9 Q 362.6 514.2 362.2 500.1 Q 362.9 283 362 65.8 Q 362.3 52.1 376.7 51.8 Z" fill="#f0f3fa" stroke="none" />
+  <path d="M 376.2 52 Q 477.8 51.9 579.3 52.1 Q 593.5 52.1 592.9 65.9 Q 593.6 283 593.5 499.8 Q 593.1 513.7 579.5 513.8 Q 477.8 514.3 376.6 513.9 Q 362.6 514.2 362.2 500.1 Q 362.9 283 362 65.8 Q 362.3 52.1 376.7 51.8 Z" fill="none" stroke="#2257c1" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 171.2 154 Q 171.2 174.6 171.2 196" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 166.3 187.5 L 171.2 196 L 176.1 187.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 171.2 268 Q 171 289.3 171.2 310" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 166.3 301.5 L 171.2 310 L 176.1 301.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 171.2 382 Q 171.1 402.8 171.2 424" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 166.3 415.5 L 171.2 424 L 176.1 415.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 236.7 461 Q 279.4 461.3 322.4 461 Q 334.4 461 334.4 449 Q 334.2 296 334.4 131 Q 334.4 119 322.4 119 Q 293.7 119.1 252.7 119" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" />
+  <path d="M 261.2 114.1 L 252.7 119 L 261.2 123.9" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 477.8 154 Q 477.4 175.3 477.8 196" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 472.9 187.5 L 477.8 196 L 482.7 187.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 477.8 268 Q 477.5 288.9 477.8 310" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 472.9 301.5 L 477.8 310 L 482.7 301.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 477.8 382 Q 477.6 403 477.8 424" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 472.9 415.5 L 477.8 424 L 482.7 415.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 537.3 461 Q 587.9 461.2 639.2 461 Q 651.2 461 651.2 449 Q 651.5 296.4 651.2 131 Q 651.2 119 639.2 119 Q 609.7 119 567.8 119" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" />
+  <path d="M 576.3 114.1 L 567.8 119 L 576.3 123.9" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="W1" data-shape="rectangle">
+  <rect x="97.7" y="90" width="155" height="66" rx="10" ry="10" fill="#eecfbe" />
+  <path d="M 103.8 86.1 Q 171.2 86.5 238.8 86.3 Q 248.5 86 248.5 96 Q 249.1 119 248.8 141.9 Q 248.5 152.1 238.7 152 Q 171.2 152 103.9 152.3 Q 93.9 151.8 93.8 142.2 Q 94.2 119 93.7 95.9 Q 93.7 86.1 103.7 85.8 Z" fill="#ffe9d4" stroke="none" />
+  <rect x="103.7" y="89" width="135" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 103.8 86.1 Q 171.2 86.5 238.8 86.3 Q 248.5 86 248.5 96 Q 249.1 119 248.8 141.9 Q 248.5 152.1 238.7 152 Q 171.2 152 103.9 152.3 Q 93.9 151.8 93.8 142.2 Q 94.2 119 93.7 95.9 Q 93.7 86.1 103.7 85.8 Z" fill="none" stroke="#c35518" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 103.9 85.9 Q 171.2 86.4 238.6 86 Q 248.6 85.9 248.7 96.2 Q 248.8 119 248.4 141.8 Q 248.8 152 238.7 152.3 Q 171.2 152.2 103.8 152 Q 93.3 151.9 94 142 Q 94.1 119 94.1 96 Q 93.6 86.3 103.7 86.3 Z" fill="none" stroke="#c35518" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="171.2" y="114" text-anchor="middle" font-size="13">风口出现</text>
+    <text class="sk-sub" x="171.2" y="133" text-anchor="middle" font-size="11.4">三个月速成冲进新赛道</text>
+  </g>
+  <g class="node" data-id="W2" data-shape="rectangle">
+  <rect x="103.7" y="204" width="143" height="66" rx="10" ry="10" fill="#eecfbe" />
+  <path d="M 109.9 200.1 Q 171.2 200 232.8 199.7 Q 242.6 200.1 242.6 210.2 Q 243.1 233 242.7 256 Q 242.9 266 232.6 265.8 Q 171.2 266.2 109.8 266.1 Q 99.7 266 99.4 255.8 Q 99.2 233 100 209.9 Q 99.8 200 109.4 200.3 Z" fill="#ffe9d4" stroke="none" />
+  <rect x="109.7" y="203" width="123" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 109.9 200.1 Q 171.2 200 232.8 199.7 Q 242.6 200.1 242.6 210.2 Q 243.1 233 242.7 256 Q 242.9 266 232.6 265.8 Q 171.2 266.2 109.8 266.1 Q 99.7 266 99.4 255.8 Q 99.2 233 100 209.9 Q 99.8 200 109.4 200.3 Z" fill="none" stroke="#c35518" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 109.5 199.9 Q 171.2 200.4 232.4 199.9 Q 243 200.1 242.7 210.2 Q 242.2 233 243.1 256.2 Q 242.5 265.8 232.9 265.9 Q 171.2 266.8 109.4 266.3 Q 99.6 265.8 99.3 255.8 Q 100.3 233 99.7 210.2 Q 99.9 200.1 109.4 200 Z" fill="none" stroke="#c35518" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="171.2" y="228" text-anchor="middle" font-size="13">吃到第一波红利</text>
+    <text class="sk-sub" x="171.2" y="247" text-anchor="middle" font-size="11.4">薪资与热度一起飙升</text>
+  </g>
+  <g class="node" data-id="W3" data-shape="rectangle">
+  <rect x="103.7" y="318" width="143" height="66" rx="10" ry="10" fill="#eecfbe" />
+  <path d="M 109.7 313.9 Q 171.2 314.6 232.7 314.1 Q 242.6 313.9 242.7 324.1 Q 242.2 347 242.5 369.9 Q 242.6 379.8 232.7 379.8 Q 171.2 379.4 109.6 380.2 Q 99.6 379.8 99.4 370.3 Q 100.2 347 99.9 324.1 Q 99.6 313.8 109.5 313.9 Z" fill="#ffe9d4" stroke="none" />
+  <rect x="109.7" y="317" width="123" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 109.7 313.9 Q 171.2 314.6 232.7 314.1 Q 242.6 313.9 242.7 324.1 Q 242.2 347 242.5 369.9 Q 242.6 379.8 232.7 379.8 Q 171.2 379.4 109.6 380.2 Q 99.6 379.8 99.4 370.3 Q 100.2 347 99.9 324.1 Q 99.6 313.8 109.5 313.9 Z" fill="none" stroke="#c35518" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 109.7 313.9 Q 171.2 314.7 232.4 314.1 Q 243 314.2 242.4 323.9 Q 242.1 347 242.4 369.9 Q 242.8 379.8 232.9 380 Q 171.2 379.7 109.5 380 Q 99.4 379.8 99.6 370.1 Q 99.6 347 99.6 324 Q 99.3 313.8 109.5 314.3 Z" fill="none" stroke="#c35518" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="171.2" y="342" text-anchor="middle" font-size="13">潮水退去</text>
+    <text class="sk-sub" x="171.2" y="361" text-anchor="middle" font-size="11.4">技能随平台一同贬值</text>
+  </g>
+  <g class="node" data-id="W4" data-shape="rectangle">
+  <rect x="109.7" y="432" width="131" height="66" rx="10" ry="10" fill="#eecfbe" />
+  <path d="M 115.6 428.1 Q 171.2 428 226.9 427.7 Q 236.8 428.1 236.6 437.7 Q 236.6 461 236.5 484.1 Q 236.8 493.9 226.5 494.3 Q 171.2 494 115.7 493.8 Q 105.6 494 105.8 484 Q 105.2 461 105.4 437.8 Q 105.6 428.1 115.5 427.8 Z" fill="#ffe9d4" stroke="none" />
+  <rect x="115.7" y="431" width="111" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 115.6 428.1 Q 171.2 428 226.9 427.7 Q 236.8 428.1 236.6 437.7 Q 236.6 461 236.5 484.1 Q 236.8 493.9 226.5 494.3 Q 171.2 494 115.7 493.8 Q 105.6 494 105.8 484 Q 105.2 461 105.4 437.8 Q 105.6 428.1 115.5 427.8 Z" fill="none" stroke="#c35518" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 115.6 428.3 Q 171.2 427.9 226.4 427.8 Q 236.8 428.1 237 437.7 Q 236.6 461 236.3 484 Q 236.4 494.3 227 494.3 Q 171.2 494.4 115.5 493.9 Q 105.4 494.2 106 484.1 Q 105.1 461 105.6 437.7 Q 105.6 428.2 115.4 428.3 Z" fill="none" stroke="#c35518" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="171.2" y="456" text-anchor="middle" font-size="13">重新归零</text>
+    <text class="sk-sub" x="171.2" y="475" text-anchor="middle" font-size="11.4">再去追下一个风口</text>
+  </g>
+  <g class="node" data-id="C1" data-shape="rectangle">
+  <rect x="395.8" y="90" width="172" height="66" rx="10" ry="10" fill="#c1d0ee" />
+  <path d="M 401.6 85.8 Q 477.8 86.2 554 86.2 Q 563.7 86.1 563.9 95.9 Q 563.3 119 564.1 141.9 Q 563.6 151.8 553.8 151.9 Q 477.8 151.4 401.9 152.1 Q 392 151.8 391.5 141.9 Q 391.4 119 391.7 96.1 Q 392 85.8 401.9 85.7 Z" fill="#dbe4fd" stroke="none" />
+  <rect x="401.8" y="89" width="152" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 401.6 85.8 Q 477.8 86.2 554 86.2 Q 563.7 86.1 563.9 95.9 Q 563.3 119 564.1 141.9 Q 563.6 151.8 553.8 151.9 Q 477.8 151.4 401.9 152.1 Q 392 151.8 391.5 141.9 Q 391.4 119 391.7 96.1 Q 392 85.8 401.9 85.7 Z" fill="none" stroke="#2257c1" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 402 86.2 Q 477.8 86 553.9 86.1 Q 563.6 85.8 563.9 96.3 Q 563.7 119 563.9 142 Q 563.5 151.9 553.8 152.4 Q 477.8 152.8 401.8 152 Q 391.6 152.2 392.1 142.3 Q 391.9 119 392.1 96 Q 392.1 85.9 402 86 Z" fill="none" stroke="#2257c1" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="477.8" y="114" text-anchor="middle" font-size="13">吃透一门基本功</text>
+    <text class="sk-sub" x="477.8" y="133" text-anchor="middle" font-size="11.4">Web 全栈 / 数据库 / 网络</text>
+  </g>
+  <g class="node" data-id="C2" data-shape="rectangle">
+  <rect x="398.3" y="204" width="167" height="66" rx="10" ry="10" fill="#c1d0ee" />
+  <path d="M 404.1 199.9 Q 477.8 200 551.2 199.8 Q 561.4 200.1 561.4 209.9 Q 560.7 233 561 256.3 Q 561.5 266.1 551.2 266.2 Q 477.8 265.7 404.5 266.2 Q 394.4 265.9 394.5 255.8 Q 394 233 394.1 210 Q 394.3 199.8 404.5 200.2 Z" fill="#dbe4fd" stroke="none" />
+  <rect x="404.3" y="203" width="147" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 404.1 199.9 Q 477.8 200 551.2 199.8 Q 561.4 200.1 561.4 209.9 Q 560.7 233 561 256.3 Q 561.5 266.1 551.2 266.2 Q 477.8 265.7 404.5 266.2 Q 394.4 265.9 394.5 255.8 Q 394 233 394.1 210 Q 394.3 199.8 404.5 200.2 Z" fill="none" stroke="#2257c1" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 404.3 199.8 Q 477.8 200.1 551.5 200.3 Q 561 199.8 561.1 210.1 Q 561.8 233 561.2 256 Q 561.4 265.8 551.2 266 Q 477.8 266.6 404.3 265.8 Q 394 266 394.1 255.8 Q 394.3 233 394.4 209.7 Q 394.4 199.8 404.1 200 Z" fill="none" stroke="#2257c1" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="477.8" y="228" text-anchor="middle" font-size="13">用 AI 提效</text>
+    <text class="sk-sub" x="477.8" y="247" text-anchor="middle" font-size="11.4">决策与验收握在自己手里</text>
+  </g>
+  <g class="node" data-id="C3" data-shape="rectangle">
+  <rect x="410.3" y="318" width="143" height="66" rx="10" ry="10" fill="#c1d0ee" />
+  <path d="M 416.5 314.1 Q 477.8 314.3 539.1 314.2 Q 549.1 313.9 549.2 324.2 Q 549.7 347 549.4 370.2 Q 549.3 380 539.4 380.3 Q 477.8 380.5 416.1 380.3 Q 406.3 379.8 406.6 370 Q 406.6 347 406.5 323.8 Q 406.2 314.1 416.3 313.7 Z" fill="#dbe4fd" stroke="none" />
+  <rect x="416.3" y="317" width="123" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 416.5 314.1 Q 477.8 314.3 539.1 314.2 Q 549.1 313.9 549.2 324.2 Q 549.7 347 549.4 370.2 Q 549.3 380 539.4 380.3 Q 477.8 380.5 416.1 380.3 Q 406.3 379.8 406.6 370 Q 406.6 347 406.5 323.8 Q 406.2 314.1 416.3 313.7 Z" fill="none" stroke="#2257c1" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 416.4 314.3 Q 477.8 313.4 539.2 313.7 Q 549.5 314.2 549.5 323.9 Q 549.2 347 549 369.7 Q 549 380.2 539.3 379.6 Q 477.8 380.4 416.3 380.2 Q 406.5 380.3 406.1 370 Q 406.7 347 405.9 324.1 Q 406.3 313.7 416.1 314 Z" fill="none" stroke="#2257c1" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="477.8" y="342" text-anchor="middle" font-size="13">维护复杂系统</text>
+    <text class="sk-sub" x="477.8" y="361" text-anchor="middle" font-size="11.4">沉淀架构与故障经验</text>
+  </g>
+  <g class="node" data-id="C4" data-shape="rectangle">
+  <rect x="422.3" y="432" width="119" height="66" rx="10" ry="10" fill="#c1d0ee" />
+  <path d="M 428.1 428.2 Q 477.8 428.2 527.1 427.9 Q 537.5 428 537 437.9 Q 536.9 461 537 483.9 Q 537.4 493.8 527.5 494.2 Q 477.8 493.8 428.5 493.7 Q 418.1 493.8 418.5 483.9 Q 418 461 418.1 438.2 Q 418.3 428.1 428.3 428.3 Z" fill="#dbe4fd" stroke="none" />
+  <rect x="428.3" y="431" width="99" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 428.1 428.2 Q 477.8 428.2 527.1 427.9 Q 537.5 428 537 437.9 Q 536.9 461 537 483.9 Q 537.4 493.8 527.5 494.2 Q 477.8 493.8 428.5 493.7 Q 418.1 493.8 418.5 483.9 Q 418 461 418.1 438.2 Q 418.3 428.1 428.3 428.3 Z" fill="none" stroke="#2257c1" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 428.2 427.7 Q 477.8 427.6 527.2 428.3 Q 537.1 427.8 537.3 438 Q 537.8 461 537.6 484.2 Q 537.6 493.8 527.1 494.4 Q 477.8 493.8 428.6 493.9 Q 418.2 494 418.5 483.8 Q 418.6 461 418.4 438.3 Q 418.2 428.3 428.3 427.7 Z" fill="none" stroke="#2257c1" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="477.8" y="456" text-anchor="middle" font-size="13">新框架来了</text>
+    <text class="sk-sub" x="477.8" y="475" text-anchor="middle" font-size="11.4">也只是换一层皮</text>
+  </g>
+  <g class="subgraph-tape" data-id="Wind">
+    <rect x="60" y="41" width="240.4" height="25" rx="7" fill="#eecfbe" opacity="0.65" />
+    <rect x="58" y="39" width="240.4" height="25" rx="7" fill="#f7decb" stroke="#c35518" stroke-width="1.4" />
+    <text class="sk-title" x="178.2" y="55.8" text-anchor="middle" font-size="12.4" fill="#c35518">🌪️ 抓风口派：涨得快，散得也快</text>
+  </g>
+  <g class="subgraph-tape" data-id="Core">
+    <rect x="380.4" y="41" width="212.8" height="25" rx="7" fill="#c1d0ee" opacity="0.65" />
+    <rect x="378.4" y="39" width="212.8" height="25" rx="7" fill="#d1ddf5" stroke="#2257c1" stroke-width="1.4" />
+    <text class="sk-title" x="484.8" y="55.8" text-anchor="middle" font-size="12.4" fill="#2257c1">🪨 修内功派：慢，但一直在涨</text>
+  </g>
 </svg>

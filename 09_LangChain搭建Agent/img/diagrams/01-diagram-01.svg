@@ -1,82 +1,114 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840.8599999999999 450.7" width="840.8599999999999" height="450.7" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="UserLayer" data-label="👤 开发者调用层">
-  <rect x="264.15399999999994" y="40" width="312.552" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="264.15399999999994" y="40" width="312.552" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="276.15399999999994" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">👤 开发者调用层</text>
-</g>
-<g class="subgraph" data-id="CoreLayer" data-label="🧩 LangChain 1.0 标准化抽象层 (langchain-core)">
-  <rect x="56.67249999999996" y="176.9" width="727.515" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="56.67249999999996" y="176.9" width="727.515" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="68.67249999999996" y="190.9" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">🧩 LangChain 1.0 标准化抽象层 (langchain-core)</text>
-</g>
-<g class="subgraph" data-id="ProviderLayer" data-label="🌐 底层多厂商模型层 (OpenAI / DeepSeek / Anthropic / Gemini / Ollama)">
-  <rect x="40" y="313.8" width="760.8599999999999" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="313.8" width="760.8599999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="327.8" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">🌐 底层多厂商模型层 (OpenAI / DeepSeek / Anthropic / Gemini / Ollama)</text>
-</g>
-<polyline class="edge" data-from="UserLayer" data-to="CoreLayer" data-style="thick" data-arrow-start="false" data-arrow-end="true" points="420.42999999999995,136.9 420.42999999999995,176.9" fill="none" stroke="var(--_line)" stroke-width="2" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="CoreLayer" data-to="ProviderLayer" data-style="thick" data-arrow-start="false" data-arrow-end="true" points="420.42999999999995,273.8 420.42999999999995,313.8" fill="none" stroke="var(--_line)" stroke-width="2" marker-end="url(#arrowhead)" />
-<g class="node" data-id="U" data-label="统一调用 API: invoke() / stream() / batch()" data-shape="rectangle">
-  <rect x="280.15399999999994" y="84" width="280.552" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="420.42999999999995" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">统一调用 API: invoke() / stream() / batch()</text>
-</g>
-<g class="node" data-id="LCEL" data-label="LCEL 管道协议 (Runnable)" data-shape="rectangle">
-  <rect x="218.6504999999999" y="220.9" width="204.96999999999997" height="36.900000000000006" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="321.13549999999987" y="239.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">LCEL 管道协议 (Runnable)</text>
-</g>
-<g class="node" data-id="Prompt" data-label="ChatPromptTemplate" data-shape="rectangle">
-  <rect x="447.62049999999994" y="220.9" width="163.474" height="36.900000000000006" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="529.3575" y="239.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">ChatPromptTemplate</text>
-</g>
-<g class="node" data-id="Parser" data-label="OutputParser" data-shape="rectangle">
-  <rect x="72.67249999999996" y="220.9" width="121.978" height="36.900000000000006" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="133.66149999999996" y="239.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">OutputParser</text>
-</g>
-<g class="node" data-id="Tool" data-label="@tool 契约规范" data-shape="rectangle">
-  <rect x="635.0944999999999" y="220.9" width="133.09300000000002" height="36.900000000000006" rx="0" ry="0" fill="#FCE9E6" stroke="#B65C4A" stroke-width="0.75" />
-  <text x="701.641" y="239.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">@tool 契约规范</text>
-</g>
-<g class="node" data-id="M1" data-label="OpenAI (GPT 系列)" data-shape="rectangle">
-  <rect x="262.73999999999995" y="357.8" width="153.1" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="339.28999999999996" y="376.25" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">OpenAI (GPT 系列)</text>
-</g>
-<g class="node" data-id="M2" data-label="DeepSeek / 火山方舟" data-shape="rectangle">
-  <rect x="439.8399999999999" y="357.8" width="171.62499999999997" height="36.900000000000006" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="525.6524999999999" y="376.25" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">DeepSeek / 火山方舟</text>
-</g>
-<g class="node" data-id="M3" data-label="Anthropic (Claude 系列)" data-shape="rectangle">
-  <rect x="56" y="357.8" width="182.73999999999998" height="36.900000000000006" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="147.37" y="376.25" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">Anthropic (Claude 系列)</text>
-</g>
-<g class="node" data-id="M4" data-label="本地 SLM / Ollama" data-shape="rectangle">
-  <rect x="635.4649999999999" y="357.8" width="149.39499999999998" height="36.900000000000006" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="710.1624999999999" y="376.25" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">本地 SLM / Ollama</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 974 451" width="974" height="451" role="img" aria-label="01-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="974" height="451" fill="#FCF9F2" />
+  <rect width="974" height="451" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="958" height="435" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="UserLayer">
+  <path d="M 49.8 37.8 Q 487 38.1 924.2 38 Q 937.7 38.2 937.9 52.3 Q 938.4 88.5 937.7 124.9 Q 937.9 139 924 139.1 Q 487 139.4 50.1 139 Q 35.9 139.3 36.2 125.1 Q 35.4 88.5 36 52.1 Q 36.2 38.1 50 37.9 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 49.8 37.8 Q 487 38.1 924.2 38 Q 937.7 38.2 937.9 52.3 Q 938.4 88.5 937.7 124.9 Q 937.9 139 924 139.1 Q 487 139.4 50.1 139 Q 35.9 139.3 36.2 125.1 Q 35.4 88.5 36 52.1 Q 36.2 38.1 50 37.9 Z" fill="none" stroke="#5d7b99" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="27" width="133.9" height="26" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="54" y="25" width="133.9" height="26" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="121" y="42.2" text-anchor="middle" font-size="12.6" fill="#2B5B84">👤 开发者调用层</text>
+  </g>
+  <g class="subgraph" data-id="CoreLayer">
+  <path d="M 49.9 177.4 Q 487 176.7 924.3 176.7 Q 938.2 177.2 938 190.9 Q 938.1 227.5 937.8 264.2 Q 938.3 277.7 924.2 277.8 Q 487 277.6 49.9 277.8 Q 36.1 278.1 36.1 263.8 Q 36.4 227.5 36 191.1 Q 35.7 177.1 49.9 177.3 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 49.9 177.4 Q 487 176.7 924.3 176.7 Q 938.2 177.2 938 190.9 Q 938.1 227.5 937.8 264.2 Q 938.3 277.7 924.2 277.8 Q 487 277.6 49.9 277.8 Q 36.1 278.1 36.1 263.8 Q 36.4 227.5 36 191.1 Q 35.7 177.1 49.9 177.3 Z" fill="none" stroke="#598482" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="166" width="345.3" height="26" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="54" y="164" width="345.3" height="26" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="226.7" y="181.2" text-anchor="middle" font-size="12.6" fill="#246A5A">🧩 LangChain 1.0 标准化抽象层 (langchain-core)</text>
+  </g>
+  <g class="subgraph" data-id="ProviderLayer">
+  <path d="M 50.1 316.4 Q 487 315.2 924.1 316.1 Q 938.2 315.8 937.8 330 Q 937.4 366.5 937.6 402.8 Q 938.1 416.8 924.1 416.9 Q 487 416.5 50.1 417.2 Q 36.1 417.2 35.7 403.1 Q 36 366.5 36.3 329.9 Q 36 316 50.2 315.8 Z" fill="#fdf6e3" stroke="none" />
+  <path d="M 50.1 316.4 Q 487 315.2 924.1 316.1 Q 938.2 315.8 937.8 330 Q 937.4 366.5 937.6 402.8 Q 938.1 416.8 924.1 416.9 Q 487 416.5 50.1 417.2 Q 36.1 417.2 35.7 403.1 Q 36 366.5 36.3 329.9 Q 36 316 50.2 315.8 Z" fill="none" stroke="#9b8458" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="305" width="502.2" height="26" rx="7" fill="#F2DC9B" opacity="0.65" />
+    <rect x="54" y="303" width="502.2" height="26" rx="7" fill="#FCE9B1" stroke="#9C6A0F" stroke-width="1.4" />
+    <text class="sk-title" x="305.1" y="320.2" text-anchor="middle" font-size="12.6" fill="#9C6A0F">🌐 底层多厂商模型层 (OpenAI / DeepSeek / Anthropic / Gemini / Ollama)</text>
+  </g>
+  <path d="M 486.9 140.9 Q 487.4 152.5 487 164" fill="none" stroke="#2B5B84" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 481.5 154.5 L 487 164 L 492.5 154.5" fill="none" stroke="#2B5B84" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 486.9 280 Q 486.9 291.5 486.9 303" fill="none" stroke="#246A5A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 481.5 293.5 L 487 303 L 492.5 293.5" fill="none" stroke="#246A5A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="U">
+  <rect x="330.5" y="76" width="321" height="49" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 336.3 71.9 Q 487 72.3 637.3 71.9 Q 647.5 71.9 647.6 81.8 Q 648.1 96.5 647.2 111.1 Q 647.7 121.1 637.5 121.2 Q 487 121.4 336.3 120.8 Q 326.7 121.2 326.6 111.1 Q 326.7 96.5 326.3 81.8 Q 326.6 72 336.5 72 Z" fill="#eef4fa" stroke="none" />
+  <rect x="336.5" y="75" width="301" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 336.3 71.9 Q 487 72.3 637.3 71.9 Q 647.5 71.9 647.6 81.8 Q 648.1 96.5 647.2 111.1 Q 647.7 121.1 637.5 121.2 Q 487 121.4 336.3 120.8 Q 326.7 121.2 326.6 111.1 Q 326.7 96.5 326.3 81.8 Q 326.6 72 336.5 72 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 336.6 72.3 Q 487 71.7 637.5 71.7 Q 647.5 71.8 647.8 81.8 Q 647.4 96.5 647.3 111.3 Q 647.4 121.2 637.5 120.9 Q 487 120.9 336.5 120.8 Q 326.7 120.7 326.3 110.9 Q 327.2 96.5 326.6 82.2 Q 326.4 72.1 336.4 72 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="487" y="101" text-anchor="middle" font-size="13">统一调用 API: invoke() / stream() / batch()</text>
+  </g>
+  <g class="node" data-id="LCEL">
+  <rect x="64" y="215" width="207" height="49" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 70.2 210.9 Q 163.5 211.2 257.3 211.1 Q 266.9 210.7 267.1 221.1 Q 266.6 235.5 267.1 249.9 Q 266.8 260.1 256.9 260.3 Q 163.5 259.7 70.2 259.7 Q 59.9 260.1 59.7 250.1 Q 60.4 235.5 59.9 221.1 Q 59.9 210.8 70.2 210.8 Z" fill="#edf7f3" stroke="none" />
+  <rect x="70" y="214" width="187" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 70.2 210.9 Q 163.5 211.2 257.3 211.1 Q 266.9 210.7 267.1 221.1 Q 266.6 235.5 267.1 249.9 Q 266.8 260.1 256.9 260.3 Q 163.5 259.7 70.2 259.7 Q 59.9 260.1 59.7 250.1 Q 60.4 235.5 59.9 221.1 Q 59.9 210.8 70.2 210.8 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 70 211.1 Q 163.5 210.9 256.8 210.8 Q 266.9 211.2 267 221.2 Q 267 235.5 266.6 249.8 Q 267 260 257 259.9 Q 163.5 259.4 69.7 260.1 Q 60.2 259.8 59.9 250.3 Q 59.6 235.5 59.9 220.7 Q 60 211.2 69.8 211.4 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="163.5" y="240" text-anchor="middle" font-size="13">LCEL 管道协议 (Runnable)</text>
+  </g>
+  <g class="node" data-id="Prompt">
+  <rect x="315" y="215" width="175" height="49" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 320.8 211.1 Q 398.5 210.6 476.2 211.2 Q 486.2 210.9 486.1 221.1 Q 486.1 235.5 486.3 249.8 Q 485.8 259.7 475.9 260.1 Q 398.5 260.1 321 259.8 Q 311.2 260.1 310.7 249.9 Q 311 235.5 311.1 221 Q 310.8 210.8 320.9 210.7 Z" fill="#fff6e3" stroke="none" />
+  <rect x="321" y="214" width="155" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 320.8 211.1 Q 398.5 210.6 476.2 211.2 Q 486.2 210.9 486.1 221.1 Q 486.1 235.5 486.3 249.8 Q 485.8 259.7 475.9 260.1 Q 398.5 260.1 321 259.8 Q 311.2 260.1 310.7 249.9 Q 311 235.5 311.1 221 Q 310.8 210.8 320.9 210.7 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 320.7 211.1 Q 398.5 210.6 476 211.3 Q 486.3 211.2 485.7 220.9 Q 486.4 235.5 486.2 249.9 Q 485.9 259.8 476.2 259.7 Q 398.5 259.3 321.3 260 Q 311.1 259.9 310.9 250.3 Q 311.6 235.5 311.2 220.9 Q 310.8 210.9 320.7 210.7 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="398.5" y="240" text-anchor="middle" font-size="13">ChatPromptTemplate</text>
+  </g>
+  <g class="node" data-id="Parser">
+  <rect x="534" y="215" width="170" height="49" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 540.3 210.8 Q 615 211.5 690 210.9 Q 699.9 211.2 700.3 221.1 Q 700 235.5 700.1 249.8 Q 700 259.9 689.8 259.8 Q 615 259.4 539.9 260.3 Q 530.2 259.8 530.3 250.1 Q 529.9 235.5 530 221 Q 529.8 211.2 540.2 210.7 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="540" y="214" width="150" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 540.3 210.8 Q 615 211.5 690 210.9 Q 699.9 211.2 700.3 221.1 Q 700 235.5 700.1 249.8 Q 700 259.9 689.8 259.8 Q 615 259.4 539.9 260.3 Q 530.2 259.8 530.3 250.1 Q 529.9 235.5 530 221 Q 529.8 211.2 540.2 210.7 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 540.3 210.7 Q 615 210.9 689.9 210.7 Q 699.9 211.3 699.7 220.8 Q 699.4 235.5 700 250.1 Q 699.8 260.2 690.1 259.9 Q 615 259.9 540.2 259.8 Q 530.1 260 530.3 249.9 Q 529.3 235.5 530.2 221 Q 530.3 211.2 539.7 211.1 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="615" y="240" text-anchor="middle" font-size="13">OutputParser</text>
+  </g>
+  <g class="node" data-id="Tool">
+  <rect x="748" y="215" width="170" height="49" rx="10" ry="10" fill="#e0cecb" />
+  <path d="M 753.9 211.1 Q 829 210.9 903.8 211.1 Q 913.9 211.2 914.1 221.2 Q 914.5 235.5 914.2 250.1 Q 913.9 259.9 904.2 260.2 Q 829 260.5 753.9 260 Q 744.1 260.1 743.9 250.3 Q 744.2 235.5 744.1 221 Q 744 211.2 754 211 Z" fill="#fdeeeb" stroke="none" />
+  <rect x="754" y="214" width="150" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 753.9 211.1 Q 829 210.9 903.8 211.1 Q 913.9 211.2 914.1 221.2 Q 914.5 235.5 914.2 250.1 Q 913.9 259.9 904.2 260.2 Q 829 260.5 753.9 260 Q 744.1 260.1 743.9 250.3 Q 744.2 235.5 744.1 221 Q 744 211.2 754 211 Z" fill="none" stroke="#8f5046" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 754.2 211.1 Q 829 210.8 904.3 210.9 Q 913.9 210.9 913.7 221 Q 913.4 235.5 913.9 249.7 Q 914.2 259.9 904.1 260.2 Q 829 259.4 754.2 259.6 Q 743.8 259.9 743.7 250.3 Q 744.4 235.5 744 221.1 Q 743.9 210.9 754.1 211.3 Z" fill="none" stroke="#8f5046" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="829" y="240" text-anchor="middle" font-size="13">@tool 契约规范</text>
+  </g>
+  <g class="node" data-id="M1">
+  <rect x="72" y="354" width="170" height="49" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 78 350 Q 153 349.8 228.1 349.8 Q 237.9 349.9 237.9 360.2 Q 237.5 374.5 238.2 389 Q 237.9 399.3 227.9 399.1 Q 153 398.5 78 399 Q 67.9 398.8 67.8 389.1 Q 67.7 374.5 67.7 359.9 Q 68.1 350.2 78 349.7 Z" fill="#eef4fa" stroke="none" />
+  <rect x="78" y="353" width="150" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 78 350 Q 153 349.8 228.1 349.8 Q 237.9 349.9 237.9 360.2 Q 237.5 374.5 238.2 389 Q 237.9 399.3 227.9 399.1 Q 153 398.5 78 399 Q 67.9 398.8 67.8 389.1 Q 67.7 374.5 67.7 359.9 Q 68.1 350.2 78 349.7 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 77.8 350 Q 153 349.5 228 350.1 Q 237.9 350.1 238.2 359.9 Q 237.8 374.5 238.2 389.3 Q 237.7 398.8 228.1 398.8 Q 153 399.5 78.3 398.9 Q 67.9 399.3 68.1 388.9 Q 67.6 374.5 68.4 359.8 Q 68.1 350.3 78.2 350.4 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="153" y="379" text-anchor="middle" font-size="13">OpenAI (GPT 系列)</text>
+  </g>
+  <g class="node" data-id="M2">
+  <rect x="286" y="354" width="172" height="49" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 291.9 349.9 Q 368 349.6 444.1 350.2 Q 454.2 350.2 454.2 360.2 Q 453.8 374.5 453.8 389.1 Q 453.9 399.1 443.8 398.7 Q 368 399.1 292.2 398.7 Q 282 398.8 282 389 Q 281.6 374.5 282.1 360.2 Q 282.2 349.9 292.2 349.8 Z" fill="#edf7f3" stroke="none" />
+  <rect x="292" y="353" width="152" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 291.9 349.9 Q 368 349.6 444.1 350.2 Q 454.2 350.2 454.2 360.2 Q 453.8 374.5 453.8 389.1 Q 453.9 399.1 443.8 398.7 Q 368 399.1 292.2 398.7 Q 282 398.8 282 389 Q 281.6 374.5 282.1 360.2 Q 282.2 349.9 292.2 349.8 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 292.2 350.4 Q 368 349.7 443.7 349.7 Q 454.2 350.3 454.4 360.2 Q 454.1 374.5 454.4 388.9 Q 453.8 399 444.2 398.7 Q 368 399.4 292.3 399.3 Q 281.8 399.1 282.4 388.8 Q 282.2 374.5 281.9 360.1 Q 282.1 349.9 292.2 350 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="368" y="379" text-anchor="middle" font-size="13">DeepSeek / 火山方舟</text>
+  </g>
+  <g class="node" data-id="M3">
+  <rect x="502" y="354" width="194" height="49" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 507.8 349.9 Q 595 350.6 682.2 349.8 Q 692.2 350.1 692.2 359.9 Q 691.5 374.5 692.2 389.1 Q 691.9 399.3 681.9 399.3 Q 595 398.8 507.9 399.2 Q 498.1 398.8 498.1 388.8 Q 498.1 374.5 498 360.1 Q 497.8 350.2 508.1 349.9 Z" fill="#fff6e3" stroke="none" />
+  <rect x="508" y="353" width="174" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 507.8 349.9 Q 595 350.6 682.2 349.8 Q 692.2 350.1 692.2 359.9 Q 691.5 374.5 692.2 389.1 Q 691.9 399.3 681.9 399.3 Q 595 398.8 507.9 399.2 Q 498.1 398.8 498.1 388.8 Q 498.1 374.5 498 360.1 Q 497.8 350.2 508.1 349.9 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 507.9 349.8 Q 595 350.7 681.8 349.9 Q 692 349.7 691.7 360.2 Q 691.3 374.5 692 388.7 Q 692 399.1 681.7 399 Q 595 399.2 508.3 398.9 Q 497.8 399 498.4 388.9 Q 497.6 374.5 497.7 359.7 Q 497.8 349.8 507.8 349.8 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="595" y="379" text-anchor="middle" font-size="13">Anthropic (Claude 系列)</text>
+  </g>
+  <g class="node" data-id="M4">
+  <rect x="740" y="354" width="170" height="49" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 745.8 349.8 Q 821 349.4 895.8 350.2 Q 906.1 350.1 906 360.1 Q 905.8 374.5 906.2 388.9 Q 906.1 399.1 896.1 398.8 Q 821 399.2 745.9 399 Q 736.1 399 736 389.1 Q 736.3 374.5 735.9 359.9 Q 736 349.9 745.8 350.2 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="746" y="353" width="150" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 745.8 349.8 Q 821 349.4 895.8 350.2 Q 906.1 350.1 906 360.1 Q 905.8 374.5 906.2 388.9 Q 906.1 399.1 896.1 398.8 Q 821 399.2 745.9 399 Q 736.1 399 736 389.1 Q 736.3 374.5 735.9 359.9 Q 736 349.9 745.8 350.2 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 745.8 350.1 Q 821 349.2 896.2 350.3 Q 906.3 350.1 905.8 359.9 Q 905.6 374.5 905.6 388.9 Q 906.2 399 895.8 399.3 Q 821 398.3 746.2 399.4 Q 736.1 398.7 735.9 389.1 Q 736.7 374.5 735.8 359.9 Q 736 350.1 745.8 349.8 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="821" y="379" text-anchor="middle" font-size="13">本地 SLM / Ollama</text>
+  </g>
 </svg>

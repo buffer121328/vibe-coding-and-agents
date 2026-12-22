@@ -1,58 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 416.12699999999995 509.00000000000006" width="416.12699999999995" height="509.00000000000006" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<polyline class="edge" data-from="A" data-to="B" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="208.06349999999998,93.80000000000001 208.06349999999998,133.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="B" data-to="C" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="208.06349999999998,187.60000000000002 208.06349999999998,227.60000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="C" data-to="D" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="208.06349999999998,281.40000000000003 208.06349999999998,321.40000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="D" data-to="E" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="208.06349999999998,375.20000000000005 208.06349999999998,415.20000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="A" data-label="1. Propose (提出提案)
-在 changes/ 目录下编写新功能的 Spec 蓝图" data-shape="rectangle">
-  <rect x="50.373999999999995" y="40" width="315.37899999999996" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="208.06349999999998" y="66.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="208.06349999999998" dy="-3.9000000000000012">1. Propose (提出提案)</tspan><tspan x="208.06349999999998" dy="16.900000000000002">在 changes/ 目录下编写新功能的 Spec 蓝图</tspan></text>
-</g>
-<g class="node" data-id="B" data-label="2. Review (人工审查)
-确认数据流、API 字段与安全策略无误" data-shape="rectangle">
-  <rect x="64.45299999999997" y="133.8" width="287.221" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="208.06349999999998" y="160.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="208.06349999999998" dy="-3.9000000000000012">2. Review (人工审查)</tspan><tspan x="208.06349999999998" dy="16.900000000000002">确认数据流、API 字段与安全策略无误</tspan></text>
-</g>
-<g class="node" data-id="C" data-label="3. Apply (Agent 实施)
-Agent 严格照着 Spec 跨文件编写代码并跑测试" data-shape="rectangle">
-  <rect x="40" y="227.60000000000002" width="336.12699999999995" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="208.06349999999998" y="254.50000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="208.06349999999998" dy="-3.9000000000000012">3. Apply (Agent 实施)</tspan><tspan x="208.06349999999998" dy="16.900000000000002">Agent 严格照着 Spec 跨文件编写代码并跑测试</tspan></text>
-</g>
-<g class="node" data-id="D" data-label="4. Sync (同步主规范)
-将测试通过的新特性合并进 specs/ 永久主库" data-shape="rectangle">
-  <rect x="45.928" y="321.40000000000003" width="324.27099999999996" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="208.06349999999998" y="348.3" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="208.06349999999998" dy="-3.9000000000000012">4. Sync (同步主规范)</tspan><tspan x="208.06349999999998" dy="16.900000000000002">将测试通过的新特性合并进 specs/ 永久主库</tspan></text>
-</g>
-<g class="node" data-id="E" data-label="5. Archive (归档结项)
-将本次 changes 提案归档，保持工作区干净" data-shape="rectangle">
-  <rect x="47.78049999999999" y="415.20000000000005" width="320.566" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="208.06349999999998" y="442.1" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="208.06349999999998" dy="-3.9000000000000012">5. Archive (归档结项)</tspan><tspan x="208.06349999999998" dy="16.900000000000002">将本次 changes 提案归档，保持工作区干净</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 375 618" width="375" height="618" role="img" aria-label="05-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="375" height="618" fill="#FCF9F2" />
+  <rect width="375" height="618" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="359" height="602" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <path d="M 184.5 114 Q 184.1 135.4 184.5 156" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 179.6 147.5 L 184.5 156 L 189.4 147.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 184.5 228 Q 184.3 248.8 184.5 270" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 179.6 261.5 L 184.5 270 L 189.4 261.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 184.5 342 Q 184.9 363.3 184.5 384" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 179.6 375.5 L 184.5 384 L 189.4 375.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 184.5 456 Q 184.6 477.3 184.5 498" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 179.6 489.5 L 184.5 498 L 189.4 489.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="A" data-shape="rectangle">
+  <rect x="53" y="50" width="271" height="66" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 58.8 46.1 Q 184.5 46.2 310.1 45.8 Q 319.9 46 319.7 55.8 Q 319.5 79 319.8 102 Q 319.9 111.8 309.9 111.9 Q 184.5 112.5 58.8 112.2 Q 48.9 111.9 49.1 101.9 Q 49.2 79 49.1 56 Q 48.8 46.2 59 45.7 Z" fill="#eef4fa" stroke="none" />
+  <rect x="59" y="49" width="251" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 58.8 46.1 Q 184.5 46.2 310.1 45.8 Q 319.9 46 319.7 55.8 Q 319.5 79 319.8 102 Q 319.9 111.8 309.9 111.9 Q 184.5 112.5 58.8 112.2 Q 48.9 111.9 49.1 101.9 Q 49.2 79 49.1 56 Q 48.8 46.2 59 45.7 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 59.1 45.8 Q 184.5 45.9 309.8 45.7 Q 320.2 46 319.7 56.1 Q 320.7 79 319.8 101.7 Q 320 112 310.1 112.3 Q 184.5 111.9 58.9 112.2 Q 48.9 112.2 49.4 102.3 Q 48.4 79 48.9 55.7 Q 49.1 45.9 59 46.3 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="184.5" y="74" text-anchor="middle" font-size="13">1. Propose (提出提案)</text>
+    <text class="sk-sub" x="184.5" y="93" text-anchor="middle" font-size="11.4">在 changes/ 目录下编写新功能的 Spec 蓝图</text>
+  </g>
+  <g class="node" data-id="B" data-shape="rectangle">
+  <rect x="68" y="164" width="241" height="66" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 73.9 160.3 Q 184.5 160.6 294.9 160.3 Q 305 160.2 305 169.7 Q 305.4 193 304.8 216.1 Q 304.8 225.8 295.2 225.8 Q 184.5 225.6 74.1 225.7 Q 63.9 226.2 63.9 216.2 Q 63.7 193 63.7 170.1 Q 64.1 159.8 73.9 160 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="74" y="163" width="221" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.9 160.3 Q 184.5 160.6 294.9 160.3 Q 305 160.2 305 169.7 Q 305.4 193 304.8 216.1 Q 304.8 225.8 295.2 225.8 Q 184.5 225.6 74.1 225.7 Q 63.9 226.2 63.9 216.2 Q 63.7 193 63.7 170.1 Q 64.1 159.8 73.9 160 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.2 160 Q 184.5 160.2 294.8 160.1 Q 305 159.8 305 170.1 Q 305 193 305 216.1 Q 305.2 226.1 294.9 226.2 Q 184.5 225.8 73.7 226.2 Q 63.9 226.3 64.3 216.1 Q 63.8 193 64 169.9 Q 64 160.2 74.1 160.1 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="184.5" y="188" text-anchor="middle" font-size="13">2. Review (人工审查)</text>
+    <text class="sk-sub" x="184.5" y="207" text-anchor="middle" font-size="11.4">确认数据流、API 字段与安全策略无误</text>
+  </g>
+  <g class="node" data-id="C" data-shape="rectangle">
+  <rect x="46" y="278" width="285" height="66" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 51.9 274.2 Q 184.5 274.2 317.1 273.7 Q 326.9 273.9 326.8 284 Q 326.5 307 326.9 330.1 Q 327.2 339.9 317.2 340.2 Q 184.5 339.9 52.1 340.1 Q 41.9 340 41.8 330.2 Q 42.2 307 42.2 283.9 Q 42 274 52 273.8 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="52" y="277" width="265" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 51.9 274.2 Q 184.5 274.2 317.1 273.7 Q 326.9 273.9 326.8 284 Q 326.5 307 326.9 330.1 Q 327.2 339.9 317.2 340.2 Q 184.5 339.9 52.1 340.1 Q 41.9 340 41.8 330.2 Q 42.2 307 42.2 283.9 Q 42 274 52 273.8 Z" fill="none" stroke="#9C6A0F" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 51.9 274 Q 184.5 273.6 316.7 273.8 Q 327.1 274.2 327 283.7 Q 326.5 307 326.8 329.9 Q 326.8 340 316.9 340 Q 184.5 339.7 51.8 339.6 Q 41.7 339.9 42.2 329.9 Q 41.8 307 42.2 284 Q 42.2 273.9 51.9 273.8 Z" fill="none" stroke="#9C6A0F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="184.5" y="302" text-anchor="middle" font-size="13">3. Apply (Agent 实施)</text>
+    <text class="sk-sub" x="184.5" y="321" text-anchor="middle" font-size="11.4">Agent 严格照着 Spec 跨文件编写代码并跑测试</text>
+  </g>
+  <g class="node" data-id="D" data-shape="rectangle">
+  <rect x="52.5" y="392" width="272" height="66" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 58.3 388.1 Q 184.5 387.7 310.3 388.1 Q 320.3 387.8 320.7 398.2 Q 320.7 421 320.3 444.1 Q 320.5 453.8 310.7 454.2 Q 184.5 453.8 58.3 453.8 Q 48.5 454 48.8 443.8 Q 48.7 421 48.5 397.8 Q 48.7 388 58.8 387.9 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="58.5" y="391" width="252" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 58.3 388.1 Q 184.5 387.7 310.3 388.1 Q 320.3 387.8 320.7 398.2 Q 320.7 421 320.3 444.1 Q 320.5 453.8 310.7 454.2 Q 184.5 453.8 58.3 453.8 Q 48.5 454 48.8 443.8 Q 48.7 421 48.5 397.8 Q 48.7 388 58.8 387.9 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 58.6 387.8 Q 184.5 387.7 310.8 388 Q 320.2 387.7 320.6 397.8 Q 321 421 320.3 444.2 Q 320.8 454.1 310.4 454.2 Q 184.5 454 58.8 454.2 Q 48.6 454.2 48.1 443.8 Q 49.1 421 48.4 398.1 Q 48.8 388 58.3 387.7 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="184.5" y="416" text-anchor="middle" font-size="13">4. Sync (同步主规范)</text>
+    <text class="sk-sub" x="184.5" y="435" text-anchor="middle" font-size="11.4">将测试通过的新特性合并进 specs/ 永久主库</text>
+  </g>
+  <g class="node" data-id="E" data-shape="rectangle">
+  <rect x="55.5" y="506" width="266" height="66" rx="10" ry="10" fill="#F2C5BB" />
+  <path d="M 61.5 501.9 Q 184.5 501.7 307.3 501.9 Q 317.6 502.1 317.5 512.1 Q 317.2 535 317.4 557.9 Q 317.7 568.1 307.5 568.3 Q 184.5 568 61.6 568.1 Q 51.5 567.8 51.7 558.1 Q 51.9 535 51.8 512.2 Q 51.7 502.1 61.3 501.8 Z" fill="#FDE6E1" stroke="none" />
+  <rect x="61.5" y="505" width="246" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 61.5 501.9 Q 184.5 501.7 307.3 501.9 Q 317.6 502.1 317.5 512.1 Q 317.2 535 317.4 557.9 Q 317.7 568.1 307.5 568.3 Q 184.5 568 61.6 568.1 Q 51.5 567.8 51.7 558.1 Q 51.9 535 51.8 512.2 Q 51.7 502.1 61.3 501.8 Z" fill="none" stroke="#A84232" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 61.6 502.3 Q 184.5 502.4 307.6 501.8 Q 317.7 501.7 317.8 512 Q 318.2 535 317.7 557.7 Q 317.6 567.8 307.6 567.8 Q 184.5 568.3 61.5 568.3 Q 51.3 568.2 51.3 557.8 Q 51.4 535 51.6 511.8 Q 51.6 501.9 61.4 502.3 Z" fill="none" stroke="#A84232" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="184.5" y="530" text-anchor="middle" font-size="13">5. Archive (归档结项)</text>
+    <text class="sk-sub" x="184.5" y="549" text-anchor="middle" font-size="11.4">将本次 changes 提案归档，保持工作区干净</text>
+  </g>
 </svg>

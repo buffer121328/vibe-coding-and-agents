@@ -19,7 +19,7 @@
 <!-- 图表源文件：img/diagrams/04-diagram-01.mmd；视觉风格：Linear 紫色科技感 -->
 <p align="center">
   <a href="img/diagrams/04-diagram-01.svg">
-    <img src="img/diagrams/04-diagram-01.svg" alt="💡 思路：用“近似”换“速度”，用“索引结构”换“全表扫描”" width="760">
+    <img src="img/diagrams/04-diagram-01.svg" alt="💡 思路：用“近似”换“速度”，用“索引结构”换“全表扫描”" width="805" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -164,7 +164,7 @@ for hit in results:
 <!-- 图表源文件：img/diagrams/04-diagram-02.mmd；视觉风格：Stripe 紫蓝 -->
 <p align="center">
   <a href="img/diagrams/04-diagram-02.svg">
-    <img src="img/diagrams/04-diagram-02.svg" alt="选型决策树" width="760">
+    <img src="img/diagrams/04-diagram-02.svg" alt="选型决策树" width="960" style="max-width:100%;height:auto;">
   </a>
 </p>
 

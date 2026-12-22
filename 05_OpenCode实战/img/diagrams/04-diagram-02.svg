@@ -1,74 +1,103 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1389.0349999999999 314.70000000000005" width="1389.0349999999999" height="314.70000000000005" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="OldWay" data-label="5.3 原生双模切换 (需人类介入切换)">
-  <rect x="40" y="40" width="655.0329999999999" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="40" width="655.0329999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">5.3 原生双模切换 (需人类介入切换)</text>
-</g>
-<g class="subgraph" data-id="NewWay" data-label="5.4 omo-slim Orchestrator 模式 (全自治闭环)">
-  <rect x="40" y="177.8" width="1309.0349999999999" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="177.8" width="1309.0349999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="191.8" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">5.4 omo-slim Orchestrator 模式 (全自治闭环)</text>
-</g>
-<polyline class="edge" data-from="Plan" data-to="Switch" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="238.73999999999998,110.9 278.74,110.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Switch" data-to="Build" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="456.29299999999995,110.9 496.29299999999995,110.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="OrchInput" data-to="AutoPlan" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="364.71,240.25 404.71,240.25" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="AutoPlan" data-to="AutoDispatch" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="696.377,240.25 736.377,240.25" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="AutoDispatch" data-to="AutoTest" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1021.375,240.25 1061.375,240.25" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="Plan" data-label="1. 手动切到 Plan 模式
-(提问、澄清、出方案)" data-shape="rectangle">
-  <rect x="56" y="84" width="182.73999999999998" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="147.37" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="147.37" dy="-3.9000000000000012">1. 手动切到 Plan 模式</tspan><tspan x="147.37" dy="16.900000000000002">(提问、澄清、出方案)</tspan></text>
-</g>
-<g class="node" data-id="Switch" data-label="🧑 人类手动切换模式" data-shape="rectangle">
-  <rect x="278.74" y="92.45" width="177.55299999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="367.5165" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">🧑 人类手动切换模式</text>
-</g>
-<g class="node" data-id="Build" data-label="2. 手动切到 Build 模式
-(生成代码、落地实现)" data-shape="rectangle">
-  <rect x="496.29299999999995" y="84" width="182.73999999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="587.6629999999999" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="587.6629999999999" dy="-3.9000000000000012">2. 手动切到 Build 模式</tspan><tspan x="587.6629999999999" dy="16.900000000000002">(生成代码、落地实现)</tspan></text>
-</g>
-<g class="node" data-id="OrchInput" data-label="人类直接说出最终意图 (Orchestrator 模式)" data-shape="rectangle">
-  <rect x="56" y="221.8" width="308.71" height="36.900000000000006" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="210.355" y="240.25" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">人类直接说出最终意图 (Orchestrator 模式)</text>
-</g>
-<g class="node" data-id="AutoPlan" data-label="🤖 AI 内部自主拟定执行蓝图与 TodoList" data-shape="rectangle">
-  <rect x="404.71" y="221.8" width="291.6669999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="550.5435" y="240.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">🤖 AI 内部自主拟定执行蓝图与 TodoList</text>
-</g>
-<g class="node" data-id="AutoDispatch" data-label="👥 自动调度 Designer / Oracle 协同交付" data-shape="rectangle">
-  <rect x="736.377" y="221.8" width="284.998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="878.876" y="240.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">👥 自动调度 Designer / Oracle 协同交付</text>
-</g>
-<g class="node" data-id="AutoTest" data-label="🌐 自动调用 Agent-Browser 自测验收" data-shape="rectangle">
-  <rect x="1061.375" y="221.8" width="271.65999999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="1197.205" y="240.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">🌐 自动调用 Agent-Browser 自测验收</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1555 323" width="1555" height="323" role="img" aria-label="04-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="1555" height="323" fill="#FCF9F2" />
+  <rect width="1555" height="323" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="1539" height="307" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="OldWay">
+  <path d="M 56 52.3 Q 521 51.9 986.1 52.1 Q 999.8 52.2 1000.2 66.3 Q 1000.4 112 1000.2 157.9 Q 1000 172.1 985.8 172.3 Q 521 172.7 56.3 172.4 Q 41.8 171.9 41.7 158.3 Q 41.4 112 42.1 66 Q 41.8 51.8 56 52 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 56 52.3 Q 521 51.9 986.1 52.1 Q 999.8 52.2 1000.2 66.3 Q 1000.4 112 1000.2 157.9 Q 1000 172.1 985.8 172.3 Q 521 172.7 56.3 172.4 Q 41.8 171.9 41.7 158.3 Q 41.4 112 42.1 66 Q 41.8 51.8 56 52 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="NewWay">
+  <path d="M 55.7 173.6 Q 774.5 174.6 1492.7 174.2 Q 1506.9 174 1507 188 Q 1507.6 224.5 1507.2 261.2 Q 1507.1 275.1 1493.1 274.9 Q 774.5 274.9 55.8 274.7 Q 41.9 275.1 42 261.3 Q 41.8 224.5 41.7 187.9 Q 42.2 173.7 56.2 174.1 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 55.7 173.6 Q 774.5 174.6 1492.7 174.2 Q 1506.9 174 1507 188 Q 1507.6 224.5 1507.2 261.2 Q 1507.1 275.1 1493.1 274.9 Q 774.5 274.9 55.8 274.7 Q 41.9 275.1 42 261.3 Q 41.8 224.5 41.7 187.9 Q 42.2 173.7 56.2 174.1 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 243 119 Q 338.7 119.2 435 119" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 426.5 123.9 L 435 119 L 426.5 114.1" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 611 119 Q 701.9 119.2 793 119" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 784.5 123.9 L 793 119 L 784.5 114.1" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 385 231.5 Q 409.8 231.6 435 231.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 426.5 236.4 L 435 231.5 L 426.5 226.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 743 231.5 Q 768.3 231.3 793 231.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 784.5 236.4 L 793 231.5 L 784.5 226.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1099 231.5 Q 1149 231.3 1199 231.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1190.5 236.4 L 1199 231.5 L 1190.5 226.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="Plan" data-shape="rectangle">
+  <rect x="68" y="90" width="177" height="66" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 74.1 86.2 Q 152.5 86.5 231 86.1 Q 241.1 86.2 240.7 96.1 Q 240.9 119 240.7 142 Q 240.8 151.9 231 151.8 Q 152.5 152 74.2 152.2 Q 64.2 152.2 64 142.1 Q 64.2 119 64 96.1 Q 63.9 85.9 73.9 85.9 Z" fill="#eef4fa" stroke="none" />
+  <rect x="74" y="89" width="157" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74.1 86.2 Q 152.5 86.5 231 86.1 Q 241.1 86.2 240.7 96.1 Q 240.9 119 240.7 142 Q 240.8 151.9 231 151.8 Q 152.5 152 74.2 152.2 Q 64.2 152.2 64 142.1 Q 64.2 119 64 96.1 Q 63.9 85.9 73.9 85.9 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.3 86.1 Q 152.5 85.8 230.7 86.2 Q 241.3 85.9 240.8 96.1 Q 241.1 119 241.2 141.9 Q 241.3 151.9 231 152.4 Q 152.5 151.4 74.1 152.4 Q 64.2 152.3 63.7 142.2 Q 64.1 119 64 96.3 Q 64 86.2 74.1 86.4 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="152.5" y="114" text-anchor="middle" font-size="13">1. 手动切到 Plan 模式</text>
+    <text class="sk-sub" x="152.5" y="133" text-anchor="middle" font-size="11.4">(提问、澄清、出方案)</text>
+  </g>
+  <g class="node" data-id="Switch" data-shape="rectangle">
+  <rect x="443" y="99.5" width="170" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 449.1 95.5 Q 524 95.1 599.2 95.3 Q 609.1 95.3 609.2 105.3 Q 609 119 609 132.6 Q 609 142.3 598.9 142.6 Q 524 142.8 449 142.3 Q 438.8 142.6 438.9 132.6 Q 438.8 119 438.9 105.3 Q 438.9 95.7 449 95.5 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="449" y="98.5" width="150" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 449.1 95.5 Q 524 95.1 599.2 95.3 Q 609.1 95.3 609.2 105.3 Q 609 119 609 132.6 Q 609 142.3 598.9 142.6 Q 524 142.8 449 142.3 Q 438.8 142.6 438.9 132.6 Q 438.8 119 438.9 105.3 Q 438.9 95.7 449 95.5 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 448.8 95.9 Q 524 94.9 599.2 95.9 Q 609.3 95.4 609.1 105.6 Q 608.4 119 609 132.8 Q 608.9 142.6 599.3 142.4 Q 524 142.1 448.8 142.2 Q 439.3 142.2 438.6 132.6 Q 439.6 119 439 105.2 Q 439 95.6 448.8 95.8 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="524" y="123.5" text-anchor="middle" font-size="13">🧑 人类手动切换模式</text>
+  </g>
+  <g class="node" data-id="Build" data-shape="rectangle">
+  <rect x="801" y="90" width="181" height="66" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 806.8 86 Q 887.5 86.5 967.8 85.7 Q 977.8 86.2 977.9 95.9 Q 978.4 119 977.9 142.2 Q 977.8 151.9 968.1 151.8 Q 887.5 152.3 806.8 151.7 Q 797.2 152 797 142 Q 797.5 119 796.8 95.8 Q 797 85.8 806.8 86 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="807" y="89" width="161" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 806.8 86 Q 887.5 86.5 967.8 85.7 Q 977.8 86.2 977.9 95.9 Q 978.4 119 977.9 142.2 Q 977.8 151.9 968.1 151.8 Q 887.5 152.3 806.8 151.7 Q 797.2 152 797 142 Q 797.5 119 796.8 95.8 Q 797 85.8 806.8 86 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 807.3 86.3 Q 887.5 86.7 967.8 85.6 Q 977.8 86.2 978.1 95.9 Q 977.8 119 978.2 142.1 Q 978 152.1 968 152.2 Q 887.5 151.6 806.8 152.1 Q 797.1 152 796.7 142.2 Q 796.9 119 796.7 96.3 Q 797.1 86.1 807.1 86.4 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="887.5" y="114" text-anchor="middle" font-size="13">2. 手动切到 Build 模式</text>
+    <text class="sk-sub" x="887.5" y="133" text-anchor="middle" font-size="11.4">(生成代码、落地实现)</text>
+  </g>
+  <g class="node" data-id="OrchInput" data-shape="rectangle">
+  <rect x="68" y="212" width="319" height="47" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 74.1 207.9 Q 223.5 207.4 373 208 Q 382.8 207.8 383.2 218 Q 382.6 231.5 383.2 245 Q 382.9 255.2 373.1 255.2 Q 223.5 255.6 74.2 254.9 Q 63.9 254.9 64.2 245.2 Q 64 231.5 64 217.9 Q 64.2 208 73.9 207.9 Z" fill="#edf7f3" stroke="none" />
+  <rect x="74" y="211" width="299" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74.1 207.9 Q 223.5 207.4 373 208 Q 382.8 207.8 383.2 218 Q 382.6 231.5 383.2 245 Q 382.9 255.2 373.1 255.2 Q 223.5 255.6 74.2 254.9 Q 63.9 254.9 64.2 245.2 Q 64 231.5 64 217.9 Q 64.2 208 73.9 207.9 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.8 208.2 Q 223.5 207.3 372.9 207.9 Q 383.3 208.1 383.1 218 Q 382.9 231.5 382.6 245 Q 382.9 254.7 373.1 254.9 Q 223.5 255.2 74 255.1 Q 64.2 254.8 64.3 245.2 Q 64.1 231.5 63.7 218.2 Q 64.1 207.9 74.3 207.7 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="223.5" y="236" text-anchor="middle" font-size="13">人类直接说出最终意图 (Orchestrator 模式)</text>
+  </g>
+  <g class="node" data-id="AutoPlan" data-shape="rectangle">
+  <rect x="443" y="212" width="302" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 449.2 207.8 Q 590 208.4 731.2 207.8 Q 741 207.8 741 217.9 Q 740.5 231.5 741.3 245.1 Q 740.7 254.8 731 255.1 Q 590 254.9 448.8 254.8 Q 438.9 255.2 438.9 244.9 Q 439.5 231.5 439 218.1 Q 439.2 208.1 449 208.3 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="449" y="211" width="282" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 449.2 207.8 Q 590 208.4 731.2 207.8 Q 741 207.8 741 217.9 Q 740.5 231.5 741.3 245.1 Q 740.7 254.8 731 255.1 Q 590 254.9 448.8 254.8 Q 438.9 255.2 438.9 244.9 Q 439.5 231.5 439 218.1 Q 439.2 208.1 449 208.3 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 449.1 207.9 Q 590 208.2 730.8 207.9 Q 740.8 207.8 741.2 217.8 Q 741 231.5 741.2 244.7 Q 741 255.3 731 254.7 Q 590 255.6 448.9 254.9 Q 438.7 255.1 439.2 245.1 Q 439.1 231.5 438.9 217.9 Q 439.2 208.1 448.7 207.7 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="590" y="236" text-anchor="middle" font-size="13">🤖 AI 内部自主拟定执行蓝图与 TodoList</text>
+  </g>
+  <g class="node" data-id="AutoDispatch" data-shape="rectangle">
+  <rect x="801" y="212" width="300" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 807.1 207.7 Q 947 208.4 1086.9 207.9 Q 1097.2 207.8 1097 217.8 Q 1096.6 231.5 1097.1 245 Q 1097.2 255.1 1087.2 255.3 Q 947 254.5 806.8 255.2 Q 796.8 255.1 797.2 244.9 Q 797.1 231.5 797.3 218.2 Q 797.2 207.8 807.2 207.8 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="807" y="211" width="280" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 807.1 207.7 Q 947 208.4 1086.9 207.9 Q 1097.2 207.8 1097 217.8 Q 1096.6 231.5 1097.1 245 Q 1097.2 255.1 1087.2 255.3 Q 947 254.5 806.8 255.2 Q 796.8 255.1 797.2 244.9 Q 797.1 231.5 797.3 218.2 Q 797.2 207.8 807.2 207.8 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 806.9 207.9 Q 947 208.2 1087.3 207.6 Q 1096.9 208.2 1097.1 217.7 Q 1096.4 231.5 1097.2 244.9 Q 1096.9 255.1 1087.1 254.9 Q 947 254.8 806.8 254.8 Q 796.9 254.7 796.6 245.1 Q 797.2 231.5 796.7 217.9 Q 797.2 208 807 207.7 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="947" y="236" text-anchor="middle" font-size="13">👥 自动调度 Designer / Oracle 协同交付</text>
+  </g>
+  <g class="node" data-id="AutoTest" data-shape="rectangle">
+  <rect x="1207" y="212" width="282" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 1212.9 208.2 Q 1344 208.1 1475 208.2 Q 1484.8 208 1485.2 218.1 Q 1485.3 231.5 1485.1 245.2 Q 1484.9 255 1475.2 254.8 Q 1344 255.3 1213.2 255.1 Q 1202.8 255.2 1203 244.8 Q 1202.7 231.5 1203 218.1 Q 1202.9 207.9 1213 207.8 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="1213" y="211" width="262" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 1212.9 208.2 Q 1344 208.1 1475 208.2 Q 1484.8 208 1485.2 218.1 Q 1485.3 231.5 1485.1 245.2 Q 1484.9 255 1475.2 254.8 Q 1344 255.3 1213.2 255.1 Q 1202.8 255.2 1203 244.8 Q 1202.7 231.5 1203 218.1 Q 1202.9 207.9 1213 207.8 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1213.3 207.7 Q 1344 208.4 1475.1 207.9 Q 1484.8 208.2 1485 218.2 Q 1484.9 231.5 1484.8 245.1 Q 1485.2 254.7 1474.9 255 Q 1344 254.4 1213 255.3 Q 1203.3 255.2 1202.9 245.2 Q 1203 231.5 1202.6 217.9 Q 1202.8 207.7 1213 208.3 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1344" y="236" text-anchor="middle" font-size="13">🌐 自动调用 Agent-Browser 自测验收</text>
+  </g>
+  <g class="subgraph-tape" data-id="OldWay">
+    <rect x="60" y="41" width="244.5" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="244.5" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="180.3" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">5.3 原生双模切换 (需人类介入切换)</text>
+  </g>
+  <g class="subgraph-tape" data-id="NewWay">
+    <rect x="60" y="163" width="315.3" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="58" y="161" width="315.3" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="215.6" y="177.8" text-anchor="middle" font-size="12.4" fill="#246A5A">5.4 omo-slim Orchestrator 模式 (全自治闭环)</text>
+  </g>
 </svg>

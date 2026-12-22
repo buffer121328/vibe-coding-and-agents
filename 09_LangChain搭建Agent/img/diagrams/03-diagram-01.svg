@@ -1,62 +1,82 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 327.948 541.4" width="327.948" height="541.4" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="ParallelPipe" data-label="⚡ RunnableParallel 并行多分支">
-  <rect x="45.489000000000004" y="116.9" width="236.96999999999997" height="153.8" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="45.489000000000004" y="116.9" width="236.96999999999997" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="57.489000000000004" y="130.9" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">⚡ RunnableParallel 并行多分支</text>
-</g>
-<polyline class="edge" data-from="In" data-to="ParallelPipe" data-style="thick" data-arrow-start="false" data-arrow-end="true" points="163.974,76.9 163.974,116.9" fill="none" stroke="var(--_line)" stroke-width="2" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="ParallelPipe" data-to="AggPrompt" data-style="thick" data-arrow-start="false" data-arrow-end="true" points="163.974,270.70000000000005 163.974,310.70000000000005" fill="none" stroke="var(--_line)" stroke-width="2" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="AggPrompt" data-to="LLM" data-style="thick" data-arrow-start="false" data-arrow-end="true" points="163.974,347.6 163.974,387.6" fill="none" stroke="var(--_line)" stroke-width="2" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="LLM" data-to="Out" data-style="thick" data-arrow-start="false" data-arrow-end="true" points="163.974,424.5 163.974,464.5" fill="none" stroke="var(--_line)" stroke-width="2" marker-end="url(#arrowhead)" />
-<g class="node" data-id="In" data-label="📥 输入: {topic}" data-shape="rectangle">
-  <rect x="99.27999999999999" y="40" width="129.388" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="163.974" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">📥 输入: {topic}</text>
-</g>
-<g class="node" data-id="AggPrompt" data-label="📝 综合点评 Prompt" data-shape="rectangle">
-  <rect x="82.978" y="310.70000000000005" width="161.992" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="163.974" y="329.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">📝 综合点评 Prompt</text>
-</g>
-<g class="node" data-id="LLM" data-label="🧠 LLM 统一决策" data-shape="rectangle">
-  <rect x="89.2765" y="387.6" width="149.39499999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="163.974" y="406.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">🧠 LLM 统一决策</text>
-</g>
-<g class="node" data-id="Out" data-label="📄 StrOutputParser 纯净文本输出" data-shape="rectangle">
-  <rect x="40" y="464.5" width="247.94799999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="163.974" y="482.95" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">📄 StrOutputParser 纯净文本输出</text>
-</g>
-<g class="node" data-id="B1" data-label="Branch 1: 赞美诗生成链" data-shape="rectangle">
-  <rect x="61.489000000000004" y="160.9" width="185.70399999999998" height="36.900000000000006" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="154.341" y="179.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">Branch 1: 赞美诗生成链</text>
-</g>
-<g class="node" data-id="B2" data-label="Branch 2: 犀利吐槽生成链" data-shape="rectangle">
-  <rect x="61.489000000000004" y="217.8" width="204.96999999999997" height="36.900000000000006" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="163.974" y="236.25" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">Branch 2: 犀利吐槽生成链</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 568 615" width="568" height="615" role="img" aria-label="03-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="568" height="615" fill="#FCF9F2" />
+  <rect width="568" height="615" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="552" height="599" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="ParallelPipe">
+  <path d="M 55.9 164.6 Q 281 164.5 506.2 164.7 Q 520.3 165.3 520.3 179.2 Q 520.5 215.5 519.6 251.8 Q 520.1 266.2 506.3 265.8 Q 281 265.4 55.9 266.1 Q 42.3 265.7 42.1 251.9 Q 42.6 215.5 42 178.9 Q 42.3 164.7 56.3 164.8 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 55.9 164.6 Q 281 164.5 506.2 164.7 Q 520.3 165.3 520.3 179.2 Q 520.5 215.5 519.6 251.8 Q 520.1 266.2 506.3 265.8 Q 281 265.4 55.9 266.1 Q 42.3 265.7 42.1 251.9 Q 42.6 215.5 42 178.9 Q 42.3 164.7 56.3 164.8 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 281 95 Q 280.6 128 281 161" fill="none" stroke="#475061" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 276.1 152.5 L 281 161 L 285.9 152.5" fill="none" stroke="#475061" stroke-width="2.3000000000000003" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 281 268 Q 280.9 296 281 324" fill="none" stroke="#475061" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 276.1 315.5 L 281 324 L 285.9 315.5" fill="none" stroke="#475061" stroke-width="2.3000000000000003" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 281 377 Q 281.1 398.1 281 419" fill="none" stroke="#475061" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 276.1 410.5 L 281 419 L 285.9 410.5" fill="none" stroke="#475061" stroke-width="2.3000000000000003" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 281 472 Q 281.2 492.6 281 514" fill="none" stroke="#475061" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 276.1 505.5 L 281 514 L 285.9 505.5" fill="none" stroke="#475061" stroke-width="2.3000000000000003" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="In" data-shape="rectangle">
+  <rect x="212.5" y="50" width="145" height="47" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 218.7 45.9 Q 281 46.5 343.5 46.2 Q 353.3 45.9 353.5 55.8 Q 353.9 69.5 353.5 83.1 Q 353.3 93.2 343.4 93 Q 281 92.8 218.6 92.9 Q 208.7 93.1 208.5 83.1 Q 208.1 69.5 208.5 56 Q 208.5 46.3 218.6 46.1 Z" fill="#eef4fa" stroke="none" />
+  <rect x="218.5" y="49" width="125" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 218.7 45.9 Q 281 46.5 343.5 46.2 Q 353.3 45.9 353.5 55.8 Q 353.9 69.5 353.5 83.1 Q 353.3 93.2 343.4 93 Q 281 92.8 218.6 92.9 Q 208.7 93.1 208.5 83.1 Q 208.1 69.5 208.5 56 Q 208.5 46.3 218.6 46.1 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 218.6 45.7 Q 281 45.2 343.2 45.9 Q 353.6 45.8 353.9 56.3 Q 353.5 69.5 353.8 83 Q 353.7 93 343.4 92.8 Q 281 92.8 218.4 93.1 Q 208.3 93.2 208.1 82.7 Q 208.9 69.5 208.6 55.9 Q 208.6 46.2 218.8 45.7 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="281" y="74" text-anchor="middle" font-size="13">📥 输入: {topic}</text>
+  </g>
+  <g class="node" data-id="B1" data-shape="rectangle">
+  <rect x="68" y="203" width="191" height="47" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 74 199.1 Q 159.5 199.1 244.9 198.9 Q 255.1 198.8 255.1 209.1 Q 255.4 222.5 255.1 236 Q 254.9 245.8 245.1 245.8 Q 159.5 245.9 74.2 245.8 Q 63.9 246.3 64.2 236.2 Q 63.5 222.5 63.8 209 Q 63.9 199.1 74.1 198.9 Z" fill="#edf7f3" stroke="none" />
+  <rect x="74" y="202" width="171" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74 199.1 Q 159.5 199.1 244.9 198.9 Q 255.1 198.8 255.1 209.1 Q 255.4 222.5 255.1 236 Q 254.9 245.8 245.1 245.8 Q 159.5 245.9 74.2 245.8 Q 63.9 246.3 64.2 236.2 Q 63.5 222.5 63.8 209 Q 63.9 199.1 74.1 198.9 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.2 198.8 Q 159.5 199.7 245.1 198.9 Q 254.8 199.1 254.7 208.8 Q 255.3 222.5 255 236 Q 255.3 246.2 244.9 245.9 Q 159.5 245.6 73.9 245.7 Q 64 246.2 64.2 235.8 Q 63.5 222.5 64.1 208.8 Q 64 198.8 74.3 199 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="159.5" y="227" text-anchor="middle" font-size="13">Branch 1: 赞美诗生成链</text>
+  </g>
+  <g class="node" data-id="B2" data-shape="rectangle">
+  <rect x="297" y="203" width="205" height="47" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 303 198.9 Q 395.5 199.5 488.1 199.1 Q 498.2 199 498.1 209.3 Q 497.5 222.5 498.3 235.9 Q 497.8 246 487.8 245.8 Q 395.5 245.5 303.1 245.8 Q 293.2 246.1 292.8 235.9 Q 292.7 222.5 293.2 208.9 Q 292.8 198.8 303.2 199.2 Z" fill="#fff6e3" stroke="none" />
+  <rect x="303" y="202" width="185" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 303 198.9 Q 395.5 199.5 488.1 199.1 Q 498.2 199 498.1 209.3 Q 497.5 222.5 498.3 235.9 Q 497.8 246 487.8 245.8 Q 395.5 245.5 303.1 245.8 Q 293.2 246.1 292.8 235.9 Q 292.7 222.5 293.2 208.9 Q 292.8 198.8 303.2 199.2 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 303 199 Q 395.5 199.8 488.1 198.7 Q 498 199.2 498.1 209.1 Q 497.5 222.5 498.3 235.7 Q 498.1 246.2 488.3 245.8 Q 395.5 245.2 302.8 245.8 Q 293.2 245.8 293.1 236 Q 292.5 222.5 292.8 209 Q 293.2 199.3 303.1 199.1 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="395.5" y="227" text-anchor="middle" font-size="13">Branch 2: 犀利吐槽生成链</text>
+  </g>
+  <g class="node" data-id="AggPrompt" data-shape="rectangle">
+  <rect x="202" y="332" width="166" height="47" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 207.8 328 Q 281 328.1 354.1 328.1 Q 363.9 328.3 364.2 338.1 Q 363.9 351.5 364.2 365 Q 363.8 374.8 354.2 375 Q 281 375.4 207.8 375.1 Q 197.9 375 198.1 365 Q 198.5 351.5 197.7 337.7 Q 198.1 328.1 208.2 328.2 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="208" y="331" width="146" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 207.8 328 Q 281 328.1 354.1 328.1 Q 363.9 328.3 364.2 338.1 Q 363.9 351.5 364.2 365 Q 363.8 374.8 354.2 375 Q 281 375.4 207.8 375.1 Q 197.9 375 198.1 365 Q 198.5 351.5 197.7 337.7 Q 198.1 328.1 208.2 328.2 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 208.2 327.9 Q 281 328.1 353.8 328.1 Q 364.1 328 364.4 338.1 Q 364 351.5 363.7 364.7 Q 363.8 375 353.9 375.2 Q 281 375.6 207.9 375 Q 198.2 375.1 198 365.1 Q 197.6 351.5 197.9 337.7 Q 197.8 328.1 208.1 328 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="281" y="356" text-anchor="middle" font-size="13">📝 综合点评 Prompt</text>
+  </g>
+  <g class="node" data-id="LLM" data-shape="rectangle">
+  <rect x="211" y="427" width="148" height="47" rx="10" ry="10" fill="#F2C5BB" />
+  <path d="M 217.1 423 Q 281 422.7 345 422.9 Q 354.9 422.8 354.7 432.9 Q 354.7 446.5 354.7 460.2 Q 354.9 470.2 344.9 470 Q 281 470.4 216.9 470.1 Q 207.2 469.8 206.8 460 Q 207.3 446.5 207.1 433.1 Q 207 423.1 217.2 423.3 Z" fill="#FDE6E1" stroke="none" />
+  <rect x="217" y="426" width="128" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 217.1 423 Q 281 422.7 345 422.9 Q 354.9 422.8 354.7 432.9 Q 354.7 446.5 354.7 460.2 Q 354.9 470.2 344.9 470 Q 281 470.4 216.9 470.1 Q 207.2 469.8 206.8 460 Q 207.3 446.5 207.1 433.1 Q 207 423.1 217.2 423.3 Z" fill="none" stroke="#A84232" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 216.7 423.2 Q 281 422.6 345 423.1 Q 354.9 423.1 355.2 432.9 Q 354.9 446.5 355.3 459.7 Q 355 469.7 345.3 470.1 Q 281 470.3 216.8 470.3 Q 207.2 469.7 206.8 460 Q 206.6 446.5 207 432.9 Q 206.8 423.3 217.3 423.3 Z" fill="none" stroke="#A84232" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="281" y="451" text-anchor="middle" font-size="13">🧠 LLM 统一决策</text>
+  </g>
+  <g class="node" data-id="Out" data-shape="rectangle">
+  <rect x="151.5" y="522" width="267" height="47" rx="10" ry="10" fill="#CFD7E2" />
+  <path d="M 157.5 517.9 Q 281 518.4 404.5 517.7 Q 414.3 517.8 414.5 527.9 Q 414.7 541.5 414.3 555.3 Q 414.6 564.8 404.4 564.9 Q 281 565.1 157.4 565 Q 147.6 564.9 147.3 554.9 Q 147.6 541.5 147.3 528.2 Q 147.3 518 157.4 518.1 Z" fill="#EEF1F5" stroke="none" />
+  <rect x="157.5" y="521" width="247" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 157.5 517.9 Q 281 518.4 404.5 517.7 Q 414.3 517.8 414.5 527.9 Q 414.7 541.5 414.3 555.3 Q 414.6 564.8 404.4 564.9 Q 281 565.1 157.4 565 Q 147.6 564.9 147.3 554.9 Q 147.6 541.5 147.3 528.2 Q 147.3 518 157.4 518.1 Z" fill="none" stroke="#475569" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 157.8 518.1 Q 281 518.3 404.4 517.9 Q 414.4 517.9 414.5 528 Q 415.2 541.5 414.2 554.9 Q 414.3 565.3 404.8 565.2 Q 281 565 157.6 565.1 Q 147.5 564.8 147.5 555.1 Q 147.2 541.5 147.8 527.7 Q 147.3 518.3 157.5 517.7 Z" fill="none" stroke="#475569" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="281" y="546" text-anchor="middle" font-size="13">📄 StrOutputParser 纯净文本输出</text>
+  </g>
+  <g class="subgraph-tape" data-id="ParallelPipe">
+    <rect x="60" y="154" width="230.6" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="152" width="230.6" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="173.3" y="168.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">⚡ RunnableParallel 并行多分支</text>
+  </g>
 </svg>

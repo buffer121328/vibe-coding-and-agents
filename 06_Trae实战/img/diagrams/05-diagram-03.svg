@@ -1,63 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 303.63199999999995 569" width="303.63199999999995" height="569" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Chapter6Summary" data-label="第六章 Trae 实战全景复盘">
-  <rect x="40" y="40" width="223.63199999999998" height="489.00000000000006" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="40" width="223.63199999999998" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">第六章 Trae 实战全景复盘</text>
-</g>
-<polyline class="edge" data-from="C1" data-to="C2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="151.81599999999997,137.8 151.81599999999997,177.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="C2" data-to="C3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="151.81599999999997,231.60000000000002 151.81599999999997,271.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="C3" data-to="C4" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="151.81599999999997,325.40000000000003 151.81599999999997,365.40000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="C4" data-to="C5" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="151.81599999999997,419.20000000000005 151.81599999999997,459.20000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="C1" data-label="6.1 初识 Trae
-(双模架构 &amp; 新人福利)" data-shape="rectangle">
-  <rect x="61.928" y="84" width="179.77599999999998" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="151.81599999999997" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="151.81599999999997" dy="-3.9000000000000012">6.1 初识 Trae</tspan><tspan x="151.81599999999997" dy="16.900000000000002">(双模架构 &amp; 新人福利)</tspan></text>
-</g>
-<g class="node" data-id="C2" data-label="6.2 基建与迁移
-(CodeGraph &amp; Rules)" data-shape="rectangle">
-  <rect x="70.079" y="177.8" width="163.474" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="151.81599999999997" y="204.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="151.81599999999997" dy="-3.9000000000000012">6.2 基建与迁移</tspan><tspan x="151.81599999999997" dy="16.900000000000002">(CodeGraph &amp; Rules)</tspan></text>
-</g>
-<g class="node" data-id="C3" data-label="6.3 阶段一 · 鉴权
-(Bcrypt + JWT 守卫)" data-shape="rectangle">
-  <rect x="70.82" y="271.6" width="161.992" height="53.800000000000004" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="151.81599999999997" y="298.5" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="151.81599999999997" dy="-3.9000000000000012">6.3 阶段一 · 鉴权</tspan><tspan x="151.81599999999997" dy="16.900000000000002">(Bcrypt + JWT 守卫)</tspan></text>
-</g>
-<g class="node" data-id="C4" data-label="6.4 阶段二 · 社交
-(点赞防刷 + 楼层 + 分页)" data-shape="rectangle">
-  <rect x="56" y="365.40000000000003" width="191.63199999999998" height="53.800000000000004" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="151.81599999999997" y="392.3" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="151.81599999999997" dy="-3.9000000000000012">6.4 阶段二 · 社交</tspan><tspan x="151.81599999999997" dy="16.900000000000002">(点赞防刷 + 楼层 + 分页)</tspan></text>
-</g>
-<g class="node" data-id="C5" data-label="6.5 阶段三 · AI 原生
-(智能导读 + 自动打标)" data-shape="rectangle">
-  <rect x="61.928" y="459.20000000000005" width="179.77599999999998" height="53.800000000000004" rx="0" ry="0" fill="#FCE9E6" stroke="#B65C4A" stroke-width="0.75" />
-  <text x="151.81599999999997" y="486.1" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="151.81599999999997" dy="-3.9000000000000012">6.5 阶段三 · AI 原生</tspan><tspan x="151.81599999999997" dy="16.900000000000002">(智能导读 + 自动打标)</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 306 676" width="306" height="676" role="img" aria-label="05-diagram-03.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="306" height="676" fill="#FCF9F2" />
+  <rect width="306" height="676" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="290" height="660" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Chapter6Summary">
+  <path d="M 56.2 51.6 Q 150 51.7 244.3 51.8 Q 257.9 51.7 258.3 66.1 Q 257.6 340 258 614.3 Q 257.8 627.8 244 627.7 Q 150 628.7 55.7 627.9 Q 41.8 627.8 41.9 613.7 Q 41.6 340 42.2 66 Q 41.8 51.7 55.8 52.2 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 56.2 51.6 Q 150 51.7 244.3 51.8 Q 257.9 51.7 258.3 66.1 Q 257.6 340 258 614.3 Q 257.8 627.8 244 627.7 Q 150 628.7 55.7 627.9 Q 41.8 627.8 41.9 613.7 Q 41.6 340 42.2 66 Q 41.8 51.7 55.8 52.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 150 154 Q 150.2 174.9 150 196" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 145.1 187.5 L 150 196 L 154.9 187.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 150 268 Q 150.3 289.3 150 310" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 145.1 301.5 L 150 310 L 154.9 301.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 150 382 Q 150 402.9 150 424" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 145.1 415.5 L 150 424 L 154.9 415.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 150 496 Q 150.1 517.1 150 538" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 145.1 529.5 L 150 538 L 154.9 529.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="C1" data-shape="rectangle">
+  <rect x="78" y="90" width="152" height="66" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 83.9 85.8 Q 150 86.2 216.2 86.2 Q 226 86.1 226.1 95.9 Q 225.5 119 226.3 141.9 Q 225.8 151.8 216 151.9 Q 150 151.4 84.1 152.1 Q 74.2 151.8 73.7 141.9 Q 73.6 119 73.9 96.1 Q 74.3 85.8 84.1 85.7 Z" fill="#eef4fa" stroke="none" />
+  <rect x="84" y="89" width="132" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 83.9 85.8 Q 150 86.2 216.2 86.2 Q 226 86.1 226.1 95.9 Q 225.5 119 226.3 141.9 Q 225.8 151.8 216 151.9 Q 150 151.4 84.1 152.1 Q 74.2 151.8 73.7 141.9 Q 73.6 119 73.9 96.1 Q 74.3 85.8 84.1 85.7 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 84.2 86.2 Q 150 86 216.2 86.1 Q 225.8 85.8 226.1 96.3 Q 225.9 119 226.1 142 Q 225.7 151.9 216 152.4 Q 150 152.8 84 152 Q 73.8 152.2 74.3 142.3 Q 74.2 119 74.3 96 Q 74.3 85.9 84.2 86 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="150" y="114" text-anchor="middle" font-size="13">6.1 初识 Trae</text>
+    <text class="sk-sub" x="150" y="133" text-anchor="middle" font-size="11.4">(双模架构 &amp; 新人福利)</text>
+  </g>
+  <g class="node" data-id="C2" data-shape="rectangle">
+  <rect x="79.5" y="204" width="149" height="66" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 85.3 199.9 Q 150 200 214.4 199.8 Q 224.6 200.1 224.7 209.9 Q 223.9 233 224.2 256.3 Q 224.7 266.1 214.4 266.2 Q 150 265.7 85.7 266.2 Q 75.6 265.9 75.7 255.8 Q 75.2 233 75.4 210 Q 75.5 199.8 85.7 200.2 Z" fill="#edf7f3" stroke="none" />
+  <rect x="85.5" y="203" width="129" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 85.3 199.9 Q 150 200 214.4 199.8 Q 224.6 200.1 224.7 209.9 Q 223.9 233 224.2 256.3 Q 224.7 266.1 214.4 266.2 Q 150 265.7 85.7 266.2 Q 75.6 265.9 75.7 255.8 Q 75.2 233 75.4 210 Q 75.5 199.8 85.7 200.2 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 85.5 199.8 Q 150 200.1 214.8 200.3 Q 224.2 199.8 224.3 210.1 Q 225 233 224.5 256 Q 224.6 265.8 214.4 266 Q 150 266.6 85.5 265.8 Q 75.2 266 75.3 255.8 Q 75.6 233 75.6 209.7 Q 75.6 199.8 85.3 200 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="150" y="228" text-anchor="middle" font-size="13">6.2 基建与迁移</text>
+    <text class="sk-sub" x="150" y="247" text-anchor="middle" font-size="11.4">(CodeGraph &amp; Rules)</text>
+  </g>
+  <g class="node" data-id="C3" data-shape="rectangle">
+  <rect x="79" y="318" width="150" height="66" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 85.2 314.1 Q 150 314.3 214.8 314.2 Q 224.8 313.9 224.9 324.2 Q 225.5 347 225.1 370.2 Q 225 380 215.1 380.3 Q 150 380.5 84.8 380.3 Q 75 379.8 75.3 370 Q 75.4 347 75.2 323.8 Q 74.9 314.1 85 313.7 Z" fill="#fff6e3" stroke="none" />
+  <rect x="85" y="317" width="130" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 85.2 314.1 Q 150 314.3 214.8 314.2 Q 224.8 313.9 224.9 324.2 Q 225.5 347 225.1 370.2 Q 225 380 215.1 380.3 Q 150 380.5 84.8 380.3 Q 75 379.8 75.3 370 Q 75.4 347 75.2 323.8 Q 74.9 314.1 85 313.7 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 85.1 314.3 Q 150 313.4 214.9 313.7 Q 225.3 314.2 225.2 323.9 Q 224.9 347 224.7 369.7 Q 224.8 380.2 215.1 379.6 Q 150 380.4 85 380.2 Q 75.2 380.3 74.8 370 Q 75.4 347 74.7 324.1 Q 75 313.7 84.8 314 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="150" y="342" text-anchor="middle" font-size="13">6.3 阶段一 · 鉴权</text>
+    <text class="sk-sub" x="150" y="361" text-anchor="middle" font-size="11.4">(Bcrypt + JWT 守卫)</text>
+  </g>
+  <g class="node" data-id="C4" data-shape="rectangle">
+  <rect x="71" y="432" width="166" height="66" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 76.8 428.2 Q 150 428.2 222.9 427.9 Q 233.2 428 232.7 437.9 Q 232.7 461 232.7 483.9 Q 233.1 493.8 223.2 494.2 Q 150 493.8 77.2 493.7 Q 66.8 493.8 67.2 483.9 Q 66.7 461 66.8 438.2 Q 67 428.1 77 428.3 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="77" y="431" width="146" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 76.8 428.2 Q 150 428.2 222.9 427.9 Q 233.2 428 232.7 437.9 Q 232.7 461 232.7 483.9 Q 233.1 493.8 223.2 494.2 Q 150 493.8 77.2 493.7 Q 66.8 493.8 67.2 483.9 Q 66.7 461 66.8 438.2 Q 67 428.1 77 428.3 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 76.9 427.7 Q 150 427.6 222.9 428.3 Q 232.9 427.8 233 438 Q 233.5 461 233.3 484.2 Q 233.3 493.8 222.8 494.4 Q 150 493.8 77.3 493.9 Q 66.9 494 67.2 483.8 Q 67.3 461 67.1 438.3 Q 66.9 428.3 77 427.7 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="150" y="456" text-anchor="middle" font-size="13">6.4 阶段二 · 社交</text>
+    <text class="sk-sub" x="150" y="475" text-anchor="middle" font-size="11.4">(点赞防刷 + 楼层 + 分页)</text>
+  </g>
+  <g class="node" data-id="C5" data-shape="rectangle">
+  <rect x="68" y="546" width="172" height="66" rx="10" ry="10" fill="#e0cecb" />
+  <path d="M 74 542.2 Q 150 542.1 225.7 541.8 Q 236.2 542.2 236 552.1 Q 236 575 236.1 597.8 Q 235.9 607.8 226.2 608 Q 150 608 74.2 608.1 Q 63.9 608.2 63.9 598.1 Q 63.7 575 64 552 Q 64 542.1 74 542.3 Z" fill="#fdeeeb" stroke="none" />
+  <rect x="74" y="545" width="152" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74 542.2 Q 150 542.1 225.7 541.8 Q 236.2 542.2 236 552.1 Q 236 575 236.1 597.8 Q 235.9 607.8 226.2 608 Q 150 608 74.2 608.1 Q 63.9 608.2 63.9 598.1 Q 63.7 575 64 552 Q 64 542.1 74 542.3 Z" fill="none" stroke="#8f5046" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.8 542.2 Q 150 542.2 225.8 542 Q 235.7 542.1 236.3 552 Q 236.3 575 235.8 597.9 Q 236.2 608 225.8 608.1 Q 150 607.3 74.1 607.8 Q 63.9 608.2 64.3 597.8 Q 63.4 575 63.7 551.7 Q 64 541.8 73.7 542.1 Z" fill="none" stroke="#8f5046" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="150" y="570" text-anchor="middle" font-size="13">6.5 阶段三 · AI 原生</text>
+    <text class="sk-sub" x="150" y="589" text-anchor="middle" font-size="11.4">(智能导读 + 自动打标)</text>
+  </g>
+  <g class="subgraph-tape" data-id="Chapter6Summary">
+    <rect x="60" y="41" width="191.3" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="191.3" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="153.7" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">第六章 Trae 实战全景复盘</text>
+  </g>
 </svg>

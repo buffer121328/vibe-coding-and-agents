@@ -26,7 +26,7 @@
 <!-- 图表源文件：img/diagrams/overview-diagram-01.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/overview-diagram-01.svg">
-    <img src="img/diagrams/overview-diagram-01.svg" alt="🗺️ 13 步进阶全景路线图 (Roadmap)" width="860">
+    <img src="img/diagrams/overview-diagram-01.svg" alt="🗺️ 13 步进阶全景路线图 (Roadmap)" width="920" style="max-width:100%;height:auto;">
   </a>
 </p>
 

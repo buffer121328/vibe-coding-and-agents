@@ -1,56 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 913.477 270.70000000000005" width="913.477" height="270.70000000000005" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Ways" data-label="Dify 三大创建路径选型指南">
-  <rect x="40" y="40" width="833.477" height="190.70000000000002" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="40" width="833.477" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Dify 三大创建路径选型指南</text>
-</g>
-<polyline class="edge" data-from="W" data-to="Opt1" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="453.404,120.9 453.404,140.9 453.404,140.9 453.404,160.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="W" data-to="Opt2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="453.404,120.9 453.404,140.9 727.2045,140.9 727.2045,160.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="W" data-to="Opt3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="453.404,120.9 453.404,140.9 182.938,140.9 182.938,160.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="W" data-label="点击 '+ 创建' 按钮" data-shape="rectangle">
-  <rect x="377.9655" y="84" width="150.877" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="453.404" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">点击 &#39;+ 创建&#39; 按钮</text>
-</g>
-<g class="node" data-id="Opt1" data-label="📄 方式一：创建空白应用
-(从 0 开始自定义专属业务架构)" data-shape="rectangle">
-  <rect x="333.876" y="160.9" width="239.05599999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="453.404" y="187.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="453.404" dy="-3.9000000000000012">📄 方式一：创建空白应用</tspan><tspan x="453.404" dy="16.900000000000002">(从 0 开始自定义专属业务架构)</tspan></text>
-</g>
-<g class="node" data-id="Opt2" data-label="🗂️ 方式二：从应用模板创建
-(官方/社区成熟现成方案一键克隆)" data-shape="rectangle">
-  <rect x="596.932" y="160.9" width="260.54499999999996" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="727.2045" y="187.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="727.2045" dy="-3.9000000000000012">🗂️ 方式二：从应用模板创建</tspan><tspan x="727.2045" dy="16.900000000000002">(官方/社区成熟现成方案一键克隆)</tspan></text>
-</g>
-<g class="node" data-id="Opt3" data-label="📑 方式三：导入 DSL 文件
-(直接拖拽 .yml 编排文件快速复刻)" data-shape="rectangle">
-  <rect x="56" y="160.9" width="253.87599999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="182.938" y="187.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="182.938" dy="-3.9000000000000012">📑 方式三：导入 DSL 文件</tspan><tspan x="182.938" dy="16.900000000000002">(直接拖拽 .yml 编排文件快速复刻)</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 851 315" width="851" height="315" role="img" aria-label="02-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="851" height="315" fill="#FCF9F2" />
+  <rect width="851" height="315" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="835" height="299" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Ways">
+  <path d="M 55.7 51.8 Q 422.5 51.4 788.9 51.7 Q 802.9 52.2 802.6 66 Q 803.3 159.5 803.3 253.1 Q 803 266.7 788.9 266.7 Q 422.5 266.8 56 267.2 Q 41.7 267 42.1 252.7 Q 42.4 159.5 41.8 66.1 Q 42.1 51.9 56.2 52.3 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 55.7 51.8 Q 422.5 51.4 788.9 51.7 Q 802.9 52.2 802.6 66 Q 803.3 159.5 803.3 253.1 Q 803 266.7 788.9 266.7 Q 422.5 266.8 56 267.2 Q 41.7 267 42.1 252.7 Q 42.4 159.5 41.8 66.1 Q 42.1 51.9 56.2 52.3 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 422.5 135 Q 422.6 141 422.5 147.8 Q 422.5 157 413.3 157 Q 297.7 157.2 172.4 157 Q 164 157 164 165.4 Q 164 166.8 164 177" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 159.1 168.5 L 164 177 L 168.9 168.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 422.5 135 Q 422.8 144.9 422.5 154.1 Q 422.5 157 419.6 157 Q 420.7 157.1 418.4 157 Q 415.5 157 415.5 159.9 Q 415.4 166.9 415.5 177" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 410.6 168.5 L 415.5 177 L 420.4 168.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 422.5 135 Q 422.2 141.8 422.5 147.8 Q 422.5 157 431.7 157 Q 544.4 156.6 665.6 157 Q 674 157 674 165.4 Q 674.1 167 674 177" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 669.1 168.5 L 674 177 L 678.9 168.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="W" data-shape="rectangle">
+  <rect x="351" y="90" width="151" height="47" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 357.1 85.8 Q 422.5 86.2 488.1 86.2 Q 498.3 86.3 498.1 96.2 Q 498.5 109.5 498.3 122.8 Q 497.8 133.1 488.1 132.9 Q 422.5 132.6 356.8 133.2 Q 347.2 133 347.2 123 Q 346.4 109.5 347 95.8 Q 347.2 85.9 356.8 86.3 Z" fill="#eef4fa" stroke="none" />
+  <rect x="357" y="89" width="131" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 357.1 85.8 Q 422.5 86.2 488.1 86.2 Q 498.3 86.3 498.1 96.2 Q 498.5 109.5 498.3 122.8 Q 497.8 133.1 488.1 132.9 Q 422.5 132.6 356.8 133.2 Q 347.2 133 347.2 123 Q 346.4 109.5 347 95.8 Q 347.2 85.9 356.8 86.3 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 357 86.1 Q 422.5 86.2 487.7 86.4 Q 497.7 86.3 498.2 96.1 Q 498.4 109.5 497.8 123.1 Q 498.2 132.8 488.2 133.3 Q 422.5 132.3 357.2 133.4 Q 347.2 133 346.9 122.8 Q 347.2 109.5 347.4 96.1 Q 347.1 85.8 357.2 85.6 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="422.5" y="114" text-anchor="middle" font-size="13">点击 '+ 创建' 按钮</text>
+  </g>
+  <g class="node" data-id="Opt1" data-shape="rectangle">
+  <rect x="68" y="185" width="200" height="66" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 74 180.9 Q 164 181.1 254.1 181 Q 263.8 181 263.9 190.9 Q 263.7 214 264.1 236.9 Q 264.2 247.1 254.2 247.3 Q 164 247.1 73.8 247.2 Q 64 247.1 63.7 237.3 Q 64.2 214 64.1 191.1 Q 64.3 180.9 74.1 181 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="184" width="180" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74 180.9 Q 164 181.1 254.1 181 Q 263.8 181 263.9 190.9 Q 263.7 214 264.1 236.9 Q 264.2 247.1 254.2 247.3 Q 164 247.1 73.8 247.2 Q 64 247.1 63.7 237.3 Q 64.2 214 64.1 191.1 Q 64.3 180.9 74.1 181 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.9 180.7 Q 164 181 253.7 181.3 Q 264.3 181.2 263.8 191.3 Q 263.7 214 264.2 236.9 Q 263.7 246.9 254.1 247 Q 164 246.5 74.2 247 Q 64.1 247 64.2 236.9 Q 64 214 63.9 191 Q 63.7 181 73.8 180.9 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="164" y="209" text-anchor="middle" font-size="13">📄 方式一：创建空白应用</text>
+    <text class="sk-sub" x="164" y="228" text-anchor="middle" font-size="11.4">(从 0 开始自定义专属业务架构)</text>
+  </g>
+  <g class="node" data-id="Opt2" data-shape="rectangle">
+  <rect x="306" y="185" width="227" height="66" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 312.1 180.7 Q 415.5 181.5 518.8 181.1 Q 529 181 528.8 191 Q 529 214 528.9 237.1 Q 529.2 246.9 519.1 247 Q 415.5 246.8 311.8 247.3 Q 302.1 247.1 302.3 237 Q 301.5 214 301.8 190.8 Q 302.1 180.8 311.8 181.2 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="312" y="184" width="207" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 312.1 180.7 Q 415.5 181.5 518.8 181.1 Q 529 181 528.8 191 Q 529 214 528.9 237.1 Q 529.2 246.9 519.1 247 Q 415.5 246.8 311.8 247.3 Q 302.1 247.1 302.3 237 Q 301.5 214 301.8 190.8 Q 302.1 180.8 311.8 181.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 311.7 181.1 Q 415.5 181.5 518.9 181.2 Q 529.2 181.3 529 190.9 Q 528.7 214 528.8 236.7 Q 529.2 246.8 519.1 246.9 Q 415.5 246.8 311.9 247.3 Q 302 247.1 302.3 237.2 Q 301.7 214 302.1 190.7 Q 302.1 181.1 311.9 180.7 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="415.5" y="209" text-anchor="middle" font-size="13">🗂️ 方式二：从应用模板创建</text>
+    <text class="sk-sub" x="415.5" y="228" text-anchor="middle" font-size="11.4">(官方/社区成熟现成方案一键克隆)</text>
+  </g>
+  <g class="node" data-id="Opt3" data-shape="rectangle">
+  <rect x="571" y="185" width="214" height="66" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 577.2 181 Q 674 181 771 181.3 Q 781.2 181.2 781.1 190.7 Q 781 214 781.1 237.2 Q 780.9 247 771.2 247.2 Q 674 246.8 576.9 247.3 Q 566.8 246.8 566.7 236.9 Q 567.3 214 567.2 191.3 Q 567.2 181.1 577.2 181.2 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="577" y="184" width="194" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 577.2 181 Q 674 181 771 181.3 Q 781.2 181.2 781.1 190.7 Q 781 214 781.1 237.2 Q 780.9 247 771.2 247.2 Q 674 246.8 576.9 247.3 Q 566.8 246.8 566.7 236.9 Q 567.3 214 567.2 191.3 Q 567.2 181.1 577.2 181.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 576.8 181.1 Q 674 180.4 771 181.2 Q 780.9 181.1 781.2 191.3 Q 780.9 214 780.8 236.7 Q 780.8 246.8 771.3 246.9 Q 674 247.5 576.9 246.9 Q 567 247 567.2 236.8 Q 567.5 214 566.8 190.8 Q 567.1 180.7 577.2 181.2 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="674" y="209" text-anchor="middle" font-size="13">📑 方式三：导入 DSL 文件</text>
+    <text class="sk-sub" x="674" y="228" text-anchor="middle" font-size="11.4">(直接拖拽 .yml 编排文件快速复刻)</text>
+  </g>
+  <g class="subgraph-tape" data-id="Ways">
+    <rect x="60" y="41" width="198.2" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="198.2" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="157.1" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">Dify 三大创建路径选型指南</text>
+  </g>
 </svg>

@@ -1,52 +1,59 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 279.0419999999999 415.20000000000005" width="279.0419999999999" height="415.20000000000005" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<polyline class="edge" data-from="P1" data-to="P2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="139.52099999999996,93.80000000000001 139.52099999999996,133.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="P2" data-to="P3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="139.52099999999996,187.60000000000002 139.52099999999996,227.60000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="P3" data-to="P4" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="139.52099999999996,281.40000000000003 139.52099999999996,321.40000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="P1" data-label="代码清洗输出
-clean_markdown" data-shape="rectangle">
-  <rect x="68.15799999999997" y="40" width="142.726" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="139.52099999999996" y="66.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="139.52099999999996" dy="-3.9000000000000012">代码清洗输出</tspan><tspan x="139.52099999999996" dy="16.900000000000002">clean_markdown</tspan></text>
-</g>
-<g class="node" data-id="P2" data-label="简历html (Tool: md_to_html)
-生成 简历优化.html" data-shape="rectangle">
-  <rect x="40" y="133.8" width="199.04199999999994" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="139.52099999999996" y="160.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="139.52099999999996" dy="-3.9000000000000012">简历html (Tool: md_to_html)</tspan><tspan x="139.52099999999996" dy="16.900000000000002">生成 简历优化.html</tspan></text>
-</g>
-<g class="node" data-id="P3" data-label="清空简历模式 (Assigner)
-current_mode='' &amp; jd=''" data-shape="rectangle">
-  <rect x="41.85249999999999" y="227.60000000000002" width="195.33699999999996" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="139.52099999999996" y="254.50000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="139.52099999999996" dy="-3.9000000000000012">清空简历模式 (Assigner)</tspan><tspan x="139.52099999999996" dy="16.900000000000002">current_mode=&#39;&#39; &amp; jd=&#39;&#39;</tspan></text>
-</g>
-<g class="node" data-id="P4" data-label="输出简历 (Answer)
-交付 HTML 文件卡片" data-shape="rectangle">
-  <rect x="52.96749999999999" y="321.40000000000003" width="173.10699999999997" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="139.52099999999996" y="348.3" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="139.52099999999996" dy="-3.9000000000000012">输出简历 (Answer)</tspan><tspan x="139.52099999999996" dy="16.900000000000002">交付 HTML 文件卡片</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 309 504" width="309" height="504" role="img" aria-label="07-diagram-04.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="309" height="504" fill="#FCF9F2" />
+  <rect width="309" height="504" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="293" height="488" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <path d="M 151.5 114 Q 151.2 134.6 151.5 156" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 146.6 147.5 L 151.5 156 L 156.4 147.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 151.5 228 Q 151.5 249.1 151.5 270" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 146.6 261.5 L 151.5 270 L 156.4 261.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 151.5 342 Q 151.3 363 151.5 384" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 146.6 375.5 L 151.5 384 L 156.4 375.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="P1" data-shape="rectangle">
+  <rect x="93.5" y="50" width="124" height="66" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 99.5 46.1 Q 151.5 46.1 203.4 46.3 Q 213.3 45.8 213.3 56.1 Q 214 79 213.2 101.8 Q 213.6 112.1 203.6 112.3 Q 151.5 112.3 99.4 112.3 Q 89.5 112.3 89.4 101.9 Q 89.6 79 89.5 56 Q 89.3 46.1 99.8 45.8 Z" fill="#eef4fa" stroke="none" />
+  <rect x="99.5" y="49" width="104" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 99.5 46.1 Q 151.5 46.1 203.4 46.3 Q 213.3 45.8 213.3 56.1 Q 214 79 213.2 101.8 Q 213.6 112.1 203.6 112.3 Q 151.5 112.3 99.4 112.3 Q 89.5 112.3 89.4 101.9 Q 89.6 79 89.5 56 Q 89.3 46.1 99.8 45.8 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 99.5 45.8 Q 151.5 45.6 203.6 45.6 Q 213.4 45.9 213.6 56.1 Q 213.8 79 213.4 102.3 Q 213.3 112.1 203.5 112.3 Q 151.5 111.4 99.5 112.1 Q 89.4 111.8 89.2 101.9 Q 89.5 79 89.2 56.1 Q 89.7 46 99.8 46.3 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="151.5" y="74" text-anchor="middle" font-size="13">代码清洗输出</text>
+    <text class="sk-sub" x="151.5" y="93" text-anchor="middle" font-size="11.4">clean_markdown</text>
+  </g>
+  <g class="node" data-id="P2" data-shape="rectangle">
+  <rect x="46" y="164" width="219" height="66" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 52.1 159.9 Q 151.5 159.6 251 159.9 Q 260.8 160 261.2 170.2 Q 260.9 193 261.3 216.2 Q 260.9 226.2 250.9 226.2 Q 151.5 226.6 52.1 226.2 Q 41.8 225.8 41.8 216.2 Q 42.3 193 41.8 169.9 Q 41.9 160.2 51.9 160.2 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="52" y="163" width="199" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 52.1 159.9 Q 151.5 159.6 251 159.9 Q 260.8 160 261.2 170.2 Q 260.9 193 261.3 216.2 Q 260.9 226.2 250.9 226.2 Q 151.5 226.6 52.1 226.2 Q 41.8 225.8 41.8 216.2 Q 42.3 193 41.8 169.9 Q 41.9 160.2 51.9 160.2 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 52.3 159.7 Q 151.5 160.6 251.1 159.6 Q 261.1 160.1 261.3 170.3 Q 260.6 193 261 215.9 Q 261 226 251 226.2 Q 151.5 226.7 52 226.1 Q 41.7 226.2 42 216.3 Q 41.8 193 41.7 169.9 Q 41.8 159.7 52.1 159.8 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="151.5" y="188" text-anchor="middle" font-size="13">简历html (Tool: md_to_html)</text>
+    <text class="sk-sub" x="151.5" y="207" text-anchor="middle" font-size="11.4">生成 简历优化.html</text>
+  </g>
+  <g class="node" data-id="P3" data-shape="rectangle">
+  <rect x="57.5" y="278" width="196" height="66" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 63.5 273.8 Q 151.5 274.3 239.6 274 Q 249.6 274 249.7 283.9 Q 249.2 307 249.3 329.7 Q 249.7 340.2 239.5 340.2 Q 151.5 340.4 63.6 340.2 Q 53.4 339.9 53.6 330 Q 53.4 307 53.3 284.1 Q 53.3 274.2 63.5 273.9 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="63.5" y="277" width="176" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 63.5 273.8 Q 151.5 274.3 239.6 274 Q 249.6 274 249.7 283.9 Q 249.2 307 249.3 329.7 Q 249.7 340.2 239.5 340.2 Q 151.5 340.4 63.6 340.2 Q 53.4 339.9 53.6 330 Q 53.4 307 53.3 284.1 Q 53.3 274.2 63.5 273.9 Z" fill="none" stroke="#9C6A0F" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 63.7 274 Q 151.5 274.4 239.5 273.7 Q 249.4 274.2 249.7 284 Q 249.9 307 249.5 330.2 Q 249.2 339.9 239.8 340.1 Q 151.5 340.6 63.3 339.8 Q 53.3 340.3 53.4 330 Q 53.9 307 53.1 283.8 Q 53.7 273.9 63.6 274.3 Z" fill="none" stroke="#9C6A0F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="151.5" y="302" text-anchor="middle" font-size="13">清空简历模式 (Assigner)</text>
+    <text class="sk-sub" x="151.5" y="321" text-anchor="middle" font-size="11.4">current_mode='' &amp; jd=''</text>
+  </g>
+  <g class="node" data-id="P4" data-shape="rectangle">
+  <rect x="78" y="392" width="155" height="66" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 83.9 387.8 Q 151.5 388.1 219.2 387.9 Q 229.2 388.1 229 398.2 Q 228.7 421 228.8 444.2 Q 229.1 453.8 219 453.7 Q 151.5 454.5 83.9 454.1 Q 74.1 453.9 74 444.3 Q 74.3 421 73.9 397.9 Q 74 388.2 84 387.9 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="84" y="391" width="135" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 83.9 387.8 Q 151.5 388.1 219.2 387.9 Q 229.2 388.1 229 398.2 Q 228.7 421 228.8 444.2 Q 229.1 453.8 219 453.7 Q 151.5 454.5 83.9 454.1 Q 74.1 453.9 74 444.3 Q 74.3 421 73.9 397.9 Q 74 388.2 84 387.9 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 84.1 388.3 Q 151.5 388.1 219.2 387.8 Q 229.1 388.2 228.6 398.1 Q 229.5 421 228.7 444.3 Q 228.8 454.2 219.2 454 Q 151.5 454.1 84.1 454 Q 73.8 454 73.9 443.8 Q 73.3 421 73.7 397.8 Q 73.7 388 83.8 388.1 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="151.5" y="416" text-anchor="middle" font-size="13">输出简历 (Answer)</text>
+    <text class="sk-sub" x="151.5" y="435" text-anchor="middle" font-size="11.4">交付 HTML 文件卡片</text>
+  </g>
 </svg>

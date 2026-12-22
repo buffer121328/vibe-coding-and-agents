@@ -43,7 +43,7 @@
 <!-- 图表源文件：img/diagrams/02-diagram-01.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/02-diagram-01.svg">
-    <img src="img/diagrams/02-diagram-01.svg" alt="概念与流程示意图" width="760">
+    <img src="img/diagrams/02-diagram-01.svg" alt="概念与流程示意图" width="360" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -151,7 +151,7 @@ HTTPS 可以配合凭据管理器或令牌使用，SSH 则使用公钥认证。�
 <!-- 图表源文件：img/diagrams/02-diagram-02.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/02-diagram-02.svg">
-    <img src="img/diagrams/02-diagram-02.svg" alt="概念与流程示意图" width="760">
+    <img src="img/diagrams/02-diagram-02.svg" alt="概念与流程示意图" width="920" style="max-width:100%;height:auto;">
   </a>
 </p>
 

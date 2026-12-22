@@ -1,74 +1,93 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1128.9180000000001 297.8" width="1128.9180000000001" height="297.8" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Direct" data-label="❌ 国内直连海外 (容易网络抖动、掉线)">
-  <rect x="40" y="40" width="651.92" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="40" width="651.92" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">❌ 国内直连海外 (容易网络抖动、掉线)</text>
-</g>
-<g class="subgraph" data-id="Relay" data-label="✅ 中转上游网关 (极速顺畅、稳定不卡)">
-  <rect x="40" y="160.9" width="1048.9180000000001" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="160.9" width="1048.9180000000001" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="174.9" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">✅ 中转上游网关 (极速顺畅、稳定不卡)</text>
-</g>
-<polyline class="edge" data-from="User1" data-to="Official" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="跨国长途直连，网络不稳定" points="231.32999999999998,102.45 454.63599999999997,102.45" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="User2" data-to="Proxy" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="国内高速专线（毫秒级）" points="225.402,223.35000000000002 454.63599999999997,223.35000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Proxy" data-to="Official2" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="专线内网转发" points="752.231,223.35000000000002 904.2570000000001,223.35000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="User1" data-to="Official" data-label="跨国长途直连，网络不稳定">
-  <rect x="267.33" y="86.44999999999999" width="160.21" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="347.435" y="101.6" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">跨国长途直连，网络不稳定</text>
-</g>
-<g class="edge-label" data-from="User2" data-to="Proxy" data-label="国内高速专线（毫秒级）">
-  <rect x="261.402" y="207.35" width="148.33" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="335.567" y="222.5" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">国内高速专线（毫秒级）</text>
-</g>
-<g class="edge-label" data-from="Proxy" data-to="Official2" data-label="专线内网转发">
-  <rect x="779.327" y="207.35" width="88.93" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="823.792" y="222.5" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">专线内网转发</text>
-</g>
-<g class="node" data-id="User1" data-label="你的电脑 / 终端 Agent" data-shape="rectangle">
-  <rect x="56" y="84" width="175.32999999999998" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="143.665" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">你的电脑 / 终端 Agent</text>
-</g>
-<g class="node" data-id="Official" data-label="OpenAI / Anthropic 海外机房" data-shape="rectangle">
-  <rect x="454.63599999999997" y="84" width="212.37999999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="560.8259999999999" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">OpenAI / Anthropic 海外机房</text>
-</g>
-<g class="node" data-id="User2" data-label="你的电脑 / CC-Switch" data-shape="rectangle">
-  <rect x="56" y="204.9" width="169.402" height="36.900000000000006" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="140.701" y="223.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">你的电脑 / CC-Switch</text>
-</g>
-<g class="node" data-id="Proxy" data-label="中转上游服务器（香港/日本专线节点）" data-shape="rectangle">
-  <rect x="454.63599999999997" y="204.9" width="297.59499999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="603.4335" y="223.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">中转上游服务器（香港/日本专线节点）</text>
-</g>
-<g class="node" data-id="Official2" data-label="官方云端大模型 API" data-shape="rectangle">
-  <rect x="904.2570000000001" y="204.9" width="168.66099999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="988.5875000000001" y="223.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">官方云端大模型 API</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1114 304" width="1114" height="304" role="img" aria-label="07-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="1114" height="304" fill="#FCF9F2" />
+  <rect width="1114" height="304" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="1098" height="288" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Direct">
+  <path d="M 56.1 52 Q 362.6 51.5 668.8 51.9 Q 683.3 52.2 683 66.1 Q 683.1 102.5 683.2 139 Q 682.9 153.1 669.4 152.8 Q 362.6 153 56.1 152.8 Q 41.8 153.2 41.8 139.3 Q 41.5 102.5 42.1 66.1 Q 41.9 52.3 55.7 52 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 56.1 52 Q 362.6 51.5 668.8 51.9 Q 683.3 52.2 683 66.1 Q 683.1 102.5 683.2 139 Q 682.9 153.1 669.4 152.8 Q 362.6 153 56.1 152.8 Q 41.8 153.2 41.8 139.3 Q 41.5 102.5 42.1 66.1 Q 41.9 52.3 55.7 52 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="Relay">
+  <path d="M 55.9 155.2 Q 553.6 154.6 1051.4 155.1 Q 1065.2 154.8 1065.5 169.2 Q 1065.3 205.5 1065.5 241.7 Q 1065.2 256.3 1051.1 255.7 Q 553.6 256 56.1 256 Q 42 256.2 42 242.2 Q 41.5 205.5 42.1 168.9 Q 41.8 154.7 56.3 155 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 55.9 155.2 Q 553.6 154.6 1051.4 155.1 Q 1065.2 154.8 1065.5 169.2 Q 1065.3 205.5 1065.5 241.7 Q 1065.2 256.3 1051.1 255.7 Q 553.6 256 56.1 256 Q 42 256.2 42 242.2 Q 41.5 205.5 42.1 168.9 Q 41.8 154.7 56.3 155 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 248 109.5 Q 335.8 109.1 424.1 109.5" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" />
+  <path d="M 415.6 114.4 L 424.1 109.5 L 415.6 104.6" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 247 212.5 Q 335.4 212.3 424.1 212.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 415.6 217.4 L 424.1 212.5 L 415.6 207.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 716.1 212.5 Q 793.7 212.1 871.2 212.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 862.7 217.4 L 871.2 212.5 L 862.7 207.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="User1" data-shape="rectangle">
+  <rect x="68" y="90" width="182" height="47" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 73.9 85.9 Q 155 86.3 236.1 86 Q 245.8 86 246.2 96.2 Q 246.1 109.5 245.9 122.9 Q 246 132.9 236.2 132.8 Q 155 132.8 74.2 133.1 Q 64.1 133.1 63.7 123.2 Q 63.7 109.5 63.9 95.8 Q 64.1 85.8 73.8 86 Z" fill="#eef4fa" stroke="none" />
+  <rect x="74" y="89" width="162" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.9 85.9 Q 155 86.3 236.1 86 Q 245.8 86 246.2 96.2 Q 246.1 109.5 245.9 122.9 Q 246 132.9 236.2 132.8 Q 155 132.8 74.2 133.1 Q 64.1 133.1 63.7 123.2 Q 63.7 109.5 63.9 95.8 Q 64.1 85.8 73.8 86 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.7 86 Q 155 86.8 235.9 86.4 Q 245.8 85.8 245.9 95.8 Q 245.9 109.5 246.2 123.2 Q 245.8 133.3 235.8 133.1 Q 155 132.7 73.8 133.1 Q 63.9 133.2 63.6 123.2 Q 63.4 109.5 64.3 96.2 Q 63.9 85.9 73.9 86.3 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="155" y="114" text-anchor="middle" font-size="13">你的电脑 / 终端 Agent</text>
+  </g>
+  <g class="node" data-id="Official" data-shape="rectangle">
+  <rect x="432.1" y="90" width="233" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 437.9 85.8 Q 544.6 85.9 650.9 86.1 Q 660.9 86.2 660.8 95.8 Q 660.9 109.5 661.4 123.2 Q 661.3 133 651 133 Q 544.6 132.5 438.1 133 Q 428.2 132.9 428.2 122.8 Q 428.5 109.5 427.9 95.7 Q 428.2 86.1 438.2 86.3 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="438.1" y="89" width="213" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 437.9 85.8 Q 544.6 85.9 650.9 86.1 Q 660.9 86.2 660.8 95.8 Q 660.9 109.5 661.4 123.2 Q 661.3 133 651 133 Q 544.6 132.5 438.1 133 Q 428.2 132.9 428.2 122.8 Q 428.5 109.5 427.9 95.7 Q 428.2 86.1 438.2 86.3 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 438.4 86.2 Q 544.6 86.8 650.9 85.7 Q 661.1 86.3 660.8 96 Q 660.4 109.5 661 123.3 Q 661.2 132.7 651.4 132.9 Q 544.6 132.7 438.1 133.3 Q 427.9 133.2 428.3 123.1 Q 427.8 109.5 427.8 96.2 Q 428.1 85.9 437.8 86.3 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="544.6" y="114" text-anchor="middle" font-size="13">OpenAI / Anthropic 海外机房</text>
+  </g>
+  <g class="node" data-id="User2" data-shape="rectangle">
+  <rect x="68" y="193" width="181" height="47" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 74 188.8 Q 154.5 189.1 234.9 189.1 Q 244.9 189 244.8 198.9 Q 244.6 212.5 244.9 226.2 Q 244.9 236 235.2 236.2 Q 154.5 236.3 73.9 235.9 Q 64.2 236.1 64.2 225.8 Q 63.6 212.5 64.2 198.9 Q 64 188.9 74.1 189.1 Z" fill="#edf7f3" stroke="none" />
+  <rect x="74" y="192" width="161" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74 188.8 Q 154.5 189.1 234.9 189.1 Q 244.9 189 244.8 198.9 Q 244.6 212.5 244.9 226.2 Q 244.9 236 235.2 236.2 Q 154.5 236.3 73.9 235.9 Q 64.2 236.1 64.2 225.8 Q 63.6 212.5 64.2 198.9 Q 64 188.9 74.1 189.1 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74 189.3 Q 154.5 189.1 235 189.4 Q 244.9 188.9 244.8 199.2 Q 245.7 212.5 245.3 226.2 Q 244.8 236.3 234.8 236.3 Q 154.5 236 73.8 236.2 Q 64 235.7 64.2 226.3 Q 63.9 212.5 64.1 199 Q 63.8 189.3 73.7 189.4 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="154.5" y="217" text-anchor="middle" font-size="13">你的电脑 / CC-Switch</text>
+  </g>
+  <g class="node" data-id="Proxy" data-shape="rectangle">
+  <rect x="432.1" y="193" width="286" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 438.3 189.2 Q 571.1 189.4 704.4 189 Q 714.3 189 714.2 199 Q 713.8 212.5 714.3 226.1 Q 714.1 236.1 704.4 236.2 Q 571.1 235.9 438.1 236.3 Q 428.4 235.9 427.9 225.8 Q 427.6 212.5 427.9 198.8 Q 428.1 189 438.2 188.9 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="438.1" y="192" width="266" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 438.3 189.2 Q 571.1 189.4 704.4 189 Q 714.3 189 714.2 199 Q 713.8 212.5 714.3 226.1 Q 714.1 236.1 704.4 236.2 Q 571.1 235.9 438.1 236.3 Q 428.4 235.9 427.9 225.8 Q 427.6 212.5 427.9 198.8 Q 428.1 189 438.2 188.9 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 438.1 189.3 Q 571.1 189.7 704.3 188.9 Q 714 188.7 713.8 199.1 Q 713.8 212.5 714 225.7 Q 714.5 236.3 704.5 236.3 Q 571.1 236.4 438.3 236.4 Q 428.4 235.9 428.2 225.8 Q 427.8 212.5 427.9 198.8 Q 428.2 189 438.4 189.4 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="571.1" y="217" text-anchor="middle" font-size="13">中转上游服务器（香港/日本专线节点）</text>
+  </g>
+  <g class="node" data-id="Official2" data-shape="rectangle">
+  <rect x="879.2" y="193" width="168" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 885.4 188.7 Q 959.2 189.5 1033.3 189.2 Q 1043.3 188.8 1043 198.9 Q 1042.9 212.5 1043.3 226 Q 1043.5 236 1033.3 235.7 Q 959.2 235.6 885.2 235.9 Q 875.3 236.1 875.2 225.9 Q 875.2 212.5 875.3 199 Q 875.2 189.1 885 188.7 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="885.2" y="192" width="148" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 885.4 188.7 Q 959.2 189.5 1033.3 189.2 Q 1043.3 188.8 1043 198.9 Q 1042.9 212.5 1043.3 226 Q 1043.5 236 1033.3 235.7 Q 959.2 235.6 885.2 235.9 Q 875.3 236.1 875.2 225.9 Q 875.2 212.5 875.3 199 Q 875.2 189.1 885 188.7 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 885.3 189.2 Q 959.2 189.1 1033.5 188.8 Q 1043 188.7 1043 199.3 Q 1043.9 212.5 1043.6 225.9 Q 1043.2 235.7 1033.1 236.2 Q 959.2 236.1 885.5 235.9 Q 874.9 236.1 875.3 226.3 Q 875 212.5 875.1 199.1 Q 875.3 188.8 885.2 188.7 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="959.2" y="217" text-anchor="middle" font-size="13">官方云端大模型 API</text>
+  </g>
+  <g class="subgraph-tape" data-id="Direct">
+    <rect x="60" y="41" width="266.1" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="266.1" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="191.1" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">❌ 国内直连海外 (容易网络抖动、掉线)</text>
+  </g>
+  <g class="subgraph-tape" data-id="Relay">
+    <rect x="60" y="144" width="266.1" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="58" y="142" width="266.1" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="191.1" y="158.8" text-anchor="middle" font-size="12.4" fill="#246A5A">✅ 中转上游网关 (极速顺畅、稳定不卡)</text>
+  </g>
+  <g class="edge-label">
+    <rect x="256" y="98.5" width="160.1" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="336.1" y="113.5" text-anchor="middle" font-size="11.4">跨国长途直连，网络不稳定</text>
+  </g>
+  <g class="edge-label">
+    <rect x="261.4" y="201.5" width="148.3" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="335.6" y="216.5" text-anchor="middle" font-size="11.4">国内高速专线（毫秒级）</text>
+  </g>
+  <g class="edge-label">
+    <rect x="749.1" y="201.5" width="89.1" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="793.7" y="216.5" text-anchor="middle" font-size="11.4">专线内网转发</text>
+  </g>
 </svg>

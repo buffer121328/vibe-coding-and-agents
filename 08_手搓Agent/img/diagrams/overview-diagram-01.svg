@@ -1,131 +1,193 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 424.41499999999996 1559.4" width="424.41499999999996" height="1559.4" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Phase1" data-label="🌱 第一阶段：基建与思考内核 (8.1 - 8.3)">
-  <rect x="57.78399999999999" y="40" width="308.847" height="301.40000000000003" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="57.78399999999999" y="40" width="308.847" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="69.78399999999999" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">🌱 第一阶段：基建与思考内核 (8.1 - 8.3)</text>
-</g>
-<g class="subgraph" data-id="Phase2" data-label="🛠️ 第二阶段：手脚工具与安全门禁 (8.4 - 8.6)">
-  <rect x="60.00699999999998" y="381.40000000000003" width="304.401" height="301.40000000000003" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="60.00699999999998" y="381.40000000000003" width="304.401" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="72.00699999999998" y="395.40000000000003" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">🛠️ 第二阶段：手脚工具与安全门禁 (8.4 - 8.6)</text>
-</g>
-<g class="subgraph" data-id="Phase3" data-label="🧠 第三阶段：扩展切面与长效运行 (8.7 - 8.9)">
-  <rect x="40" y="722.8000000000001" width="344.41499999999996" height="301.40000000000003" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="722.8000000000001" width="344.41499999999996" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="736.8000000000001" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">🧠 第三阶段：扩展切面与长效运行 (8.7 - 8.9)</text>
-</g>
-<g class="subgraph" data-id="Phase4" data-label="🛠️ 第四阶段：工程化进阶 (8.10 - 8.12)">
-  <rect x="43.70500000000001" y="1064.2000000000003" width="337.00499999999994" height="301.40000000000003" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="43.70500000000001" y="1064.2000000000003" width="337.00499999999994" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="55.70500000000001" y="1078.2000000000003" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">🛠️ 第四阶段：工程化进阶 (8.10 - 8.12)</text>
-</g>
-<g class="subgraph" data-id="Phase5" data-label="🚀 第五阶段：收官实战 (8.13)">
-  <rect x="63.341499999999996" y="1405.6000000000004" width="297.73199999999997" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="63.341499999999996" y="1405.6000000000004" width="297.73199999999997" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="75.3415" y="1419.6000000000004" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">🚀 第五阶段：收官实战 (8.13)</text>
-</g>
-<polyline class="edge" data-from="Phase1" data-to="Phase2" data-style="thick" data-arrow-start="false" data-arrow-end="true" points="212.20749999999998,341.40000000000003 212.20749999999998,381.40000000000003" fill="none" stroke="var(--_line)" stroke-width="2" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Phase2" data-to="Phase3" data-style="thick" data-arrow-start="false" data-arrow-end="true" points="212.20749999999998,682.8000000000001 212.20749999999998,722.8000000000001" fill="none" stroke="var(--_line)" stroke-width="2" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Phase3" data-to="Phase4" data-style="thick" data-arrow-start="false" data-arrow-end="true" points="212.20749999999998,1024.2000000000003 212.20749999999998,1064.2000000000003" fill="none" stroke="var(--_line)" stroke-width="2" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Phase4" data-to="Phase5" data-style="thick" data-arrow-start="false" data-arrow-end="true" points="212.20749999999998,1365.6000000000004 212.20749999999998,1405.6000000000004" fill="none" stroke="var(--_line)" stroke-width="2" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="S01" data-to="S02" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="212.20749999999998,137.8 212.20749999999998,177.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="S02" data-to="S03" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="212.20749999999998,231.60000000000002 212.20749999999998,271.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="S04" data-to="S05" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="212.20749999999998,479.20000000000005 212.20749999999998,519.2" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="S05" data-to="S06" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="212.20749999999998,573 212.20749999999998,613" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="S07" data-to="S08" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="212.20749999999998,820.6000000000001 212.20749999999998,860.6000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="S08" data-to="S09" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="212.20749999999998,914.4000000000001 212.20749999999998,954.4000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="S10" data-to="S11" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="212.20749999999998,1162.0000000000002 212.20749999999998,1202.0000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="S11" data-to="S12" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="212.20749999999998,1255.8000000000002 212.20749999999998,1295.8000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="S01" data-label="8.1 环境基建与模型接入
-(智谱 BigModel API 原生封装)" data-shape="rectangle">
-  <rect x="101.57149999999999" y="84" width="221.272" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="212.20749999999998" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="212.20749999999998" dy="-3.9000000000000012">8.1 环境基建与模型接入</tspan><tspan x="212.20749999999998" dy="16.900000000000002">(智谱 BigModel API 原生封装)</tspan></text>
-</g>
-<g class="node" data-id="S02" data-label="8.2 ReAct 思考范式
-(Thought-Action-Observation 极简闭环)" data-shape="rectangle">
-  <rect x="73.78399999999999" y="177.8" width="276.847" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="212.20749999999998" y="204.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="212.20749999999998" dy="-3.9000000000000012">8.2 ReAct 思考范式</tspan><tspan x="212.20749999999998" dy="16.900000000000002">(Thought-Action-Observation 极简闭环)</tspan></text>
-</g>
-<g class="node" data-id="S03" data-label="8.3 Plan &amp; Execute 规划范式
-(TodoItem 状态机与结构化任务拆解)" data-shape="rectangle">
-  <rect x="78.23000000000002" y="271.6" width="267.9549999999999" height="53.800000000000004" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="212.20749999999998" y="298.5" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="212.20749999999998" dy="-3.9000000000000012">8.3 Plan &amp; Execute 规划范式</tspan><tspan x="212.20749999999998" dy="16.900000000000002">(TodoItem 状态机与结构化任务拆解)</tspan></text>
-</g>
-<g class="node" data-id="S04" data-label="8.4 工具注册与分发机制
-(@tool 装饰器与 JSON Schema 路由)" data-shape="rectangle">
-  <rect x="82.3055" y="425.40000000000003" width="259.804" height="53.800000000000004" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="212.20749999999998" y="452.3" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="212.20749999999998" dy="-3.9000000000000012">8.4 工具注册与分发机制</tspan><tspan x="212.20749999999998" dy="16.900000000000002">(@tool 装饰器与 JSON Schema 路由)</tspan></text>
-</g>
-<g class="node" data-id="S05" data-label="8.5 终端执行与代码编辑
-(run_bash 与 str_replace 精准行替换)" data-shape="rectangle">
-  <rect x="76.00699999999998" y="519.2" width="272.401" height="53.800000000000004" rx="0" ry="0" fill="#FCE9E6" stroke="#B65C4A" stroke-width="0.75" />
-  <text x="212.20749999999998" y="546.1" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="212.20749999999998" dy="-3.9000000000000012">8.5 终端执行与代码编辑</tspan><tspan x="212.20749999999998" dy="16.900000000000002">(run_bash 与 str_replace 精准行替换)</tspan></text>
-</g>
-<g class="node" data-id="S06" data-label="8.6 权限控制与人类在环
-(危险指令拦截与 Human-in-the-Loop)" data-shape="rectangle">
-  <rect x="79.3415" y="613" width="265.73199999999997" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="212.20749999999998" y="639.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="212.20749999999998" dy="-3.9000000000000012">8.6 权限控制与人类在环</tspan><tspan x="212.20749999999998" dy="16.900000000000002">(危险指令拦截与 Human-in-the-Loop)</tspan></text>
-</g>
-<g class="node" data-id="S07" data-label="8.7 Hooks 生命周期机制
-(Pre/Post 钩子、敏感脱敏与审计)" data-shape="rectangle">
-  <rect x="86.0105" y="766.8000000000001" width="252.39399999999998" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="212.20749999999998" y="793.7" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="212.20749999999998" dy="-3.9000000000000012">8.7 Hooks 生命周期机制</tspan><tspan x="212.20749999999998" dy="16.900000000000002">(Pre/Post 钩子、敏感脱敏与审计)</tspan></text>
-</g>
-<g class="node" data-id="S08" data-label="8.8 上下文工程与压缩
-(0ms 滑动截断与工具裁剪 vs /compact 摘要)" data-shape="rectangle">
-  <rect x="56" y="860.6000000000001" width="312.41499999999996" height="53.800000000000004" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="212.20749999999998" y="887.5000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="212.20749999999998" dy="-3.9000000000000012">8.8 上下文工程与压缩</tspan><tspan x="212.20749999999998" dy="16.900000000000002">(0ms 滑动截断与工具裁剪 vs /compact 摘要)</tspan></text>
-</g>
-<g class="node" data-id="S09" data-label="8.9 记忆系统与技能挂载
-(持久化 Memory 与 SKILL.md 动态挂载)" data-shape="rectangle">
-  <rect x="70.82" y="954.4000000000001" width="282.775" height="53.800000000000004" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="212.20749999999998" y="981.3000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="212.20749999999998" dy="-3.9000000000000012">8.9 记忆系统与技能挂载</tspan><tspan x="212.20749999999998" dy="16.900000000000002">(持久化 Memory 与 SKILL.md 动态挂载)</tspan></text>
-</g>
-<g class="node" data-id="S10" data-label="8.10 Subagents 子代理协作
-(上下文隔离、任务派发与 DeepResearch)" data-shape="rectangle">
-  <rect x="59.70500000000001" y="1108.2000000000003" width="305.00499999999994" height="53.800000000000004" rx="0" ry="0" fill="#FCE9E6" stroke="#B65C4A" stroke-width="0.75" />
-  <text x="212.20749999999998" y="1135.1000000000004" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="212.20749999999998" dy="-3.9000000000000012">8.10 Subagents 子代理协作</tspan><tspan x="212.20749999999998" dy="16.900000000000002">(上下文隔离、任务派发与 DeepResearch)</tspan></text>
-</g>
-<g class="node" data-id="S11" data-label="8.11 会话持久化与多分支
-(存档读档、fork 分叉与 Markdown 导出)" data-shape="rectangle">
-  <rect x="66.74449999999999" y="1202.0000000000002" width="290.926" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="212.20749999999998" y="1228.9000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="212.20749999999998" dy="-3.9000000000000012">8.11 会话持久化与多分支</tspan><tspan x="212.20749999999998" dy="16.900000000000002">(存档读档、fork 分叉与 Markdown 导出)</tspan></text>
-</g>
-<g class="node" data-id="S12" data-label="8.12 可观测性与性能评估
-(事件总线、Token 账单与评估套件)" data-shape="rectangle">
-  <rect x="78.23000000000002" y="1295.8000000000002" width="267.9549999999999" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="212.20749999999998" y="1322.7000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="212.20749999999998" dy="-3.9000000000000012">8.12 可观测性与性能评估</tspan><tspan x="212.20749999999998" dy="16.900000000000002">(事件总线、Token 账单与评估套件)</tspan></text>
-</g>
-<g class="node" data-id="S13" data-label="8.13 综合实战：打造个人 Mini-Agent
-(联网搜索 + 深度思考 + 全机制整合)" data-shape="rectangle">
-  <rect x="79.3415" y="1449.6000000000004" width="265.73199999999997" height="53.800000000000004" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="212.20749999999998" y="1476.5000000000005" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="212.20749999999998" dy="-3.9000000000000012">8.13 综合实战：打造个人 Mini-Agent</tspan><tspan x="212.20749999999998" dy="16.900000000000002">(联网搜索 + 深度思考 + 全机制整合)</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 946 824" width="946" height="824" role="img" aria-label="overview-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="946" height="824" fill="#FCF9F2" />
+  <rect width="946" height="824" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="930" height="808" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Phase1">
+  <path d="M 49.7 38.1 Q 473 37.9 896.2 38.2 Q 910 38.1 910.2 51.8 Q 909.7 98 909.9 144.1 Q 909.8 158.2 895.9 157.6 Q 473 158.2 50 158.1 Q 35.7 158.1 35.6 144.2 Q 35.8 98 35.7 52.1 Q 36.2 38.2 50.2 38.3 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 49.7 38.1 Q 473 37.9 896.2 38.2 Q 910 38.1 910.2 51.8 Q 909.7 98 909.9 144.1 Q 909.8 158.2 895.9 157.6 Q 473 158.2 50 158.1 Q 35.7 158.1 35.6 144.2 Q 35.8 98 35.7 52.1 Q 36.2 38.2 50.2 38.3 Z" fill="none" stroke="#5d7b99" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="27" width="288.6" height="26" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="54" y="25" width="288.6" height="26" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="198.3" y="42.2" text-anchor="middle" font-size="12.6" fill="#2B5B84">🌱 第一阶段：基建与思考内核 (8.1 - 8.3)</text>
+  </g>
+  <g class="subgraph" data-id="Phase2">
+  <path d="M 50 196.2 Q 473 196.6 896.1 196 Q 909.7 195.8 910.1 209.8 Q 910 256 910.4 301.8 Q 910.3 315.8 896.3 315.8 Q 473 316.4 49.8 315.8 Q 36 315.9 35.8 301.8 Q 35.9 256 36.2 209.8 Q 36 196.1 49.8 196.3 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 50 196.2 Q 473 196.6 896.1 196 Q 909.7 195.8 910.1 209.8 Q 910 256 910.4 301.8 Q 910.3 315.8 896.3 315.8 Q 473 316.4 49.8 315.8 Q 36 315.9 35.8 301.8 Q 35.9 256 36.2 209.8 Q 36 196.1 49.8 196.3 Z" fill="none" stroke="#598482" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="185" width="330.5" height="26" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="54" y="183" width="330.5" height="26" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="219.3" y="200.2" text-anchor="middle" font-size="12.6" fill="#246A5A">🛠️ 第二阶段：手脚工具与安全门禁 (8.4 - 8.6)</text>
+  </g>
+  <g class="subgraph" data-id="Phase3">
+  <path d="M 49.8 353.8 Q 473 354 896.3 353.9 Q 909.9 353.7 909.9 368 Q 909.4 414 910.2 460.3 Q 909.9 474.1 896 474.3 Q 473 473.8 50.2 473.8 Q 35.8 474 35.7 459.9 Q 36.4 414 35.6 368 Q 36.1 353.7 50.2 354 Z" fill="#fdf6e3" stroke="none" />
+  <path d="M 49.8 353.8 Q 473 354 896.3 353.9 Q 909.9 353.7 909.9 368 Q 909.4 414 910.2 460.3 Q 909.9 474.1 896 474.3 Q 473 473.8 50.2 473.8 Q 35.8 474 35.7 459.9 Q 36.4 414 35.6 368 Q 36.1 353.7 50.2 354 Z" fill="none" stroke="#9b8458" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="343" width="316.6" height="26" rx="7" fill="#F2DC9B" opacity="0.65" />
+    <rect x="54" y="341" width="316.6" height="26" rx="7" fill="#FCE9B1" stroke="#9C6A0F" stroke-width="1.4" />
+    <text class="sk-title" x="212.3" y="358.2" text-anchor="middle" font-size="12.6" fill="#9C6A0F">🧠 第三阶段：扩展切面与长效运行 (8.7 - 8.9)</text>
+  </g>
+  <g class="subgraph" data-id="Phase4">
+  <path d="M 50 512.3 Q 473 512.2 896.3 511.7 Q 909.7 512.1 910.2 526 Q 910.4 572 910.2 617.8 Q 909.7 631.8 895.9 632.1 Q 473 632.3 50.2 632.4 Q 36.3 632.2 35.7 617.7 Q 36.3 572 36.3 526.2 Q 36.2 512.2 50 511.8 Z" fill="#f7f1f5" stroke="none" />
+  <path d="M 50 512.3 Q 473 512.2 896.3 511.7 Q 909.7 512.1 910.2 526 Q 910.4 572 910.2 617.8 Q 909.7 631.8 895.9 632.1 Q 473 632.3 50.2 632.4 Q 36.3 632.2 35.7 617.7 Q 36.3 572 36.3 526.2 Q 36.2 512.2 50 511.8 Z" fill="none" stroke="#7a6ea2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="501" width="290.9" height="26" rx="7" fill="#D8C6F0" opacity="0.65" />
+    <rect x="54" y="499" width="290.9" height="26" rx="7" fill="#E4D6F6" stroke="#5F4294" stroke-width="1.4" />
+    <text class="sk-title" x="199.5" y="516.2" text-anchor="middle" font-size="12.6" fill="#5F4294">🛠️ 第四阶段：工程化进阶 (8.10 - 8.12)</text>
+  </g>
+  <g class="subgraph" data-id="Phase5">
+  <path d="M 49.9 670.1 Q 473 670.8 896.3 670.2 Q 909.8 670.2 909.8 684.3 Q 910.1 730 909.9 776.1 Q 910.1 789.8 896 790.2 Q 473 790.5 50.3 789.8 Q 36 790.3 36.1 775.8 Q 36.3 730 36.1 683.7 Q 35.9 670 50.2 669.6 Z" fill="#fcf1eb" stroke="none" />
+  <path d="M 49.9 670.1 Q 473 670.8 896.3 670.2 Q 909.8 670.2 909.8 684.3 Q 910.1 730 909.9 776.1 Q 910.1 789.8 896 790.2 Q 473 790.5 50.3 789.8 Q 36 790.3 36.1 775.8 Q 36.3 730 36.1 683.7 Q 35.9 670 50.2 669.6 Z" fill="none" stroke="#a26e6c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="659" width="218.2" height="26" rx="7" fill="#F2C5BB" opacity="0.65" />
+    <rect x="54" y="657" width="218.2" height="26" rx="7" fill="#FAD5CC" stroke="#A84232" stroke-width="1.4" />
+    <text class="sk-title" x="163.1" y="674.2" text-anchor="middle" font-size="12.6" fill="#A84232">🚀 第五阶段：收官实战 (8.13)</text>
+  </g>
+  <path d="M 285.8 106.1 Q 304.5 106.5 323 105.9" fill="none" stroke="#2B5B84" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 315 110.6 L 323 106 L 315 101.4" fill="none" stroke="#2B5B84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 590.1 105.9 Q 608.5 106.2 627 106" fill="none" stroke="#2B5B84" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 619 110.6 L 627 106 L 619 101.4" fill="none" stroke="#2B5B84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 306.6 263.9 Q 325 264.1 343.5 264.1" fill="none" stroke="#246A5A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 335.5 268.6 L 343.5 264 L 335.5 259.4" fill="none" stroke="#246A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 594.6 263.9 Q 613 263.8 631.5 264" fill="none" stroke="#246A5A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 623.5 268.6 L 631.5 264 L 623.5 259.4" fill="none" stroke="#246A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 280.8 421.9 Q 299.5 422.5 318 422" fill="none" stroke="#9C6A0F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 310 426.6 L 318 422 L 310 417.4" fill="none" stroke="#9C6A0F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 595.9 422 Q 614.5 421.4 633 422" fill="none" stroke="#9C6A0F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 625 426.6 L 633 422 L 625 417.4" fill="none" stroke="#9C6A0F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 323.4 580.1 Q 342 580.3 360.5 580.1" fill="none" stroke="#5F4294" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 352.5 584.6 L 360.5 580 L 352.5 575.4" fill="none" stroke="#5F4294" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 619.4 579.9 Q 638 580.6 656.5 579.9" fill="none" stroke="#5F4294" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 648.5 584.6 L 656.5 580 L 648.5 575.4" fill="none" stroke="#5F4294" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 473 160.2 Q 472.9 171.5 472.9 183" fill="none" stroke="#2B5B84" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 467.5 173.5 L 473 183 L 478.5 173.5" fill="none" stroke="#2B5B84" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 472.9 318.2 Q 473.6 329.5 473 341" fill="none" stroke="#246A5A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 467.5 331.5 L 473 341 L 478.5 331.5" fill="none" stroke="#246A5A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 472.9 475.8 Q 473.2 487.5 473.1 499" fill="none" stroke="#9C6A0F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 467.5 489.5 L 473 499 L 478.5 489.5" fill="none" stroke="#9C6A0F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 473.1 634 Q 473.2 645.5 472.9 657" fill="none" stroke="#5F4294" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 467.5 647.5 L 473 657 L 478.5 647.5" fill="none" stroke="#5F4294" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="S01">
+  <rect x="89" y="76" width="198" height="68" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 95 72 Q 184 71.7 273 71.9 Q 282.9 72.1 282.8 82.1 Q 282.8 106 282.8 129.9 Q 282.8 139.9 273.1 139.8 Q 184 140.1 94.9 139.8 Q 85.1 140 85.3 129.9 Q 85 106 84.9 82 Q 85.1 71.9 95 72.3 Z" fill="#eef4fa" stroke="none" />
+  <rect x="95" y="75" width="178" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 95 72 Q 184 71.7 273 71.9 Q 282.9 72.1 282.8 82.1 Q 282.8 106 282.8 129.9 Q 282.8 139.9 273.1 139.8 Q 184 140.1 94.9 139.8 Q 85.1 140 85.3 129.9 Q 85 106 84.9 82 Q 85.1 71.9 95 72.3 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 94.7 71.6 Q 184 72.3 272.7 71.8 Q 282.9 71.8 283 82.2 Q 283.3 106 283 130.1 Q 282.7 140.1 272.8 139.9 Q 184 139.5 94.8 140.3 Q 84.9 140.3 84.8 129.8 Q 84.7 106 84.8 81.7 Q 85.2 72.3 94.7 72.4 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="184" y="101" text-anchor="middle" font-size="13">8.1 环境基建与模型接入</text>
+    <text class="sk-sub" x="184" y="120" text-anchor="middle" font-size="11.4">(智谱 BigModel API 原生封装)</text>
+  </g>
+  <g class="node" data-id="S02">
+  <rect x="331" y="76" width="260" height="68" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 337.2 72.1 Q 457 72.6 577 72.1 Q 587.1 72.1 586.9 82 Q 586.8 106 587 130.2 Q 586.8 140.1 577.1 140 Q 457 139.5 337 139.8 Q 326.9 140.1 326.7 130.1 Q 327.5 106 326.8 82 Q 326.8 71.7 337 71.7 Z" fill="#edf7f3" stroke="none" />
+  <rect x="337" y="75" width="240" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 337.2 72.1 Q 457 72.6 577 72.1 Q 587.1 72.1 586.9 82 Q 586.8 106 587 130.2 Q 586.8 140.1 577.1 140 Q 457 139.5 337 139.8 Q 326.9 140.1 326.7 130.1 Q 327.5 106 326.8 82 Q 326.8 71.7 337 71.7 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 337 72.2 Q 457 72.2 576.8 71.8 Q 587 72.1 586.9 81.9 Q 587.3 106 587.3 129.7 Q 587.2 140.2 577.3 140.4 Q 457 139.9 337.2 139.7 Q 327 140.1 327 130 Q 327.4 106 327.1 81.9 Q 327.2 72.3 337 72.1 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="457" y="101" text-anchor="middle" font-size="13">8.2 ReAct 思考范式</text>
+    <text class="sk-sub" x="457" y="120" text-anchor="middle" font-size="11.4">(Thought-Action-Observation 极简闭环)</text>
+  </g>
+  <g class="node" data-id="S03">
+  <rect x="635" y="76" width="230" height="68" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 641.2 71.7 Q 746 71.9 851 72.1 Q 861.2 72 860.8 82.2 Q 861.3 106 860.8 130.1 Q 860.8 140.2 851.1 139.9 Q 746 140.4 641 139.8 Q 631 140.1 631.1 129.9 Q 631.6 106 631.1 82.2 Q 630.8 72.2 640.9 71.9 Z" fill="#fff6e3" stroke="none" />
+  <rect x="641" y="75" width="210" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 641.2 71.7 Q 746 71.9 851 72.1 Q 861.2 72 860.8 82.2 Q 861.3 106 860.8 130.1 Q 860.8 140.2 851.1 139.9 Q 746 140.4 641 139.8 Q 631 140.1 631.1 129.9 Q 631.6 106 631.1 82.2 Q 630.8 72.2 640.9 71.9 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 641.1 71.9 Q 746 71.5 851 72.2 Q 861.1 72.2 861.3 81.8 Q 860.3 106 861.1 130 Q 861.3 140.1 851 139.9 Q 746 139.2 641 140 Q 631.2 139.7 630.9 130.1 Q 630.4 106 631.2 82.2 Q 631.2 72 641 72.2 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="746" y="101" text-anchor="middle" font-size="13">8.3 Plan &amp; Execute 规划范式</text>
+    <text class="sk-sub" x="746" y="120" text-anchor="middle" font-size="11.4">(TodoItem 状态机与结构化任务拆解)</text>
+  </g>
+  <g class="node" data-id="S04">
+  <rect x="76.5" y="234" width="231" height="68" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 82.3 229.7 Q 188 230 293.5 229.9 Q 303.3 230.1 303.4 240.1 Q 303.6 264 303.3 287.9 Q 303.4 297.9 293.7 297.8 Q 188 297.4 82.4 298 Q 72.6 297.9 72.7 287.8 Q 72.9 264 72.4 240.2 Q 72.3 230.2 82.5 229.9 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="82.5" y="233" width="211" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 82.3 229.7 Q 188 230 293.5 229.9 Q 303.3 230.1 303.4 240.1 Q 303.6 264 303.3 287.9 Q 303.4 297.9 293.7 297.8 Q 188 297.4 82.4 298 Q 72.6 297.9 72.7 287.8 Q 72.9 264 72.4 240.2 Q 72.3 230.2 82.5 229.9 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 82.3 230 Q 188 230.3 293.2 229.6 Q 303.2 229.9 303.8 240.1 Q 303.7 264 303.8 288.2 Q 303.6 297.8 293.7 297.9 Q 188 297.6 82.8 297.8 Q 72.6 298 72.3 288.3 Q 72.3 264 72.8 239.9 Q 72.2 229.9 82.8 230.1 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="188" y="259" text-anchor="middle" font-size="13">8.4 工具注册与分发机制</text>
+    <text class="sk-sub" x="188" y="278" text-anchor="middle" font-size="11.4">(@tool 装饰器与 JSON Schema 路由)</text>
+  </g>
+  <g class="node" data-id="S05">
+  <rect x="351.5" y="234" width="244" height="68" rx="10" ry="10" fill="#e0cecb" />
+  <path d="M 357.4 230.1 Q 469.5 229.6 581.5 230 Q 591.5 230.3 591.7 239.9 Q 591.3 264 591.6 288.1 Q 591.6 298.1 581.4 297.7 Q 469.5 297.8 357.7 297.8 Q 347.6 298 347.3 288.2 Q 347.9 264 347.5 240 Q 347.7 230.1 357.5 230.3 Z" fill="#fdeeeb" stroke="none" />
+  <rect x="357.5" y="233" width="224" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 357.4 230.1 Q 469.5 229.6 581.5 230 Q 591.5 230.3 591.7 239.9 Q 591.3 264 591.6 288.1 Q 591.6 298.1 581.4 297.7 Q 469.5 297.8 357.7 297.8 Q 347.6 298 347.3 288.2 Q 347.9 264 347.5 240 Q 347.7 230.1 357.5 230.3 Z" fill="none" stroke="#8f5046" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 357.5 230.1 Q 469.5 230.2 581.2 230.3 Q 591.4 230.2 591.6 239.9 Q 591.9 264 591.1 288.2 Q 591.4 298.1 581.8 298.1 Q 469.5 298.5 357.5 298 Q 347.6 298.1 347.2 288 Q 346.8 264 347.7 239.9 Q 347.7 229.9 357.5 229.9 Z" fill="none" stroke="#8f5046" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="469.5" y="259" text-anchor="middle" font-size="13">8.5 终端执行与代码编辑</text>
+    <text class="sk-sub" x="469.5" y="278" text-anchor="middle" font-size="11.4">(run_bash 与 str_replace 精准行替换)</text>
+  </g>
+  <g class="node" data-id="S06">
+  <rect x="639.5" y="234" width="238" height="68" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 645.3 230.2 Q 754.5 229.6 863.5 230.2 Q 873.4 230.1 873.4 240.2 Q 873.8 264 873.6 288.1 Q 873.4 297.8 863.7 298.2 Q 754.5 298.1 645.4 297.8 Q 635.6 297.8 635.3 287.9 Q 635.4 264 635.5 240.1 Q 635.4 230.2 645.7 229.8 Z" fill="#eef4fa" stroke="none" />
+  <rect x="645.5" y="233" width="218" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 645.3 230.2 Q 754.5 229.6 863.5 230.2 Q 873.4 230.1 873.4 240.2 Q 873.8 264 873.6 288.1 Q 873.4 297.8 863.7 298.2 Q 754.5 298.1 645.4 297.8 Q 635.6 297.8 635.3 287.9 Q 635.4 264 635.5 240.1 Q 635.4 230.2 645.7 229.8 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 645.4 229.8 Q 754.5 229.7 863.2 230.3 Q 873.3 229.8 873.4 239.8 Q 873.9 264 873.6 288 Q 873.4 298.2 863.8 298.1 Q 754.5 298 645.3 298.1 Q 635.8 297.9 635.4 288.2 Q 636 264 635.6 240.3 Q 635.2 230.1 645.4 229.6 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="754.5" y="259" text-anchor="middle" font-size="13">8.6 权限控制与人类在环</text>
+    <text class="sk-sub" x="754.5" y="278" text-anchor="middle" font-size="11.4">(危险指令拦截与 Human-in-the-Loop)</text>
+  </g>
+  <g class="node" data-id="S07">
+  <rect x="64" y="392" width="218" height="68" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 70 387.8 Q 169 387.4 267.9 388.1 Q 278.2 388 278.2 397.8 Q 277.7 422 277.7 446.1 Q 277.9 456.1 268 455.7 Q 169 456.3 69.8 456.2 Q 59.9 455.8 60.3 446 Q 59.7 422 60 398 Q 60.1 388 70.1 387.7 Z" fill="#edf7f3" stroke="none" />
+  <rect x="70" y="391" width="198" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 70 387.8 Q 169 387.4 267.9 388.1 Q 278.2 388 278.2 397.8 Q 277.7 422 277.7 446.1 Q 277.9 456.1 268 455.7 Q 169 456.3 69.8 456.2 Q 59.9 455.8 60.3 446 Q 59.7 422 60 398 Q 60.1 388 70.1 387.7 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 70.2 388.4 Q 169 388.2 267.9 388.2 Q 278.3 388.2 278.2 398.1 Q 278.1 422 278.1 446.3 Q 278.3 456.2 267.8 456.2 Q 169 456.7 70 456.1 Q 60.1 455.7 60 446.3 Q 59.9 422 59.6 397.8 Q 59.8 388.3 70 387.6 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="169" y="417" text-anchor="middle" font-size="13">8.7 Hooks 生命周期机制</text>
+    <text class="sk-sub" x="169" y="436" text-anchor="middle" font-size="11.4">(Pre/Post 钩子、敏感脱敏与审计)</text>
+  </g>
+  <g class="node" data-id="S08">
+  <rect x="326" y="392" width="271" height="68" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 331.8 387.9 Q 457.5 388 582.9 388.1 Q 593.1 387.9 593.2 397.8 Q 593.1 422 592.8 445.8 Q 593 456 582.9 455.8 Q 457.5 456 331.8 456.3 Q 322.2 456.2 321.8 445.8 Q 322 422 322.2 397.9 Q 322 388 332 388.3 Z" fill="#fff6e3" stroke="none" />
+  <rect x="332" y="391" width="251" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 331.8 387.9 Q 457.5 388 582.9 388.1 Q 593.1 387.9 593.2 397.8 Q 593.1 422 592.8 445.8 Q 593 456 582.9 455.8 Q 457.5 456 331.8 456.3 Q 322.2 456.2 321.8 445.8 Q 322 422 322.2 397.9 Q 322 388 332 388.3 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 331.8 387.7 Q 457.5 388.6 582.8 387.9 Q 593.3 388 593.1 398.3 Q 593 422 593.1 445.7 Q 593 455.9 583 456.3 Q 457.5 455.7 331.8 456.1 Q 322 455.7 322 445.7 Q 321.4 422 322.4 398.1 Q 322.1 387.8 331.9 388.1 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="457.5" y="417" text-anchor="middle" font-size="13">8.8 上下文工程与压缩</text>
+    <text class="sk-sub" x="457.5" y="436" text-anchor="middle" font-size="11.4">(0ms 滑动截断与工具裁剪 vs /compact 摘要)</text>
+  </g>
+  <g class="node" data-id="S09">
+  <rect x="641" y="392" width="249" height="68" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 647 388.1 Q 761.5 387.5 875.9 387.8 Q 886 387.7 885.8 397.9 Q 886 422 886 445.9 Q 886.1 456 876.2 456 Q 761.5 456.6 647.2 456.2 Q 636.9 455.8 636.8 446 Q 637.1 422 637.1 398.2 Q 637 388.1 646.8 388 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="647" y="391" width="229" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 647 388.1 Q 761.5 387.5 875.9 387.8 Q 886 387.7 885.8 397.9 Q 886 422 886 445.9 Q 886.1 456 876.2 456 Q 761.5 456.6 647.2 456.2 Q 636.9 455.8 636.8 446 Q 637.1 422 637.1 398.2 Q 637 388.1 646.8 388 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 647.3 387.7 Q 761.5 388.8 876 388.3 Q 885.7 387.8 885.8 397.9 Q 885.5 422 886.1 445.7 Q 885.7 456 875.7 455.9 Q 761.5 455.7 647 455.7 Q 637 456.1 637.3 446.2 Q 637.1 422 636.7 398.3 Q 636.9 388 647.3 388.3 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="761.5" y="417" text-anchor="middle" font-size="13">8.9 记忆系统与技能挂载</text>
+    <text class="sk-sub" x="761.5" y="436" text-anchor="middle" font-size="11.4">(持久化 Memory 与 SKILL.md 动态挂载)</text>
+  </g>
+  <g class="node" data-id="S10">
+  <rect x="68.5" y="550" width="256" height="68" rx="10" ry="10" fill="#e0cecb" />
+  <path d="M 74.7 545.7 Q 192.5 546.6 310.4 546.2 Q 320.5 545.9 320.6 556.2 Q 321.1 580 320.7 603.8 Q 320.7 614.2 310.6 614.3 Q 192.5 614.5 74.4 614.1 Q 64.4 613.8 64.8 604.1 Q 64.1 580 64.2 556.1 Q 64.5 545.7 74.6 546 Z" fill="#fdeeeb" stroke="none" />
+  <rect x="74.5" y="549" width="236" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74.7 545.7 Q 192.5 546.6 310.4 546.2 Q 320.5 545.9 320.6 556.2 Q 321.1 580 320.7 603.8 Q 320.7 614.2 310.6 614.3 Q 192.5 614.5 74.4 614.1 Q 64.4 613.8 64.8 604.1 Q 64.1 580 64.2 556.1 Q 64.5 545.7 74.6 546 Z" fill="none" stroke="#8f5046" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.5 546.1 Q 192.5 546.1 310.2 546.3 Q 320.4 546 320.3 556.2 Q 320 580 320.4 604.2 Q 320.4 614.1 310.2 614.1 Q 192.5 613.8 74.6 613.7 Q 64.8 613.9 64.7 603.9 Q 64.1 580 64.7 555.8 Q 64.7 546 74.6 546.3 Z" fill="none" stroke="#8f5046" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="192.5" y="575" text-anchor="middle" font-size="13">8.10 Subagents 子代理协作</text>
+    <text class="sk-sub" x="192.5" y="594" text-anchor="middle" font-size="11.4">(上下文隔离、任务派发与 DeepResearch)</text>
+  </g>
+  <g class="node" data-id="S11">
+  <rect x="368.5" y="550" width="252" height="68" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 374.4 546 Q 490.5 546.3 606.4 546 Q 616.6 545.9 616.7 556.1 Q 615.9 580 616.2 603.7 Q 616.7 613.7 606.3 614 Q 490.5 614.1 374.4 614.1 Q 364.7 614.2 364.6 603.8 Q 364.5 580 364.7 555.8 Q 364.4 546.2 374.3 546.3 Z" fill="#eef4fa" stroke="none" />
+  <rect x="374.5" y="549" width="232" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 374.4 546 Q 490.5 546.3 606.4 546 Q 616.6 545.9 616.7 556.1 Q 615.9 580 616.2 603.7 Q 616.7 613.7 606.3 614 Q 490.5 614.1 374.4 614.1 Q 364.7 614.2 364.6 603.8 Q 364.5 580 364.7 555.8 Q 364.4 546.2 374.3 546.3 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 374.8 545.6 Q 490.5 546.1 606.8 545.9 Q 616.2 546 616.8 555.7 Q 616.2 580 616.8 603.9 Q 616.7 613.9 606.5 613.8 Q 490.5 613.9 374.6 614 Q 364.3 613.7 364.1 604.2 Q 364.8 580 364.8 555.9 Q 364.8 545.7 374.7 546.3 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="490.5" y="575" text-anchor="middle" font-size="13">8.11 会话持久化与多分支</text>
+    <text class="sk-sub" x="490.5" y="594" text-anchor="middle" font-size="11.4">(存档读档、fork 分叉与 Markdown 导出)</text>
+  </g>
+  <g class="node" data-id="S12">
+  <rect x="664.5" y="550" width="221" height="68" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 670.5 546.2 Q 771 546.6 871.6 546 Q 881.5 546.1 881.7 556.2 Q 881.9 580 881.6 604 Q 881.3 613.9 871.4 614 Q 771 613.9 670.5 614 Q 660.3 614.1 660.3 604.2 Q 660.4 580 660.8 555.9 Q 660.5 546.1 670.7 546 Z" fill="#edf7f3" stroke="none" />
+  <rect x="670.5" y="549" width="201" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 670.5 546.2 Q 771 546.6 871.6 546 Q 881.5 546.1 881.7 556.2 Q 881.9 580 881.6 604 Q 881.3 613.9 871.4 614 Q 771 613.9 670.5 614 Q 660.3 614.1 660.3 604.2 Q 660.4 580 660.8 555.9 Q 660.5 546.1 670.7 546 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 670.6 546.2 Q 771 546.7 871.8 545.8 Q 881.4 546 881.8 556 Q 881.1 580 881.3 603.9 Q 881.4 614.2 871.3 614.3 Q 771 613.5 670.2 614.4 Q 660.5 614.2 660.3 604.2 Q 660.6 580 660.5 556.2 Q 660.4 545.9 670.5 546.4 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="771" y="575" text-anchor="middle" font-size="13">8.12 可观测性与性能评估</text>
+    <text class="sk-sub" x="771" y="594" text-anchor="middle" font-size="11.4">(事件总线、Token 账单与评估套件)</text>
+  </g>
+  <g class="node" data-id="S13">
+  <rect x="338.5" y="708" width="277" height="68" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 344.7 704.2 Q 473 703.9 601.6 704.3 Q 611.5 704 611.4 714.1 Q 612.1 738 611.4 761.8 Q 611.3 772.1 601.5 771.7 Q 473 771.8 344.8 772.1 Q 334.7 772.1 334.4 762.2 Q 334.7 738 334.7 714.1 Q 334.5 703.9 344.5 703.9 Z" fill="#fff6e3" stroke="none" />
+  <rect x="344.5" y="707" width="257" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 344.7 704.2 Q 473 703.9 601.6 704.3 Q 611.5 704 611.4 714.1 Q 612.1 738 611.4 761.8 Q 611.3 772.1 601.5 771.7 Q 473 771.8 344.8 772.1 Q 334.7 772.1 334.4 762.2 Q 334.7 738 334.7 714.1 Q 334.5 703.9 344.5 703.9 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 344.6 703.9 Q 473 703.2 601.8 704.1 Q 611.8 704.2 611.4 713.7 Q 612.1 738 611.9 762 Q 611.6 772.3 601.6 772.4 Q 473 771.4 344.7 771.8 Q 334.6 772.1 334.3 761.7 Q 334 738 334.4 714.1 Q 334.6 704.3 344.5 704.4 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="473" y="733" text-anchor="middle" font-size="13">8.13 综合实战：打造个人 Mini-Agent</text>
+    <text class="sk-sub" x="473" y="752" text-anchor="middle" font-size="11.4">(联网搜索 + 深度思考 + 全机制整合)</text>
+  </g>
 </svg>

@@ -1,81 +1,114 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 949.4629999999999 436.5" width="949.4629999999999" height="436.5" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Build" data-label="① 建图阶段 (codegraph build)">
-  <rect x="40" y="40" width="535.2919999999999" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="40" width="535.2919999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">① 建图阶段 (codegraph build)</text>
-</g>
-<g class="subgraph" data-id="Serve" data-label="② 服务阶段 (codegraph serve --mcp)">
-  <rect x="363.7969999999999" y="180.35" width="545.6659999999999" height="154.56" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="363.7969999999999" y="180.35" width="545.6659999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="375.7969999999999" y="194.35" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">② 服务阶段 (codegraph serve --mcp)</text>
-</g>
-<g class="subgraph" data-id="Query" data-label="③ 查询阶段 (零扫描)">
-  <rect x="40" y="177.8" width="271.7969999999999" height="218.70000000000002" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="177.8" width="271.7969999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="191.8" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">③ 查询阶段 (零扫描)</text>
-</g>
-<polyline class="edge" data-from="Q1" data-to="AGENT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="307.6529999999999,240.25 675.9029999999999,240.25 675.9029999999999,292.01 695.9029999999999,292.01" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Q2" data-to="AGENT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="292.83299999999997,301.15000000000003 675.9029999999999,301.15000000000003 675.9029999999999,292.01 695.9029999999999,292.01" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Q3" data-to="AGENT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="283.941,362.05 675.9029999999999,362.05 675.9029999999999,292.01 695.9029999999999,292.01" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="TS" data-to="KG" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="294.31499999999994,110.9 322.45899999999995,110.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="MCP" data-to="AGENT" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="655.9029999999999,251.25 675.9029999999999,251.25 675.9029999999999,292.01 695.9029999999999,292.01" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="TS" data-label="Tree-sitter 语法解析器
-(把代码拆成抽象语法树 AST)" data-shape="rectangle">
-  <rect x="67.85599999999998" y="84" width="226.45899999999997" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="181.08549999999997" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="181.08549999999997" dy="-3.9000000000000012">Tree-sitter 语法解析器</tspan><tspan x="181.08549999999997" dy="16.900000000000002">(把代码拆成抽象语法树 AST)</tspan></text>
-</g>
-<g class="node" data-id="KG" data-label="知识图谱数据库
-(符号 / 函数 / 调用关系 / 依赖边)" data-shape="rectangle">
-  <rect x="322.45899999999995" y="84" width="236.833" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="440.87549999999993" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="440.87549999999993" dy="-3.9000000000000012">知识图谱数据库</tspan><tspan x="440.87549999999993" dy="16.900000000000002">(符号 / 函数 / 调用关系 / 依赖边)</tspan></text>
-</g>
-<g class="node" data-id="MCP" data-label="本地 MCP Server
-(暴露 codegraph_explore 等查询工具)" data-shape="rectangle">
-  <rect x="379.7969999999999" y="224.35" width="276.106" height="53.800000000000004" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="517.8499999999999" y="251.25" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="517.8499999999999" dy="-3.9000000000000012">本地 MCP Server</tspan><tspan x="517.8499999999999" dy="16.900000000000002">(暴露 codegraph_explore 等查询工具)</tspan></text>
-</g>
-<g class="node" data-id="AGENT" data-label="Trae Agent
-(按需调用图谱查询工具)" data-shape="rectangle">
-  <rect x="695.9029999999999" y="265.11" width="197.55999999999997" height="53.800000000000004" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="794.6829999999999" y="292.01" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="794.6829999999999" dy="-3.9000000000000012">Trae Agent</tspan><tspan x="794.6829999999999" dy="16.900000000000002">(按需调用图谱查询工具)</tspan></text>
-</g>
-<g class="node" data-id="Q1" data-label="codegraph_explore: 多符号探索" data-shape="rectangle">
-  <rect x="67.85599999999998" y="221.8" width="239.79699999999994" height="36.900000000000006" rx="0" ry="0" fill="#FCE9E6" stroke="#B65C4A" stroke-width="0.75" />
-  <text x="187.75449999999995" y="240.25" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">codegraph_explore: 多符号探索</text>
-</g>
-<g class="node" data-id="Q2" data-label="codegraph_trace: 调用链追踪" data-shape="rectangle">
-  <rect x="67.85599999999998" y="282.70000000000005" width="224.97699999999998" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="180.34449999999998" y="301.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">codegraph_trace: 调用链追踪</text>
-</g>
-<g class="node" data-id="Q3" data-label="codegraph_impact: 影响分析" data-shape="rectangle">
-  <rect x="67.85599999999998" y="343.6" width="216.08499999999998" height="36.900000000000006" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="175.89849999999996" y="362.05" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">codegraph_impact: 影响分析</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 699 615" width="699" height="615" role="img" aria-label="02-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="699" height="615" fill="#FCF9F2" />
+  <rect width="699" height="615" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="683" height="599" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Build">
+  <path d="M 55.8 52 Q 346.5 51.4 637.2 51.8 Q 651.3 52.1 650.6 66 Q 650.4 112 651 157.7 Q 651 171.9 637.1 171.7 Q 346.5 171.7 56.2 171.7 Q 42.2 171.7 41.9 157.9 Q 41.3 112 41.8 66.2 Q 42.3 52 56 51.9 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 55.8 52 Q 346.5 51.4 637.2 51.8 Q 651.3 52.1 650.6 66 Q 650.4 112 651 157.7 Q 651 171.9 637.1 171.7 Q 346.5 171.7 56.2 171.7 Q 42.2 171.7 41.9 157.9 Q 41.3 112 41.8 66.2 Q 42.3 52 56 51.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="Serve">
+  <path d="M 56.1 173.7 Q 320.5 174.4 584.9 174.2 Q 598.8 173.9 598.7 188 Q 599.3 234 599.3 279.9 Q 599 294.3 584.8 293.9 Q 320.5 294.6 56 294.3 Q 41.8 293.9 41.9 280.2 Q 42.6 234 42.2 188.3 Q 42.3 173.8 56 174 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 56.1 173.7 Q 320.5 174.4 584.9 174.2 Q 598.8 173.9 598.7 188 Q 599.3 234 599.3 279.9 Q 599 294.3 584.8 293.9 Q 320.5 294.6 56 294.3 Q 41.8 293.9 41.9 280.2 Q 42.6 234 42.2 188.3 Q 42.3 173.8 56 174 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="Query">
+  <path d="M 55.9 295.9 Q 186 296.2 316.1 296.1 Q 330.1 296.3 329.7 309.7 Q 330.1 431.5 329.8 552.8 Q 330.3 567.1 315.8 567.1 Q 186 567.6 55.8 566.7 Q 41.7 566.9 41.6 552.9 Q 42.6 431.5 41.7 309.8 Q 42.2 296 56.3 295.7 Z" fill="#fdf6e3" stroke="none" />
+  <path d="M 55.9 295.9 Q 186 296.2 316.1 296.1 Q 330.1 296.3 329.7 309.7 Q 330.1 431.5 329.8 552.8 Q 330.3 567.1 315.8 567.1 Q 186 567.6 55.8 566.7 Q 41.7 566.9 41.6 552.9 Q 42.6 431.5 41.7 309.8 Q 42.2 296 56.3 295.7 Z" fill="none" stroke="#9C6A0F" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 261 119 Q 335.7 118.8 410 119" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 401.5 123.9 L 410 119 L 401.5 114.1" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 307 241 Q 358.2 241.1 410 241" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 401.5 245.9 L 410 241 L 401.5 236.1" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 310 353.5 Q 329.6 353.2 349 353.5 Q 361 353.5 361 341.5 Q 360.8 303.5 361 253 Q 361 241 373 241 Q 385.7 241.1 410 241" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 401.5 245.9 L 410 241 L 401.5 236.1" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 298 438.5 Q 320.6 438.1 343 438.5 Q 355 438.5 355 426.5 Q 354.7 346.1 355 253 Q 355 241 367 241 Q 382.6 240.7 410 241" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 401.5 245.9 L 410 241 L 401.5 236.1" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 289 523.5 Q 313.6 523.4 338.5 523.5 Q 350.5 523.5 350.5 511.5 Q 350.7 388.3 350.5 253 Q 350.5 241 362.5 241 Q 380.6 241 410 241" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 401.5 245.9 L 410 241 L 401.5 236.1" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="TS" data-shape="rectangle">
+  <rect x="68" y="90" width="195" height="66" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 73.8 86.2 Q 161.5 85.5 248.8 85.8 Q 259.1 85.9 258.9 96.3 Q 259.1 119 259 142.2 Q 259.1 152.2 249 151.9 Q 161.5 152 73.9 151.8 Q 63.9 151.8 64.2 141.8 Q 63.7 119 63.8 96.3 Q 63.9 86.2 73.8 86.3 Z" fill="#eef4fa" stroke="none" />
+  <rect x="74" y="89" width="175" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.8 86.2 Q 161.5 85.5 248.8 85.8 Q 259.1 85.9 258.9 96.3 Q 259.1 119 259 142.2 Q 259.1 152.2 249 151.9 Q 161.5 152 73.9 151.8 Q 63.9 151.8 64.2 141.8 Q 63.7 119 63.8 96.3 Q 63.9 86.2 73.8 86.3 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.3 86.1 Q 161.5 86.6 248.9 85.9 Q 259 86.1 258.8 95.9 Q 259 119 258.9 142 Q 259 152.2 249 152.1 Q 161.5 151.8 74.1 152.2 Q 64.3 151.9 64.1 141.9 Q 63.8 119 63.7 96.1 Q 63.8 85.9 73.8 86.1 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="161.5" y="114" text-anchor="middle" font-size="13">Tree-sitter 语法解析器</text>
+    <text class="sk-sub" x="161.5" y="133" text-anchor="middle" font-size="11.4">(把代码拆成抽象语法树 AST)</text>
+  </g>
+  <g class="node" data-id="KG" data-shape="rectangle">
+  <rect x="418" y="90" width="215" height="66" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 423.9 86.2 Q 521.5 85.4 619.2 86 Q 629.1 85.9 629.2 95.9 Q 629.4 119 629.1 142.2 Q 629.2 152 618.9 151.7 Q 521.5 151.6 423.8 151.8 Q 414 152.1 413.8 142.2 Q 414.4 119 414.3 96 Q 414.1 86 424.2 85.8 Z" fill="#edf7f3" stroke="none" />
+  <rect x="424" y="89" width="195" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 423.9 86.2 Q 521.5 85.4 619.2 86 Q 629.1 85.9 629.2 95.9 Q 629.4 119 629.1 142.2 Q 629.2 152 618.9 151.7 Q 521.5 151.6 423.8 151.8 Q 414 152.1 413.8 142.2 Q 414.4 119 414.3 96 Q 414.1 86 424.2 85.8 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 424 85.8 Q 521.5 86.1 618.9 85.7 Q 628.9 85.9 629.1 95.8 Q 629.2 119 628.9 142.3 Q 628.8 151.7 619.1 152 Q 521.5 152.4 423.9 151.8 Q 414.2 152.1 414.1 141.8 Q 413.5 119 414.4 96.3 Q 414.1 86 424.1 86.1 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="521.5" y="114" text-anchor="middle" font-size="13">知识图谱数据库</text>
+    <text class="sk-sub" x="521.5" y="133" text-anchor="middle" font-size="11.4">(符号 / 函数 / 调用关系 / 依赖边)</text>
+  </g>
+  <g class="node" data-id="MCP" data-shape="rectangle">
+  <rect x="68" y="212" width="241" height="66" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 74.1 208.2 Q 184.5 207.9 294.8 207.7 Q 305.1 207.9 304.9 218.2 Q 305 241 304.7 264.1 Q 305.2 273.9 295.2 274.1 Q 184.5 274 74.2 274.2 Q 63.9 274 63.9 263.8 Q 64.2 241 63.9 218.2 Q 64.1 207.8 74.1 208.2 Z" fill="#fff6e3" stroke="none" />
+  <rect x="74" y="211" width="221" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74.1 208.2 Q 184.5 207.9 294.8 207.7 Q 305.1 207.9 304.9 218.2 Q 305 241 304.7 264.1 Q 305.2 273.9 295.2 274.1 Q 184.5 274 74.2 274.2 Q 63.9 274 63.9 263.8 Q 64.2 241 63.9 218.2 Q 64.1 207.8 74.1 208.2 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.9 207.7 Q 184.5 207.3 294.8 208.1 Q 305 208 305.2 218 Q 305.6 241 305 264 Q 305 273.8 295.1 274.3 Q 184.5 274.4 74 274.2 Q 64.1 274.3 64.3 263.8 Q 63.3 241 64.4 217.7 Q 64 208.2 73.7 207.9 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="184.5" y="236" text-anchor="middle" font-size="13">本地 MCP Server</text>
+    <text class="sk-sub" x="184.5" y="255" text-anchor="middle" font-size="11.4">(暴露 codegraph_explore 等查询工具)</text>
+  </g>
+  <g class="node" data-id="AGENT" data-shape="rectangle">
+  <rect x="418" y="212" width="163" height="66" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 423.9 207.9 Q 495.5 208.5 567 207.8 Q 577.1 207.8 576.9 218.2 Q 576.9 241 577 264.1 Q 577 274.3 567 273.7 Q 495.5 274.4 424.2 274.3 Q 414.3 274 413.7 264.1 Q 414.4 241 414.1 217.8 Q 414.1 207.9 424.2 208 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="424" y="211" width="143" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 423.9 207.9 Q 495.5 208.5 567 207.8 Q 577.1 207.8 576.9 218.2 Q 576.9 241 577 264.1 Q 577 274.3 567 273.7 Q 495.5 274.4 424.2 274.3 Q 414.3 274 413.7 264.1 Q 414.4 241 414.1 217.8 Q 414.1 207.9 424.2 208 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 424.2 208.1 Q 495.5 208.6 567.3 208.2 Q 576.9 208.2 577.1 217.7 Q 577.2 241 576.7 264.3 Q 576.7 273.9 567 274 Q 495.5 274.3 424 273.8 Q 414.2 273.9 414.1 263.8 Q 414.2 241 414 217.7 Q 414 208.2 424.1 207.8 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="495.5" y="236" text-anchor="middle" font-size="13">Trae Agent</text>
+    <text class="sk-sub" x="495.5" y="255" text-anchor="middle" font-size="11.4">(按需调用图谱查询工具)</text>
+  </g>
+  <g class="node" data-id="Q1" data-shape="rectangle">
+  <rect x="68" y="334" width="244" height="47" rx="10" ry="10" fill="#e0cecb" />
+  <path d="M 74.1 329.7 Q 186 330.1 298 330 Q 307.9 330.2 308.2 339.9 Q 308.1 353.5 307.9 367 Q 308.1 376.8 298 377.2 Q 186 377.2 74.1 377 Q 64 377.2 63.9 367.1 Q 64.5 353.5 64 339.8 Q 63.9 330 73.8 330 Z" fill="#fdeeeb" stroke="none" />
+  <rect x="74" y="333" width="224" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74.1 329.7 Q 186 330.1 298 330 Q 307.9 330.2 308.2 339.9 Q 308.1 353.5 307.9 367 Q 308.1 376.8 298 377.2 Q 186 377.2 74.1 377 Q 64 377.2 63.9 367.1 Q 64.5 353.5 64 339.8 Q 63.9 330 73.8 330 Z" fill="none" stroke="#8f5046" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.9 329.8 Q 186 330.4 297.7 330.1 Q 308.3 330.2 308.3 339.8 Q 307.5 353.5 308.4 366.9 Q 308.3 377.2 298.1 377.3 Q 186 377.1 73.8 376.7 Q 63.8 377.2 63.8 366.8 Q 63.3 353.5 63.8 340 Q 64.1 330.3 74.2 329.9 Z" fill="none" stroke="#8f5046" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="186" y="358" text-anchor="middle" font-size="13">codegraph_explore: 多符号探索</text>
+  </g>
+  <g class="node" data-id="Q2" data-shape="rectangle">
+  <rect x="68" y="419" width="232" height="47" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 73.8 414.8 Q 180 414.5 285.9 414.7 Q 296.1 415.1 295.8 424.7 Q 295.8 438.5 296.2 452.3 Q 296 461.9 285.9 462 Q 180 462.5 74.1 462.1 Q 63.8 462.2 63.9 451.8 Q 64 438.5 64.1 424.8 Q 64.2 415.1 74.1 414.8 Z" fill="#eef4fa" stroke="none" />
+  <rect x="74" y="418" width="212" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.8 414.8 Q 180 414.5 285.9 414.7 Q 296.1 415.1 295.8 424.7 Q 295.8 438.5 296.2 452.3 Q 296 461.9 285.9 462 Q 180 462.5 74.1 462.1 Q 63.8 462.2 63.9 451.8 Q 64 438.5 64.1 424.8 Q 64.2 415.1 74.1 414.8 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74 415.2 Q 180 414.6 285.8 415.4 Q 295.7 414.9 296.4 425.1 Q 296.1 438.5 296 451.9 Q 296 461.7 286.3 461.7 Q 180 461.9 74.2 461.8 Q 64.3 461.7 63.9 451.8 Q 63.9 438.5 64.4 425.2 Q 63.7 414.8 74 415.4 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="180" y="443" text-anchor="middle" font-size="13">codegraph_trace: 调用链追踪</text>
+  </g>
+  <g class="node" data-id="Q3" data-shape="rectangle">
+  <rect x="68" y="504" width="223" height="47" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 73.9 500.1 Q 175.5 499.5 276.7 500.3 Q 287.2 499.7 286.9 510.1 Q 287 523.5 286.9 536.9 Q 287 547.3 277 546.9 Q 175.5 546.6 74.2 546.7 Q 64.3 546.9 64.1 536.7 Q 63.6 523.5 64.3 510 Q 63.8 500.2 73.8 500 Z" fill="#edf7f3" stroke="none" />
+  <rect x="74" y="503" width="203" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.9 500.1 Q 175.5 499.5 276.7 500.3 Q 287.2 499.7 286.9 510.1 Q 287 523.5 286.9 536.9 Q 287 547.3 277 546.9 Q 175.5 546.6 74.2 546.7 Q 64.3 546.9 64.1 536.7 Q 63.6 523.5 64.3 510 Q 63.8 500.2 73.8 500 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74 500 Q 175.5 500.5 276.8 500 Q 287 499.9 287.3 510 Q 286.6 523.5 286.7 536.8 Q 287 547 276.9 546.9 Q 175.5 547.4 73.7 547.1 Q 63.7 547.3 63.8 536.7 Q 63.4 523.5 63.9 510.1 Q 64 500.3 74 499.9 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="175.5" y="528" text-anchor="middle" font-size="13">codegraph_impact: 影响分析</text>
+  </g>
+  <g class="subgraph-tape" data-id="Build">
+    <rect x="60" y="41" width="210.4" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="210.4" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="163.2" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">① 建图阶段 (codegraph build)</text>
+  </g>
+  <g class="subgraph-tape" data-id="Serve">
+    <rect x="60" y="163" width="257.7" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="58" y="161" width="257.7" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="186.9" y="177.8" text-anchor="middle" font-size="12.4" fill="#246A5A">② 服务阶段 (codegraph serve --mcp)</text>
+  </g>
+  <g class="subgraph-tape" data-id="Query">
+    <rect x="60" y="285" width="148.9" height="25" rx="7" fill="#F2DC9B" opacity="0.65" />
+    <rect x="58" y="283" width="148.9" height="25" rx="7" fill="#FCE9B1" stroke="#9C6A0F" stroke-width="1.4" />
+    <text class="sk-title" x="132.4" y="299.8" text-anchor="middle" font-size="12.4" fill="#9C6A0F">③ 查询阶段 (零扫描)</text>
+  </g>
 </svg>

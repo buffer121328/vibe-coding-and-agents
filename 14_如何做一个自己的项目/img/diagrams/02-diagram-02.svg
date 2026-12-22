@@ -1,74 +1,92 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 612.78 721.9" width="612.78" height="721.9" style="--bg:#eff1f5;--fg:#4c4f69;--line:#9ca0b0;--accent:#8839ef;--muted:#9ca0b0;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="UserIntent" data-label="用户输入模糊大白话">
-  <rect x="36" y="36" width="540.78" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="36" y="36" width="540.78" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="48" y="50" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">用户输入模糊大白话</text>
-</g>
-<g class="subgraph" data-id="AgentPipeline" data-label="AI 导购智能体流水线">
-  <rect x="70.45650000000003" y="178.9" width="471.8669999999999" height="364.1" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="70.45650000000003" y="178.9" width="471.8669999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="82.45650000000003" y="192.9" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">AI 导购智能体流水线</text>
-</g>
-<g class="subgraph" data-id="FrontendUI" data-label="前端渲染">
-  <rect x="106.39500000000001" y="589" width="399.98999999999995" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="106.39500000000001" y="589" width="399.98999999999995" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="118.39500000000001" y="603" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">前端渲染</text>
-</g>
-<polyline class="edge" data-from="UserIntent" data-to="AgentPipeline" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="306.39,132.9 306.39,178.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="AgentPipeline" data-to="FrontendUI" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="306.39,543 306.39,589" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="P1" data-to="P2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="306.39,327.4 306.39,373.4" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="P2" data-to="P3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="306.39,427.20000000000005 306.39,473.20000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="U1" data-label="'想给我 60 岁爱钓鱼的爸爸买个 500 元以内的生日礼物，要结实耐用的！'" data-shape="rectangle">
-  <rect x="52" y="80" width="508.78" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="306.39" y="98.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&#39;想给我 60 岁爱钓鱼的爸爸买个 500 元以内的生日礼物，要结实耐用的！&#39;</text>
-</g>
-<g class="node" data-id="P1" data-label="1. 槽位提取
-对象: 父亲(60岁)
-爱好: 钓鱼
-预算: &lt;=500
-偏好: 耐用" data-shape="rectangle">
-  <rect x="234.6565" y="222.9" width="143.46699999999998" height="104.50000000000001" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="306.39" y="275.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="306.39" dy="-29.250000000000004">1. 槽位提取</tspan><tspan x="306.39" dy="16.900000000000002">对象: 父亲(60岁)</tspan><tspan x="306.39" dy="16.900000000000002">爱好: 钓鱼</tspan><tspan x="306.39" dy="16.900000000000002">预算: &lt;=500</tspan><tspan x="306.39" dy="16.900000000000002">偏好: 耐用</tspan></text>
-</g>
-<g class="node" data-id="P2" data-label="2. 结构化 SQL 检索
-SELECT * FROM goods WHERE category='fishing' AND price&lt;=500" data-shape="rectangle">
-  <rect x="86.45650000000003" y="373.4" width="439.8669999999999" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="306.39" y="400.29999999999995" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="306.39" dy="-3.9000000000000012">2. 结构化 SQL 检索</tspan><tspan x="306.39" dy="16.900000000000002">SELECT * FROM goods WHERE category=&#39;fishing&#39; AND price&lt;=500</tspan></text>
-</g>
-<g class="node" data-id="P3" data-label="3. 组合礼盒包装
-推荐高碳素鱼竿+防滑钓鱼手套套装+定制贺卡话术" data-shape="rectangle">
-  <rect x="122.39500000000001" y="473.20000000000005" width="367.98999999999995" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="306.39" y="500.1" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="306.39" dy="-3.9000000000000012">3. 组合礼盒包装</tspan><tspan x="306.39" dy="16.900000000000002">推荐高碳素鱼竿+防滑钓鱼手套套装+定制贺卡话术</tspan></text>
-</g>
-<g class="node" data-id="F1" data-label="直接以富文本商品卡片形式展示，一键加入购物车" data-shape="rectangle">
-  <rect x="122.39500000000001" y="633" width="367.98999999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="306.39" y="651.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">直接以富文本商品卡片形式展示，一键加入购物车</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1085 527" width="1085" height="527" role="img" aria-label="02-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="1085" height="527" fill="#FCF9F2" />
+  <rect width="1085" height="527" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="1069" height="511" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="UserIntent">
+  <path d="M 50 37.9 Q 542.5 37.9 1034.9 37.8 Q 1049.2 38 1048.7 52.2 Q 1049.7 88.5 1049.2 124.9 Q 1049.3 138.9 1035 139.2 Q 542.5 139 50.2 139.2 Q 36.3 139.1 35.8 124.8 Q 36.6 88.5 36.3 52.2 Q 35.9 37.7 49.9 38.2 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 50 37.9 Q 542.5 37.9 1034.9 37.8 Q 1049.2 38 1048.7 52.2 Q 1049.7 88.5 1049.2 124.9 Q 1049.3 138.9 1035 139.2 Q 542.5 139 50.2 139.2 Q 36.3 139.1 35.8 124.8 Q 36.6 88.5 36.3 52.2 Q 35.9 37.7 49.9 38.2 Z" fill="none" stroke="#5d7b99" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="27" width="155.8" height="26" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="54" y="25" width="155.8" height="26" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="131.9" y="42.2" text-anchor="middle" font-size="12.6" fill="#2B5B84">用户输入模糊大白话</text>
+  </g>
+  <g class="subgraph" data-id="AgentPipeline">
+  <path d="M 50.2 176.9 Q 542.5 176.7 1034.9 176.6 Q 1048.8 177.1 1049.1 191 Q 1048.4 265.5 1049.2 340.2 Q 1049.1 354.1 1035.2 354.3 Q 542.5 353.4 50.2 354.2 Q 36.1 354 35.9 339.8 Q 35.4 265.5 36.1 191 Q 36.3 176.8 49.8 176.8 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 50.2 176.9 Q 542.5 176.7 1034.9 176.6 Q 1048.8 177.1 1049.1 191 Q 1048.4 265.5 1049.2 340.2 Q 1049.1 354.1 1035.2 354.3 Q 542.5 353.4 50.2 354.2 Q 36.1 354 35.9 339.8 Q 35.4 265.5 36.1 191 Q 36.3 176.8 49.8 176.8 Z" fill="none" stroke="#598482" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="166" width="164.3" height="26" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="54" y="164" width="164.3" height="26" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="136.2" y="181.2" text-anchor="middle" font-size="12.6" fill="#246A5A">AI 导购智能体流水线</text>
+  </g>
+  <g class="subgraph" data-id="FrontendUI">
+  <path d="M 50.2 392.1 Q 542.5 392.2 1035 392 Q 1048.8 391.8 1049.3 405.7 Q 1048.9 442.5 1048.9 478.7 Q 1049.1 493 1034.9 493.2 Q 542.5 493.4 50.2 493.2 Q 36 492.9 35.7 478.7 Q 36.1 442.5 35.8 406.1 Q 36.2 392 50.2 392.2 Z" fill="#fdf6e3" stroke="none" />
+  <path d="M 50.2 392.1 Q 542.5 392.2 1035 392 Q 1048.8 391.8 1049.3 405.7 Q 1048.9 442.5 1048.9 478.7 Q 1049.1 493 1034.9 493.2 Q 542.5 493.4 50.2 493.2 Q 36 492.9 35.7 478.7 Q 36.1 442.5 35.8 406.1 Q 36.2 392 50.2 392.2 Z" fill="none" stroke="#9b8458" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="381" width="85.9" height="26" rx="7" fill="#F2DC9B" opacity="0.65" />
+    <rect x="54" y="379" width="85.9" height="26" rx="7" fill="#FCE9B1" stroke="#9C6A0F" stroke-width="1.4" />
+    <text class="sk-title" x="97" y="396.2" text-anchor="middle" font-size="12.6" fill="#9C6A0F">前端渲染</text>
+  </g>
+  <path d="M 233 273.6 Q 251.5 273.8 270 273.6" fill="none" stroke="#246A5A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 262 278.1 L 270 273.5 L 262 268.9" fill="none" stroke="#246A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 687.9 273.5 Q 706.5 274 725 273.5" fill="none" stroke="#246A5A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 717 278.1 L 725 273.5 L 717 268.9" fill="none" stroke="#246A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 542.4 141 Q 542 152.5 542.6 164" fill="none" stroke="#2B5B84" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 537 154.5 L 542.5 164 L 548 154.5" fill="none" stroke="#2B5B84" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 542.7 356 Q 541.9 367.5 542.5 379" fill="none" stroke="#246A5A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 537 369.5 L 542.5 379 L 548 369.5" fill="none" stroke="#246A5A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="U1">
+  <rect x="297" y="76" width="499" height="49" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 302.8 71.8 Q 542.5 72.5 781.8 72.1 Q 792.2 72 792.2 82 Q 791.5 96.5 792.2 110.9 Q 792.1 121 782.1 121.1 Q 542.5 120.5 302.9 120.8 Q 293 120.9 293.1 111.2 Q 292.9 96.5 292.7 81.9 Q 293.1 72 302.8 72.2 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="303" y="75" width="479" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 302.8 71.8 Q 542.5 72.5 781.8 72.1 Q 792.2 72 792.2 82 Q 791.5 96.5 792.2 110.9 Q 792.1 121 782.1 121.1 Q 542.5 120.5 302.9 120.8 Q 293 120.9 293.1 111.2 Q 292.9 96.5 292.7 81.9 Q 293.1 72 302.8 72.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 302.8 71.7 Q 542.5 72.1 782.3 72.3 Q 792.2 72 791.8 81.8 Q 791.3 96.5 792 111.3 Q 792.3 121.2 782 120.7 Q 542.5 120.8 302.9 121.3 Q 293 121.3 292.6 110.9 Q 292.3 96.5 292.6 81.8 Q 292.8 71.9 303.3 72.1 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="542.5" y="101" text-anchor="middle" font-size="13">'想给我 60 岁爱钓鱼的爸爸买个 500 元以内的生日礼物，要结实耐用的！'</text>
+  </g>
+  <g class="node" data-id="P1">
+  <rect x="64" y="215" width="170" height="125" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 70 211.1 Q 145 211.1 219.9 211.3 Q 229.8 210.8 229.8 221.1 Q 230.5 273.5 229.7 325.8 Q 230.1 336.1 220.1 336.3 Q 145 336.3 69.9 336.3 Q 60 336.3 59.9 325.9 Q 60.1 273.5 60 221 Q 59.8 211.1 70.3 210.8 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="70" y="214" width="150" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 70 211.1 Q 145 211.1 219.9 211.3 Q 229.8 210.8 229.8 221.1 Q 230.5 273.5 229.7 325.8 Q 230.1 336.1 220.1 336.3 Q 145 336.3 69.9 336.3 Q 60 336.3 59.9 325.9 Q 60.1 273.5 60 221 Q 59.8 211.1 70.3 210.8 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 70 210.8 Q 145 210.6 220.1 210.6 Q 229.9 210.9 230.1 221.1 Q 230.3 273.5 229.9 326.3 Q 229.8 336.1 220 336.3 Q 145 335.4 70 336.1 Q 59.9 335.8 59.7 325.9 Q 60 273.5 59.7 221.1 Q 60.2 211 70.3 211.3 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="145" y="240" text-anchor="middle" font-size="13">1. 槽位提取</text>
+    <text class="sk-sub" x="145" y="259" text-anchor="middle" font-size="11.4">对象: 父亲(60岁)</text>
+    <text class="sk-sub" x="145" y="278" text-anchor="middle" font-size="11.4">爱好: 钓鱼</text>
+    <text class="sk-sub" x="145" y="297" text-anchor="middle" font-size="11.4">预算: &lt;=500</text>
+    <text class="sk-sub" x="145" y="316" text-anchor="middle" font-size="11.4">偏好: 耐用</text>
+  </g>
+  <g class="node" data-id="P2">
+  <rect x="278" y="243.5" width="411" height="68" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 284.1 239.4 Q 479.5 239.1 675 239.4 Q 684.8 239.5 685.2 249.7 Q 684.9 273.5 685.3 297.7 Q 684.9 307.7 674.9 307.7 Q 479.5 308.1 284.1 307.7 Q 273.8 307.3 273.8 297.7 Q 274.3 273.5 273.8 249.4 Q 273.9 239.7 283.9 239.7 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="284" y="242.5" width="391" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 284.1 239.4 Q 479.5 239.1 675 239.4 Q 684.8 239.5 685.2 249.7 Q 684.9 273.5 685.3 297.7 Q 684.9 307.7 674.9 307.7 Q 479.5 308.1 284.1 307.7 Q 273.8 307.3 273.8 297.7 Q 274.3 273.5 273.8 249.4 Q 273.9 239.7 283.9 239.7 Z" fill="none" stroke="#9C6A0F" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 284.3 239.2 Q 479.5 240.1 675.1 239.1 Q 685.1 239.6 685.3 249.8 Q 684.6 273.5 685 297.4 Q 685 307.5 675 307.7 Q 479.5 308.2 284 307.6 Q 273.7 307.7 274 297.8 Q 273.8 273.5 273.7 249.4 Q 273.8 239.2 284.1 239.3 Z" fill="none" stroke="#9C6A0F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="479.5" y="268.5" text-anchor="middle" font-size="13">2. 结构化 SQL 检索</text>
+    <text class="sk-sub" x="479.5" y="287.5" text-anchor="middle" font-size="11.4">SELECT * FROM goods WHERE category='fishing' AND price&lt;=500</text>
+  </g>
+  <g class="node" data-id="P3">
+  <rect x="733" y="243.5" width="296" height="68" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 739 239.3 Q 877 239.8 1015.1 239.5 Q 1025.1 239.5 1025.2 249.4 Q 1024.7 273.5 1024.8 297.2 Q 1025.2 307.7 1015 307.7 Q 877 307.9 739.1 307.7 Q 728.9 307.4 729.1 297.5 Q 728.9 273.5 728.8 249.6 Q 728.8 239.7 739 239.4 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="739" y="242.5" width="276" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 739 239.3 Q 877 239.8 1015.1 239.5 Q 1025.1 239.5 1025.2 249.4 Q 1024.7 273.5 1024.8 297.2 Q 1025.2 307.7 1015 307.7 Q 877 307.9 739.1 307.7 Q 728.9 307.4 729.1 297.5 Q 728.9 273.5 728.8 249.6 Q 728.8 239.7 739 239.4 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 739.2 239.5 Q 877 239.9 1015 239.2 Q 1024.9 239.7 1025.2 249.5 Q 1025.4 273.5 1025 297.7 Q 1024.7 307.4 1015.3 307.6 Q 877 308.1 738.8 307.3 Q 728.8 307.8 728.9 297.5 Q 729.4 273.5 728.6 249.3 Q 729.2 239.4 739.1 239.8 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="877" y="268.5" text-anchor="middle" font-size="13">3. 组合礼盒包装</text>
+    <text class="sk-sub" x="877" y="287.5" text-anchor="middle" font-size="11.4">推荐高碳素鱼竿+防滑钓鱼手套套装+定制贺卡话术</text>
+  </g>
+  <g class="node" data-id="F1">
+  <rect x="373" y="430" width="347" height="49" rx="10" ry="10" fill="#F2C5BB" />
+  <path d="M 378.8 426 Q 542.5 425.4 706.2 426 Q 716.1 426.1 716 436.1 Q 716.5 450.5 716.3 465 Q 715.8 475 705.9 475 Q 542.5 475.5 379.1 475.3 Q 369 474.8 368.8 465.1 Q 368.7 450.5 368.7 436.1 Q 369 426 378.8 426.2 Z" fill="#FDE6E1" stroke="none" />
+  <rect x="379" y="429" width="327" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 378.8 426 Q 542.5 425.4 706.2 426 Q 716.1 426.1 716 436.1 Q 716.5 450.5 716.3 465 Q 715.8 475 705.9 475 Q 542.5 475.5 379.1 475.3 Q 369 474.8 368.8 465.1 Q 368.7 450.5 368.7 436.1 Q 369 426 378.8 426.2 Z" fill="none" stroke="#A84232" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 379.2 426.1 Q 542.5 426.1 705.7 426 Q 716.1 426.2 715.9 435.9 Q 716.1 450.5 715.8 465.2 Q 716 475 705.8 474.6 Q 542.5 474.6 379.3 474.8 Q 368.9 475 368.7 465.3 Q 368.9 450.5 368.9 435.8 Q 368.9 425.9 378.7 426.1 Z" fill="none" stroke="#A84232" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="542.5" y="455" text-anchor="middle" font-size="13">直接以富文本商品卡片形式展示，一键加入购物车</text>
+  </g>
 </svg>

@@ -1,66 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1266.473 324.5" width="1266.473" height="324.5" style="--bg:#eff1f5;--fg:#4c4f69;--line:#9ca0b0;--accent:#8839ef;--muted:#9ca0b0;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Year1886" data-label="1886 年：汽车初生时的被嘲笑与恐慌">
-  <rect x="36" y="36" width="468.90299999999996" height="252.50000000000003" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="36" y="36" width="468.90299999999996" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="48" y="50" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">1886 年：汽车初生时的被嘲笑与恐慌</text>
-</g>
-<g class="subgraph" data-id="Year1920" data-label="1920 年：流水线普及后的产业大爆发">
-  <rect x="548.903" y="52.900000000000006" width="681.57" height="218.70000000000002" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="548.903" y="52.900000000000006" width="681.57" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="560.903" y="66.9" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">1920 年：流水线普及后的产业大爆发</text>
-</g>
-<polyline class="edge" data-from="Year1886" data-to="Year1920" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="504.90299999999996,162.25 548.903,162.25" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="C1" data-label="卡尔·本茨发明三轮汽车
-又吵又慢，经常抛锚，需要推车" data-shape="rectangle">
-  <rect x="136.84449999999998" y="157.8" width="249.42999999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="261.55949999999996" y="184.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="261.55949999999996" dy="-3.9000000000000012">卡尔·本茨发明三轮汽车</tspan><tspan x="261.55949999999996" dy="16.900000000000002">又吵又慢，经常抛锚，需要推车</tspan></text>
-</g>
-<g class="node" data-id="C2" data-label="马车夫工会抗议示威，高呼'末日降临'" data-shape="rectangle">
-  <rect x="136.84449999999998" y="235.60000000000002" width="284.99799999999993" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="279.34349999999995" y="254.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">马车夫工会抗议示威，高呼&#39;末日降临&#39;</text>
-</g>
-<g class="node" data-id="C3" data-label="英国甚至出台《红旗法案》：
-规定汽车前面必须有人举红旗步行领路，车速不得超过 6 km/h" data-shape="rectangle">
-  <rect x="52" y="80" width="436.90299999999996" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="270.4515" y="106.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="270.4515" dy="-3.9000000000000012">英国甚至出台《红旗法案》：</tspan><tspan x="270.4515" dy="16.900000000000002">规定汽车前面必须有人举红旗步行领路，车速不得超过 6 km/h</tspan></text>
-</g>
-<g class="node" data-id="E1" data-label="福特 T 型车让汽车走进千家万户，马车彻底退出客运历史舞台" data-shape="rectangle">
-  <rect x="669.384" y="157.8" width="440.60799999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="889.688" y="176.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">福特 T 型车让汽车走进千家万户，马车彻底退出客运历史舞台</text>
-</g>
-<g class="node" data-id="E2" data-label="【马车夫的进化】：转型考取驾照，成为出租车司机、客车司机、重型卡车司机" data-shape="rectangle">
-  <rect x="609.363" y="218.70000000000002" width="560.65" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="889.6880000000001" y="237.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">【马车夫的进化】：转型考取驾照，成为出租车司机、客车司机、重型卡车司机</text>
-</g>
-<g class="node" data-id="E3" data-label="【衍生万亿产业】：公路基建、加油站、汽修技师、交警调度、汽车保险、自驾游、汽车旅馆" data-shape="rectangle">
-  <rect x="564.903" y="96.9" width="649.57" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="889.6880000000001" y="115.35000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">【衍生万亿产业】：公路基建、加油站、汽修技师、交警调度、汽车保险、自驾游、汽车旅馆</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1272 409" width="1272" height="409" role="img" aria-label="03-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="1272" height="409" fill="#FCF9F2" />
+  <rect width="1272" height="409" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="1256" height="393" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Year1886">
+  <path d="M 55.8 52.2 Q 244 51.6 432.3 51.8 Q 445.8 52.2 445.9 66 Q 445.7 206.5 446 347.1 Q 445.8 361 432 361.1 Q 244 360.7 55.7 360.9 Q 42.2 361.3 41.9 347.2 Q 42.5 206.5 42 66.2 Q 41.9 52 55.9 52 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 55.8 52.2 Q 244 51.6 432.3 51.8 Q 445.8 52.2 445.9 66 Q 445.7 206.5 446 347.1 Q 445.8 361 432 361.1 Q 244 360.7 55.7 360.9 Q 42.2 361.3 41.9 347.2 Q 42.5 206.5 42 66.2 Q 41.9 52 55.9 52 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="Year1920">
+  <path d="M 576 70.9 Q 893 70.7 1210 70.8 Q 1224.1 70.7 1223.7 84.9 Q 1224.6 206.5 1224 328.3 Q 1224.2 342.3 1210.2 341.9 Q 893 341.9 576.2 342 Q 561.8 342.3 562 328 Q 562.1 206.5 562.3 84.7 Q 562.2 70.7 576.3 70.7 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 576 70.9 Q 893 70.7 1210 70.8 Q 1224.1 70.7 1223.7 84.9 Q 1224.6 206.5 1224 328.3 Q 1224.2 342.3 1210.2 341.9 Q 893 341.9 576.2 342 Q 561.8 342.3 562 328 Q 562.1 206.5 562.3 84.7 Q 562.2 70.7 576.3 70.7 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 448 206.5 Q 503.2 206.7 558 206.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 549.5 211.4 L 558 206.5 L 549.5 201.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="C1" data-shape="rectangle">
+  <rect x="68" y="90" width="202" height="66" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 73.9 85.8 Q 165 86.2 256.2 86.2 Q 266 86.1 266.1 95.9 Q 265.5 119 266.3 141.9 Q 265.8 151.8 256 151.9 Q 165 151.4 74.1 152.1 Q 64.2 151.8 63.7 141.9 Q 63.6 119 63.9 96.1 Q 64.3 85.8 74.1 85.7 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="89" width="182" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.9 85.8 Q 165 86.2 256.2 86.2 Q 266 86.1 266.1 95.9 Q 265.5 119 266.3 141.9 Q 265.8 151.8 256 151.9 Q 165 151.4 74.1 152.1 Q 64.2 151.8 63.7 141.9 Q 63.6 119 63.9 96.1 Q 64.3 85.8 74.1 85.7 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.2 86.2 Q 165 86 256.2 86.1 Q 265.8 85.8 266.1 96.3 Q 265.9 119 266.1 142 Q 265.7 151.9 256 152.4 Q 165 152.8 74 152 Q 63.8 152.2 64.3 142.3 Q 64.2 119 64.3 96 Q 64.3 85.9 74.2 86 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="165" y="114" text-anchor="middle" font-size="13">卡尔·本茨发明三轮汽车</text>
+    <text class="sk-sub" x="165" y="133" text-anchor="middle" font-size="11.4">又吵又慢，经常抛锚，需要推车</text>
+  </g>
+  <g class="node" data-id="C2" data-shape="rectangle">
+  <rect x="68" y="194" width="273" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 73.8 189.9 Q 200.5 190 326.9 189.8 Q 337.1 190.1 337.2 199.9 Q 336.4 213.5 336.7 227.3 Q 337.2 237.1 326.9 237.2 Q 200.5 236.7 74.2 237.2 Q 64.1 236.9 64.2 226.8 Q 63.7 213.5 63.9 200 Q 64 189.8 74.2 190.2 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="193" width="253" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.8 189.9 Q 200.5 190 326.9 189.8 Q 337.1 190.1 337.2 199.9 Q 336.4 213.5 336.7 227.3 Q 337.2 237.1 326.9 237.2 Q 200.5 236.7 74.2 237.2 Q 64.1 236.9 64.2 226.8 Q 63.7 213.5 63.9 200 Q 64 189.8 74.2 190.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74 189.8 Q 200.5 190.1 327.3 190.3 Q 336.7 189.8 336.8 200.1 Q 337.5 213.5 337 227 Q 337.1 236.8 326.9 237 Q 200.5 237.6 74 236.8 Q 63.7 237 63.8 226.8 Q 64.1 213.5 64.1 199.7 Q 64.1 189.8 73.8 190 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="200.5" y="218" text-anchor="middle" font-size="13">马车夫工会抗议示威，高呼'末日降临'</text>
+  </g>
+  <g class="node" data-id="C3" data-shape="rectangle">
+  <rect x="68" y="279" width="360" height="66" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 74.2 275.1 Q 244 275.3 413.8 275.2 Q 423.8 274.9 423.9 285.2 Q 424.5 308 424.1 331.2 Q 424 341 414.1 341.3 Q 244 341.5 73.8 341.3 Q 64 340.8 64.3 331 Q 64.4 308 64.2 284.8 Q 63.9 275.1 74 274.7 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="278" width="340" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74.2 275.1 Q 244 275.3 413.8 275.2 Q 423.8 274.9 423.9 285.2 Q 424.5 308 424.1 331.2 Q 424 341 414.1 341.3 Q 244 341.5 73.8 341.3 Q 64 340.8 64.3 331 Q 64.4 308 64.2 284.8 Q 63.9 275.1 74 274.7 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.1 275.3 Q 244 274.4 413.9 274.7 Q 424.3 275.2 424.2 284.9 Q 423.9 308 423.7 330.7 Q 423.8 341.2 414.1 340.6 Q 244 341.4 74 341.2 Q 64.2 341.3 63.8 331 Q 64.4 308 63.7 285.1 Q 64 274.7 73.8 275 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="244" y="303" text-anchor="middle" font-size="13">英国甚至出台《红旗法案》：</text>
+    <text class="sk-sub" x="244" y="322" text-anchor="middle" font-size="11.4">规定汽车前面必须有人举红旗步行领路，车速不得超过 6 km/h</text>
+  </g>
+  <g class="node" data-id="E1" data-shape="rectangle">
+  <rect x="588" y="109" width="423" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 594 105 Q 795.5 105.6 997 105.1 Q 1006.9 104.9 1006.8 114.9 Q 1007.2 128.5 1007 142 Q 1007.2 152.2 997.2 152.2 Q 795.5 152.2 594 151.9 Q 583.8 152.1 584.3 141.7 Q 584.3 128.5 583.7 114.9 Q 583.9 104.9 594.2 105.1 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="594" y="108" width="403" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 594 105 Q 795.5 105.6 997 105.1 Q 1006.9 104.9 1006.8 114.9 Q 1007.2 128.5 1007 142 Q 1007.2 152.2 997.2 152.2 Q 795.5 152.2 594 151.9 Q 583.8 152.1 584.3 141.7 Q 584.3 128.5 583.7 114.9 Q 583.9 104.9 594.2 105.1 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 594.3 104.9 Q 795.5 104.3 997 105.1 Q 1007.1 105.2 1007.4 115.2 Q 1006.9 128.5 1007 142.3 Q 1006.8 152 997.2 151.7 Q 795.5 152.1 593.9 152.1 Q 583.9 152.2 583.9 142.2 Q 584.3 128.5 584.3 114.8 Q 583.7 104.7 594.1 105.3 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="795.5" y="133" text-anchor="middle" font-size="13">福特 T 型车让汽车走进千家万户，马车彻底退出客运历史舞台</text>
+  </g>
+  <g class="node" data-id="E2" data-shape="rectangle">
+  <rect x="588" y="194" width="533" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 594.2 189.8 Q 850.5 190.1 1107 190.2 Q 1117 189.9 1117.3 200 Q 1116.8 213.5 1117.1 227.2 Q 1117.3 236.8 1107.2 237.3 Q 850.5 237.2 594.2 236.7 Q 584.1 236.8 583.7 226.8 Q 583.5 213.5 583.8 200.1 Q 584.1 190.1 593.9 189.7 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="594" y="193" width="513" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 594.2 189.8 Q 850.5 190.1 1107 190.2 Q 1117 189.9 1117.3 200 Q 1116.8 213.5 1117.1 227.2 Q 1117.3 236.8 1107.2 237.3 Q 850.5 237.2 594.2 236.7 Q 584.1 236.8 583.7 226.8 Q 583.5 213.5 583.8 200.1 Q 584.1 190.1 593.9 189.7 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 594.3 190.2 Q 850.5 190.1 1107.3 190.3 Q 1116.9 190.1 1117.2 200.2 Q 1116.8 213.5 1116.9 226.9 Q 1116.8 236.8 1107.3 237.3 Q 850.5 237.5 594 237.3 Q 583.7 237.1 583.8 227.2 Q 584.4 213.5 584 199.8 Q 583.9 190.3 593.8 190.1 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="850.5" y="218" text-anchor="middle" font-size="13">【马车夫的进化】：转型考取驾照，成为出租车司机、客车司机、重型卡车司机</text>
+  </g>
+  <g class="node" data-id="E3" data-shape="rectangle">
+  <rect x="588" y="279" width="618" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 594 275 Q 893 274.6 1192.2 274.8 Q 1201.8 274.9 1202.3 284.9 Q 1202.6 298.5 1202.2 312.1 Q 1202.1 322.1 1192 322.2 Q 893 321.9 593.8 321.8 Q 584.2 322.2 584.2 312.1 Q 583.5 298.5 584.2 284.8 Q 584 275 593.8 274.7 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="594" y="278" width="598" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 594 275 Q 893 274.6 1192.2 274.8 Q 1201.8 274.9 1202.3 284.9 Q 1202.6 298.5 1202.2 312.1 Q 1202.1 322.1 1192 322.2 Q 893 321.9 593.8 321.8 Q 584.2 322.2 584.2 312.1 Q 583.5 298.5 584.2 284.8 Q 584 275 593.8 274.7 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 594.3 275.3 Q 893 275.7 1191.8 274.9 Q 1201.8 274.7 1201.6 284.9 Q 1202.6 298.5 1201.7 312.1 Q 1201.9 322 1192 322 Q 893 322 594.2 322.4 Q 584.2 321.9 584.2 312.2 Q 584.3 298.5 584.3 285 Q 583.9 275 594 274.8 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="893" y="303" text-anchor="middle" font-size="13">【衍生万亿产业】：公路基建、加油站、汽修技师、交警调度、汽车保险、自驾游、汽车旅馆</text>
+  </g>
+  <g class="subgraph-tape" data-id="Year1886">
+    <rect x="60" y="41" width="256.7" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="256.7" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="186.3" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">1886 年：汽车初生时的被嘲笑与恐慌</text>
+  </g>
+  <g class="subgraph-tape" data-id="Year1920">
+    <rect x="580" y="60" width="256.7" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="578" y="58" width="256.7" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="706.3" y="74.8" text-anchor="middle" font-size="12.4" fill="#246A5A">1920 年：流水线普及后的产业大爆发</text>
+  </g>
 </svg>

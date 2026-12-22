@@ -1,60 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040.6407499999998 391.3" width="1040.6407499999998" height="391.3" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<polyline class="edge" data-from="Original" data-to="MyFork" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="1. Fork (复印一份到我自己的云端账号)" points="285.51908333333336,76.9 285.51908333333336,104.9 191.76149999999996,104.9 191.76149999999998,177.2" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="MyFork" data-to="LocalCode" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="2. 我修改并添加了支持微信扫码的新功能" points="191.76149999999998,214.10000000000002 191.76149999999996,302.40000000000003 301.4505833333333,302.40000000000003 301.4505833333333,314.40000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="LocalCode" data-to="Original" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="3. Pull Request / PR (向官方提交改良提案)" points="364.83391666666665,314.40000000000003 364.83391666666665,302.40000000000003 474.52299999999997,302.40000000000003 474.52299999999997,242.10000000000002 380.7654166666666,242.10000000000002 380.7654166666666,76.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="Original" data-to="MyFork" data-label="1. Fork (复印一份到我自己的云端账号)">
-  <rect x="86.26149999999996" y="111.9" width="210.106" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="191.31449999999995" y="127.05000000000001" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">1. Fork (复印一份到我自己的云端账号)</text>
-</g>
-<g class="edge-label" data-from="MyFork" data-to="LocalCode" data-label="2. 我修改并添加了支持微信扫码的新功能">
-  <rect x="76.76149999999997" y="249.1" width="229.70800000000006" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="191.6155" y="264.25" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">2. 我修改并添加了支持微信扫码的新功能</text>
-</g>
-<g class="edge-label" data-from="LocalCode" data-to="Original" data-label="3. Pull Request / PR (向官方提交改良提案)">
-  <rect x="363.52299999999997" y="249.1" width="221.98600000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="474.51599999999996" y="264.25" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">3. Pull Request / PR (向官方提交改良提案)</text>
-</g>
-<g class="node" data-id="Original" data-label="全球官方开源仓库 (比如 Dify 官方项目)" data-shape="rectangle">
-  <rect x="190.27275000000003" y="40" width="285.7389999999999" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="333.14225" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">全球官方开源仓库 (比如 Dify 官方项目)</text>
-</g>
-<g class="node" data-id="MyFork" data-label="我的专属副本仓库 (随便魔改不影响官方)" data-shape="rectangle">
-  <rect x="40" y="177.2" width="303.52299999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="191.76149999999998" y="195.64999999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">我的专属副本仓库 (随便魔改不影响官方)</text>
-</g>
-<g class="node" data-id="LocalCode" data-label="本地写代码并测试成功" data-shape="rectangle">
-  <rect x="238.06725" y="314.40000000000003" width="190.14999999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="333.14225" y="332.85" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">本地写代码并测试成功</text>
-</g>
-<g class="node" data-id="Author" data-label="官方维护团队审核代码无误后，一键 Merge 合并进主干，向全球发布！" data-shape="rectangle">
-  <rect x="500.01174999999995" y="177.2" width="500.6289999999999" height="36.900000000000006" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="750.3262499999998" y="195.64999999999998" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">官方维护团队审核代码无误后，一键 Merge 合并进主干，向全球发布！</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 922 401" width="922" height="401" role="img" aria-label="02-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="922" height="401" fill="#FCF9F2" />
+  <rect width="922" height="401" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="906" height="385" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <path d="M 187.5 95 Q 187.8 132.7 187.5 171" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 182.6 162.5 L 187.5 171 L 192.4 162.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 187.5 224 Q 187.6 261.9 187.5 300" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 182.6 291.5 L 187.5 300 L 192.4 291.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 276.5 327.5 Q 314.7 327.8 352.5 327.5 Q 364.5 327.5 364.5 315.5 Q 364.6 204.3 364.5 81.5 Q 364.5 69.5 352.5 69.5 Q 349.1 69.8 334.5 69.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 343 64.6 L 334.5 69.5 L 343 74.4" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="Original" data-shape="rectangle">
+  <rect x="48.5" y="50" width="286" height="47" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 54.4 45.7 Q 187.5 46.1 320.7 46.2 Q 330.5 46.1 330.6 55.9 Q 330 69.5 330.5 83 Q 330.5 93 320.7 93 Q 187.5 92.8 54.4 93.3 Q 44.4 93 44.7 83 Q 44.6 69.5 44.7 56.1 Q 44.4 45.8 54.7 45.7 Z" fill="#eef4fa" stroke="none" />
+  <rect x="54.5" y="49" width="266" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 54.4 45.7 Q 187.5 46.1 320.7 46.2 Q 330.5 46.1 330.6 55.9 Q 330 69.5 330.5 83 Q 330.5 93 320.7 93 Q 187.5 92.8 54.4 93.3 Q 44.4 93 44.7 83 Q 44.6 69.5 44.7 56.1 Q 44.4 45.8 54.7 45.7 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 54.3 45.9 Q 187.5 46.7 320.2 46.3 Q 330.3 46.3 330.4 56.2 Q 330.1 69.5 330.1 82.7 Q 330.4 92.8 320.4 92.7 Q 187.5 93 54.7 92.6 Q 44.7 93.1 44.5 82.8 Q 44.4 69.5 44.4 55.9 Q 44.8 46 54.7 45.8 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="187.5" y="74" text-anchor="middle" font-size="13">全球官方开源仓库 (比如 Dify 官方项目)</text>
+  </g>
+  <g class="node" data-id="MyFork" data-shape="rectangle">
+  <rect x="46" y="179" width="291" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 52 175.1 Q 187.5 175.5 323 175 Q 333.1 175.1 332.8 185 Q 333.5 198.5 332.9 212.1 Q 333.1 221.8 323.2 221.8 Q 187.5 221.6 51.9 221.9 Q 41.9 221.8 42.1 211.9 Q 41.8 198.5 41.9 185.2 Q 41.8 175 52.1 174.9 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="52" y="178" width="271" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 52 175.1 Q 187.5 175.5 323 175 Q 333.1 175.1 332.8 185 Q 333.5 198.5 332.9 212.1 Q 333.1 221.8 323.2 221.8 Q 187.5 221.6 51.9 221.9 Q 41.9 221.8 42.1 211.9 Q 41.8 198.5 41.9 185.2 Q 41.8 175 52.1 174.9 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 51.9 175.4 Q 187.5 174.7 323.2 175.3 Q 333 174.8 333.4 185.1 Q 333.2 198.5 332.7 212 Q 333.1 222.1 322.8 222.1 Q 187.5 222.4 52.3 222.4 Q 41.7 222.1 42.1 211.9 Q 42 198.5 41.7 185.1 Q 41.8 174.8 52.1 175.1 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="187.5" y="203" text-anchor="middle" font-size="13">我的专属副本仓库 (随便魔改不影响官方)</text>
+  </g>
+  <g class="node" data-id="LocalCode" data-shape="rectangle">
+  <rect x="102.5" y="308" width="178" height="47" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 108.6 304 Q 187.5 304.2 266.5 304 Q 276.6 303.8 276.7 314 Q 276.1 327.5 276.7 340.9 Q 276.6 351.2 266.7 350.9 Q 187.5 350.7 108.4 350.7 Q 98.5 351.1 98.8 341.1 Q 98.6 327.5 98.6 313.8 Q 98.5 303.9 108.4 303.9 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="108.5" y="307" width="158" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 108.6 304 Q 187.5 304.2 266.5 304 Q 276.6 303.8 276.7 314 Q 276.1 327.5 276.7 340.9 Q 276.6 351.2 266.7 350.9 Q 187.5 350.7 108.4 350.7 Q 98.5 351.1 98.8 341.1 Q 98.6 327.5 98.6 313.8 Q 98.5 303.9 108.4 303.9 Z" fill="none" stroke="#9C6A0F" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 108.2 304.2 Q 187.5 303.9 266.7 304.1 Q 276.8 303.7 276.1 314.1 Q 277 327.5 276.1 341.1 Q 276.7 351.1 266.5 350.7 Q 187.5 351 108.6 350.6 Q 98.3 351.2 98.1 341 Q 98.3 327.5 98.5 313.8 Q 98.5 303.9 108.2 304.2 Z" fill="none" stroke="#9C6A0F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="187.5" y="332" text-anchor="middle" font-size="13">本地写代码并测试成功</text>
+  </g>
+  <g class="node" data-id="Author" data-shape="rectangle">
+  <rect x="393" y="50" width="485" height="47" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 399.1 46 Q 631.5 46.1 863.9 45.9 Q 874 45.9 873.8 56.1 Q 873.5 69.5 874 82.8 Q 873.9 92.9 863.8 92.7 Q 631.5 93.5 399.2 92.8 Q 388.8 93.1 389.1 83 Q 389.3 69.5 389.2 55.9 Q 389 45.8 398.9 46 Z" fill="#edf7f3" stroke="none" />
+  <rect x="399" y="49" width="465" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 399.1 46 Q 631.5 46.1 863.9 45.9 Q 874 45.9 873.8 56.1 Q 873.5 69.5 874 82.8 Q 873.9 92.9 863.8 92.7 Q 631.5 93.5 399.2 92.8 Q 388.8 93.1 389.1 83 Q 389.3 69.5 389.2 55.9 Q 389 45.8 398.9 46 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 399 45.6 Q 631.5 45.3 864 46.2 Q 873.9 46 874.1 55.9 Q 873.8 69.5 873.9 83 Q 874.3 93.1 864 92.7 Q 631.5 93.3 399.2 92.9 Q 388.9 92.8 388.9 83.3 Q 388.4 69.5 388.6 56.3 Q 389.1 46 398.8 45.7 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="631.5" y="74" text-anchor="middle" font-size="13">官方维护团队审核代码无误后，一键 Merge 合并进主干，向全球发布！</text>
+  </g>
+  <g class="edge-label">
+    <rect x="75.2" y="122" width="224.7" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="187.5" y="137" text-anchor="middle" font-size="11.4">1. Fork (复印一份到我自己的云端账号)</text>
+  </g>
+  <g class="edge-label">
+    <rect x="70.7" y="251" width="233.6" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="187.5" y="266" text-anchor="middle" font-size="11.4">2. 我修改并添加了支持微信扫码的新功能</text>
+  </g>
+  <g class="edge-label">
+    <rect x="238.9" y="187.5" width="251.1" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="364.5" y="202.5" text-anchor="middle" font-size="11.4">3. Pull Request / PR (向官方提交改良提案)</text>
+  </g>
 </svg>

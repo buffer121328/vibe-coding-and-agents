@@ -31,7 +31,7 @@ Trae 的不同入口面向不同任务：代码工作区用于编辑和审查项
 <!-- 图表源文件：img/diagrams/01-diagram-01.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/01-diagram-01.svg">
-    <img src="img/diagrams/01-diagram-01.svg" alt="🎭 二、Trae 的双模引擎（Work vs. Code）" width="760">
+    <img src="img/diagrams/01-diagram-01.svg" alt="🎭 二、Trae 的双模引擎（Work vs. Code）" width="920" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -182,7 +182,7 @@ Solo 模式用于连续推进包含多个步骤的任务，例如先读取项目
 <!-- 图表源文件：img/diagrams/01-diagram-02.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/01-diagram-02.svg">
-    <img src="img/diagrams/01-diagram-02.svg" alt="🎯 六、为什么后续章节我们要基于已有项目做“二次开发”？" width="960">
+    <img src="img/diagrams/01-diagram-02.svg" alt="🎯 六、为什么后续章节我们要基于已有项目做“二次开发”？" width="960" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -202,7 +202,7 @@ Solo 模式用于连续推进包含多个步骤的任务，例如先读取项目
 <!-- 图表源文件：img/diagrams/01-diagram-03.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/01-diagram-03.svg">
-    <img src="img/diagrams/01-diagram-03.svg" alt="🧭 七、场景化工具选型指南：你该怎么选？" width="760">
+    <img src="img/diagrams/01-diagram-03.svg" alt="🧭 七、场景化工具选型指南：你该怎么选？" width="960" style="max-width:100%;height:auto;">
   </a>
 </p>
 

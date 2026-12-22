@@ -11,7 +11,7 @@
 <!-- 图表源文件：img/diagrams/05-diagram-01.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/05-diagram-01.svg">
-    <img src="img/diagrams/05-diagram-01.svg" alt="一、从需求和接口约定开始组织全栈项目" width="860">
+    <img src="img/diagrams/05-diagram-01.svg" alt="一、从需求和接口约定开始组织全栈项目" width="960" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -255,7 +255,7 @@ uv add fastapi uvicorn sqlalchemy
 <!-- 图表源文件：img/diagrams/05-diagram-02.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/05-diagram-02.svg">
-    <img src="img/diagrams/05-diagram-02.svg" alt="🧠 六、核心：为什么要对全栈项目进行「阶段拆分」？" width="960">
+    <img src="img/diagrams/05-diagram-02.svg" alt="🧠 六、核心：为什么要对全栈项目进行「阶段拆分」？" width="960" style="max-width:100%;height:auto;">
   </a>
 </p>
 

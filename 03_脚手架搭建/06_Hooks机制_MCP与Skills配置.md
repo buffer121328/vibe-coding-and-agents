@@ -17,7 +17,7 @@
 <!-- 图表源文件：img/diagrams/06-diagram-01.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/06-diagram-01.svg">
-    <img src="img/diagrams/06-diagram-01.svg" alt="本节概念与流程示意图 1" width="860">
+    <img src="img/diagrams/06-diagram-01.svg" alt="本节概念与流程示意图 1" width="534" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -78,7 +78,7 @@ MCP 官方仓库中的部分早期参考服务已经归档，包括 GitHub、Pos
 <!-- 图表源文件：img/diagrams/06-diagram-02.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/06-diagram-02.svg">
-    <img src="img/diagrams/06-diagram-02.svg" alt="本节概念与流程示意图 2" width="760">
+    <img src="img/diagrams/06-diagram-02.svg" alt="本节概念与流程示意图 2" width="441" style="max-width:100%;height:auto;">
   </a>
 </p>
 

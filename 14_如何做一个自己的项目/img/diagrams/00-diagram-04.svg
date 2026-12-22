@@ -1,64 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 875.8019999999999 315.4" width="875.8019999999999" height="315.4" style="--bg:#eceff4;--fg:#2e3440;--line:#aab1c0;--accent:#5e81ac;--muted:#7b88a1;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Demo" data-label="🥶 培训班玩具 Demo">
-  <rect x="36" y="114.80000000000001" width="197.697" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="36" y="114.80000000000001" width="197.697" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="48" y="128.8" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">🥶 培训班玩具 Demo</text>
-</g>
-<g class="subgraph" data-id="ProdRoad" data-label="🚀 生产级升级两条捷径">
-  <rect x="291.697" y="36" width="318.47999999999996" height="243.4" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="291.697" y="36" width="318.47999999999996" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="303.697" y="50" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">🚀 生产级升级两条捷径</text>
-</g>
-<polyline class="edge" data-from="Demo" data-to="B" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="233.697,152.73333333333335 273.697,152.73333333333335 273.697,115.35000000000001 316.03325,115.35" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="B" data-to="Prod" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="602.51325,115.35 635.3451249999999,115.35 635.3451249999999,171.7 668.1769999999999,171.7" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Demo" data-to="C" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="233.697,190.66666666666669 273.697,190.66666666666669 273.697,228.05 316.03325,228.05" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="C" data-to="Prod" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="569.16825,228.04999999999998 635.3451249999999,228.04999999999998 635.3451249999999,171.7 668.1769999999999,171.7" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="Prod" data-label="🏆 生产级 Agent 项目" data-shape="rectangle">
-  <rect x="668.1769999999999" y="153.25" width="171.62499999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="753.9894999999999" y="171.7" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">🏆 生产级 Agent 项目</text>
-</g>
-<g class="node" data-id="A" data-label="只有聊天框 + 调 API
-(七维全线不达标)" data-shape="rectangle">
-  <rect x="52" y="158.8" width="165.697" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="134.8485" y="185.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="134.8485" dy="-3.9000000000000012">只有聊天框 + 调 API</tspan><tspan x="134.8485" dy="16.900000000000002">(七维全线不达标)</tspan></text>
-</g>
-<g class="node" data-id="B" data-label="01 开源选型与二次开发
-借力成熟底座：自带鉴权/ORM/UI/测试
-补齐维度 2·3·5·7 工程底座" data-shape="rectangle">
-  <rect x="316.03325" y="80" width="286.47999999999996" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="459.27324999999996" y="115.35" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="459.27324999999996" dy="-12.350000000000001">01 开源选型与二次开发</tspan><tspan x="459.27324999999996" dy="16.900000000000002">借力成熟底座：自带鉴权/ORM/UI/测试</tspan><tspan x="459.27324999999996" dy="16.900000000000002">补齐维度 2·3·5·7 工程底座</tspan></text>
-</g>
-<g class="node" data-id="C" data-label="02 传统业务 AI 赋能
-把 Agent 嫁接进真实电商/CRM/OA
-补齐维度 1·4·6 业务闭环" data-shape="rectangle">
-  <rect x="316.03325" y="192.7" width="253.13499999999993" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="442.60074999999995" y="228.04999999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="442.60074999999995" dy="-12.350000000000001">02 传统业务 AI 赋能</tspan><tspan x="442.60074999999995" dy="16.900000000000002">把 Agent 嫁接进真实电商/CRM/OA</tspan><tspan x="442.60074999999995" dy="16.900000000000002">补齐维度 1·4·6 业务闭环</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 975 362" width="975" height="362" role="img" aria-label="00-diagram-04.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="975" height="362" fill="#FCF9F2" />
+  <rect width="975" height="362" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="959" height="346" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Demo">
+  <path d="M 55.7 123.1 Q 149 122.5 241.9 122.8 Q 255.8 123.1 256.2 137.2 Q 256.1 183 256 228.7 Q 256.2 242.8 241.7 242.7 Q 149 242.6 55.8 243.1 Q 41.9 243 41.7 229.3 Q 42.1 183 42 136.7 Q 41.8 123 55.9 123.1 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 55.7 123.1 Q 149 122.5 241.9 122.8 Q 255.8 123.1 256.2 137.2 Q 256.1 183 256 228.7 Q 256.2 242.8 241.7 242.7 Q 149 242.6 55.8 243.1 Q 41.9 243 41.7 229.3 Q 42.1 183 42 136.7 Q 41.8 123 55.9 123.1 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="ProdRoad">
+  <path d="M 386 52.1 Q 519.5 52.1 652.9 52.2 Q 667.1 52.1 666.7 66.3 Q 666.4 183 666.7 299.9 Q 667.1 313.7 653.1 314.3 Q 519.5 313.5 386.1 314.3 Q 371.9 314 372.3 300.3 Q 372.7 183 371.9 66.1 Q 372.1 52.1 385.8 52.1 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 386 52.1 Q 519.5 52.1 652.9 52.2 Q 667.1 52.1 666.7 66.3 Q 666.4 183 666.7 299.9 Q 667.1 313.7 653.1 314.3 Q 519.5 313.5 386.1 314.3 Q 371.9 314 372.3 300.3 Q 372.7 183 371.9 66.1 Q 372.1 52.1 385.8 52.1 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 258 183 Q 285.3 183.1 313 183 Q 325 183 325 171 Q 325.4 161.7 325 140.5 Q 325 128.5 337 128.5 Q 357.2 128.6 390 128.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 381.5 133.4 L 390 128.5 L 381.5 123.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 647 128.5 Q 666.2 128.3 686 128.5 Q 698 128.5 698 140.5 Q 697.6 153 698 178 Q 698 190 710 190 Q 722.7 189.9 747 190" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 738.5 194.9 L 747 190 L 738.5 185.1" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 258 183 Q 285.9 182.7 313 183 Q 325 183 325 195 Q 324.7 211.2 325 239.5 Q 325 251.5 337 251.5 Q 357.3 251.2 390 251.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 381.5 256.4 L 390 251.5 L 381.5 246.6" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 622 251.5 Q 648.1 251.1 673.5 251.5 Q 685.5 251.5 685.5 239.5 Q 685.5 226.7 685.5 202 Q 685.5 190 697.5 190 Q 715.9 189.8 747 190" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 738.5 194.9 L 747 190 L 738.5 185.1" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="A" data-shape="rectangle">
+  <rect x="68" y="161" width="170" height="66" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 73.8 157.1 Q 149 157.2 224.1 156.8 Q 233.9 157 233.7 166.8 Q 233.5 190 233.8 213 Q 233.9 222.8 223.9 222.9 Q 149 223.5 73.8 223.2 Q 63.9 222.9 64.1 212.9 Q 64.2 190 64.1 167 Q 63.8 157.2 74 156.7 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="160" width="150" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.8 157.1 Q 149 157.2 224.1 156.8 Q 233.9 157 233.7 166.8 Q 233.5 190 233.8 213 Q 233.9 222.8 223.9 222.9 Q 149 223.5 73.8 223.2 Q 63.9 222.9 64.1 212.9 Q 64.2 190 64.1 167 Q 63.8 157.2 74 156.7 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.1 156.8 Q 149 156.9 223.8 156.7 Q 234.2 157 233.7 167.1 Q 234.7 190 233.8 212.7 Q 234 223 224.1 223.3 Q 149 222.9 73.9 223.2 Q 63.9 223.2 64.4 213.3 Q 63.4 190 63.9 166.7 Q 64.1 156.9 74 157.3 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="149" y="185" text-anchor="middle" font-size="13">只有聊天框 + 调 API</text>
+    <text class="sk-sub" x="149" y="204" text-anchor="middle" font-size="11.4">(七维全线不达标)</text>
+  </g>
+  <g class="node" data-id="B" data-shape="rectangle">
+  <rect x="398" y="90" width="251" height="85" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 403.9 86.3 Q 519.5 86.6 634.9 86.3 Q 645 86.2 645 95.7 Q 645.4 128.5 644.8 161.1 Q 644.8 170.8 635.2 170.8 Q 519.5 170.6 404.1 170.7 Q 393.9 171.2 393.9 161.2 Q 393.7 128.5 393.7 96.1 Q 394.1 85.8 403.9 86 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="404" y="89" width="231" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 403.9 86.3 Q 519.5 86.6 634.9 86.3 Q 645 86.2 645 95.7 Q 645.4 128.5 644.8 161.1 Q 644.8 170.8 635.2 170.8 Q 519.5 170.6 404.1 170.7 Q 393.9 171.2 393.9 161.2 Q 393.7 128.5 393.7 96.1 Q 394.1 85.8 403.9 86 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 404.2 86 Q 519.5 86.2 634.8 86.1 Q 645 85.8 645 96.1 Q 645 128.5 645 161.1 Q 645.2 171.1 634.9 171.2 Q 519.5 170.8 403.7 171.2 Q 393.9 171.3 394.3 161.1 Q 393.8 128.5 394 95.9 Q 394 86.2 404.1 86.1 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="519.5" y="114" text-anchor="middle" font-size="13">01 开源选型与二次开发</text>
+    <text class="sk-sub" x="519.5" y="133" text-anchor="middle" font-size="11.4">借力成熟底座：自带鉴权/ORM/UI/测试</text>
+    <text class="sk-sub" x="519.5" y="152" text-anchor="middle" font-size="11.4">补齐维度 2·3·5·7 工程底座</text>
+  </g>
+  <g class="node" data-id="C" data-shape="rectangle">
+  <rect x="398" y="213" width="226" height="85" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 403.9 209.2 Q 507 209.2 610.1 208.7 Q 619.9 208.9 619.8 219 Q 619.5 251.5 619.9 284.1 Q 620.2 293.9 610.2 294.2 Q 507 293.9 404.1 294.1 Q 393.9 294 393.8 284.2 Q 394.2 251.5 394.2 218.9 Q 394 209 404 208.8 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="404" y="212" width="206" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 403.9 209.2 Q 507 209.2 610.1 208.7 Q 619.9 208.9 619.8 219 Q 619.5 251.5 619.9 284.1 Q 620.2 293.9 610.2 294.2 Q 507 293.9 404.1 294.1 Q 393.9 294 393.8 284.2 Q 394.2 251.5 394.2 218.9 Q 394 209 404 208.8 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 403.9 209 Q 507 208.6 609.7 208.8 Q 620.1 209.2 620 218.7 Q 619.5 251.5 619.8 283.9 Q 619.8 294 609.9 294 Q 507 293.7 403.8 293.6 Q 393.7 293.9 394.2 283.9 Q 393.8 251.5 394.2 219 Q 394.2 208.9 403.9 208.8 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="507" y="237" text-anchor="middle" font-size="13">02 传统业务 AI 赋能</text>
+    <text class="sk-sub" x="507" y="256" text-anchor="middle" font-size="11.4">把 Agent 嫁接进真实电商/CRM/OA</text>
+    <text class="sk-sub" x="507" y="275" text-anchor="middle" font-size="11.4">补齐维度 1·4·6 业务闭环</text>
+  </g>
+  <g class="node" data-id="Prod" data-shape="rectangle">
+  <rect x="755" y="170.5" width="176" height="47" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 760.7 166.6 Q 839 167.1 916.9 166.2 Q 927.2 166.5 927.1 176.3 Q 926.6 190 926.7 203.5 Q 927.2 213.6 916.7 213.3 Q 839 213.9 760.9 213.5 Q 751.1 213.5 751 203.5 Q 750.9 190 751.2 176.5 Q 751 166.7 761 166.7 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="761" y="169.5" width="156" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 760.7 166.6 Q 839 167.1 916.9 166.2 Q 927.2 166.5 927.1 176.3 Q 926.6 190 926.7 203.5 Q 927.2 213.6 916.7 213.3 Q 839 213.9 760.9 213.5 Q 751.1 213.5 751 203.5 Q 750.9 190 751.2 176.5 Q 751 166.7 761 166.7 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 761 166.2 Q 839 166.8 916.9 166.8 Q 927.2 166.7 926.8 176.2 Q 927.7 190 927 203.2 Q 926.9 213.8 916.7 213.5 Q 839 214.3 761.1 213.8 Q 751.3 213.5 751.1 203.7 Q 751.2 190 750.9 176.6 Q 751 166.4 760.9 166.3 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="839" y="194.5" text-anchor="middle" font-size="13">🏆 生产级 Agent 项目</text>
+  </g>
+  <g class="subgraph-tape" data-id="Demo">
+    <rect x="60" y="112" width="152.1" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="110" width="152.1" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="134" y="126.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">🥶 培训班玩具 Demo</text>
+  </g>
+  <g class="subgraph-tape" data-id="ProdRoad">
+    <rect x="390" y="41" width="171.6" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="388" y="39" width="171.6" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="473.8" y="55.8" text-anchor="middle" font-size="12.4" fill="#246A5A">🚀 生产级升级两条捷径</text>
+  </g>
 </svg>

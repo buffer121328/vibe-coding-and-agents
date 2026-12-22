@@ -1,48 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 265.9049758911133 354.7" width="265.9049758911133" height="354.7" style="--bg:#eff1f5;--fg:#4c4f69;--line:#9ca0b0;--accent:#8839ef;--muted:#9ca0b0;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<polyline class="edge" data-from="Plan" data-to="Exec" data-style="normal" data-arrow-start="false" data-arrow-end="true" points="98.5,72.9 98.5,118.9 103,118.9 103,164.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Exec" data-to="Review" data-style="normal" data-arrow-start="false" data-arrow-end="true" points="103,201.8 103.5,293.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Review" data-to="Exec" data-style="normal" data-arrow-start="false" data-arrow-end="true" points="171,312.25 187,312.25 187,183.35 170,183.35" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="Review" data-to="Exec" data-label="needs_fix 打回重做">
-  <rect x="132.09502410888672" y="236.8" width="109.80995178222656" height="22" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="187" y="247.8" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.85">needs_fix 打回重做</text>
-</g>
-<g class="node" data-id="Plan" data-label="Planner 规划师" data-shape="rectangle">
-  <rect x="36" y="36" width="125" height="36.9" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="98.5" y="54.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="98.5" dy="4.55">Planner 规划师</tspan></text>
-</g>
-<g class="node" data-id="Exec" data-label="Executor 执行者" data-shape="rectangle">
-  <rect x="36" y="164.9" width="134" height="36.9" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="103" y="183.35" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="103" dy="4.55">Executor 执行者</tspan></text>
-</g>
-<g class="node" data-id="Review" data-label="Reviewer 评审员" data-shape="diamond">
-  <polygon points="103.5,281.8 139.5,312.25 103.5,342.7 67.5,312.25" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="103.5" y="312.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="103.5" dy="4.55">Reviewer 评审员</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 355 542" width="355" height="542" role="img" aria-label="12-diagram-04.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="355" height="542" fill="#FCF9F2" />
+  <rect width="355" height="542" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="339" height="526" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <path d="M 133 95 Q 133.1 115.7 133 137" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 128.1 128.5 L 133 137 L 137.9 128.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 133 190 Q 133 211.3 133 232" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 128.1 223.5 L 133 232 L 137.9 223.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 133 285 Q 133.2 306.1 133 327" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 128.1 318.5 L 133 327 L 137.9 318.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 232 364 Q 239.3 364 247.1 364 Q 258 364 258 353.1 Q 258.4 318.2 258 271.5 Q 258 259.5 246 259.5 Q 234.3 259.4 210.5 259.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 219 254.6 L 210.5 259.5 L 219 264.4" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 133 405 Q 133.1 423.2 133 441" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 128.1 432.5 L 133 441 L 137.9 432.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="User" data-shape="stadium">
+  <rect x="83" y="50" width="108" height="47" rx="22" ry="22" fill="#C3D9F0" />
+  <path d="M 91 46.3 Q 133 46.4 175.1 45.7 Q 187.1 46.1 186.7 57.6 Q 187.3 69.5 187 81 Q 187.1 93 175.4 93.1 Q 133 93 91 93 Q 79 92.9 79.2 81.5 Q 79 69.5 78.8 57.7 Q 79.1 46.1 91 45.9 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="101" y="49" width="64" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 91 46.3 Q 133 46.4 175.1 45.7 Q 187.1 46.1 186.7 57.6 Q 187.3 69.5 187 81 Q 187.1 93 175.4 93.1 Q 133 93 91 93 Q 79 92.9 79.2 81.5 Q 79 69.5 78.8 57.7 Q 79.1 46.1 91 45.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 90.5 45.9 Q 133 45.9 175.5 45.9 Q 187.2 46 187.3 57.6 Q 187.7 69.5 186.8 81.1 Q 187.3 92.8 175.3 92.8 Q 133 92.2 90.5 92.9 Q 79.2 93 79 81.2 Q 79.5 69.5 78.9 57.6 Q 79.1 46.2 90.4 46.2 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="133" y="74" text-anchor="middle" font-size="13">需求</text>
+  </g>
+  <g class="node" data-id="Plan" data-shape="rectangle">
+  <rect x="69" y="145" width="136" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 75.1 141.2 Q 133 141.5 191 141.1 Q 201.1 141.2 200.7 151.1 Q 200.9 164.5 200.7 178 Q 200.8 187.9 191 187.8 Q 133 188 75.2 188.2 Q 65.2 188.2 65 178.1 Q 65.2 164.5 65 151.1 Q 64.9 140.9 74.9 140.9 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="75" y="144" width="116" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 75.1 141.2 Q 133 141.5 191 141.1 Q 201.1 141.2 200.7 151.1 Q 200.9 164.5 200.7 178 Q 200.8 187.9 191 187.8 Q 133 188 75.2 188.2 Q 65.2 188.2 65 178.1 Q 65.2 164.5 65 151.1 Q 64.9 140.9 74.9 140.9 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 75.3 141.1 Q 133 140.8 190.7 141.2 Q 201.3 140.9 200.8 151.1 Q 201.1 164.5 201.2 177.9 Q 201.3 187.9 191 188.4 Q 133 187.4 75.1 188.4 Q 65.2 188.3 64.7 178.2 Q 65.1 164.5 65 151.3 Q 65 141.2 75.1 141.4 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="133" y="169" text-anchor="middle" font-size="13">Planner 规划师</text>
+  </g>
+  <g class="node" data-id="Exec" data-shape="rectangle">
+  <rect x="63.5" y="240" width="147" height="47" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 69.3 235.7 Q 133 235.9 196.7 236.1 Q 206.4 236.2 206.3 246 Q 206.1 259.5 206.5 273.1 Q 206.3 282.9 196.7 283.2 Q 133 283.4 69.5 283.3 Q 59.7 282.9 59.4 272.9 Q 59.2 259.5 59.2 246 Q 59.6 236.2 69.6 236.3 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="69.5" y="239" width="127" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 69.3 235.7 Q 133 235.9 196.7 236.1 Q 206.4 236.2 206.3 246 Q 206.1 259.5 206.5 273.1 Q 206.3 282.9 196.7 283.2 Q 133 283.4 69.5 283.3 Q 59.7 282.9 59.4 272.9 Q 59.2 259.5 59.2 246 Q 59.6 236.2 69.6 236.3 Z" fill="none" stroke="#9C6A0F" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 69.4 235.9 Q 133 235.7 196.7 236.4 Q 206.4 236.1 206.6 245.9 Q 206.8 259.5 206.7 273.2 Q 206.7 282.7 196.6 282.8 Q 133 283.1 69.5 282.8 Q 59.7 283.3 59.9 273.3 Q 60 259.5 59.7 245.7 Q 59.4 235.7 69.5 235.9 Z" fill="none" stroke="#9C6A0F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="133" y="264" text-anchor="middle" font-size="13">Executor 执行者</text>
+  </g>
+  <g class="node" data-id="Review" data-shape="diamond">
+  <path d="M 136 326 L 233 367 L 136 408 L 39 367 Z" fill="#D8C6F0" stroke="#D8C6F0" stroke-width="6" stroke-linejoin="round" />
+  <path d="M 133.6 322.3 Q 181.3 343.1 229.9 363.8 Q 182.3 384.5 133.7 405.1 Q 84.4 384.9 35.4 363.4 Q 84.9 342.5 133.6 322.3 Z" fill="#EFE7FA" stroke="#5F4294" stroke-width="1.9" stroke-linejoin="round" />
+  <path d="M 133.5 323.4 Q 181.4 344.2 230.4 363.4 Q 181.7 383 133.6 404.3 Q 84.4 384.2 35.6 363.1 Q 83.7 343.3 133.5 323.4 Z" fill="none" stroke="#5F4294" stroke-width="0.9" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="133" y="368.5" text-anchor="middle" font-size="13">Reviewer 评审员</text>
+  </g>
+  <g class="node" data-id="Final" data-shape="stadium">
+  <rect x="83" y="449" width="108" height="47" rx="22" ry="22" fill="#F2C5BB" />
+  <path d="M 90.7 444.9 Q 133 444.8 175 445.3 Q 187.2 444.9 187 456.7 Q 187.4 468.5 186.8 480.1 Q 186.8 492.1 175.3 492.2 Q 133 492.3 90.6 492 Q 79.2 492.1 79.1 480.2 Q 79.5 468.5 79.1 456.9 Q 79.1 444.8 90.7 445 Z" fill="#FDE6E1" stroke="none" />
+  <rect x="101" y="448" width="64" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 90.7 444.9 Q 133 444.8 175 445.3 Q 187.2 444.9 187 456.7 Q 187.4 468.5 186.8 480.1 Q 186.8 492.1 175.3 492.2 Q 133 492.3 90.6 492 Q 79.2 492.1 79.1 480.2 Q 79.5 468.5 79.1 456.9 Q 79.1 444.8 90.7 445 Z" fill="none" stroke="#A84232" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 91 445 Q 133 445.1 175.2 444.8 Q 187.2 444.9 186.8 456.9 Q 186.6 468.5 187 480.5 Q 186.8 491.8 175.3 492.2 Q 133 491.9 90.9 492.4 Q 79.2 491.8 79.4 480.4 Q 79.1 468.5 78.6 456.8 Q 79.3 444.8 90.5 445.1 Z" fill="none" stroke="#A84232" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="133" y="473" text-anchor="middle" font-size="13">交付</text>
+  </g>
+  <g class="edge-label">
+    <rect x="195.9" y="300.8" width="124.3" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="258" y="315.8" text-anchor="middle" font-size="11.4">needs_fix 打回重做</text>
+  </g>
+  <g class="edge-label">
+    <rect x="97.6" y="412" width="70.9" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="133" y="427" text-anchor="middle" font-size="11.4">pass 通过</text>
+  </g>
 </svg>

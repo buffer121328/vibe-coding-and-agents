@@ -23,7 +23,7 @@ Coding Agent 把这条链路向前推进了一步。面对“修复登录页在�
 <!-- 图表源文件：img/diagrams/01-diagram-01.mmd -->
 <p align="center">
   <a href="img/diagrams/01-diagram-01.svg">
-    <img src="img/diagrams/01-diagram-01.svg" alt="模型、工具与运行环境的协作关系" width="1100">
+    <img src="img/diagrams/01-diagram-01.svg" alt="模型、工具与运行环境的协作关系" width="360" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -78,7 +78,7 @@ Codex 可以出现在桌面应用、命令行、IDE 扩展和云端任务等场�
 <!-- 图表源文件：img/diagrams/01-diagram-02.mmd -->
 <p align="center">
   <a href="img/diagrams/01-diagram-02.svg">
-    <img src="img/diagrams/01-diagram-02.svg" alt="Codex 的不同工作入口" width="860">
+    <img src="img/diagrams/01-diagram-02.svg" alt="Codex 的不同工作入口" width="631" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -112,7 +112,7 @@ Codex 可以出现在桌面应用、命令行、IDE 扩展和云端任务等场�
 <!-- 图表源文件：img/diagrams/01-diagram-03.mmd -->
 <p align="center">
   <a href="img/diagrams/01-diagram-03.svg">
-    <img src="img/diagrams/01-diagram-03.svg" alt="按任务选择模型与推理强度" width="760">
+    <img src="img/diagrams/01-diagram-03.svg" alt="按任务选择模型与推理强度" width="960" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -203,7 +203,7 @@ export COMPANY_MODEL_API_KEY="your-api-key"
 <!-- 图表源文件：img/diagrams/01-diagram-05.mmd -->
 <p align="center">
   <a href="img/diagrams/01-diagram-05.svg">
-    <img src="img/diagrams/01-diagram-05.svg" alt="第三方网关的责任边界" width="960">
+    <img src="img/diagrams/01-diagram-05.svg" alt="第三方网关的责任边界" width="960" style="max-width:100%;height:auto;">
   </a>
 </p>
 

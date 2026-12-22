@@ -1,77 +1,117 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 794.594 360" width="794.594" height="360" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="seq-arrow" markerWidth="8" markerHeight="5" refX="8" refY="2.5" orient="auto-start-reverse">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" />
-  </marker>
-  <marker id="seq-arrow-open" markerWidth="8" markerHeight="5" refX="8" refY="2.5" orient="auto-start-reverse">
-    <polyline points="0 0, 8 2.5, 0 5" fill="none" stroke="var(--_arrow)" stroke-width="1" />
-  </marker>
-</defs>
-<line class="lifeline" data-actor="User" x1="70" y1="70" x2="70" y2="330" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<line class="lifeline" data-actor="LLM" x1="216.2515" y1="70" x2="216.2515" y2="330" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<line class="lifeline" data-actor="Host" x1="418.3945" y1="70" x2="418.3945" y2="330" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<line class="lifeline" data-actor="Tool" x1="659.44" y1="70" x2="659.44" y2="330" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<g class="message" data-from="User" data-to="LLM" data-label="问：“帮我查下账户余额还有多少”" data-line-style="solid" data-arrow-head="filled" data-self="false">
-  <line x1="70" y1="90" x2="216.2515" y2="90" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="143.12574999999998" y="80" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">问：“帮我查下账户余额还有多少”</text>
-</g>
-<g class="message" data-from="LLM" data-to="Host" data-label="递出格式化小票：{&quot;action&quot;: &quot;get_balance&quot;, &quot;user_id&quot;: 10086}" data-line-style="dashed" data-arrow-head="filled" data-self="false">
-  <line x1="216.2515" y1="130" x2="418.3945" y2="130" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
-  <text x="317.323" y="120" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">递出格式化小票：{&quot;action&quot;: &quot;get_balance&quot;, &quot;user_id&quot;: 10086}</text>
-</g>
-<g class="message" data-from="Host" data-to="Tool" data-label="拿着小票去真实数据库里查询余额" data-line-style="solid" data-arrow-head="filled" data-self="false">
-  <line x1="418.3945" y1="170" x2="659.44" y2="170" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="538.91725" y="160" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">拿着小票去真实数据库里查询余额</text>
-</g>
-<g class="message" data-from="Tool" data-to="Host" data-label="返回真实金额：{&quot;balance&quot;: &quot;¥8,520.00&quot;}" data-line-style="dashed" data-arrow-head="filled" data-self="false">
-  <line x1="659.44" y1="210" x2="418.3945" y2="210" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
-  <text x="538.91725" y="200" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">返回真实金额：{&quot;balance&quot;: &quot;¥8,520.00&quot;}</text>
-</g>
-<g class="message" data-from="Host" data-to="LLM" data-label="把真实查询结果喂回给大模型" data-line-style="solid" data-arrow-head="filled" data-self="false">
-  <line x1="418.3945" y1="250" x2="216.2515" y2="250" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="317.323" y="240" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">把真实查询结果喂回给大模型</text>
-</g>
-<g class="message" data-from="LLM" data-to="User" data-label="礼貌回复：“主人，您的账户当前可用余额为 8,520.00 元。”" data-line-style="dashed" data-arrow-head="filled" data-self="false">
-  <line x1="216.2515" y1="290" x2="70" y2="290" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
-  <text x="143.12574999999998" y="280" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">礼貌回复：“主人，您的账户当前可用余额为 8,520.00 元。”</text>
-</g>
-<g class="actor" data-id="User" data-label="用户" data-type="actor">
-  <g transform="translate(52,32) scale(1.5)">
-    <path d="M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" fill="none" stroke="var(--_line)" stroke-width="0.6666666666666666" />
-    <path d="M15 10C15 11.6569 13.6569 13 12 13C10.3431 13 9 11.6569 9 10C9 8.34315 10.3431 7 12 7C13.6569 7 15 8.34315 15 10Z" fill="none" stroke="var(--_line)" stroke-width="0.6666666666666666" />
-    <path d="M5.62842 18.3563C7.08963 17.0398 9.39997 16 12 16C14.6 16 16.9104 17.0398 18.3716 18.3563" fill="none" stroke="var(--_line)" stroke-width="0.6666666666666666" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1356 528" width="1356" height="528" role="img" aria-label="07-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="1356" height="528" fill="#FCF9F2" />
+  <rect width="1356" height="528" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="1340" height="512" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <path d="M 96 85.9 Q 96.3 108.5 95.9 131 Q 95.6 153.5 96.3 176 Q 95.5 198.5 96.2 221 Q 96 243.5 95.8 266 Q 95.7 288.5 95.9 311 Q 96.1 333.5 96.1 356 Q 95.8 378.5 95.8 401 Q 95.8 423.5 96.1 446" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <path d="M 483.5 85.9 Q 484.1 108.5 483.3 131 Q 483.3 153.5 483.6 176 Q 483.2 198.5 483.6 221 Q 484 243.5 483.8 266 Q 483.8 288.5 483.6 311 Q 483.7 333.5 483.7 356 Q 484 378.5 483.4 401 Q 483.5 423.5 483.7 446" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <path d="M 904.7 86 Q 905.1 108.5 904.6 131 Q 904 153.5 904.4 176 Q 905.2 198.5 904.8 221 Q 905.2 243.5 904.6 266 Q 905.1 288.5 904.3 311 Q 905.1 333.5 904.7 356 Q 905.2 378.5 904.7 401 Q 905 423.5 904.6 446" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <path d="M 1197.6 85.8 Q 1197 108.5 1197.8 131 Q 1197.8 153.5 1197.3 176 Q 1197.1 198.5 1197.3 221 Q 1197.4 243.5 1197.5 266 Q 1197.1 288.5 1197.6 311 Q 1197.7 333.5 1197.4 356 Q 1197.3 378.5 1197.5 401 Q 1197.9 423.5 1197.7 446" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <g class="actor" data-id="User">
+  <rect x="52" y="38" width="96" height="48" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 58 34.1 Q 96 34.2 133.9 33.7 Q 144 34.2 144.1 43.8 Q 144.3 58 143.9 71.9 Q 144.2 82 134 82.2 Q 96 81.5 57.7 82.1 Q 47.7 82.1 48.2 71.9 Q 48.2 58 48.2 43.9 Q 47.8 33.9 57.8 34.1 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="58" y="37" width="76" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 58 34.1 Q 96 34.2 133.9 33.7 Q 144 34.2 144.1 43.8 Q 144.3 58 143.9 71.9 Q 144.2 82 134 82.2 Q 96 81.5 57.7 82.1 Q 47.7 82.1 48.2 71.9 Q 48.2 58 48.2 43.9 Q 47.8 33.9 57.8 34.1 Z" fill="none" stroke="#2B5B84" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 58 33.9 Q 96 33.9 134.3 33.9 Q 144.1 34.2 144 43.9 Q 143.6 58 144.1 71.8 Q 144.2 81.7 134.2 81.7 Q 96 82.3 57.7 82.1 Q 48.3 81.8 48.3 71.9 Q 47.3 58 47.9 44 Q 48 33.9 58 34 Z" fill="none" stroke="#2B5B84" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="96" y="63" text-anchor="middle" font-size="13.5">用户</text>
   </g>
-  <text x="70" y="84" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">用户</text>
-</g>
-<g class="actor" data-id="LLM" data-label="服务员 (大模型)" data-type="participant">
-  <rect x="150" y="30" width="132.503" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="216.2515" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">服务员 (大模型)</text>
-</g>
-<g class="actor" data-id="Host" data-label="传菜系统 (本地宿主程序)" data-type="participant">
-  <rect x="322.503" y="30" width="191.783" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="418.3945" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">传菜系统 (本地宿主程序)</text>
-</g>
-<g class="actor" data-id="Tool" data-label="后厨大厨 (外部工具/数据库)" data-type="participant">
-  <rect x="554.2860000000001" y="30" width="210.308" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="659.44" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">后厨大厨 (外部工具/数据库)</text>
-</g>
+  <g class="actor-bottom" data-id="User">
+  <rect x="51" y="453" width="96" height="42" rx="9" ry="9" fill="#C3D9F0" />
+  <path d="M 56.8 450.2 Q 96 450.1 135.2 449.8 Q 143.9 449.8 144.3 458.9 Q 143.5 471 144.3 483 Q 143.8 491.9 135.2 491.8 Q 96 492.2 56.8 491.9 Q 47.9 492 47.8 482.9 Q 48.3 471 47.9 458.8 Q 48.1 449.9 56.9 450.2 Z" fill="#E3F0FC" stroke="none" />
+  <path d="M 56.8 450.2 Q 96 450.1 135.2 449.8 Q 143.9 449.8 144.3 458.9 Q 143.5 471 144.3 483 Q 143.8 491.9 135.2 491.8 Q 96 492.2 56.8 491.9 Q 47.9 492 47.8 482.9 Q 48.3 471 47.9 458.8 Q 48.1 449.9 56.9 450.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 57 450 Q 96 450.1 135.2 449.9 Q 144.3 450.3 144.1 459.3 Q 143.3 471 143.8 483.3 Q 143.9 491.8 134.9 492.1 Q 96 491.4 57.2 492.2 Q 47.8 491.9 47.7 482.7 Q 47.4 471 47.6 459 Q 48.1 449.7 57.2 449.7 Z" fill="none" stroke="#2B5B84" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="96" y="475.5" text-anchor="middle" font-size="12.5">用户</text>
+  </g>
+  <g class="actor" data-id="LLM">
+  <rect x="419.1" y="38" width="137" height="48" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 425.2 33.8 Q 483.6 34 542.2 34.1 Q 552.2 33.9 552.3 43.8 Q 552.2 58 552.3 71.9 Q 552.3 82.2 542.1 82 Q 483.6 81.9 425.1 81.7 Q 415 81.8 414.8 72.1 Q 415 58 415 44 Q 415.2 34.2 425.2 33.8 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="425.1" y="37" width="117" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 425.2 33.8 Q 483.6 34 542.2 34.1 Q 552.2 33.9 552.3 43.8 Q 552.2 58 552.3 71.9 Q 552.3 82.2 542.1 82 Q 483.6 81.9 425.1 81.7 Q 415 81.8 414.8 72.1 Q 415 58 415 44 Q 415.2 34.2 425.2 33.8 Z" fill="none" stroke="#246A5A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 425.3 34.3 Q 483.6 34.3 542.2 34.4 Q 552 33.9 552.3 44.1 Q 551.5 58 551.9 72.3 Q 552.2 81.8 541.8 81.8 Q 483.6 82.1 424.9 81.8 Q 415.2 81.9 415.4 72.1 Q 415.6 58 415.1 43.9 Q 415 33.7 425.2 33.9 Z" fill="none" stroke="#246A5A" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="483.6" y="63" text-anchor="middle" font-size="13.5">服务员 (大模型)</text>
+  </g>
+  <g class="actor-bottom" data-id="LLM">
+  <rect x="418.1" y="453" width="137" height="42" rx="9" ry="9" fill="#B7E0D1" />
+  <path d="M 424.3 450.3 Q 483.6 449.6 543 450.2 Q 552.1 449.9 551.8 459.2 Q 552.1 471 552.3 483.2 Q 551.9 492.1 543 492.1 Q 483.6 491.5 424.1 492 Q 415.1 491.8 415 483.1 Q 414.9 471 415.3 459.1 Q 414.9 449.9 424.3 450.2 Z" fill="#DFF3EC" stroke="none" />
+  <path d="M 424.3 450.3 Q 483.6 449.6 543 450.2 Q 552.1 449.9 551.8 459.2 Q 552.1 471 552.3 483.2 Q 551.9 492.1 543 492.1 Q 483.6 491.5 424.1 492 Q 415.1 491.8 415 483.1 Q 414.9 471 415.3 459.1 Q 414.9 449.9 424.3 450.2 Z" fill="none" stroke="#246A5A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 423.7 449.9 Q 483.6 449.8 543 450.4 Q 552.3 450.2 551.9 459.2 Q 551.6 471 551.9 483.1 Q 552.2 492 543.2 492 Q 483.6 492 424.3 492 Q 415.4 491.8 414.9 483 Q 415.5 471 414.9 458.9 Q 414.9 449.8 423.9 450.1 Z" fill="none" stroke="#246A5A" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="483.6" y="475.5" text-anchor="middle" font-size="12.5">服务员 (大模型)</text>
+  </g>
+  <g class="actor" data-id="Host">
+  <rect x="810.6" y="38" width="196" height="48" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 816.6 34 Q 904.6 34.5 992.7 34.1 Q 1002.8 34 1002.5 44 Q 1002.3 58 1002.4 72 Q 1002.7 81.9 992.7 82 Q 904.6 81.9 816.4 81.9 Q 806.5 81.8 806.5 72.1 Q 806.9 58 806.4 44.1 Q 806.7 34.2 816.8 34.1 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="816.6" y="37" width="176" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 816.6 34 Q 904.6 34.5 992.7 34.1 Q 1002.8 34 1002.5 44 Q 1002.3 58 1002.4 72 Q 1002.7 81.9 992.7 82 Q 904.6 81.9 816.4 81.9 Q 806.5 81.8 806.5 72.1 Q 806.9 58 806.4 44.1 Q 806.7 34.2 816.8 34.1 Z" fill="none" stroke="#9C6A0F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 816.7 33.8 Q 904.6 33.8 992.4 33.8 Q 1002.5 34.3 1002.4 43.9 Q 1002.8 58 1002.6 71.8 Q 1002.8 81.7 992.3 82.4 Q 904.6 81.6 816.8 82.2 Q 806.6 82.3 806.7 72.2 Q 807.3 58 806.4 44 Q 806.4 33.8 816.5 34.3 Z" fill="none" stroke="#9C6A0F" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="904.6" y="63" text-anchor="middle" font-size="13.5">传菜系统 (本地宿主程序)</text>
+  </g>
+  <g class="actor-bottom" data-id="Host">
+  <rect x="809.6" y="453" width="196" height="42" rx="9" ry="9" fill="#F2DC9B" />
+  <path d="M 815.6 450.2 Q 904.6 450.6 993.9 450.2 Q 1002.7 450 1002.8 459 Q 1002.5 471 1002.8 482.8 Q 1002.6 491.7 993.8 492 Q 904.6 492.2 815.5 491.9 Q 806.7 492.3 806.7 482.8 Q 807 471 806.5 459 Q 806.8 450.1 815.7 449.8 Z" fill="#FFF3CE" stroke="none" />
+  <path d="M 815.6 450.2 Q 904.6 450.6 993.9 450.2 Q 1002.7 450 1002.8 459 Q 1002.5 471 1002.8 482.8 Q 1002.6 491.7 993.8 492 Q 904.6 492.2 815.5 491.9 Q 806.7 492.3 806.7 482.8 Q 807 471 806.5 459 Q 806.8 450.1 815.7 449.8 Z" fill="none" stroke="#9C6A0F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 815.5 450.3 Q 904.6 449.7 993.3 450.3 Q 1002.6 449.7 1002.2 459.3 Q 1002.7 471 1002.3 482.8 Q 1002.9 492.1 993.7 492.4 Q 904.6 491.3 815.6 492.4 Q 806.7 491.8 806.4 483.1 Q 805.9 471 806.6 459 Q 806.6 450.2 815.3 450.2 Z" fill="none" stroke="#9C6A0F" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="904.6" y="475.5" text-anchor="middle" font-size="12.5">传菜系统 (本地宿主程序)</text>
+  </g>
+  <g class="actor" data-id="Tool">
+  <rect x="1092.1" y="38" width="219" height="48" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 1098 34.1 Q 1197.6 34 1297 34 Q 1307 33.9 1307.2 44 Q 1306.9 58 1306.8 71.9 Q 1307.3 81.8 1297 81.9 Q 1197.6 81.4 1098.1 81.9 Q 1088 81.8 1088.1 71.9 Q 1088.1 58 1088.1 44.1 Q 1088.3 34 1098.1 34.2 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="1098.1" y="37" width="199" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 1098 34.1 Q 1197.6 34 1297 34 Q 1307 33.9 1307.2 44 Q 1306.9 58 1306.8 71.9 Q 1307.3 81.8 1297 81.9 Q 1197.6 81.4 1098.1 81.9 Q 1088 81.8 1088.1 71.9 Q 1088.1 58 1088.1 44.1 Q 1088.3 34 1098.1 34.2 Z" fill="none" stroke="#5F4294" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1098.3 34.2 Q 1197.6 33.3 1297 34.1 Q 1306.9 33.9 1307.4 43.9 Q 1306.8 58 1307.4 72 Q 1306.8 82.2 1297.1 82.4 Q 1197.6 82.7 1097.8 81.7 Q 1088.4 82.3 1088.1 71.7 Q 1087.8 58 1088.2 44.2 Q 1088.2 33.9 1098.1 34.2 Z" fill="none" stroke="#5F4294" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1197.6" y="63" text-anchor="middle" font-size="13.5">后厨大厨 (外部工具/数据库)</text>
+  </g>
+  <g class="actor-bottom" data-id="Tool">
+  <rect x="1091.1" y="453" width="219" height="42" rx="9" ry="9" fill="#D8C6F0" />
+  <path d="M 1097.2 450.1 Q 1197.6 450.2 1298 450.3 Q 1307.3 450.2 1307.3 459 Q 1306.6 471 1307.1 483 Q 1307 492 1298 492.2 Q 1197.6 492.3 1097.2 492.1 Q 1087.9 492.1 1088.2 482.9 Q 1088.4 471 1088.4 459.3 Q 1087.9 450.2 1097 449.8 Z" fill="#EFE7FA" stroke="none" />
+  <path d="M 1097.2 450.1 Q 1197.6 450.2 1298 450.3 Q 1307.3 450.2 1307.3 459 Q 1306.6 471 1307.1 483 Q 1307 492 1298 492.2 Q 1197.6 492.3 1097.2 492.1 Q 1087.9 492.1 1088.2 482.9 Q 1088.4 471 1088.4 459.3 Q 1087.9 450.2 1097 449.8 Z" fill="none" stroke="#5F4294" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1097.1 450 Q 1197.6 449.3 1298.2 450.4 Q 1307.4 449.8 1306.7 459.1 Q 1307.5 471 1307.3 482.8 Q 1307.1 492.3 1298.1 492.3 Q 1197.6 492 1097.4 492.4 Q 1087.9 492 1088.2 483.1 Q 1087.8 471 1088.1 459 Q 1088.2 449.8 1097.1 449.9 Z" fill="none" stroke="#5F4294" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1197.6" y="475.5" text-anchor="middle" font-size="12.5">后厨大厨 (外部工具/数据库)</text>
+  </g>
+  <path d="M 100 120.1 Q 123.7 119.9 147.3 119.9 Q 171 119.9 194.6 120.3 Q 218.3 120.6 242 120 Q 265.6 120.6 289.3 119.9 Q 312.9 120.3 336.6 119.8 Q 360.3 120.1 383.9 119.9 Q 407.6 119.5 431.2 120.2 Q 454.9 120.6 478.6 120.1" fill="none" stroke="#2B5B84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 470.1 124.9 L 478.6 120 L 470.1 115.1" fill="none" stroke="#2B5B84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="174.5" y="94" width="229.5" height="22" rx="11" fill="#FFFDF8" stroke="#8aa5bb" stroke-width="1.15" />
+  <circle cx="186.5" cy="105" r="9.5" fill="#2B5B84" />
+  <text x="186.5" y="108.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+  <text class="sk-edge-lbl" x="299.3" y="109" text-anchor="middle" font-size="12">问：“帮我查下账户余额还有多少”</text>
+  <path d="M 487.6 172.1 Q 513.3 171.6 539.1 171.8 Q 564.8 172.2 590.6 172 Q 616.3 171.4 642.1 171.9 Q 667.8 171.6 693.6 172.3 Q 719.3 172.2 745.1 171.7 Q 770.8 172 796.6 171.8 Q 822.3 171.4 848.1 171.9 Q 873.8 172.4 899.6 172" fill="none" stroke="#5C6B7E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" opacity="1" />
+  <path d="M 891.1 176.9 L 899.6 172 L 891.1 167.1" fill="none" stroke="#5C6B7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="489.6" y="146" width="408" height="22" rx="11" fill="#FFFDF8" stroke="#a5aeb8" stroke-width="1.15" />
+  <circle cx="501.6" cy="157" r="9.5" fill="#246A5A" />
+  <text x="501.6" y="160.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+  <text class="sk-edge-lbl" x="703.6" y="161" text-anchor="middle" font-size="12">递出格式化小票：{&quot;action&quot;: &quot;get_balance&quot;, &quot;user_id&quot;: 10086}</text>
+  <path d="M 908.6 224 Q 932.3 224.1 955.9 224.1 Q 979.6 224.6 1003.3 224.2 Q 1026.9 224.2 1050.6 224 Q 1074.3 224 1097.9 223.9 Q 1121.6 224.7 1145.3 223.9 Q 1168.9 223.7 1192.6 224.1" fill="none" stroke="#9C6A0F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 1184.1 228.9 L 1192.6 224 L 1184.1 219.1" fill="none" stroke="#9C6A0F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="936.4" y="198" width="228.4" height="22" rx="11" fill="#FFFDF8" stroke="#c9ad7b" stroke-width="1.15" />
+  <circle cx="948.4" cy="209" r="9.5" fill="#9C6A0F" />
+  <text x="948.4" y="212.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+  <text class="sk-edge-lbl" x="1060.6" y="213" text-anchor="middle" font-size="12">拿着小票去真实数据库里查询余额</text>
+  <path d="M 1193.7 275.9 Q 1169.9 276.3 1146.3 276.1 Q 1122.6 276.6 1098.9 276 Q 1075.3 275.6 1051.6 275.9 Q 1027.9 276.2 1004.3 275.9 Q 980.6 275.3 956.9 276.1 Q 933.3 276.1 909.6 276" fill="none" stroke="#5C6B7E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" opacity="1" />
+  <path d="M 918.1 271.1 L 909.6 276 L 918.1 280.9" fill="none" stroke="#5C6B7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="911.6" y="250" width="280" height="22" rx="11" fill="#FFFDF8" stroke="#a5aeb8" stroke-width="1.15" />
+  <circle cx="923.6" cy="261" r="9.5" fill="#5F4294" />
+  <text x="923.6" y="264.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">4</text>
+  <text class="sk-edge-lbl" x="1061.6" y="265" text-anchor="middle" font-size="12">返回真实金额：{&quot;balance&quot;: &quot;¥8,520.00&quot;}</text>
+  <path d="M 900.7 328 Q 874.8 327.6 849.1 327.8 Q 823.3 328.3 797.6 328.2 Q 771.8 328.3 746.1 327.8 Q 720.3 327.7 694.6 328.3 Q 668.8 327.9 643.1 328 Q 617.3 328.4 591.6 328.2 Q 565.8 328 540.1 328.1 Q 514.3 328.1 488.6 327.8" fill="none" stroke="#9C6A0F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 497.1 323.1 L 488.6 328 L 497.1 332.9" fill="none" stroke="#9C6A0F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="592.7" y="302" width="203.7" height="22" rx="11" fill="#FFFDF8" stroke="#c9ad7b" stroke-width="1.15" />
+  <circle cx="604.7" cy="313" r="9.5" fill="#9C6A0F" />
+  <text x="604.7" y="316.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">5</text>
+  <text class="sk-edge-lbl" x="704.6" y="317" text-anchor="middle" font-size="12">把真实查询结果喂回给大模型</text>
+  <path d="M 479.6 380.1 Q 455.9 380.5 432.2 380 Q 408.6 380.4 384.9 380.3 Q 361.3 379.5 337.6 379.9 Q 313.9 380.2 290.3 380.1 Q 266.6 379.6 243 379.8 Q 219.3 380.5 195.6 379.9 Q 172 379.6 148.3 379.9 Q 124.7 380.1 101 380" fill="none" stroke="#5C6B7E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" opacity="1" />
+  <path d="M 109.5 375.1 L 101 380 L 109.5 384.9" fill="none" stroke="#5C6B7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="103" y="354" width="374.6" height="22" rx="11" fill="#FFFDF8" stroke="#a5aeb8" stroke-width="1.15" />
+  <circle cx="115" cy="365" r="9.5" fill="#246A5A" />
+  <text x="115" y="368.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">6</text>
+  <text class="sk-edge-lbl" x="300.3" y="369" text-anchor="middle" font-size="12">礼貌回复：“主人，您的账户当前可用余额为 8,520.00 元。”</text>
 </svg>

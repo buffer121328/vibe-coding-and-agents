@@ -34,7 +34,7 @@ SmartBuyer 中各组件与前面章节的对应关系如下：
 <!-- 图表源文件：img/diagrams/13-diagram-01.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/13-diagram-01.svg">
-    <img src="img/diagrams/13-diagram-01.svg" alt="SmartBuyer 全链路架构：护栏层 → 上下文工程层 → 智能体中枢 → 工具生态 → 双模输出" width="760">
+    <img src="img/diagrams/13-diagram-01.svg" alt="SmartBuyer 全链路架构：护栏层 → 上下文工程层 → 智能体中枢 → 工具生态 → 双模输出" width="920" style="max-width:100%;height:auto;">
   </a>
 </p>
 

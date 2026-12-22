@@ -1,89 +1,116 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 729.7069999999998 902.8" width="729.7069999999998" height="902.8" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Step1" data-label="第一步：认知建立与基建就绪">
-  <rect x="40" y="40" width="649.7069999999998" height="207.60000000000002" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="40" width="649.7069999999998" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">第一步：认知建立与基建就绪</text>
-</g>
-<g class="subgraph" data-id="Step2" data-label="第二步：阶段一 · 身份与安全鉴权">
-  <rect x="101.50299999999993" y="287.6" width="526.7009999999999" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="101.50299999999993" y="287.6" width="526.7009999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="113.50299999999993" y="301.6" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">第二步：阶段一 · 身份与安全鉴权</text>
-</g>
-<g class="subgraph" data-id="Step3" data-label="第三步：阶段二 · 社交互动与性能重构">
-  <rect x="107.43099999999993" y="441.40000000000003" width="514.8449999999999" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="107.43099999999993" y="441.40000000000003" width="514.8449999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="119.43099999999993" y="455.40000000000003" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">第三步：阶段二 · 社交互动与性能重构</text>
-</g>
-<g class="subgraph" data-id="Step4" data-label="第四步：阶段三 · AI 原生赋能与终极交付">
-  <rect x="75.93849999999992" y="595.2" width="577.8299999999999" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="75.93849999999992" y="595.2" width="577.8299999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="87.93849999999992" y="609.2" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">第四步：阶段三 · AI 原生赋能与终极交付</text>
-</g>
-<g class="subgraph" data-id="Step5" data-label="第五步：工程升华 · 架构演进与目录治理">
-  <rect x="114.84099999999995" y="749" width="500.02499999999986" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="114.84099999999995" y="749" width="500.02499999999986" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="126.84099999999995" y="763" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">第五步：工程升华 · 架构演进与目录治理</text>
-</g>
-<polyline class="edge" data-from="Step1" data-to="Step2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="364.8534999999999,247.60000000000002 364.8534999999999,287.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Step2" data-to="Step3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="364.8534999999999,401.40000000000003 364.8534999999999,441.40000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Step3" data-to="Step4" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="364.8534999999999,555.2 364.8534999999999,595.2" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Step4" data-to="Step5" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="364.8534999999999,709 364.8534999999999,749" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="A1" data-to="A2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="364.8534999999999,137.8 364.8534999999999,177.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="A1" data-label="01 初识 Trae：双模驱动与生产级范式
-(生态优势 / 新人首月 2.5 折 / Work vs Code / 单文件精准撤销 / Solo 模式)" data-shape="rectangle">
-  <rect x="123.80149999999992" y="84" width="482.1039999999999" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="364.8534999999999" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="364.8534999999999" dy="-3.9000000000000012">01 初识 Trae：双模驱动与生产级范式</tspan><tspan x="364.8534999999999" dy="16.900000000000002">(生态优势 / 新人首月 2.5 折 / Work vs Code / 单文件精准撤销 / Solo 模式)</tspan></text>
-</g>
-<g class="node" data-id="A2" data-label="02 环境基建与项目导入
-(工程迁移 / uv 依赖秒级同步 / CodeGraph &amp; .traerules 上下文 / IDE 神级扩展推荐 / 课后大作业)" data-shape="rectangle">
-  <rect x="56" y="177.8" width="617.7069999999998" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="364.8534999999999" y="204.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="364.8534999999999" dy="-3.9000000000000012">02 环境基建与项目导入</tspan><tspan x="364.8534999999999" dy="16.900000000000002">(工程迁移 / uv 依赖秒级同步 / CodeGraph &amp; .traerules 上下文 / IDE 神级扩展推荐 / 课后大作业)</tspan></text>
-</g>
-<g class="node" data-id="B1" data-label="03 用户认证与 JWT 权限隔离系统
-(User 模型 / Bcrypt 哈希 / JWT 颁发与验证 / Depends 权限守卫 / 登录弹窗)" data-shape="rectangle">
-  <rect x="117.50299999999993" y="331.6" width="494.7009999999999" height="53.800000000000004" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="364.8534999999999" y="358.5" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="364.8534999999999" dy="-3.9000000000000012">03 用户认证与 JWT 权限隔离系统</tspan><tspan x="364.8534999999999" dy="16.900000000000002">(User 模型 / Bcrypt 哈希 / JWT 颁发与验证 / Depends 权限守卫 / 登录弹窗)</tspan></text>
-</g>
-<g class="node" data-id="C1" data-label="04 评论点赞系统与接口分页重构
-(Comment 一对多关联 / 点赞计数防刷 / Page &amp; PageSize 分页 / 楼层渲染)" data-shape="rectangle">
-  <rect x="123.43099999999993" y="485.40000000000003" width="482.8449999999999" height="53.800000000000004" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="364.8534999999999" y="512.3000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="364.8534999999999" dy="-3.9000000000000012">04 评论点赞系统与接口分页重构</tspan><tspan x="364.8534999999999" dy="16.900000000000002">(Comment 一对多关联 / 点赞计数防刷 / Page &amp; PageSize 分页 / 楼层渲染)</tspan></text>
-</g>
-<g class="node" data-id="D1" data-label="05 AI 智能摘要提炼与自动打标
-(LLM 接口接入 / 100字导读生成 / 内容感知提取标签 / 批量回填 / 全栈终极大合影)" data-shape="rectangle">
-  <rect x="91.93849999999992" y="639.2" width="545.8299999999999" height="53.800000000000004" rx="0" ry="0" fill="#FCE9E6" stroke="#B65C4A" stroke-width="0.75" />
-  <text x="364.8534999999999" y="666.1" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="364.8534999999999" dy="-3.9000000000000012">05 AI 智能摘要提炼与自动打标</tspan><tspan x="364.8534999999999" dy="16.900000000000002">(LLM 接口接入 / 100字导读生成 / 内容感知提取标签 / 批量回填 / 全栈终极大合影)</tspan></text>
-</g>
-<g class="node" data-id="E1" data-label="06 架构演进与目录治理
-(SpringBoot 三层思想 / AI 上帝文件防腐 / 生产级目录蓝图 / 进阶经典)" data-shape="rectangle">
-  <rect x="130.84099999999995" y="793" width="468.02499999999986" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="364.8534999999999" y="819.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="364.8534999999999" dy="-3.9000000000000012">06 架构演进与目录治理</tspan><tspan x="364.8534999999999" dy="16.900000000000002">(SpringBoot 三层思想 / AI 上帝文件防腐 / 生产级目录蓝图 / 进阶经典)</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1162 824" width="1162" height="824" role="img" aria-label="overview-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="1162" height="824" fill="#FCF9F2" />
+  <rect width="1162" height="824" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="1146" height="808" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Step1">
+  <path d="M 50.2 37.6 Q 581 37.8 1112.3 38.1 Q 1125.9 38.2 1126.2 52.1 Q 1126.1 98 1125.8 143.9 Q 1126.1 157.7 1112 157.8 Q 581 158.7 50 158.1 Q 35.8 158.1 35.7 144.1 Q 36.4 98 36.1 51.8 Q 36.3 37.7 49.8 37.8 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 50.2 37.6 Q 581 37.8 1112.3 38.1 Q 1125.9 38.2 1126.2 52.1 Q 1126.1 98 1125.8 143.9 Q 1126.1 157.7 1112 157.8 Q 581 158.7 50 158.1 Q 35.8 158.1 35.7 144.1 Q 36.4 98 36.1 51.8 Q 36.3 37.7 49.8 37.8 Z" fill="none" stroke="#5d7b99" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="27" width="211.7" height="26" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="54" y="25" width="211.7" height="26" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="159.8" y="42.2" text-anchor="middle" font-size="12.6" fill="#2B5B84">第一步：认知建立与基建就绪</text>
+  </g>
+  <g class="subgraph" data-id="Step2">
+  <path d="M 49.8 195.7 Q 581 196.1 1112.2 196 Q 1125.8 196.1 1125.7 210 Q 1126.5 256 1125.8 301.7 Q 1125.8 315.8 1111.7 316.3 Q 581 316 49.9 315.7 Q 35.9 315.8 36.2 302.1 Q 35.6 256 35.8 209.9 Q 36 195.7 50 195.9 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 49.8 195.7 Q 581 196.1 1112.2 196 Q 1125.8 196.1 1125.7 210 Q 1126.5 256 1125.8 301.7 Q 1125.8 315.8 1111.7 316.3 Q 581 316 49.9 315.7 Q 35.9 315.8 36.2 302.1 Q 35.6 256 35.8 209.9 Q 36 195.7 50 195.9 Z" fill="none" stroke="#598482" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="185" width="241.4" height="26" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="54" y="183" width="241.4" height="26" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="174.7" y="200.2" text-anchor="middle" font-size="12.6" fill="#246A5A">第二步：阶段一 · 身份与安全鉴权</text>
+  </g>
+  <g class="subgraph" data-id="Step3">
+  <path d="M 50 354.3 Q 581 353.4 1112.1 354 Q 1126.3 353.7 1125.7 368 Q 1125.7 414 1125.7 460.1 Q 1125.9 473.7 1112.1 474.1 Q 581 474.6 50.3 474.2 Q 35.8 474.3 35.7 460.1 Q 36.1 414 35.7 367.8 Q 36.1 354.2 49.8 353.8 Z" fill="#fdf6e3" stroke="none" />
+  <path d="M 50 354.3 Q 581 353.4 1112.1 354 Q 1126.3 353.7 1125.7 368 Q 1125.7 414 1125.7 460.1 Q 1125.9 473.7 1112.1 474.1 Q 581 474.6 50.3 474.2 Q 35.8 474.3 35.7 460.1 Q 36.1 414 35.7 367.8 Q 36.1 354.2 49.8 353.8 Z" fill="none" stroke="#9b8458" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="343" width="269.3" height="26" rx="7" fill="#F2DC9B" opacity="0.65" />
+    <rect x="54" y="341" width="269.3" height="26" rx="7" fill="#FCE9B1" stroke="#9C6A0F" stroke-width="1.4" />
+    <text class="sk-title" x="188.7" y="358.2" text-anchor="middle" font-size="12.6" fill="#9C6A0F">第三步：阶段二 · 社交互动与性能重构</text>
+  </g>
+  <g class="subgraph" data-id="Step4">
+  <path d="M 49.9 512 Q 581 511.3 1112 512.1 Q 1126.3 511.7 1125.8 525.8 Q 1125.4 572 1126.2 618 Q 1125.9 631.7 1112.1 632.2 Q 581 632.6 50 632.2 Q 36 632.3 36.4 618 Q 36.2 572 36.4 525.9 Q 36.1 511.9 50.2 511.7 Z" fill="#f7f1f5" stroke="none" />
+  <path d="M 49.9 512 Q 581 511.3 1112 512.1 Q 1126.3 511.7 1125.8 525.8 Q 1125.4 572 1126.2 618 Q 1125.9 631.7 1112.1 632.2 Q 581 632.6 50 632.2 Q 36 632.3 36.4 618 Q 36.2 572 36.4 525.9 Q 36.1 511.9 50.2 511.7 Z" fill="none" stroke="#7a6ea2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="501" width="291.9" height="26" rx="7" fill="#D8C6F0" opacity="0.65" />
+    <rect x="54" y="499" width="291.9" height="26" rx="7" fill="#E4D6F6" stroke="#5F4294" stroke-width="1.4" />
+    <text class="sk-title" x="199.9" y="516.2" text-anchor="middle" font-size="12.6" fill="#5F4294">第四步：阶段三 · AI 原生赋能与终极交付</text>
+  </g>
+  <g class="subgraph" data-id="Step5">
+  <path d="M 50 670.4 Q 581 670.1 1111.8 669.6 Q 1125.8 670.3 1125.8 684 Q 1126.2 730 1126.2 776 Q 1125.7 790.3 1111.7 789.8 Q 581 789.9 49.9 789.7 Q 36.1 789.8 36.4 775.8 Q 35.4 730 36.4 684.2 Q 36 670.2 49.8 669.7 Z" fill="#fcf1eb" stroke="none" />
+  <path d="M 50 670.4 Q 581 670.1 1111.8 669.6 Q 1125.8 670.3 1125.8 684 Q 1126.2 730 1126.2 776 Q 1125.7 790.3 1111.7 789.8 Q 581 789.9 49.9 789.7 Q 36.1 789.8 36.4 775.8 Q 35.4 730 36.4 684.2 Q 36 670.2 49.8 669.7 Z" fill="none" stroke="#a26e6c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="659" width="283.3" height="26" rx="7" fill="#F2C5BB" opacity="0.65" />
+    <rect x="54" y="657" width="283.3" height="26" rx="7" fill="#FAD5CC" stroke="#A84232" stroke-width="1.4" />
+    <text class="sk-title" x="195.7" y="674.2" text-anchor="middle" font-size="12.6" fill="#A84232">第五步：工程升华 · 架构演进与目录治理</text>
+  </g>
+  <path d="M 500.9 106.1 Q 519.5 106.5 538 106" fill="none" stroke="#2B5B84" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 530 110.6 L 538 106 L 530 101.4" fill="none" stroke="#2B5B84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 580.9 160.2 Q 580.9 171.5 580.9 183" fill="none" stroke="#2B5B84" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 575.5 173.5 L 581 183 L 586.5 173.5" fill="none" stroke="#2B5B84" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 581.1 317.9 Q 581.7 329.5 581.1 341" fill="none" stroke="#246A5A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 575.5 331.5 L 581 341 L 586.5 331.5" fill="none" stroke="#246A5A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 581.1 476.1 Q 581 487.5 581.1 499" fill="none" stroke="#9C6A0F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 575.5 489.5 L 581 499 L 586.5 489.5" fill="none" stroke="#9C6A0F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 580.9 633.9 Q 580.3 645.5 581 657" fill="none" stroke="#5F4294" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 575.5 647.5 L 581 657 L 586.5 647.5" fill="none" stroke="#5F4294" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="A1">
+  <rect x="64" y="76" width="438" height="68" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 69.9 72.2 Q 279 72 487.8 71.8 Q 497.8 71.9 497.9 82.2 Q 498.5 106 498.1 130.2 Q 498.2 140 487.9 140 Q 279 140.2 69.8 140.3 Q 60 140.3 60.1 130 Q 60.2 106 59.9 81.9 Q 60.1 72.2 69.8 71.9 Z" fill="#eef4fa" stroke="none" />
+  <rect x="70" y="75" width="418" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 69.9 72.2 Q 279 72 487.8 71.8 Q 497.8 71.9 497.9 82.2 Q 498.5 106 498.1 130.2 Q 498.2 140 487.9 140 Q 279 140.2 69.8 140.3 Q 60 140.3 60.1 130 Q 60.2 106 59.9 81.9 Q 60.1 72.2 69.8 71.9 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 69.7 72.3 Q 279 71.6 487.9 72.1 Q 497.8 72.1 498.4 82 Q 497.6 106 497.9 130 Q 498.3 139.9 488.1 140.3 Q 279 139.6 70.3 140.3 Q 60.1 140 60.3 129.9 Q 60 106 59.6 82.2 Q 60.2 72.1 70.3 71.8 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="279" y="101" text-anchor="middle" font-size="13">01 初识 Trae：双模驱动与生产级范式</text>
+    <text class="sk-sub" x="279" y="120" text-anchor="middle" font-size="11.4">(生态优势 / 新人首月 2.5 折 / Work vs Code / 单文件精准撤销 / Solo 模式)</text>
+  </g>
+  <g class="node" data-id="A2">
+  <rect x="546" y="76" width="560" height="68" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 551.8 72 Q 822 71.4 1091.9 72.1 Q 1102.1 72 1102.2 82 Q 1102.2 106 1101.9 130.2 Q 1102.1 139.8 1092 139.9 Q 822 140 551.8 139.7 Q 542.1 139.9 542.2 130.1 Q 542.6 106 542 82.2 Q 542.2 71.9 552.2 72.1 Z" fill="#edf7f3" stroke="none" />
+  <rect x="552" y="75" width="540" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 551.8 72 Q 822 71.4 1091.9 72.1 Q 1102.1 72 1102.2 82 Q 1102.2 106 1101.9 130.2 Q 1102.1 139.8 1092 139.9 Q 822 140 551.8 139.7 Q 542.1 139.9 542.2 130.1 Q 542.6 106 542 82.2 Q 542.2 71.9 552.2 72.1 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 551.9 71.9 Q 822 72.5 1092.3 72.1 Q 1102.2 71.8 1102.2 82.1 Q 1102.7 106 1102.1 129.9 Q 1101.7 139.8 1091.7 140.1 Q 822 140.2 552.1 139.7 Q 542.2 140.3 541.8 130 Q 541.9 106 541.8 82.3 Q 542 71.8 552.3 72.2 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="822" y="101" text-anchor="middle" font-size="13">02 环境基建与项目导入</text>
+    <text class="sk-sub" x="822" y="120" text-anchor="middle" font-size="11.4">(工程迁移 / uv 依赖秒级同步 / CodeGraph &amp; .traerules 上下文 / IDE 神级扩展推荐 / 课后大作业)</text>
+  </g>
+  <g class="node" data-id="B1">
+  <rect x="360" y="234" width="450" height="68" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 366 230.1 Q 581 230.1 795.9 229.9 Q 806.1 229.8 806.1 240.1 Q 806.4 264 806.1 288 Q 805.9 297.8 796.1 297.8 Q 581 297.9 366.2 297.8 Q 355.9 298.3 356.2 288.2 Q 355.5 264 355.8 240 Q 355.9 230.1 366.1 229.9 Z" fill="#fff6e3" stroke="none" />
+  <rect x="366" y="233" width="430" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 366 230.1 Q 581 230.1 795.9 229.9 Q 806.1 229.8 806.1 240.1 Q 806.4 264 806.1 288 Q 805.9 297.8 796.1 297.8 Q 581 297.9 366.2 297.8 Q 355.9 298.3 356.2 288.2 Q 355.5 264 355.8 240 Q 355.9 230.1 366.1 229.9 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 366.2 229.8 Q 581 230.7 796.1 229.9 Q 805.8 230.1 805.7 239.8 Q 806.3 264 806 288 Q 806.3 298.2 795.9 297.9 Q 581 297.6 365.9 297.7 Q 356 298.2 356.2 287.8 Q 355.5 264 356.1 239.8 Q 356 229.8 366.3 230 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="581" y="259" text-anchor="middle" font-size="13">03 用户认证与 JWT 权限隔离系统</text>
+    <text class="sk-sub" x="581" y="278" text-anchor="middle" font-size="11.4">(User 模型 / Bcrypt 哈希 / JWT 颁发与验证 / Depends 权限守卫 / 登录弹窗)</text>
+  </g>
+  <g class="node" data-id="C1">
+  <rect x="370.5" y="392" width="429" height="68" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 376.4 387.8 Q 581 388.2 785.7 388.2 Q 795.5 388.1 795.6 397.9 Q 795 422 795.8 445.9 Q 795.3 455.8 785.5 455.9 Q 581 455.4 376.6 456.1 Q 366.7 455.8 366.2 445.9 Q 366.1 422 366.4 398.1 Q 366.8 387.8 376.6 387.7 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="376.5" y="391" width="409" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 376.4 387.8 Q 581 388.2 785.7 388.2 Q 795.5 388.1 795.6 397.9 Q 795 422 795.8 445.9 Q 795.3 455.8 785.5 455.9 Q 581 455.4 376.6 456.1 Q 366.7 455.8 366.2 445.9 Q 366.1 422 366.4 398.1 Q 366.8 387.8 376.6 387.7 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 376.7 388.2 Q 581 388 785.7 388.1 Q 795.3 387.8 795.6 398.3 Q 795.4 422 795.6 446 Q 795.2 455.9 785.5 456.4 Q 581 456.8 376.5 456 Q 366.3 456.2 366.8 446.3 Q 366.7 422 366.8 398 Q 366.8 387.9 376.7 388 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="581" y="417" text-anchor="middle" font-size="13">04 评论点赞系统与接口分页重构</text>
+    <text class="sk-sub" x="581" y="436" text-anchor="middle" font-size="11.4">(Comment 一对多关联 / 点赞计数防刷 / Page &amp; PageSize 分页 / 楼层渲染)</text>
+  </g>
+  <g class="node" data-id="D1">
+  <rect x="346.5" y="550" width="477" height="68" rx="10" ry="10" fill="#e0cecb" />
+  <path d="M 352.6 545.9 Q 581 545.5 809.6 546.1 Q 819.6 545.9 819.5 556.3 Q 819.3 580 819.4 604.1 Q 819.4 614.3 809.6 613.7 Q 581 614.4 352.4 613.7 Q 342.7 613.9 342.8 603.9 Q 341.9 580 342.7 556 Q 342.3 546.1 352.4 545.9 Z" fill="#fdeeeb" stroke="none" />
+  <rect x="352.5" y="549" width="457" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 352.6 545.9 Q 581 545.5 809.6 546.1 Q 819.6 545.9 819.5 556.3 Q 819.3 580 819.4 604.1 Q 819.4 614.3 809.6 613.7 Q 581 614.4 352.4 613.7 Q 342.7 613.9 342.8 603.9 Q 341.9 580 342.7 556 Q 342.3 546.1 352.4 545.9 Z" fill="none" stroke="#8f5046" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 352.8 545.8 Q 581 546.7 809.6 546 Q 819.3 546.2 819.3 556.2 Q 819.5 580 819.7 604 Q 819.7 613.7 809.7 614 Q 581 614.3 352.6 614.2 Q 342.4 613.9 342.3 604 Q 342.4 580 342.8 556.1 Q 342.7 545.9 352.4 545.8 Z" fill="none" stroke="#8f5046" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="581" y="575" text-anchor="middle" font-size="13">05 AI 智能摘要提炼与自动打标</text>
+    <text class="sk-sub" x="581" y="594" text-anchor="middle" font-size="11.4">(LLM 接口接入 / 100字导读生成 / 内容感知提取标签 / 批量回填 / 全栈终极大合影)</text>
+  </g>
+  <g class="node" data-id="E1">
+  <rect x="376" y="708" width="418" height="68" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 382 704 Q 581 704.6 780 704.1 Q 789.9 703.9 789.8 713.9 Q 790.2 738 790 762 Q 790.2 772.2 780.2 772.2 Q 581 772.2 382 771.9 Q 371.8 772.1 372.3 761.7 Q 372.3 738 371.7 713.9 Q 371.9 703.9 382.2 704.1 Z" fill="#eef4fa" stroke="none" />
+  <rect x="382" y="707" width="398" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 382 704 Q 581 704.6 780 704.1 Q 789.9 703.9 789.8 713.9 Q 790.2 738 790 762 Q 790.2 772.2 780.2 772.2 Q 581 772.2 382 771.9 Q 371.8 772.1 372.3 761.7 Q 372.3 738 371.7 713.9 Q 371.9 703.9 382.2 704.1 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 382.3 703.9 Q 581 703.3 780 704.1 Q 790.1 704.2 790.4 714.2 Q 789.9 738 790 762.3 Q 789.8 772 780.2 771.7 Q 581 772.1 381.9 772.1 Q 371.9 772.2 371.9 762.2 Q 372.3 738 372.3 713.8 Q 371.7 703.7 382.1 704.3 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="581" y="733" text-anchor="middle" font-size="13">06 架构演进与目录治理</text>
+    <text class="sk-sub" x="581" y="752" text-anchor="middle" font-size="11.4">(SpringBoot 三层思想 / AI 上帝文件防腐 / 生产级目录蓝图 / 进阶经典)</text>
+  </g>
 </svg>

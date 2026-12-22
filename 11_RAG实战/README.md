@@ -14,7 +14,7 @@
 <!-- 图表源文件：img/diagrams/overview-diagram-01.mmd；视觉风格：Linear 紫色科技感 -->
 <p align="center">
   <a href="img/diagrams/overview-diagram-01.svg">
-    <img src="img/diagrams/overview-diagram-01.svg" alt="视角一：先看全局 —— RAG 完整生命周期（11.1）" width="760">
+    <img src="img/diagrams/overview-diagram-01.svg" alt="视角一：先看全局 —— RAG 完整生命周期（11.1）" width="619" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -89,7 +89,7 @@
 <!-- 图表源文件：img/diagrams/overview-diagram-02.mmd；视觉风格：Macaron 马卡龙 -->
 <p align="center">
   <a href="img/diagrams/overview-diagram-02.svg">
-    <img src="img/diagrams/overview-diagram-02.svg" alt="🗺️ 第十一章整体路线图" width="860">
+    <img src="img/diagrams/overview-diagram-02.svg" alt="🗺️ 第十一章整体路线图" width="505" style="max-width:100%;height:auto;">
   </a>
 </p>
 

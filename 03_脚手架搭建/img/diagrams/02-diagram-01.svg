@@ -1,68 +1,95 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940.2109999999998 350" width="940.2109999999998" height="350" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="seq-arrow" markerWidth="8" markerHeight="5" refX="8" refY="2.5" orient="auto-start-reverse">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" />
-  </marker>
-  <marker id="seq-arrow-open" markerWidth="8" markerHeight="5" refX="8" refY="2.5" orient="auto-start-reverse">
-    <polyline points="0 0, 8 2.5, 0 5" fill="none" stroke="var(--_arrow)" stroke-width="1" />
-  </marker>
-</defs>
-<line class="lifeline" data-actor="Dev" x1="124.039" y1="70" x2="124.039" y2="320" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<line class="lifeline" data-actor="Cloud" x1="388.42599999999993" y1="70" x2="388.42599999999993" y2="320" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<line class="lifeline" data-actor="Bill" x1="620.2089999999998" y1="70" x2="620.2089999999998" y2="320" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<g class="message" data-from="Dev" data-to="Cloud" data-label="发送请求 + 附带专属 API Key 门禁卡" data-line-style="solid" data-arrow-head="filled" data-self="false">
-  <line x1="124.039" y1="90" x2="388.42599999999993" y2="90" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="256.23249999999996" y="80" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">发送请求 + 附带专属 API Key 门禁卡</text>
-</g>
-<g class="message" data-from="Cloud" data-to="Bill" data-label="验证 Key 是否有效？账户是否有余额？" data-line-style="solid" data-arrow-head="filled" data-self="false">
-  <line x1="388.42599999999993" y1="130" x2="620.2089999999998" y2="130" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="504.3174999999999" y="120" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">验证 Key 是否有效？账户是否有余额？</text>
-</g>
-<g class="message" data-from="Bill" data-to="Cloud" data-label="验证通过，余额充足" data-line-style="dashed" data-arrow-head="filled" data-self="false">
-  <line x1="620.2089999999998" y1="170" x2="388.42599999999993" y2="170" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
-  <text x="504.3174999999999" y="160" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">验证通过，余额充足</text>
-</g>
-<g class="message" data-from="Cloud" data-to="Dev" data-label="秒级返回生成的代码与回答" data-line-style="dashed" data-arrow-head="filled" data-self="false">
-  <line x1="388.42599999999993" y1="210" x2="124.039" y2="210" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
-  <text x="256.23249999999996" y="200" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">秒级返回生成的代码与回答</text>
-</g>
-<g class="message" data-from="Bill" data-to="Bill" data-label="扣除本次消耗的 500 Token 算力费用 (约 0.001 元)" data-line-style="solid" data-arrow-head="filled" data-self="true">
-  <polyline points="620.2089999999998,250 650.2089999999998,250 650.2089999999998,270 620.2089999999998,270" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="658.2089999999998" y="260" font-size="11" text-anchor="start" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">扣除本次消耗的 500 Token 算力费用 (约 0.001 元)</text>
-</g>
-<g class="actor" data-id="Dev" data-label="你的电脑 / Agent (Cursor)" data-type="actor">
-  <g transform="translate(106.039,32) scale(1.5)">
-    <path d="M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" fill="none" stroke="var(--_line)" stroke-width="0.6666666666666666" />
-    <path d="M15 10C15 11.6569 13.6569 13 12 13C10.3431 13 9 11.6569 9 10C9 8.34315 10.3431 7 12 7C13.6569 7 15 8.34315 15 10Z" fill="none" stroke="var(--_line)" stroke-width="0.6666666666666666" />
-    <path d="M5.62842 18.3563C7.08963 17.0398 9.39997 16 12 16C14.6 16 16.9104 17.0398 18.3716 18.3563" fill="none" stroke="var(--_line)" stroke-width="0.6666666666666666" />
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1121 482" width="1121" height="482" role="img" aria-label="02-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="1121" height="482" fill="#FCF9F2" />
+  <rect width="1121" height="482" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="1105" height="466" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <path d="M 155.9 86.1 Q 156.6 108.4 156.1 130.9 Q 155.8 153.3 156.1 175.7 Q 155.8 198.1 156.2 220.6 Q 155.3 243 156 265.4 Q 156.3 287.9 156.3 310.3 Q 156.1 332.7 155.9 355.1 Q 155.6 377.6 155.9 400" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <path d="M 442.5 86 Q 442.1 108.4 442.6 130.9 Q 442.7 153.3 442.6 175.7 Q 443.2 198.1 442.6 220.6 Q 442.3 243 442.4 265.4 Q 442.4 287.9 442.7 310.3 Q 443 332.7 442.4 355.1 Q 442.1 377.6 442.6 400" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <path d="M 712.8 86.1 Q 713 108.4 712.7 130.9 Q 712.9 153.3 712.6 175.7 Q 712.1 198.1 712.8 220.6 Q 712.2 243 712.4 265.4 Q 713.1 287.9 712.5 310.3 Q 713.2 332.7 713 355.1 Q 712.5 377.6 712.5 400" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <g class="actor" data-id="Dev">
+  <rect x="52" y="38" width="216" height="48" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 58.3 33.9 Q 156 34.4 253.8 33.7 Q 264.2 33.9 264.2 43.8 Q 264.5 58 264.2 72.2 Q 264.1 82.1 253.8 81.7 Q 156 82.2 58.2 82.1 Q 47.9 82 48.2 71.9 Q 47.9 58 47.9 43.9 Q 47.8 33.7 57.8 33.9 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="58" y="37" width="196" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 58.3 33.9 Q 156 34.4 253.8 33.7 Q 264.2 33.9 264.2 43.8 Q 264.5 58 264.2 72.2 Q 264.1 82.1 253.8 81.7 Q 156 82.2 58.2 82.1 Q 47.9 82 48.2 71.9 Q 47.9 58 47.9 43.9 Q 47.8 33.7 57.8 33.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 57.9 34 Q 156 34.6 253.9 34.2 Q 264 33.9 264 44.1 Q 264.6 58 263.9 71.8 Q 264.1 82 253.8 81.9 Q 156 82.7 58 81.7 Q 47.9 82.2 47.9 72.3 Q 47.9 58 48.4 44.3 Q 48.3 34.2 57.8 34.2 Z" fill="none" stroke="#2B5B84" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="156" y="63" text-anchor="middle" font-size="13.5">你的电脑 / Agent (Cursor)</text>
   </g>
-  <text x="124.039" y="84" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">你的电脑 / Agent (Cursor)</text>
-</g>
-<g class="actor" data-id="Cloud" data-label="云端大模型平台 (DeepSeek / OpenAI)" data-type="participant">
-  <rect x="258.078" y="30" width="260.6959999999999" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="388.42599999999993" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">云端大模型平台 (DeepSeek / OpenAI)</text>
-</g>
-<g class="actor" data-id="Bill" data-label="计费水表系统" data-type="participant">
-  <rect x="558.7739999999999" y="30" width="122.86999999999999" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="620.2089999999998" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">计费水表系统</text>
-</g>
+  <g class="actor-bottom" data-id="Dev">
+  <rect x="51" y="407" width="216" height="42" rx="9" ry="9" fill="#C3D9F0" />
+  <path d="M 56.7 404.3 Q 156 404 255.1 403.9 Q 264.2 403.9 264.3 413 Q 263.5 425 263.8 437.2 Q 263.8 446 255.1 446.3 Q 156 445.6 57 446.2 Q 48.1 446.1 47.7 437.1 Q 48.1 425 47.9 413.1 Q 48 403.9 57 404.1 Z" fill="#E3F0FC" stroke="none" />
+  <path d="M 56.7 404.3 Q 156 404 255.1 403.9 Q 264.2 403.9 264.3 413 Q 263.5 425 263.8 437.2 Q 263.8 446 255.1 446.3 Q 156 445.6 57 446.2 Q 48.1 446.1 47.7 437.1 Q 48.1 425 47.9 413.1 Q 48 403.9 57 404.1 Z" fill="none" stroke="#2B5B84" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 57.3 404.1 Q 156 404 255.3 404.2 Q 264.3 404 264.3 413 Q 264.2 425 264 437.2 Q 264.1 445.7 255.1 446.2 Q 156 445.5 56.8 446.1 Q 48.2 446 48 437 Q 48.2 425 48.4 413.2 Q 48.1 404.3 57.2 403.8 Z" fill="none" stroke="#2B5B84" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="156" y="429.5" text-anchor="middle" font-size="12.5">你的电脑 / Agent (Cursor)</text>
+  </g>
+  <g class="actor" data-id="Cloud">
+  <rect x="302" y="38" width="289" height="48" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 307.8 33.7 Q 442.5 34.2 577.1 34.1 Q 587.1 33.8 586.8 43.7 Q 587.1 58 587.3 72.2 Q 587.2 81.9 576.8 81.9 Q 442.5 81.8 308.1 81.9 Q 297.8 81.9 298.2 71.9 Q 298.2 58 298.3 44 Q 298 33.9 307.9 33.7 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="308" y="37" width="269" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 307.8 33.7 Q 442.5 34.2 577.1 34.1 Q 587.1 33.8 586.8 43.7 Q 587.1 58 587.3 72.2 Q 587.2 81.9 576.8 81.9 Q 442.5 81.8 308.1 81.9 Q 297.8 81.9 298.2 71.9 Q 298.2 58 298.3 44 Q 298 33.9 307.9 33.7 Z" fill="none" stroke="#246A5A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 308.3 34.3 Q 442.5 33.5 577.1 33.6 Q 587.1 34 587.1 44 Q 587.6 58 587.4 72.1 Q 587 82.2 577.2 82.3 Q 442.5 81.7 308.1 82.1 Q 298 81.9 298.1 72 Q 298.7 58 298.1 43.8 Q 298.3 34.3 307.8 33.9 Z" fill="none" stroke="#246A5A" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="442.5" y="63" text-anchor="middle" font-size="13.5">云端大模型平台 (DeepSeek / OpenAI)</text>
+  </g>
+  <g class="actor-bottom" data-id="Cloud">
+  <rect x="301" y="407" width="289" height="42" rx="9" ry="9" fill="#B7E0D1" />
+  <path d="M 307 404 Q 442.5 403.7 578.1 403.8 Q 587.2 404.2 587.3 413.3 Q 587.2 425 586.8 437.2 Q 587.2 445.9 577.9 446.1 Q 442.5 446 307.2 446.3 Q 298.1 445.9 298 437.1 Q 298.1 425 297.8 413 Q 297.9 403.9 306.9 404.1 Z" fill="#DFF3EC" stroke="none" />
+  <path d="M 307 404 Q 442.5 403.7 578.1 403.8 Q 587.2 404.2 587.3 413.3 Q 587.2 425 586.8 437.2 Q 587.2 445.9 577.9 446.1 Q 442.5 446 307.2 446.3 Q 298.1 445.9 298 437.1 Q 298.1 425 297.8 413 Q 297.9 403.9 306.9 404.1 Z" fill="none" stroke="#246A5A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 307 404.2 Q 442.5 404 577.8 403.8 Q 586.8 403.9 586.7 413.1 Q 587.3 425 587 437.2 Q 586.9 446.3 577.9 446 Q 442.5 445.4 306.9 446 Q 297.9 446 298 437.1 Q 298.7 425 297.9 413.1 Q 298.3 403.7 306.7 404 Z" fill="none" stroke="#246A5A" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="442.5" y="429.5" text-anchor="middle" font-size="12.5">云端大模型平台 (DeepSeek / OpenAI)</text>
+  </g>
+  <g class="actor" data-id="Bill">
+  <rect x="655.2" y="38" width="123" height="48" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 661.3 33.9 Q 712.7 34.4 764.2 33.9 Q 774.1 34.1 774.3 44.1 Q 774.8 58 774.5 72 Q 774.3 81.9 764.1 81.9 Q 712.7 81.6 661.2 81.9 Q 651.2 81.8 651 71.8 Q 651.4 58 651.5 44.2 Q 651.2 33.9 661.4 33.9 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="661.2" y="37" width="103" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 661.3 33.9 Q 712.7 34.4 764.2 33.9 Q 774.1 34.1 774.3 44.1 Q 774.8 58 774.5 72 Q 774.3 81.9 764.1 81.9 Q 712.7 81.6 661.2 81.9 Q 651.2 81.8 651 71.8 Q 651.4 58 651.5 44.2 Q 651.2 33.9 661.4 33.9 Z" fill="none" stroke="#9C6A0F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 661.5 33.7 Q 712.7 34.2 764 34.2 Q 773.9 34.3 774.3 44.1 Q 773.9 58 774 71.9 Q 774.1 81.9 764.3 82 Q 712.7 81.3 661.2 82 Q 651 81.8 651.2 72.3 Q 651 58 651.1 43.7 Q 651.1 34.2 661.4 33.7 Z" fill="none" stroke="#9C6A0F" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="712.7" y="63" text-anchor="middle" font-size="13.5">计费水表系统</text>
+  </g>
+  <g class="actor-bottom" data-id="Bill">
+  <rect x="654.2" y="407" width="123" height="42" rx="9" ry="9" fill="#F2DC9B" />
+  <path d="M 660.1 404.1 Q 712.7 403.7 765.1 404 Q 773.9 403.8 774.5 413.2 Q 774.4 425 774.2 437.2 Q 774.3 446 765 446.1 Q 712.7 446.6 660.2 446.1 Q 651.4 445.9 651.4 436.8 Q 651 425 651 413.1 Q 651 403.9 660 404 Z" fill="#FFF3CE" stroke="none" />
+  <path d="M 660.1 404.1 Q 712.7 403.7 765.1 404 Q 773.9 403.8 774.5 413.2 Q 774.4 425 774.2 437.2 Q 774.3 446 765 446.1 Q 712.7 446.6 660.2 446.1 Q 651.4 445.9 651.4 436.8 Q 651 425 651 413.1 Q 651 403.9 660 404 Z" fill="none" stroke="#9C6A0F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 659.9 404 Q 712.7 403.7 765.3 403.9 Q 774 404.2 774.1 413.1 Q 774.2 425 773.9 437.1 Q 773.9 445.9 764.9 446.3 Q 712.7 445.6 659.9 446 Q 651.4 446.1 651.2 436.9 Q 651.7 425 651.1 413.3 Q 651.2 403.7 660.2 403.8 Z" fill="none" stroke="#9C6A0F" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="712.7" y="429.5" text-anchor="middle" font-size="12.5">计费水表系统</text>
+  </g>
+  <path d="M 160 120.1 Q 183.1 119.9 206.3 119.9 Q 229.4 119.9 252.5 120.3 Q 275.6 120.6 298.8 120 Q 321.9 120.6 345 119.9 Q 368.1 120.3 391.3 119.8 Q 414.4 120.1 437.5 119.9" fill="none" stroke="#2B5B84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 429 124.9 L 437.5 120 L 429 115.1" fill="none" stroke="#2B5B84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="173.9" y="94" width="249.8" height="22" rx="11" fill="#FFFDF8" stroke="#8aa5bb" stroke-width="1.15" />
+  <circle cx="185.9" cy="105" r="9.5" fill="#2B5B84" />
+  <text x="185.9" y="108.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+  <text class="sk-edge-lbl" x="308.8" y="109" text-anchor="middle" font-size="12">发送请求 + 附带专属 API Key 门禁卡</text>
+  <path d="M 446.5 172.1 Q 468.3 171.6 490 171.8 Q 511.8 172.2 533.6 172 Q 555.3 171.4 577.1 171.9 Q 598.9 171.6 620.6 172.3 Q 642.4 172.2 664.2 171.7 Q 685.9 172 707.7 171.9" fill="none" stroke="#246A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 699.2 176.9 L 707.7 172 L 699.2 167.1" fill="none" stroke="#246A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="448.5" y="146" width="257.2" height="22" rx="11" fill="#FFFDF8" stroke="#87ada4" stroke-width="1.15" />
+  <circle cx="460.5" cy="157" r="9.5" fill="#246A5A" />
+  <text x="460.5" y="160.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+  <text class="sk-edge-lbl" x="587.1" y="161" text-anchor="middle" font-size="12">验证 Key 是否有效？账户是否有余额？</text>
+  <path d="M 708.7 224 Q 686.9 223.9 665.2 223.9 Q 643.4 223.4 621.6 223.8 Q 599.9 223.8 578.1 224 Q 556.3 224 534.6 224.1 Q 512.8 223.3 491 224.1 Q 469.3 224.3 447.5 223.9" fill="none" stroke="#5C6B7E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" opacity="1" />
+  <path d="M 456 219.1 L 447.5 224 L 456 228.9" fill="none" stroke="#5C6B7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="501" y="198" width="154.2" height="22" rx="11" fill="#FFFDF8" stroke="#a5aeb8" stroke-width="1.15" />
+  <circle cx="513" cy="209" r="9.5" fill="#9C6A0F" />
+  <text x="513" y="212.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+  <text class="sk-edge-lbl" x="588.1" y="213" text-anchor="middle" font-size="12">验证通过，余额充足</text>
+  <path d="M 438.6 275.9 Q 415.4 276.3 392.3 276.1 Q 369.1 276.6 346 276 Q 322.9 275.6 299.8 275.9 Q 276.6 276.2 253.5 275.9 Q 230.4 275.3 207.3 276.1 Q 184.1 276.1 161 276" fill="none" stroke="#5C6B7E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" opacity="1" />
+  <path d="M 169.5 271.1 L 161 276 L 169.5 280.9" fill="none" stroke="#5C6B7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="204.1" y="250" width="191.3" height="22" rx="11" fill="#FFFDF8" stroke="#a5aeb8" stroke-width="1.15" />
+  <circle cx="216.1" cy="261" r="9.5" fill="#246A5A" />
+  <text x="216.1" y="264.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">4</text>
+  <text class="sk-edge-lbl" x="309.8" y="265" text-anchor="middle" font-size="12">秒级返回生成的代码与回答</text>
+  <path d="M 712.7 322 Q 727 322 740.7 322 Q 748.7 322 748.7 330 Q 748.9 331.2 748.7 340 Q 748.7 348 740.7 348 Q 732.5 347.8 716.7 348" fill="none" stroke="#9C6A0F" stroke-width="1.9" stroke-linecap="round" />
+  <path d="M 723.2 343.7 L 715.7 348 L 723.2 352.4" fill="none" stroke="#9C6A0F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="758.7" y="322" width="293.3" height="24" rx="6" fill="#FFFFFF" stroke="#9C6A0F" stroke-width="1.1" opacity="0.96" />
+  <text class="sk-edge-lbl" x="905.3" y="338" text-anchor="middle" font-size="11.8">扣除本次消耗的 500 Token 算力费用 (约 0.001 元)</text>
+  <circle cx="748.7" cy="335" r="9.5" fill="#9C6A0F" stroke="#FCF9F2" stroke-width="1.5" />
+  <text x="748.7" y="338.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">5</text>
 </svg>

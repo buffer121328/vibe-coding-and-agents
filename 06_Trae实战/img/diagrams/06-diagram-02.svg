@@ -1,75 +1,100 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 388.106 732.4000000000001" width="388.106" height="732.4000000000001" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="FlatChaos" data-label="痛点: 扁平目录与上帝文件">
-  <rect x="45.557500000000005" y="40" width="296.991" height="301.40000000000003" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="45.557500000000005" y="40" width="296.991" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="57.557500000000005" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">痛点: 扁平目录与上帝文件</text>
-</g>
-<g class="subgraph" data-id="GovernedOrder" data-label="治理后: 模块化工程体系">
-  <rect x="40" y="441.70000000000005" width="308.106" height="250.70000000000002" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="441.70000000000005" width="308.106" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="455.70000000000005" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">治理后: 模块化工程体系</text>
-</g>
-<polyline class="edge" data-from="FlatChaos" data-to="GovernedOrder" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="目录治理重构" points="194.053,341.40000000000003 194.053,441.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="F1" data-to="F2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="194.053,137.8 194.053,177.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="F2" data-to="F3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="194.053,231.60000000000002 194.053,271.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="G1" data-to="G2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="194.053,522.6 194.053,562.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="G2" data-to="G3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="194.053,599.5 194.053,639.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="FlatChaos" data-to="GovernedOrder" data-label="目录治理重构">
-  <rect x="149.553" y="376.40000000000003" width="88.93" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="194.018" y="391.55" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">目录治理重构</text>
-</g>
-<g class="node" data-id="F1" data-label="根目录堆积数十个文件
-(职责边界模糊 / 找代码如大海捞针)" data-shape="rectangle">
-  <rect x="61.557500000000005" y="84" width="264.991" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="194.053" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="194.053" dy="-3.9000000000000012">根目录堆积数十个文件</tspan><tspan x="194.053" dy="16.900000000000002">(职责边界模糊 / 找代码如大海捞针)</tspan></text>
-</g>
-<g class="node" data-id="F2" data-label="AI 倾向在单个文件疯狂追加
-(几千行上帝文件 God File)" data-shape="rectangle">
-  <rect x="84.52850000000001" y="177.8" width="219.04899999999998" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="194.053" y="204.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="194.053" dy="-3.9000000000000012">AI 倾向在单个文件疯狂追加</tspan><tspan x="194.053" dy="16.900000000000002">(几千行上帝文件 God File)</tspan></text>
-</g>
-<g class="node" data-id="F3" data-label="超长上下文消耗海量 Token
-(推理变慢 / 频繁触发幻觉与误删)" data-shape="rectangle">
-  <rect x="68.96750000000002" y="271.6" width="250.17099999999996" height="53.800000000000004" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="194.053" y="298.5" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="194.053" dy="-3.9000000000000012">超长上下文消耗海量 Token</tspan><tspan x="194.053" dy="16.900000000000002">(推理变慢 / 频繁触发幻觉与误删)</tspan></text>
-</g>
-<g class="node" data-id="G1" data-label="分层清晰 (api / core / services / models)" data-shape="rectangle">
-  <rect x="56" y="485.70000000000005" width="276.106" height="36.900000000000006" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="194.053" y="504.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">分层清晰 (api / core / services / models)</text>
-</g>
-<g class="node" data-id="G2" data-label="单文件保持 100~300 行极简高内聚" data-shape="rectangle">
-  <rect x="65.63299999999998" y="562.6" width="256.84000000000003" height="36.900000000000006" rx="0" ry="0" fill="#FCE9E6" stroke="#B65C4A" stroke-width="0.75" />
-  <text x="194.053" y="581.0500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">单文件保持 100~300 行极简高内聚</text>
-</g>
-<g class="node" data-id="G3" data-label="AI 读写极精准 / 秒级定位 / 零冲突" data-shape="rectangle">
-  <rect x="68.96750000000002" y="639.5" width="250.17099999999996" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="194.053" y="657.95" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">AI 读写极精准 / 秒级定位 / 零冲突</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 442 825" width="442" height="825" role="img" aria-label="06-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="442" height="825" fill="#FCF9F2" />
+  <rect width="442" height="825" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="426" height="809" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="FlatChaos">
+  <path d="M 98.2 51.9 Q 218 51.5 337.6 52.1 Q 351.7 51.8 351.2 66.3 Q 351.9 226 351.4 386 Q 351.4 399.8 337.8 399.9 Q 218 400.2 98.8 400 Q 84.8 399.9 84.4 385.7 Q 84.5 226 84.5 65.8 Q 84.6 51.9 98.4 51.6 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 98.2 51.9 Q 218 51.5 337.6 52.1 Q 351.7 51.8 351.2 66.3 Q 351.9 226 351.4 386 Q 351.4 399.8 337.8 399.9 Q 218 400.2 98.8 400 Q 84.8 399.9 84.4 385.7 Q 84.5 226 84.5 65.8 Q 84.6 51.9 98.4 51.6 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="GovernedOrder">
+  <path d="M 55.9 486.1 Q 218 486.7 380.1 485.9 Q 393.8 485.7 394 500 Q 394.5 631.5 394.2 762.9 Q 393.9 776.7 380.2 777.1 Q 218 776.9 56.3 776.7 Q 41.7 777.1 41.7 762.8 Q 42.4 631.5 42.1 499.8 Q 41.9 485.9 56.3 485.8 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 55.9 486.1 Q 218 486.7 380.1 485.9 Q 393.8 485.7 394 500 Q 394.5 631.5 394.2 762.9 Q 393.9 776.7 380.2 777.1 Q 218 776.9 56.3 776.7 Q 41.7 777.1 41.7 762.8 Q 42.4 631.5 42.1 499.8 Q 41.9 485.9 56.3 485.8 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 218 154 Q 217.6 174.8 218 196" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 213.1 187.5 L 218 196 L 222.9 187.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 218 268 Q 218 289.3 218 310" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 213.1 301.5 L 218 310 L 222.9 301.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 218 569 Q 218 590.3 218 611" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 213.1 602.5 L 218 611 L 222.9 602.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 218 664 Q 218.3 684.9 218 706" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 213.1 697.5 L 218 706 L 222.9 697.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 218 402 Q 218.1 442.4 218 482" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" />
+  <path d="M 213.1 473.5 L 218 482 L 222.9 473.5" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="F1" data-shape="rectangle">
+  <rect x="110.5" y="90" width="223" height="66" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 116.3 86 Q 218 85.4 319.7 86 Q 329.6 86.1 329.5 96.1 Q 330 119 329.8 142 Q 329.3 152 319.4 152 Q 218 152.5 116.6 152.3 Q 106.5 151.8 106.3 142.1 Q 106.2 119 106.2 96.1 Q 106.5 86 116.3 86.2 Z" fill="#eef4fa" stroke="none" />
+  <rect x="116.5" y="89" width="203" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 116.3 86 Q 218 85.4 319.7 86 Q 329.6 86.1 329.5 96.1 Q 330 119 329.8 142 Q 329.3 152 319.4 152 Q 218 152.5 116.6 152.3 Q 106.5 151.8 106.3 142.1 Q 106.2 119 106.2 96.1 Q 106.5 86 116.3 86.2 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 116.7 86.1 Q 218 86.1 319.2 86 Q 329.6 86.2 329.4 95.9 Q 329.6 119 329.3 142.2 Q 329.5 152 319.3 151.6 Q 218 151.6 116.8 151.8 Q 106.4 152 106.2 142.3 Q 106.4 119 106.4 95.8 Q 106.4 85.9 116.2 86.1 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="218" y="114" text-anchor="middle" font-size="13">根目录堆积数十个文件</text>
+    <text class="sk-sub" x="218" y="133" text-anchor="middle" font-size="11.4">(职责边界模糊 / 找代码如大海捞针)</text>
+  </g>
+  <g class="node" data-id="F2" data-shape="rectangle">
+  <rect x="114" y="204" width="216" height="66" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 119.9 200.3 Q 218 199.4 316.1 200.1 Q 326.1 200.2 325.9 210.1 Q 325.6 233 325.8 256.2 Q 325.9 266.2 316.2 266.1 Q 218 266.3 120.1 266.3 Q 109.9 266.2 110.1 255.8 Q 110.5 233 109.9 209.9 Q 110.2 199.7 120.2 199.9 Z" fill="#edf7f3" stroke="none" />
+  <rect x="120" y="203" width="196" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 119.9 200.3 Q 218 199.4 316.1 200.1 Q 326.1 200.2 325.9 210.1 Q 325.6 233 325.8 256.2 Q 325.9 266.2 316.2 266.1 Q 218 266.3 120.1 266.3 Q 109.9 266.2 110.1 255.8 Q 110.5 233 109.9 209.9 Q 110.2 199.7 120.2 199.9 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 120.2 200.3 Q 218 199.4 315.9 200.1 Q 325.7 199.8 326.3 209.8 Q 325.4 233 325.7 256 Q 325.9 266.1 316.1 266 Q 218 265.5 120 265.9 Q 109.9 266.3 110 256.1 Q 109.5 233 109.7 209.8 Q 109.8 200.2 120.2 199.9 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="218" y="228" text-anchor="middle" font-size="13">AI 倾向在单个文件疯狂追加</text>
+    <text class="sk-sub" x="218" y="247" text-anchor="middle" font-size="11.4">(几千行上帝文件 God File)</text>
+  </g>
+  <g class="node" data-id="F3" data-shape="rectangle">
+  <rect x="116" y="318" width="212" height="66" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 122.1 314 Q 218 313.5 314.2 314.2 Q 323.8 313.8 323.8 324.2 Q 324.3 347 324 369.8 Q 323.9 380.2 314 379.7 Q 218 379.9 121.9 379.9 Q 111.9 380.3 112 370.2 Q 112.3 347 112.3 324.1 Q 111.8 313.9 121.8 313.8 Z" fill="#fff6e3" stroke="none" />
+  <rect x="122" y="317" width="192" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 122.1 314 Q 218 313.5 314.2 314.2 Q 323.8 313.8 323.8 324.2 Q 324.3 347 324 369.8 Q 323.9 380.2 314 379.7 Q 218 379.9 121.9 379.9 Q 111.9 380.3 112 370.2 Q 112.3 347 112.3 324.1 Q 111.8 313.9 121.8 313.8 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 122 313.6 Q 218 314.6 313.8 313.9 Q 323.9 313.9 323.9 324 Q 324.2 347 323.8 369.9 Q 324.1 380.2 313.8 379.8 Q 218 379.7 121.9 380 Q 111.8 379.9 112.2 370.3 Q 112.6 347 112.3 324.1 Q 112.3 314.2 122.2 314.1 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="218" y="342" text-anchor="middle" font-size="13">超长上下文消耗海量 Token</text>
+    <text class="sk-sub" x="218" y="361" text-anchor="middle" font-size="11.4">(推理变慢 / 频繁触发幻觉与误删)</text>
+  </g>
+  <g class="node" data-id="G1" data-shape="rectangle">
+  <rect x="68" y="524" width="308" height="47" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 74.1 519.9 Q 218 519.4 362 520.2 Q 372.2 520.3 372.2 529.8 Q 372.2 543.5 371.8 557 Q 371.8 566.8 361.9 567.1 Q 218 567.5 74.1 567.1 Q 64.2 567 64 557.3 Q 63.4 543.5 64.3 530 Q 64 519.9 74.2 520.3 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="74" y="523" width="288" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74.1 519.9 Q 218 519.4 362 520.2 Q 372.2 520.3 372.2 529.8 Q 372.2 543.5 371.8 557 Q 371.8 566.8 361.9 567.1 Q 218 567.5 74.1 567.1 Q 64.2 567 64 557.3 Q 63.4 543.5 64.3 530 Q 64 519.9 74.2 520.3 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.2 520.1 Q 218 520.8 362.2 520 Q 372.3 520.2 371.8 530 Q 372.4 543.5 372.1 557 Q 371.8 566.9 362.1 567 Q 218 566.7 74 567.4 Q 64.1 566.8 64.3 556.7 Q 63.6 543.5 64 530 Q 64 520.2 73.8 520 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="218" y="548" text-anchor="middle" font-size="13">分层清晰 (api / core / services / models)</text>
+  </g>
+  <g class="node" data-id="G2" data-shape="rectangle">
+  <rect x="93" y="619" width="258" height="47" rx="10" ry="10" fill="#e0cecb" />
+  <path d="M 99 615 Q 218 615 336.8 614.8 Q 347 615 346.8 624.9 Q 346.7 638.5 347.2 652 Q 347.2 661.9 336.9 662 Q 218 662.4 98.9 662.3 Q 89.2 661.9 89 652.2 Q 89.4 638.5 88.8 625.1 Q 89.3 615.3 99.2 614.8 Z" fill="#fdeeeb" stroke="none" />
+  <rect x="99" y="618" width="238" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 99 615 Q 218 615 336.8 614.8 Q 347 615 346.8 624.9 Q 346.7 638.5 347.2 652 Q 347.2 661.9 336.9 662 Q 218 662.4 98.9 662.3 Q 89.2 661.9 89 652.2 Q 89.4 638.5 88.8 625.1 Q 89.3 615.3 99.2 614.8 Z" fill="none" stroke="#8f5046" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 99.1 615.2 Q 218 615.5 336.9 614.9 Q 346.8 614.7 347.3 624.8 Q 346.6 638.5 347 652 Q 347.1 662.2 336.7 662 Q 218 662.1 98.9 661.8 Q 88.7 661.9 89.3 651.8 Q 89.6 638.5 88.9 624.9 Q 88.9 614.7 98.8 614.8 Z" fill="none" stroke="#8f5046" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="218" y="643" text-anchor="middle" font-size="13">单文件保持 100~300 行极简高内聚</text>
+  </g>
+  <g class="node" data-id="G3" data-shape="rectangle">
+  <rect x="91" y="714" width="262" height="47" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 97.1 709.9 Q 218 710.4 339.1 709.8 Q 349 709.9 348.9 719.9 Q 348.5 733.5 348.7 747 Q 349 757.2 339.3 756.8 Q 218 757.1 96.9 756.9 Q 87.3 756.9 86.8 747 Q 86.6 733.5 87.1 719.8 Q 87.1 710 96.7 710.3 Z" fill="#eef4fa" stroke="none" />
+  <rect x="97" y="713" width="242" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 97.1 709.9 Q 218 710.4 339.1 709.8 Q 349 709.9 348.9 719.9 Q 348.5 733.5 348.7 747 Q 349 757.2 339.3 756.8 Q 218 757.1 96.9 756.9 Q 87.3 756.9 86.8 747 Q 86.6 733.5 87.1 719.8 Q 87.1 710 96.7 710.3 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 97 709.8 Q 218 710.5 339.3 710 Q 349.3 710 349 720 Q 349.5 733.5 349.3 746.8 Q 348.7 756.7 339.1 756.9 Q 218 756.6 97.1 757 Q 86.9 756.9 87.1 747 Q 87.2 733.5 86.9 720.3 Q 86.9 710 97.3 709.7 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="218" y="738" text-anchor="middle" font-size="13">AI 读写极精准 / 秒级定位 / 零冲突</text>
+  </g>
+  <g class="subgraph-tape" data-id="FlatChaos">
+    <rect x="102.5" y="41" width="187.9" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="100.5" y="39" width="187.9" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="194.4" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">痛点: 扁平目录与上帝文件</text>
+  </g>
+  <g class="subgraph-tape" data-id="GovernedOrder">
+    <rect x="60" y="475" width="174.1" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="58" y="473" width="174.1" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="145.1" y="489.8" text-anchor="middle" font-size="12.4" fill="#246A5A">治理后: 模块化工程体系</text>
+  </g>
+  <g class="edge-label">
+    <rect x="173.5" y="431" width="89.1" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="218" y="446" text-anchor="middle" font-size="11.4">目录治理重构</text>
+  </g>
 </svg>

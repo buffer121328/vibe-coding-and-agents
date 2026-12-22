@@ -23,7 +23,7 @@
 <!-- 图表源文件：img/diagrams/02-diagram-01.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/02-diagram-01.svg">
-    <img src="img/diagrams/02-diagram-01.svg" alt="2. Prompt 模板与消息历史" width="760">
+    <img src="img/diagrams/02-diagram-01.svg" alt="2. Prompt 模板与消息历史" width="453" style="max-width:100%;height:auto;">
   </a>
 </p>
 

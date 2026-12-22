@@ -1,49 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 519.414 341.40000000000003" width="519.414" height="341.40000000000003" style="--bg:#eff1f5;--fg:#4c4f69;--line:#9ca0b0;--accent:#8839ef;--muted:#9ca0b0;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Triple" data-label="🧨 AI 开源项目 · 三重地雷">
-  <rect x="36" y="36" width="447.41399999999993" height="269.40000000000003" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="36" y="36" width="447.41399999999993" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="48" y="50" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">🧨 AI 开源项目 · 三重地雷</text>
-</g>
-<g class="node" data-id="T1" data-label="1. 模型权重许可证
-权重不是普通代码：Apache / Llama License / RAIL 各有红线" data-shape="rectangle">
-  <rect x="61.2625" y="157.8" width="415.41399999999993" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="268.9695" y="184.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="268.9695" dy="-3.9000000000000012">1. 模型权重许可证</tspan><tspan x="268.9695" dy="16.900000000000002">权重不是普通代码：Apache / Llama License / RAIL 各有红线</tspan></text>
-</g>
-<g class="node" data-id="T2" data-label="2. 训练数据许可证
-数据集常带'仅限研究 / 禁止商用'条款" data-shape="rectangle">
-  <rect x="120.54249999999999" y="235.60000000000002" width="278.32899999999995" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="259.707" y="262.5" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="259.707" dy="-3.9000000000000012">2. 训练数据许可证</tspan><tspan x="259.707" dy="16.900000000000002">数据集常带&#39;仅限研究 / 禁止商用&#39;条款</tspan></text>
-</g>
-<g class="node" data-id="T3" data-label="3. API 服务条款 ToS
-云端 API 的竞业条款：禁蒸馏、禁转售、禁训练竞品" data-shape="rectangle">
-  <rect x="61.2625" y="80" width="378.3639999999999" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="250.44449999999995" y="106.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="250.44449999999995" dy="-3.9000000000000012">3. API 服务条款 ToS</tspan><tspan x="250.44449999999995" dy="16.900000000000002">云端 API 的竞业条款：禁蒸馏、禁转售、禁训练竞品</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 504 428" width="504" height="428" role="img" aria-label="01-diagram-04.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="504" height="428" fill="#FCF9F2" />
+  <rect width="504" height="428" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="488" height="412" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Triple">
+  <path d="M 56.2 52.1 Q 249 51.5 441.9 52.1 Q 456.1 51.7 456.3 65.8 Q 455.7 216 455.6 366 Q 456.3 380.2 441.9 379.6 Q 249 379.2 56.2 379.7 Q 42 379.8 42.1 366.2 Q 41.8 216 42.1 65.8 Q 42.3 51.9 56.3 52.3 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 56.2 52.1 Q 249 51.5 441.9 52.1 Q 456.1 51.7 456.3 65.8 Q 455.7 216 455.6 366 Q 456.3 380.2 441.9 379.6 Q 249 379.2 56.2 379.7 Q 42 379.8 42.1 366.2 Q 41.8 216 42.1 65.8 Q 42.3 51.9 56.3 52.3 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="node" data-id="T1" data-shape="rectangle">
+  <rect x="68" y="90" width="370" height="66" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 74.2 85.7 Q 249 86.6 424.2 86.3 Q 433.7 85.8 434.1 95.8 Q 434.5 119 433.9 141.9 Q 434 152.1 423.9 151.9 Q 249 152.1 74 152 Q 64 152.1 63.7 141.8 Q 63.6 119 64.3 96 Q 64.2 86 74.1 86.3 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="89" width="350" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74.2 85.7 Q 249 86.6 424.2 86.3 Q 433.7 85.8 434.1 95.8 Q 434.5 119 433.9 141.9 Q 434 152.1 423.9 151.9 Q 249 152.1 74 152 Q 64 152.1 63.7 141.8 Q 63.6 119 64.3 96 Q 64.2 86 74.1 86.3 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.3 86.3 Q 249 86.3 423.9 85.9 Q 434.2 86.1 433.7 96.3 Q 434 119 434.3 142.2 Q 433.9 152 424.2 152.4 Q 249 152.4 73.9 152 Q 63.7 152.2 64.1 142.3 Q 63.8 119 64.4 96 Q 64.1 85.7 73.8 86.2 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="249" y="114" text-anchor="middle" font-size="13">1. 模型权重许可证</text>
+    <text class="sk-sub" x="249" y="133" text-anchor="middle" font-size="11.4">权重不是普通代码：Apache / Llama License / RAIL 各有红线</text>
+  </g>
+  <g class="node" data-id="T2" data-shape="rectangle">
+  <rect x="68" y="194" width="235" height="66" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 74 190.1 Q 181.5 190.2 289 190.1 Q 298.8 190.3 299 200.1 Q 298.9 223 299.1 246 Q 299 256.1 289.2 255.9 Q 181.5 255.9 74.1 256 Q 63.9 256.1 63.8 246 Q 63.9 223 64.1 200 Q 64.2 189.8 74 189.7 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="193" width="215" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74 190.1 Q 181.5 190.2 289 190.1 Q 298.8 190.3 299 200.1 Q 298.9 223 299.1 246 Q 299 256.1 289.2 255.9 Q 181.5 255.9 74.1 256 Q 63.9 256.1 63.8 246 Q 63.9 223 64.1 200 Q 64.2 189.8 74 189.7 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.1 189.8 Q 181.5 190.2 288.9 189.9 Q 298.9 190.2 298.7 200.1 Q 299.1 223 299.1 245.9 Q 299.2 255.9 288.9 255.7 Q 181.5 255.6 74.2 255.7 Q 64 255.9 63.8 246 Q 63.9 223 64.3 200 Q 64 190.1 74.2 190.3 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="181.5" y="218" text-anchor="middle" font-size="13">2. 训练数据许可证</text>
+    <text class="sk-sub" x="181.5" y="237" text-anchor="middle" font-size="11.4">数据集常带'仅限研究 / 禁止商用'条款</text>
+  </g>
+  <g class="node" data-id="T3" data-shape="rectangle">
+  <rect x="68" y="298" width="316" height="66" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 73.8 294 Q 222 294.1 369.8 294.3 Q 380.2 293.9 380.1 304.1 Q 379.6 327 379.9 350 Q 380.1 359.9 370 360 Q 222 359.7 73.8 360.3 Q 64 359.8 63.9 350.1 Q 64.5 327 64.1 303.8 Q 64.2 294.2 74 293.8 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="297" width="296" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.8 294 Q 222 294.1 369.8 294.3 Q 380.2 293.9 380.1 304.1 Q 379.6 327 379.9 350 Q 380.1 359.9 370 360 Q 222 359.7 73.8 360.3 Q 64 359.8 63.9 350.1 Q 64.5 327 64.1 303.8 Q 64.2 294.2 74 293.8 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.9 294.3 Q 222 293.8 370.3 293.9 Q 379.9 293.8 379.8 303.9 Q 379.5 327 380.4 350.2 Q 380.2 359.8 369.9 360.1 Q 222 359.6 74 360.3 Q 64.2 359.7 63.8 349.8 Q 64.1 327 64.2 304.2 Q 64.2 294.2 74.3 294 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="222" y="322" text-anchor="middle" font-size="13">3. API 服务条款 ToS</text>
+    <text class="sk-sub" x="222" y="341" text-anchor="middle" font-size="11.4">云端 API 的竞业条款：禁蒸馏、禁转售、禁训练竞品</text>
+  </g>
+  <g class="subgraph-tape" data-id="Triple">
+    <rect x="60" y="41" width="195.5" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="195.5" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="155.7" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">🧨 AI 开源项目 · 三重地雷</text>
+  </g>
 </svg>

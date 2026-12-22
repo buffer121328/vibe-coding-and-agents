@@ -1,86 +1,145 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 908.4499999999999 530" width="908.4499999999999" height="530" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="seq-arrow" markerWidth="8" markerHeight="5" refX="8" refY="2.5" orient="auto-start-reverse">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" />
-  </marker>
-  <marker id="seq-arrow-open" markerWidth="8" markerHeight="5" refX="8" refY="2.5" orient="auto-start-reverse">
-    <polyline points="0 0, 8 2.5, 0 5" fill="none" stroke="var(--_arrow)" stroke-width="1" />
-  </marker>
-</defs>
-<line class="lifeline" data-actor="F" x1="95.5105" y1="70" x2="95.5105" y2="500" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<line class="lifeline" data-actor="B" x1="268.7545" y1="70" x2="268.7545" y2="500" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<line class="lifeline" data-actor="A" x1="434.218" y1="70" x2="434.218" y2="500" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<line class="lifeline" data-actor="L" x1="621.9114999999999" y1="70" x2="621.9114999999999" y2="500" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<line class="lifeline" data-actor="DB" x1="815.1624999999999" y1="70" x2="815.1624999999999" y2="500" stroke="var(--_line)" stroke-width="0.75" stroke-dasharray="6 4" />
-<g class="message" data-from="F" data-to="B" data-label="POST /api/posts (发布文章)" data-line-style="solid" data-arrow-head="filled" data-self="false">
-  <line x1="95.5105" y1="90" x2="268.7545" y2="90" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="182.1325" y="80" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">POST /api/posts (发布文章)</text>
-</g>
-<g class="message" data-from="B" data-to="B" data-label="立刻返回 201 (毫秒级响应)" data-line-style="solid" data-arrow-head="filled" data-self="true">
-  <polyline points="268.7545,130 298.7545,130 298.7545,150 268.7545,150" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="306.7545" y="140" font-size="11" text-anchor="start" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">立刻返回 201 (毫秒级响应)</text>
-</g>
-<g class="message" data-from="B" data-to="A" data-label="BackgroundTasks 后台任务 (异步)" data-line-style="solid" data-arrow-head="filled" data-self="false">
-  <line x1="268.7545" y1="200" x2="434.218" y2="200" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="351.48625000000004" y="190" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">BackgroundTasks 后台任务 (异步)</text>
-</g>
-<g class="message" data-from="A" data-to="A" data-label="拼接 System + User 消息 (截断正文前4000字符)" data-line-style="solid" data-arrow-head="filled" data-self="true">
-  <polyline points="434.218,240 464.218,240 464.218,260 434.218,260" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="472.218" y="250" font-size="11" text-anchor="start" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">拼接 System + User 消息 (截断正文前4000字符)</text>
-</g>
-<g class="message" data-from="A" data-to="L" data-label="chat.completions.create (response_format=json_object)" data-line-style="solid" data-arrow-head="filled" data-self="false">
-  <line x1="434.218" y1="310" x2="621.9114999999999" y2="310" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="528.06475" y="300" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">chat.completions.create (response_format=json_object)</text>
-</g>
-<g class="message" data-from="L" data-to="A" data-label="返回 JSON 字符串 (summary / tags / 标题建议)" data-line-style="dashed" data-arrow-head="filled" data-self="false">
-  <line x1="621.9114999999999" y1="350" x2="434.218" y2="350" stroke="var(--_line)" stroke-width="1" stroke-dasharray="6 4" marker-end="url(#seq-arrow)" />
-  <text x="528.06475" y="340" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">返回 JSON 字符串 (summary / tags / 标题建议)</text>
-</g>
-<g class="message" data-from="A" data-to="A" data-label="json.loads 解析 + 兜底校验" data-line-style="solid" data-arrow-head="filled" data-self="true">
-  <polyline points="434.218,390 464.218,390 464.218,410 434.218,410" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="472.218" y="400" font-size="11" text-anchor="start" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">json.loads 解析 + 兜底校验</text>
-</g>
-<g class="message" data-from="A" data-to="DB" data-label="按字段独立回填 (summary/tags 非空即跳过)" data-line-style="solid" data-arrow-head="filled" data-self="false">
-  <line x1="434.218" y1="460" x2="815.1624999999999" y2="460" stroke="var(--_line)" stroke-width="1" marker-end="url(#seq-arrow)" />
-  <text x="624.69025" y="450" font-size="11" text-anchor="middle" font-weight="400" fill="var(--_text-muted)" dy="3.8499999999999996">按字段独立回填 (summary/tags 非空即跳过)</text>
-</g>
-<g class="actor" data-id="F" data-label="前端 (index.html)" data-type="participant">
-  <rect x="30" y="30" width="131.021" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="95.5105" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">前端 (index.html)</text>
-</g>
-<g class="actor" data-id="B" data-label="FastAPI (main.py)" data-type="participant">
-  <rect x="201.02100000000002" y="30" width="135.467" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="268.7545" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">FastAPI (main.py)</text>
-</g>
-<g class="actor" data-id="A" data-label="ai_service.py" data-type="participant">
-  <rect x="376.488" y="30" width="115.46000000000001" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="434.218" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">ai_service.py</text>
-</g>
-<g class="actor" data-id="L" data-label="大模型云端 (DeepSeek)" data-type="participant">
-  <rect x="531.948" y="30" width="179.92699999999996" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="621.9114999999999" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">大模型云端 (DeepSeek)</text>
-</g>
-<g class="actor" data-id="DB" data-label="SQLite (blog.db)" data-type="participant">
-  <rect x="751.8749999999999" y="30" width="126.57499999999999" height="40" rx="4" ry="4" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="815.1624999999999" y="50" font-size="13" text-anchor="middle" font-weight="500" fill="var(--_text)" dy="4.55">SQLite (blog.db)</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1308 650" width="1308" height="650" role="img" aria-label="05-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="1308" height="650" fill="#FCF9F2" />
+  <rect width="1308" height="650" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="1292" height="634" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <path d="M 122.5 86.1 Q 122.4 116.1 122.5 146.3 Q 122.2 176.4 122.8 206.5 Q 122.6 236.6 122.6 266.8 Q 121.8 296.9 122.5 327 Q 122.2 357.1 122.4 387.3 Q 122.4 417.4 122.4 447.5 Q 122.2 477.6 122.8 507.8 Q 122.4 537.9 122.3 568" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <path d="M 340.7 86.1 Q 340.8 116.1 340.7 146.3 Q 340.9 176.4 340.4 206.5 Q 340.5 236.6 340.6 266.8 Q 340.1 296.9 340.2 327 Q 339.9 357.1 340.6 387.3 Q 341.1 417.4 340.3 447.5 Q 340.9 477.6 340.3 507.8 Q 340.8 537.9 340.6 568" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <path d="M 589.5 85.9 Q 589.5 116.1 589.6 146.3 Q 589.3 176.4 589.9 206.5 Q 589.5 236.6 589.5 266.8 Q 590.2 296.9 589.7 327 Q 589.9 357.1 589.8 387.3 Q 589.6 417.4 589.7 447.5 Q 589.2 477.6 589.4 507.8 Q 589.3 537.9 589.7 568" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <path d="M 982.8 85.9 Q 982.9 116.1 982.9 146.3 Q 983.6 176.4 983.1 206.5 Q 982.8 236.6 983 266.8 Q 982.4 296.9 983.2 327 Q 982.5 357.1 983 387.3 Q 983.5 417.4 982.8 447.5 Q 983.2 477.6 982.6 507.8 Q 982.8 537.9 983 568" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <path d="M 1186.1 86 Q 1185.4 116.1 1185.9 146.3 Q 1186.5 176.4 1186 206.5 Q 1186.2 236.6 1185.6 266.8 Q 1186.3 296.9 1185.9 327 Q 1185.6 357.1 1185.8 387.3 Q 1185.9 417.4 1186 447.5 Q 1186.3 477.6 1186 507.8 Q 1186.4 537.9 1185.9 568" fill="none" stroke="#A3A8B5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" opacity="1" />
+  <g class="actor" data-id="F">
+  <rect x="52" y="38" width="149" height="48" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 57.7 34.3 Q 122.5 34.2 186.9 34 Q 196.8 34 197.2 44 Q 196.5 58 196.9 71.9 Q 196.8 82.2 186.9 82.2 Q 122.5 82 58 81.9 Q 47.9 81.9 47.9 72.3 Q 47.7 58 48.3 43.8 Q 47.9 34 58 33.9 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="58" y="37" width="129" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 57.7 34.3 Q 122.5 34.2 186.9 34 Q 196.8 34 197.2 44 Q 196.5 58 196.9 71.9 Q 196.8 82.2 186.9 82.2 Q 122.5 82 58 81.9 Q 47.9 81.9 47.9 72.3 Q 47.7 58 48.3 43.8 Q 47.9 34 58 33.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 57.9 34.3 Q 122.5 34.5 187.1 33.7 Q 196.9 34.3 196.9 43.9 Q 196.5 58 197.2 72.2 Q 196.7 81.9 186.9 82.1 Q 122.5 81.4 58 81.9 Q 47.9 81.8 47.9 72.2 Q 47.6 58 48.4 44 Q 48.1 34.3 58.1 33.6 Z" fill="none" stroke="#2B5B84" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="122.5" y="63" text-anchor="middle" font-size="13.5">前端 (index.html)</text>
+  </g>
+  <g class="actor-bottom" data-id="F">
+  <rect x="51" y="575" width="149" height="42" rx="9" ry="9" fill="#C3D9F0" />
+  <path d="M 56.8 571.9 Q 122.5 572.5 188.1 571.9 Q 196.9 571.9 197.1 581.1 Q 196.5 593 197 604.9 Q 197.1 613.8 188.1 614 Q 122.5 614.6 57 613.7 Q 47.8 614 48.3 604.8 Q 48.3 593 47.9 581 Q 47.8 572 57 571.8 Z" fill="#E3F0FC" stroke="none" />
+  <path d="M 56.8 571.9 Q 122.5 572.5 188.1 571.9 Q 196.9 571.9 197.1 581.1 Q 196.5 593 197 604.9 Q 197.1 613.8 188.1 614 Q 122.5 614.6 57 613.7 Q 47.8 614 48.3 604.8 Q 48.3 593 47.9 581 Q 47.8 572 57 571.8 Z" fill="none" stroke="#2B5B84" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 57.2 571.8 Q 122.5 571.9 188.3 571.8 Q 196.8 571.7 196.8 581.3 Q 197.7 593 197.1 604.7 Q 196.8 614 188.3 614.3 Q 122.5 614.8 57.1 613.9 Q 48 614.3 48.3 604.9 Q 48.1 593 47.6 581 Q 47.8 571.8 57.1 572 Z" fill="none" stroke="#2B5B84" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="122.5" y="597.5" text-anchor="middle" font-size="12.5">前端 (index.html)</text>
+  </g>
+  <g class="actor" data-id="B">
+  <rect x="264" y="38" width="161" height="48" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 269.9 34.2 Q 340.5 33.6 410.9 34.3 Q 421.2 33.9 420.7 44.1 Q 420.8 58 420.7 72.2 Q 420.9 81.8 411 81.7 Q 340.5 82.1 270.1 81.9 Q 260.1 81.8 260 71.8 Q 259.9 58 260.3 44.1 Q 259.9 34.3 269.8 34 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="270" y="37" width="141" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 269.9 34.2 Q 340.5 33.6 410.9 34.3 Q 421.2 33.9 420.7 44.1 Q 420.8 58 420.7 72.2 Q 420.9 81.8 411 81.7 Q 340.5 82.1 270.1 81.9 Q 260.1 81.8 260 71.8 Q 259.9 58 260.3 44.1 Q 259.9 34.3 269.8 34 Z" fill="none" stroke="#246A5A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 270.2 34.1 Q 340.5 34.5 411.3 33.7 Q 421.2 34.3 421.3 43.9 Q 421.5 58 421.3 71.7 Q 421 82 410.8 81.7 Q 340.5 82.8 269.8 81.9 Q 260.2 81.7 259.9 72.1 Q 260.6 58 260.3 44.3 Q 259.9 33.9 270.3 33.8 Z" fill="none" stroke="#246A5A" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="340.5" y="63" text-anchor="middle" font-size="13.5">FastAPI (main.py)</text>
+  </g>
+  <g class="actor-bottom" data-id="B">
+  <rect x="263" y="575" width="161" height="42" rx="9" ry="9" fill="#B7E0D1" />
+  <path d="M 268.8 572.1 Q 340.5 571.5 412.2 571.9 Q 421 571.9 420.8 580.8 Q 420.6 593 421.1 605.1 Q 421.1 614.1 412.1 614.2 Q 340.5 614 269 613.7 Q 260.1 614 259.7 605 Q 259.5 593 260.2 581 Q 260 572.2 268.8 572.2 Z" fill="#DFF3EC" stroke="none" />
+  <path d="M 268.8 572.1 Q 340.5 571.5 412.2 571.9 Q 421 571.9 420.8 580.8 Q 420.6 593 421.1 605.1 Q 421.1 614.1 412.1 614.2 Q 340.5 614 269 613.7 Q 260.1 614 259.7 605 Q 259.5 593 260.2 581 Q 260 572.2 268.8 572.2 Z" fill="none" stroke="#246A5A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 268.9 572.2 Q 340.5 572.6 411.9 572 Q 421.3 571.8 421.1 580.8 Q 420.4 593 420.9 604.8 Q 420.7 614.2 412 613.8 Q 340.5 614.4 269.3 614.2 Q 259.9 613.7 259.9 604.8 Q 260.6 593 260.2 580.9 Q 260.1 571.8 269 571.9 Z" fill="none" stroke="#246A5A" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="340.5" y="597.5" text-anchor="middle" font-size="12.5">FastAPI (main.py)</text>
+  </g>
+  <g class="actor" data-id="A">
+  <rect x="529.2" y="38" width="129" height="48" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 535.5 34.2 Q 589.7 33.5 644.3 34.1 Q 654.1 34.2 654.1 44.1 Q 654.7 58 654.3 71.9 Q 654.4 82.2 644.3 82 Q 589.7 82.6 535.3 82 Q 525.2 82.2 524.9 71.9 Q 524.9 58 525.1 44.2 Q 525.4 33.8 535.2 33.8 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="535.2" y="37" width="109" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 535.5 34.2 Q 589.7 33.5 644.3 34.1 Q 654.1 34.2 654.1 44.1 Q 654.7 58 654.3 71.9 Q 654.4 82.2 644.3 82 Q 589.7 82.6 535.3 82 Q 525.2 82.2 524.9 71.9 Q 524.9 58 525.1 44.2 Q 525.4 33.8 535.2 33.8 Z" fill="none" stroke="#9C6A0F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 535.2 34.1 Q 589.7 33.3 644.4 33.7 Q 653.9 33.9 654.4 44 Q 654.7 58 654.4 71.8 Q 653.9 82.2 644.1 81.8 Q 589.7 81.5 535.5 82.4 Q 525.5 82.1 525.4 71.7 Q 525.7 58 525.2 43.8 Q 524.9 33.9 535.4 33.6 Z" fill="none" stroke="#9C6A0F" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="589.7" y="63" text-anchor="middle" font-size="13.5">ai_service.py</text>
+  </g>
+  <g class="actor-bottom" data-id="A">
+  <rect x="528.2" y="575" width="129" height="42" rx="9" ry="9" fill="#F2DC9B" />
+  <path d="M 534.4 571.8 Q 589.7 572.4 645.2 572.2 Q 654.2 571.9 654.2 581.2 Q 654.1 593 654.4 605 Q 654.2 613.8 645.4 614.1 Q 589.7 613.6 534.1 614 Q 525.4 613.8 525.2 605 Q 525 593 525 580.9 Q 525.4 572.2 534 571.8 Z" fill="#FFF3CE" stroke="none" />
+  <path d="M 534.4 571.8 Q 589.7 572.4 645.2 572.2 Q 654.2 571.9 654.2 581.2 Q 654.1 593 654.4 605 Q 654.2 613.8 645.4 614.1 Q 589.7 613.6 534.1 614 Q 525.4 613.8 525.2 605 Q 525 593 525 580.9 Q 525.4 572.2 534 571.8 Z" fill="none" stroke="#9C6A0F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 534.3 571.9 Q 589.7 572.3 644.9 572 Q 654.2 572 654.2 580.8 Q 653.9 593 653.8 605.3 Q 654.2 614.3 645 614 Q 589.7 614.5 534.2 613.7 Q 525.2 613.9 525.6 605.1 Q 524.7 593 525.5 581.3 Q 525.1 571.9 533.9 572.1 Z" fill="none" stroke="#9C6A0F" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="589.7" y="597.5" text-anchor="middle" font-size="12.5">ai_service.py</text>
+  </g>
+  <g class="actor" data-id="L">
+  <rect x="891.9" y="38" width="190" height="48" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 897.6 34.3 Q 982.9 33.7 1067.8 34.1 Q 1078 33.8 1077.7 44 Q 1077.6 58 1077.6 72.2 Q 1078.1 81.8 1068 82.3 Q 982.9 82.4 897.8 82 Q 887.8 82.2 887.7 71.8 Q 887.5 58 887.8 44.2 Q 887.8 34 897.7 33.9 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="897.9" y="37" width="170" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 897.6 34.3 Q 982.9 33.7 1067.8 34.1 Q 1078 33.8 1077.7 44 Q 1077.6 58 1077.6 72.2 Q 1078.1 81.8 1068 82.3 Q 982.9 82.4 897.8 82 Q 887.8 82.2 887.7 71.8 Q 887.5 58 887.8 44.2 Q 887.8 34 897.7 33.9 Z" fill="none" stroke="#5F4294" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 898 33.8 Q 982.9 33.9 1067.8 34.2 Q 1078.1 34 1078.2 44.3 Q 1077.2 58 1077.9 71.8 Q 1078.1 82 1067.9 82.4 Q 982.9 81.4 897.6 81.8 Q 888 82.3 888.3 72.1 Q 887.4 58 887.9 43.9 Q 888 33.7 897.6 33.6 Z" fill="none" stroke="#5F4294" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="982.9" y="63" text-anchor="middle" font-size="13.5">大模型云端 (DeepSeek)</text>
+  </g>
+  <g class="actor-bottom" data-id="L">
+  <rect x="890.9" y="575" width="190" height="42" rx="9" ry="9" fill="#D8C6F0" />
+  <path d="M 897.1 571.7 Q 982.9 571.9 1069.1 571.7 Q 1078 572 1077.6 581.1 Q 1078 593 1077.7 604.8 Q 1077.9 614.2 1069.1 613.7 Q 982.9 614 896.8 613.9 Q 887.6 613.9 887.6 605.3 Q 887.9 593 888 581.2 Q 888 571.9 896.7 572.3 Z" fill="#EFE7FA" stroke="none" />
+  <path d="M 897.1 571.7 Q 982.9 571.9 1069.1 571.7 Q 1078 572 1077.6 581.1 Q 1078 593 1077.7 604.8 Q 1077.9 614.2 1069.1 613.7 Q 982.9 614 896.8 613.9 Q 887.6 613.9 887.6 605.3 Q 887.9 593 888 581.2 Q 888 571.9 896.7 572.3 Z" fill="none" stroke="#5F4294" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 897.2 571.8 Q 982.9 572.6 1068.6 572.2 Q 1077.8 571.7 1078.2 581.1 Q 1078.2 593 1078.1 605.2 Q 1077.9 613.9 1068.9 614.1 Q 982.9 613.6 897 613.6 Q 887.9 613.7 888.1 604.8 Q 887.3 593 887.5 581.3 Q 888.1 572.3 896.7 571.7 Z" fill="none" stroke="#5F4294" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="982.9" y="597.5" text-anchor="middle" font-size="12.5">大模型云端 (DeepSeek)</text>
+  </g>
+  <g class="actor" data-id="DB">
+  <rect x="1115.9" y="38" width="148" height="48" rx="10" ry="10" fill="#F2C5BB" />
+  <path d="M 1121.8 33.8 Q 1185.9 34.5 1249.8 34.2 Q 1260 34.2 1260.1 44.1 Q 1260.2 58 1260.2 72.1 Q 1260 81.8 1249.7 82 Q 1185.9 81.5 1121.9 82.1 Q 1111.8 81.8 1112.1 72.1 Q 1111.6 58 1112 43.8 Q 1111.7 34.1 1122 34.2 Z" fill="#FDE6E1" stroke="none" />
+  <rect x="1121.9" y="37" width="128" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 1121.8 33.8 Q 1185.9 34.5 1249.8 34.2 Q 1260 34.2 1260.1 44.1 Q 1260.2 58 1260.2 72.1 Q 1260 81.8 1249.7 82 Q 1185.9 81.5 1121.9 82.1 Q 1111.8 81.8 1112.1 72.1 Q 1111.6 58 1112 43.8 Q 1111.7 34.1 1122 34.2 Z" fill="none" stroke="#A84232" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1121.7 33.9 Q 1185.9 33.9 1249.9 34 Q 1260.1 34.1 1259.9 44 Q 1259.9 58 1259.9 72 Q 1260.2 82.2 1250.2 81.9 Q 1185.9 82.4 1122 82.1 Q 1111.6 82.3 1111.6 72.2 Q 1111.6 58 1111.8 43.7 Q 1111.7 34.2 1121.7 34.2 Z" fill="none" stroke="#A84232" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1185.9" y="63" text-anchor="middle" font-size="13.5">SQLite (blog.db)</text>
+  </g>
+  <g class="actor-bottom" data-id="DB">
+  <rect x="1114.9" y="575" width="148" height="42" rx="9" ry="9" fill="#F2C5BB" />
+  <path d="M 1120.7 571.9 Q 1185.9 572 1250.7 571.7 Q 1259.9 572.1 1259.8 581 Q 1259.5 593 1260.1 605.2 Q 1259.9 613.7 1250.7 614.1 Q 1185.9 614.3 1120.9 614.3 Q 1111.7 613.9 1111.8 605.1 Q 1111.4 593 1111.6 581.1 Q 1112.1 571.7 1120.7 571.9 Z" fill="#FDE6E1" stroke="none" />
+  <path d="M 1120.7 571.9 Q 1185.9 572 1250.7 571.7 Q 1259.9 572.1 1259.8 581 Q 1259.5 593 1260.1 605.2 Q 1259.9 613.7 1250.7 614.1 Q 1185.9 614.3 1120.9 614.3 Q 1111.7 613.9 1111.8 605.1 Q 1111.4 593 1111.6 581.1 Q 1112.1 571.7 1120.7 571.9 Z" fill="none" stroke="#A84232" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1120.8 571.9 Q 1185.9 571.5 1251 572.1 Q 1259.6 572 1259.6 581.3 Q 1259.4 593 1259.9 604.7 Q 1259.8 614 1250.8 614.3 Q 1185.9 614.8 1120.9 614.4 Q 1111.9 613.8 1111.6 604.8 Q 1112.2 593 1111.6 581.1 Q 1111.9 572.2 1120.9 571.7 Z" fill="none" stroke="#A84232" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1185.9" y="597.5" text-anchor="middle" font-size="12.5">SQLite (blog.db)</text>
+  </g>
+  <path d="M 126.5 120.1 Q 147.4 119.9 168.3 119.9 Q 189.2 119.9 210.1 120.3 Q 231 120.6 251.9 120 Q 272.8 120.6 293.7 119.9 Q 314.6 120.3 335.5 119.9" fill="none" stroke="#2B5B84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 327 124.9 L 335.5 120 L 327 115.1" fill="none" stroke="#2B5B84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="128.5" y="94" width="205" height="22" rx="11" fill="#FFFDF8" stroke="#8aa5bb" stroke-width="1.15" />
+  <circle cx="140.5" cy="105" r="9.5" fill="#2B5B84" />
+  <text x="140.5" y="108.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">1</text>
+  <text class="sk-edge-lbl" x="241" y="109" text-anchor="middle" font-size="12">POST /api/posts (发布文章)</text>
+  <path d="M 340.5 166 Q 354.6 166.2 368.5 166 Q 376.5 166 376.5 174 Q 376.3 174.8 376.5 184 Q 376.5 192 368.5 192 Q 360.6 192.1 344.5 192" fill="none" stroke="#246A5A" stroke-width="1.9" stroke-linecap="round" />
+  <path d="M 351 187.7 L 343.5 192 L 351 196.4" fill="none" stroke="#246A5A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="386.5" y="166" width="163.7" height="24" rx="6" fill="#FFFFFF" stroke="#246A5A" stroke-width="1.1" opacity="0.96" />
+  <text class="sk-edge-lbl" x="468.4" y="182" text-anchor="middle" font-size="11.8">立刻返回 201 (毫秒级响应)</text>
+  <circle cx="376.5" cy="179" r="9.5" fill="#246A5A" stroke="#FCF9F2" stroke-width="1.5" />
+  <text x="376.5" y="182.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">2</text>
+  <path d="M 344.5 230 Q 368.5 230.1 392.5 230.1 Q 416.6 230.6 440.6 230.2 Q 464.6 230.2 488.6 230 Q 512.6 230 536.7 229.9 Q 560.7 230.7 584.7 229.9" fill="none" stroke="#246A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 576.2 234.9 L 584.7 230 L 576.2 225.1" fill="none" stroke="#246A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="346.5" y="204" width="236.2" height="22" rx="11" fill="#FFFDF8" stroke="#87ada4" stroke-width="1.15" />
+  <circle cx="358.5" cy="215" r="9.5" fill="#246A5A" />
+  <text x="358.5" y="218.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">3</text>
+  <text class="sk-edge-lbl" x="474.6" y="219" text-anchor="middle" font-size="12">BackgroundTasks 后台任务 (异步)</text>
+  <path d="M 589.7 276 Q 604 275.7 617.7 276 Q 625.7 276 625.7 284 Q 625.6 284.9 625.7 294 Q 625.7 302 617.7 302 Q 609.4 301.9 593.7 302" fill="none" stroke="#9C6A0F" stroke-width="1.9" stroke-linecap="round" />
+  <path d="M 600.2 297.7 L 592.7 302 L 600.2 306.4" fill="none" stroke="#9C6A0F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="635.7" y="276" width="281.3" height="24" rx="6" fill="#FFFFFF" stroke="#9C6A0F" stroke-width="1.1" opacity="0.96" />
+  <text class="sk-edge-lbl" x="776.3" y="292" text-anchor="middle" font-size="11.8">拼接 System + User 消息 (截断正文前4000字符)</text>
+  <circle cx="625.7" cy="289" r="9.5" fill="#9C6A0F" stroke="#FCF9F2" stroke-width="1.5" />
+  <text x="625.7" y="292.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">4</text>
+  <path d="M 593.8 340 Q 617.7 340.4 641.7 340.2 Q 665.7 339.7 689.8 339.8 Q 713.8 339.7 737.8 340.2 Q 761.8 340.3 785.8 339.7 Q 809.8 340.1 833.8 340 Q 857.8 339.6 881.9 339.8 Q 905.9 340 929.9 339.9 Q 953.9 339.9 977.9 340.2" fill="none" stroke="#9C6A0F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 969.4 344.9 L 977.9 340 L 969.4 335.1" fill="none" stroke="#9C6A0F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="595.7" y="314" width="380.2" height="22" rx="11" fill="#FFFDF8" stroke="#c9ad7b" stroke-width="1.15" />
+  <circle cx="607.7" cy="325" r="9.5" fill="#9C6A0F" />
+  <text x="607.7" y="328.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">5</text>
+  <text class="sk-edge-lbl" x="795.8" y="329" text-anchor="middle" font-size="12">chat.completions.create (response_format=json_object)</text>
+  <path d="M 979 392.1 Q 954.9 392.5 930.9 392 Q 906.9 392.4 882.9 392.3 Q 858.8 391.5 834.8 391.9 Q 810.8 392.2 786.8 392.1 Q 762.8 391.6 738.8 391.8 Q 714.8 392.5 690.8 391.9 Q 666.7 391.6 642.7 391.9 Q 618.7 392.1 594.7 392" fill="none" stroke="#5C6B7E" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4" opacity="1" />
+  <path d="M 603.2 387.1 L 594.7 392 L 603.2 396.9" fill="none" stroke="#5C6B7E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="633" y="366" width="307.6" height="22" rx="11" fill="#FFFDF8" stroke="#a5aeb8" stroke-width="1.15" />
+  <circle cx="645" cy="377" r="9.5" fill="#5F4294" />
+  <text x="645" y="380.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">6</text>
+  <text class="sk-edge-lbl" x="796.8" y="381" text-anchor="middle" font-size="12">返回 JSON 字符串 (summary / tags / 标题建议)</text>
+  <path d="M 589.7 438 Q 603.8 438.3 617.7 438 Q 625.7 438 625.7 446 Q 625.5 446.9 625.7 456 Q 625.7 464 617.7 464 Q 609.4 464.2 593.7 464" fill="none" stroke="#9C6A0F" stroke-width="1.9" stroke-linecap="round" />
+  <path d="M 600.2 459.7 L 592.7 464 L 600.2 468.4" fill="none" stroke="#9C6A0F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="635.7" y="438" width="169" height="24" rx="6" fill="#FFFFFF" stroke="#9C6A0F" stroke-width="1.1" opacity="0.96" />
+  <text class="sk-edge-lbl" x="720.2" y="454" text-anchor="middle" font-size="11.8">json.loads 解析 + 兜底校验</text>
+  <circle cx="625.7" cy="451" r="9.5" fill="#9C6A0F" stroke="#FCF9F2" stroke-width="1.5" />
+  <text x="625.7" y="454.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">7</text>
+  <path d="M 593.8 501.9 Q 630.4 502.5 667.1 502 Q 703.8 502 740.5 502.2 Q 777.2 501.5 813.9 502.1 Q 850.6 501.9 887.3 502.1 Q 924 501.6 960.7 502.2 Q 997.4 502 1034.1 502.1 Q 1070.8 502.2 1107.5 501.9 Q 1144.2 501.7 1180.9 501.9" fill="none" stroke="#9C6A0F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 1172.4 506.9 L 1180.9 502 L 1172.4 497.1" fill="none" stroke="#9C6A0F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="743.6" y="476" width="287.3" height="22" rx="11" fill="#FFFDF8" stroke="#c9ad7b" stroke-width="1.15" />
+  <circle cx="755.6" cy="487" r="9.5" fill="#9C6A0F" />
+  <text x="755.6" y="490.8" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">8</text>
+  <text class="sk-edge-lbl" x="897.3" y="491" text-anchor="middle" font-size="12">按字段独立回填 (summary/tags 非空即跳过)</text>
 </svg>

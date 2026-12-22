@@ -1,69 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 455.401 524.6" width="455.401" height="524.6" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="JWT" data-label="JWT = Header.Payload.Signature">
-  <rect x="67.90475" y="40" width="302.919" height="301.40000000000003" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="67.90475" y="40" width="302.919" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="79.90475" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">JWT = Header.Payload.Signature</text>
-</g>
-<polyline class="edge" data-from="S" data-to="REJECT" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="验签不通过 → 拒绝" points="179.39808333333335,325.40000000000003 179.39808333333335,375.40000000000003 119.51400000000001,375.40000000000003 119.514,447.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="S" data-to="PASS" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="验签通过 → 放行" points="259.3304166666667,325.40000000000003 259.3304166666667,375.40000000000003 319.21450000000004,375.40000000000003 319.2145,447.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="H" data-to="P" data-style="solid" data-arrow-start="false" data-arrow-end="false" points="219.36425,137.8 219.36425,177.8" fill="none" stroke="var(--_line)" stroke-width="1" />
-<polyline class="edge" data-from="P" data-to="S" data-style="solid" data-arrow-start="false" data-arrow-end="false" points="219.36425,231.60000000000002 219.36425,271.6" fill="none" stroke="var(--_line)" stroke-width="1" />
-<g class="edge-label" data-from="S" data-to="REJECT" data-label="验签不通过 → 拒绝">
-  <rect x="64.01400000000001" y="382.40000000000003" width="110.31400000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="119.17100000000002" y="397.55" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">验签不通过 → 拒绝</text>
-</g>
-<g class="edge-label" data-from="S" data-to="PASS" data-label="验签通过 → 放行">
-  <rect x="269.71450000000004" y="382.40000000000003" width="98.43400000000003" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="318.9315" y="397.55" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">验签通过 → 放行</text>
-</g>
-<g class="node" data-id="REJECT" data-label="🚫 401 Unauthorized" data-shape="rectangle">
-  <rect x="40" y="447.70000000000005" width="159.028" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="119.514" y="466.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">🚫 401 Unauthorized</text>
-</g>
-<g class="node" data-id="PASS" data-label="✅ 放行进入受保护接口" data-shape="rectangle">
-  <rect x="223.02800000000002" y="447.70000000000005" width="192.373" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="319.21450000000004" y="466.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">✅ 放行进入受保护接口</text>
-</g>
-<g class="node" data-id="H" data-label="Header 头部
-(声明算法 HS256 / 类型 JWT)" data-shape="rectangle">
-  <rect x="109.46925000000002" y="84" width="219.78999999999996" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="219.36425" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="219.36425" dy="-3.9000000000000012">Header 头部</tspan><tspan x="219.36425" dy="16.900000000000002">(声明算法 HS256 / 类型 JWT)</tspan></text>
-</g>
-<g class="node" data-id="P" data-label="Payload 载荷
-(用户ID sub / 角色 role / 过期时间 exp)" data-shape="rectangle">
-  <rect x="83.90475" y="177.8" width="270.919" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="219.36425" y="204.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="219.36425" dy="-3.9000000000000012">Payload 载荷</tspan><tspan x="219.36425" dy="16.900000000000002">(用户ID sub / 角色 role / 过期时间 exp)</tspan></text>
-</g>
-<g class="node" data-id="S" data-label="Signature 签名
-(用密钥对前两段做 HMAC 哈希)" data-shape="rectangle">
-  <rect x="99.46575000000003" y="271.6" width="239.79699999999994" height="53.800000000000004" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="219.36425" y="298.5" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="219.36425" dy="-3.9000000000000012">Signature 签名</tspan><tspan x="219.36425" dy="16.900000000000002">(用密钥对前两段做 HMAC 哈希)</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 614 585" width="614" height="585" role="img" aria-label="03-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="614" height="585" fill="#FCF9F2" />
+  <rect width="614" height="585" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="598" height="569" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="JWT">
+  <path d="M 56.2 51.6 Q 191 52.4 325.8 52 Q 340.1 52.2 340 66.1 Q 339.7 226 339.9 386.3 Q 339.9 400.1 326 400.4 Q 191 400.5 56 400.1 Q 41.7 399.8 42.3 386.2 Q 42.2 226 42.4 66 Q 41.8 52.3 56.2 52.1 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 56.2 51.6 Q 191 52.4 325.8 52 Q 340.1 52.2 340 66.1 Q 339.7 226 339.9 386.3 Q 339.9 400.1 326 400.4 Q 191 400.5 56 400.1 Q 41.7 399.8 42.3 386.2 Q 42.2 226 42.4 66 Q 41.8 52.3 56.2 52.1 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 191 154 Q 191.3 174.6 191 196" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 191 268 Q 191.2 289.2 191 310" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 191 382 Q 191 433 191 484" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" />
+  <path d="M 186.1 475.5 L 191 484 L 195.9 475.5" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 191 382 Q 190.7 402.1 191 422 Q 191 434 203 434 Q 326.2 434.2 461.8 434 Q 473.8 434 473.8 446 Q 473.6 458.7 473.8 484" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" />
+  <path d="M 468.9 475.5 L 473.8 484 L 478.7 475.5" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="H" data-shape="rectangle">
+  <rect x="96.5" y="90" width="197" height="66" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 102.4 85.8 Q 191 86.2 279.6 86 Q 289.4 85.8 289.6 95.9 Q 289.4 119 289.4 141.9 Q 289.4 152.1 279.6 151.7 Q 191 151.9 102.6 151.9 Q 92.7 152.1 92.7 142.1 Q 92.6 119 92.8 96 Q 92.3 85.9 102.5 85.7 Z" fill="#eef4fa" stroke="none" />
+  <rect x="102.5" y="89" width="177" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 102.4 85.8 Q 191 86.2 279.6 86 Q 289.4 85.8 289.6 95.9 Q 289.4 119 289.4 141.9 Q 289.4 152.1 279.6 151.7 Q 191 151.9 102.6 151.9 Q 92.7 152.1 92.7 142.1 Q 92.6 119 92.8 96 Q 92.3 85.9 102.5 85.7 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 102.5 86.2 Q 191 86.7 279.6 86.2 Q 289.2 86.3 289.8 96.1 Q 289 119 289.4 141.8 Q 289.7 152.1 279.2 152 Q 191 151.8 102.5 151.8 Q 92.7 152.2 92.5 142.1 Q 92.9 119 92.3 95.9 Q 92.3 86.1 102.6 86 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="191" y="114" text-anchor="middle" font-size="13">Header 头部</text>
+    <text class="sk-sub" x="191" y="133" text-anchor="middle" font-size="11.4">(声明算法 HS256 / 类型 JWT)</text>
+  </g>
+  <g class="node" data-id="P" data-shape="rectangle">
+  <rect x="68" y="204" width="254" height="66" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 73.8 200.2 Q 191 199.5 308.2 200.3 Q 318.2 199.8 317.8 210.2 Q 317.6 233 317.7 256.2 Q 318.2 266 308.1 266.2 Q 191 266.4 73.8 265.8 Q 63.8 266.1 63.7 255.9 Q 64.5 233 64.2 210.2 Q 64 199.9 73.8 200.3 Z" fill="#edf7f3" stroke="none" />
+  <rect x="74" y="203" width="234" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.8 200.2 Q 191 199.5 308.2 200.3 Q 318.2 199.8 317.8 210.2 Q 317.6 233 317.7 256.2 Q 318.2 266 308.1 266.2 Q 191 266.4 73.8 265.8 Q 63.8 266.1 63.7 255.9 Q 64.5 233 64.2 210.2 Q 64 199.9 73.8 200.3 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.3 200.4 Q 191 200.1 307.9 200.1 Q 318.3 199.7 317.9 210.3 Q 317.4 233 318 256.1 Q 318 265.9 308.2 266 Q 191 266.3 74 266.1 Q 64.3 265.7 64.3 256.1 Q 63.5 233 63.6 210.2 Q 63.9 200.2 74.1 200 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="191" y="228" text-anchor="middle" font-size="13">Payload 载荷</text>
+    <text class="sk-sub" x="191" y="247" text-anchor="middle" font-size="11.4">(用户ID sub / 角色 role / 过期时间 exp)</text>
+  </g>
+  <g class="node" data-id="S" data-shape="rectangle">
+  <rect x="93.5" y="318" width="203" height="66" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 99.5 313.9 Q 191 314.6 282.4 313.8 Q 292.3 314.2 292.6 323.9 Q 292.7 347 292.7 370 Q 292.7 379.8 282.3 380.3 Q 191 379.7 99.4 380.2 Q 89.7 380.2 89.2 370.2 Q 89.8 347 89.4 323.8 Q 89.2 314.2 99.4 313.7 Z" fill="#fff6e3" stroke="none" />
+  <rect x="99.5" y="317" width="183" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 99.5 313.9 Q 191 314.6 282.4 313.8 Q 292.3 314.2 292.6 323.9 Q 292.7 347 292.7 370 Q 292.7 379.8 282.3 380.3 Q 191 379.7 99.4 380.2 Q 89.7 380.2 89.2 370.2 Q 89.8 347 89.4 323.8 Q 89.2 314.2 99.4 313.7 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 99.5 314.4 Q 191 314.3 282.7 314.3 Q 292.6 314.3 292.7 324.1 Q 292 347 292.5 370.3 Q 292.5 379.8 282.5 379.8 Q 191 380 99.8 380.1 Q 89.5 380 89.8 369.9 Q 89.3 347 89.9 324.3 Q 89.6 314.3 99.6 314.2 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="191" y="342" text-anchor="middle" font-size="13">Signature 签名</text>
+    <text class="sk-sub" x="191" y="361" text-anchor="middle" font-size="11.4">(用密钥对前两段做 HMAC 哈希)</text>
+  </g>
+  <g class="node" data-id="REJECT" data-shape="rectangle">
+  <rect x="106.5" y="492" width="177" height="47" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 112.7 488 Q 191 487.7 269.6 487.7 Q 279.3 488.1 279.4 497.7 Q 279.9 511.5 279.3 525.2 Q 279.4 535.3 269.3 535.3 Q 191 534.5 112.4 535.2 Q 102.6 535.1 102.5 524.8 Q 102 511.5 102.8 497.8 Q 102.4 488.1 112.5 487.8 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="112.5" y="491" width="157" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 112.7 488 Q 191 487.7 269.6 487.7 Q 279.3 488.1 279.4 497.7 Q 279.9 511.5 279.3 525.2 Q 279.4 535.3 269.3 535.3 Q 191 534.5 112.4 535.2 Q 102.6 535.1 102.5 524.8 Q 102 511.5 102.8 497.8 Q 102.4 488.1 112.5 487.8 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 112.4 487.6 Q 191 488.3 269.2 488.4 Q 279.7 487.8 279.7 498.1 Q 279.2 511.5 279.3 524.9 Q 279.3 535 269.2 534.7 Q 191 535.6 112.5 535 Q 102.6 534.7 102.7 525 Q 101.9 511.5 102.2 498.3 Q 102.8 487.8 112.8 488.2 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="191" y="516" text-anchor="middle" font-size="13">🚫 401 Unauthorized</text>
+  </g>
+  <g class="node" data-id="PASS" data-shape="rectangle">
+  <rect x="385.8" y="492" width="184" height="47" rx="10" ry="10" fill="#F2C5BB" />
+  <path d="M 391.6 487.8 Q 473.8 488.1 555.9 487.8 Q 566 488.2 565.8 498.1 Q 565.7 511.5 566.1 525 Q 566 534.8 555.6 534.7 Q 473.8 535.3 392 534.8 Q 381.9 535.3 382.1 525.1 Q 381.5 511.5 381.7 497.8 Q 381.7 488.2 391.8 488.1 Z" fill="#FDE6E1" stroke="none" />
+  <rect x="391.8" y="491" width="164" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 391.6 487.8 Q 473.8 488.1 555.9 487.8 Q 566 488.2 565.8 498.1 Q 565.7 511.5 566.1 525 Q 566 534.8 555.6 534.7 Q 473.8 535.3 392 534.8 Q 381.9 535.3 382.1 525.1 Q 381.5 511.5 381.7 497.8 Q 381.7 488.2 391.8 488.1 Z" fill="none" stroke="#A84232" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 391.5 488.4 Q 473.8 488.4 556.1 487.8 Q 565.7 488.2 565.5 498.3 Q 565.8 511.5 565.6 525.2 Q 566 534.7 555.8 534.8 Q 473.8 535.5 391.9 535.1 Q 382 535.1 381.8 525.2 Q 381.7 511.5 382.1 498.2 Q 382 488.3 391.8 488.2 Z" fill="none" stroke="#A84232" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="473.8" y="516" text-anchor="middle" font-size="13">✅ 放行进入受保护接口</text>
+  </g>
+  <g class="subgraph-tape" data-id="JWT">
+    <rect x="60" y="41" width="245.6" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="245.6" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="180.8" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">JWT = Header.Payload.Signature</text>
+  </g>
+  <g class="edge-label">
+    <rect x="133.9" y="422" width="114.3" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="191" y="437" text-anchor="middle" font-size="11.4">验签不通过 → 拒绝</text>
+  </g>
+  <g class="edge-label">
+    <rect x="281.2" y="423" width="102.4" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="332.4" y="438" text-anchor="middle" font-size="11.4">验签通过 → 放行</text>
+  </g>
 </svg>

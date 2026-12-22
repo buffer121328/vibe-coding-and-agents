@@ -14,7 +14,7 @@ IDE 指集成开发环境，把编辑、运行、调试等功能放在同一处�
 
 <p align="center">
   <a href="img/diagrams/04-diagram-01.svg">
-    <img src="img/diagrams/04-diagram-01.svg" alt="本节概念与流程示意图 1" width="860">
+    <img src="img/diagrams/04-diagram-01.svg" alt="本节概念与流程示意图 1" width="535" style="max-width:100%;height:auto;">
   </a>
 </p>
 

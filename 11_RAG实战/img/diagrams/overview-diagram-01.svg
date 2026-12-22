@@ -1,57 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340.01099999999997 491.50000000000006" width="340.01099999999997" height="491.50000000000006" style="--bg:#1e1e2e;--fg:#cdd6f4;--line:#585b70;--accent:#cba6f7;--muted:#6c7086;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<polyline class="edge" data-from="L1" data-to="L2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="192.63400000000001,355.70000000000005 192.63400000000001,389.70000000000005 160.91416666666666,389.70000000000005 160.91416666666666,401.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="L2" data-to="L3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="101.97683333333333,401.70000000000005 101.97683333333333,389.70000000000005 70.257,389.70000000000005 70.257,123.80000000000001 99.63033333333334,123.80000000000001 99.63033333333334,89.80000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="L3" data-to="L4" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="163.26066666666668,89.80000000000001 163.26066666666668,123.80000000000001 192.63400000000001,123.80000000000001 192.63400000000001,135.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="L4" data-to="L1" data-style="dotted" data-arrow-start="false" data-arrow-end="true" data-label="反馈驱动优化" points="192.63400000000001,189.60000000000002 192.63400000000001,301.90000000000003" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="L4" data-to="L1" data-label="反馈驱动优化">
-  <rect x="148.13400000000001" y="230.60000000000002" width="88.93" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="192.59900000000002" y="245.75000000000003" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">反馈驱动优化</text>
-</g>
-<g class="node" data-id="L1" data-label="① 数据准备层 (离线)
-解析 / 清洗 / 切块 / 嵌入 / 建库" data-shape="rectangle">
-  <rect x="81.257" y="301.90000000000003" width="222.754" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="192.63400000000001" y="328.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="192.63400000000001" dy="-3.9000000000000012">① 数据准备层 (离线)</tspan><tspan x="192.63400000000001" dy="16.900000000000002">解析 / 清洗 / 切块 / 嵌入 / 建库</tspan></text>
-</g>
-<g class="node" data-id="L2" data-label="② 检索层 (在线)
-混合召回 / 融合 / 重排" data-shape="rectangle">
-  <rect x="43.039500000000004" y="401.70000000000005" width="176.81199999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="131.44549999999998" y="428.6" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="131.44549999999998" dy="-3.9000000000000012">② 检索层 (在线)</tspan><tspan x="131.44549999999998" dy="16.900000000000002">混合召回 / 融合 / 重排</tspan></text>
-</g>
-<g class="node" data-id="L3" data-label="③ 生成层 (在线)
-上下文拼装 / LLM / 溯源" data-shape="rectangle">
-  <rect x="36" y="36" width="190.891" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="131.44549999999998" y="62.900000000000006" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="131.44549999999998" dy="-3.9000000000000012">③ 生成层 (在线)</tspan><tspan x="131.44549999999998" dy="16.900000000000002">上下文拼装 / LLM / 溯源</tspan></text>
-</g>
-<g class="node" data-id="L4" data-label="④ 评估运维层 (闭环)
-指标打分 / 可观测 / 回归" data-shape="rectangle">
-  <rect x="96.81800000000001" y="135.8" width="191.63199999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="192.63400000000001" y="162.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="192.63400000000001" dy="-3.9000000000000012">④ 评估运维层 (闭环)</tspan><tspan x="192.63400000000001" dy="16.900000000000002">指标打分 / 可观测 / 回归</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 363 504" width="363" height="504" role="img" aria-label="overview-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="363" height="504" fill="#FCF9F2" />
+  <rect width="363" height="504" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="347" height="488" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <path d="M 146 114 Q 146.1 134.7 146 156" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 141.1 147.5 L 146 156 L 150.9 147.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 146 228 Q 146.3 248.9 146 270" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 141.1 261.5 L 146 270 L 150.9 261.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 146 342 Q 145.9 363 146 384" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 141.1 375.5 L 146 384 L 150.9 375.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 231 421 Q 251.7 420.9 272 421 Q 284 421 284 409 Q 284.1 255.8 284 91 Q 284 79 272 79 Q 269.3 78.9 254 79" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" />
+  <path d="M 262.5 74.1 L 254 79 L 262.5 83.9" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="L1" data-shape="rectangle">
+  <rect x="46" y="50" width="208" height="66" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 52 46.1 Q 146 46.2 240.2 46.1 Q 249.8 45.8 250 56.2 Q 249.7 79 249.7 102.1 Q 249.8 111.9 240.2 111.8 Q 146 112.4 51.9 112.1 Q 42.2 111.9 42.2 102.1 Q 42.2 79 42 55.9 Q 42.2 45.8 51.9 45.9 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="52" y="49" width="188" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 52 46.1 Q 146 46.2 240.2 46.1 Q 249.8 45.8 250 56.2 Q 249.7 79 249.7 102.1 Q 249.8 111.9 240.2 111.8 Q 146 112.4 51.9 112.1 Q 42.2 111.9 42.2 102.1 Q 42.2 79 42 55.9 Q 42.2 45.8 51.9 45.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 52.2 45.7 Q 146 46.2 239.8 46.3 Q 249.8 46.1 249.8 55.7 Q 250.6 79 250.1 102.2 Q 250.2 112.1 239.9 111.7 Q 146 111.7 52 111.7 Q 42.1 111.8 41.8 102.2 Q 41.4 79 41.7 56.1 Q 42.3 45.7 52.2 46.3 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="146" y="74" text-anchor="middle" font-size="13">① 数据准备层 (离线)</text>
+    <text class="sk-sub" x="146" y="93" text-anchor="middle" font-size="11.4">解析 / 清洗 / 切块 / 嵌入 / 建库</text>
+  </g>
+  <g class="node" data-id="L2" data-shape="rectangle">
+  <rect x="71" y="164" width="158" height="66" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 77 160.1 Q 146 160 215 160.1 Q 225 160.1 225.1 170.1 Q 225.2 193 225.1 215.9 Q 224.8 225.9 215.1 225.9 Q 146 226.1 76.8 226.3 Q 66.9 226.1 67.2 216.2 Q 66.8 193 66.7 169.8 Q 66.8 160 76.8 160.2 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="77" y="163" width="138" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 77 160.1 Q 146 160 215 160.1 Q 225 160.1 225.1 170.1 Q 225.2 193 225.1 215.9 Q 224.8 225.9 215.1 225.9 Q 146 226.1 76.8 226.3 Q 66.9 226.1 67.2 216.2 Q 66.8 193 66.7 169.8 Q 66.8 160 76.8 160.2 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 76.7 160.3 Q 146 159.2 215.3 159.9 Q 224.7 160.3 224.9 170.2 Q 225.7 193 224.6 216.1 Q 225.2 225.7 215.2 226.4 Q 146 225.3 76.7 226.1 Q 67.2 226.1 67 216 Q 67.6 193 67.2 169.7 Q 67 159.7 77 160.4 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="146" y="188" text-anchor="middle" font-size="13">② 检索层 (在线)</text>
+    <text class="sk-sub" x="146" y="207" text-anchor="middle" font-size="11.4">混合召回 / 融合 / 重排</text>
+  </g>
+  <g class="node" data-id="L3" data-shape="rectangle">
+  <rect x="64" y="278" width="172" height="66" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 69.8 273.7 Q 146 273.7 221.9 273.9 Q 232.1 273.9 231.9 284.1 Q 232.4 307 232 330.2 Q 232 340.2 222.1 339.8 Q 146 340.4 70.3 339.8 Q 59.9 339.7 59.9 329.9 Q 60.3 307 59.9 284 Q 60.2 274.2 69.8 274.3 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="70" y="277" width="152" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 69.8 273.7 Q 146 273.7 221.9 273.9 Q 232.1 273.9 231.9 284.1 Q 232.4 307 232 330.2 Q 232 340.2 222.1 339.8 Q 146 340.4 70.3 339.8 Q 59.9 339.7 59.9 329.9 Q 60.3 307 59.9 284 Q 60.2 274.2 69.8 274.3 Z" fill="none" stroke="#9C6A0F" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 70.1 274 Q 146 274.8 221.8 273.8 Q 231.8 274.1 232.2 284 Q 232.6 307 231.8 330.2 Q 232.2 340.3 222.2 340.4 Q 146 340.3 70 339.9 Q 60.3 340.2 59.8 329.9 Q 59.3 307 60.3 284.1 Q 59.7 273.8 69.7 273.7 Z" fill="none" stroke="#9C6A0F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="146" y="302" text-anchor="middle" font-size="13">③ 生成层 (在线)</text>
+    <text class="sk-sub" x="146" y="321" text-anchor="middle" font-size="11.4">上下文拼装 / LLM / 溯源</text>
+  </g>
+  <g class="node" data-id="L4" data-shape="rectangle">
+  <rect x="65" y="392" width="170" height="66" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 71.2 388.1 Q 146 387.4 220.8 388.1 Q 230.8 387.8 230.9 398.1 Q 231 421 230.9 444.1 Q 230.8 454.1 220.8 453.9 Q 146 454 71 453.8 Q 61.2 453.9 60.7 443.8 Q 60.6 421 61.3 397.8 Q 61 387.8 71.1 388.2 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="71" y="391" width="150" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 71.2 388.1 Q 146 387.4 220.8 388.1 Q 230.8 387.8 230.9 398.1 Q 231 421 230.9 444.1 Q 230.8 454.1 220.8 453.9 Q 146 454 71 453.8 Q 61.2 453.9 60.7 443.8 Q 60.6 421 61.3 397.8 Q 61 387.8 71.1 388.2 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 70.7 387.8 Q 146 387.5 221 387.9 Q 231.3 387.7 230.8 398 Q 231.7 421 231 444.3 Q 230.8 454 220.9 453.7 Q 146 453.8 71.3 454 Q 61.1 453.7 60.7 443.7 Q 60.6 421 60.8 397.7 Q 61.1 387.7 71.1 388.2 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="146" y="416" text-anchor="middle" font-size="13">④ 评估运维层 (闭环)</text>
+    <text class="sk-sub" x="146" y="435" text-anchor="middle" font-size="11.4">指标打分 / 可观测 / 回归</text>
+  </g>
+  <g class="edge-label">
+    <rect x="239.5" y="239" width="89.1" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="284" y="254" text-anchor="middle" font-size="11.4">反馈驱动优化</text>
+  </g>
 </svg>

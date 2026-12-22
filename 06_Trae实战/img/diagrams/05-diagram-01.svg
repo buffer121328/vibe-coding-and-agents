@@ -1,103 +1,152 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1398.4229999999998 569.4000000000001" width="1398.4229999999998" height="569.4000000000001" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Client" data-label="前端客户端 (单文件 HTML)">
-  <rect x="375.1389999999999" y="389.6" width="655.637" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="375.1389999999999" y="389.6" width="655.637" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="387.1389999999999" y="403.6" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">前端客户端 (单文件 HTML)</text>
-</g>
-<g class="subgraph" data-id="BackendAPI" data-label="FastAPI 业务引擎 (main.py)">
-  <rect x="322.62" y="58" width="831.2539999999999" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="322.62" y="58" width="831.2539999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="334.62" y="72" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">FastAPI 业务引擎 (main.py)</text>
-</g>
-<g class="subgraph" data-id="AIService" data-label="AI 智能中枢 (ai_service.py)">
-  <rect x="620.1481666666666" y="223.8" width="655.636" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="620.1481666666666" y="223.8" width="655.636" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="632.1481666666666" y="237.8" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">AI 智能中枢 (ai_service.py)</text>
-</g>
-<g class="subgraph" data-id="LLMCloud" data-label="大模型云端 (DeepSeek / 通义 / Kimi)">
-  <rect x="63.039999999999964" y="385.6" width="288.099" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="63.039999999999964" y="385.6" width="288.099" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="75.03999999999996" y="399.6" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">大模型云端 (DeepSeek / 通义 / Kimi)</text>
-</g>
-<polyline class="edge" data-from="Nav" data-to="BackfillAPI" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="476.95149999999984,485.40000000000003 476.95149999999967,521.4000000000001 1350.4229999999998,521.4000000000001 1350.4229999999998,40 1012.7884999999998,40 1012.7885,102" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="BackfillAPI" data-to="AIService" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1012.7884999999999,155.8 1012.7885000000001,205.8 948.1496666666667,205.8 948.1496666666667,223.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="BGTask" data-to="AIService" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="740.8405,155.8 740.8405000000002,193.8 938.1496666666667,193.8 938.1496666666667,223.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="AIService" data-to="LLMClient" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="484.91049999999996,0 484.91049999999996,44" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="LLMClient" data-to="LLM" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1105.0586666666666,321.6 1105.0586666666666,355.6 207.08950000000004,355.6 207.08949999999993,431.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="LLM" data-to="JSONParser" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="207.08949999999996,485.40000000000003 207.08950000000004,517.4000000000001 53.039999999999964,517.4000000000001 53.039999999999964,205.8 781.2406666666666,205.8 781.2406666666666,267.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="JSONParser" data-to="Card" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="781.2406666666666,321.6 781.2406666666666,376.6 695.1769999999999,376.6 695.1769999999999,431.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="JSONParser" data-to="Reader" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="781.2406666666666,321.6 781.2406666666666,376.6 921.1829999999999,376.6 921.1829999999999,431.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="StatusAPI" data-to="Nav" data-style="dotted" data-arrow-start="false" data-arrow-end="true" points="466.299,155.8 466.29900000000015,193.8 40.040000000000134,193.8 40.040000000000134,367.6 476.95150000000007,367.6 476.9514999999998,431.6" fill="none" stroke="var(--_line)" stroke-width="1" stroke-dasharray="4 4" marker-end="url(#arrowhead)" />
-<g class="node" data-id="Nav" data-label="顶部导航栏
-(🪄 AI 回填 专属按钮)" data-shape="rectangle">
-  <rect x="391.1389999999999" y="431.6" width="171.62499999999997" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="476.9514999999999" y="458.5" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="476.9514999999999" dy="-3.9000000000000012">顶部导航栏</tspan><tspan x="476.9514999999999" dy="16.900000000000002">(🪄 AI 回填 专属按钮)</tspan></text>
-</g>
-<g class="node" data-id="Card" data-label="文章卡片列表
-(展示 100 字导读 &amp; 智能标签)" data-shape="rectangle">
-  <rect x="586.7639999999999" y="431.6" width="216.826" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="695.1769999999999" y="458.5" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="695.1769999999999" dy="-3.9000000000000012">文章卡片列表</tspan><tspan x="695.1769999999999" dy="16.900000000000002">(展示 100 字导读 &amp; 智能标签)</tspan></text>
-</g>
-<g class="node" data-id="Reader" data-label="文章详情页
-(📖 导读 黄金阅读提示)" data-shape="rectangle">
-  <rect x="827.5899999999999" y="431.6" width="187.18599999999998" height="53.800000000000004" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="921.1829999999999" y="458.5" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="921.1829999999999" dy="-3.9000000000000012">文章详情页</tspan><tspan x="921.1829999999999" dy="16.900000000000002">(📖 导读 黄金阅读提示)</tspan></text>
-</g>
-<g class="node" data-id="BGTask" data-label="BackgroundTasks 异步后台任务
-(发布即返回，后台静默生成)" data-shape="rectangle">
-  <rect x="617.9780000000001" y="102" width="245.72499999999997" height="53.800000000000004" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="740.8405" y="128.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="740.8405" dy="-3.9000000000000012">BackgroundTasks 异步后台任务</tspan><tspan x="740.8405" dy="16.900000000000002">(发布即返回，后台静默生成)</tspan></text>
-</g>
-<g class="node" data-id="BackfillAPI" data-label="批量回填引擎 (/api/ai/backfill)
-(自动扫描历史旧文章 / 幂等限速)" data-shape="rectangle">
-  <rect x="887.7029999999999" y="102" width="250.17099999999996" height="53.800000000000004" rx="0" ry="0" fill="#FCE9E6" stroke="#B65C4A" stroke-width="0.75" />
-  <text x="1012.7884999999999" y="128.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="1012.7884999999999" dy="-3.9000000000000012">批量回填引擎 (/api/ai/backfill)</tspan><tspan x="1012.7884999999999" dy="16.900000000000002">(自动扫描历史旧文章 / 幂等限速)</tspan></text>
-</g>
-<g class="node" data-id="StatusAPI" data-label="AI 可用性探测 (/api/ai/status)
-(未配 Key 时优雅降级，不崩业务)" data-shape="rectangle">
-  <rect x="338.62" y="102" width="255.35799999999998" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="466.299" y="128.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="466.299" dy="-3.9000000000000012">AI 可用性探测 (/api/ai/status)</tspan><tspan x="466.299" dy="16.900000000000002">(未配 Key 时优雅降级，不崩业务)</tspan></text>
-</g>
-<g class="node" data-id="LLMClient" data-label="OpenAI 兼容客户端
-(统一 SDK / 一行切换 DeepSeek / Kimi / 通义)" data-shape="rectangle">
-  <rect x="950.3331666666666" y="267.8" width="309.45099999999996" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="1105.0586666666666" y="294.7" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="1105.0586666666666" dy="-3.9000000000000012">OpenAI 兼容客户端</tspan><tspan x="1105.0586666666666" dy="16.900000000000002">(统一 SDK / 一行切换 DeepSeek / Kimi / 通义)</tspan></text>
-</g>
-<g class="node" data-id="JSONParser" data-label="结构化输出解析器
-(严格输出纯 JSON 对象 / 失败自愈兜底)" data-shape="rectangle">
-  <rect x="636.1481666666666" y="267.8" width="290.18499999999995" height="53.800000000000004" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="781.2406666666666" y="294.7" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="781.2406666666666" dy="-3.9000000000000012">结构化输出解析器</tspan><tspan x="781.2406666666666" dy="16.900000000000002">(严格输出纯 JSON 对象 / 失败自愈兜底)</tspan></text>
-</g>
-<g class="node" data-id="LLM" data-label="大模型推理引擎
-(提炼 100 字导读 + 3~5 个精准标签)" data-shape="rectangle">
-  <rect x="79.03999999999996" y="431.6" width="256.099" height="53.800000000000004" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="207.08949999999996" y="458.5" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="207.08949999999996" dy="-3.9000000000000012">大模型推理引擎</tspan><tspan x="207.08949999999996" dy="16.900000000000002">(提炼 100 字导读 + 3~5 个精准标签)</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1422 3472" width="1422" height="3472" role="img" aria-label="05-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="1422" height="3472" fill="#FCF9F2" />
+  <rect width="1422" height="3472" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="1406" height="3456" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Client">
+  <path d="M 55.9 258.1 Q 259 257.6 462.3 257.8 Q 475.9 257.9 475.7 272 Q 475.8 1841 476.1 3409.7 Q 475.9 3423.9 462.3 3424.2 Q 259 3424.5 56.3 3424.1 Q 42.1 3423.8 41.7 3410 Q 41.8 1841 42.4 272.2 Q 42.1 257.8 56 258 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 55.9 258.1 Q 259 257.6 462.3 257.8 Q 475.9 257.9 475.7 272 Q 475.8 1841 476.1 3409.7 Q 475.9 3423.9 462.3 3424.2 Q 259 3424.5 56.3 3424.1 Q 42.1 3423.8 41.7 3410 Q 41.8 1841 42.4 272.2 Q 42.1 257.8 56 258 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="BackendAPI">
+  <path d="M 502.3 51.8 Q 774.5 51.3 1046.7 52.3 Q 1060.7 51.9 1061.3 66.3 Q 1060.6 318 1060.8 570.2 Q 1060.9 584.1 1047 583.8 Q 774.5 584 501.9 584.2 Q 488 584.1 487.7 569.7 Q 488.7 318 488.1 65.8 Q 488.2 52.2 501.9 52.2 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 502.3 51.8 Q 774.5 51.3 1046.7 52.3 Q 1060.7 51.9 1061.3 66.3 Q 1060.6 318 1060.8 570.2 Q 1060.9 584.1 1047 583.8 Q 774.5 584 501.9 584.2 Q 488 584.1 487.7 569.7 Q 488.7 318 488.1 65.8 Q 488.2 52.2 501.9 52.2 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="AIService">
+  <path d="M 623.2 2686.3 Q 774.5 2686.6 925.5 2686.1 Q 939.2 2686.1 939.6 2700.1 Q 938.8 2952 939.4 3203.9 Q 939.3 3218.3 925.5 3218.1 Q 774.5 3218 623.3 3217.7 Q 609.2 3218.3 609.2 3204.2 Q 609.5 2952 609.4 2700.1 Q 609.4 2686.1 623.5 2686.2 Z" fill="#fdf6e3" stroke="none" />
+  <path d="M 623.2 2686.3 Q 774.5 2686.6 925.5 2686.1 Q 939.2 2686.1 939.6 2700.1 Q 938.8 2952 939.4 3203.9 Q 939.3 3218.3 925.5 3218.1 Q 774.5 3218 623.3 3217.7 Q 609.2 3218.3 609.2 3204.2 Q 609.5 2952 609.4 2700.1 Q 609.4 2686.1 623.5 2686.2 Z" fill="none" stroke="#9C6A0F" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="LLMCloud">
+  <path d="M 1111.7 2891.7 Q 1235.5 2892.8 1359.1 2891.6 Q 1373 2891.9 1373.1 2906.2 Q 1372.8 2952 1372.8 2998.1 Q 1372.8 3012.1 1359.2 3011.9 Q 1235.5 3012.4 1112.3 3012.4 Q 1098 3012 1098.2 2998 Q 1097.9 2952 1098 2905.7 Q 1098.3 2891.8 1112.3 2891.8 Z" fill="#f7f1f5" stroke="none" />
+  <path d="M 1111.7 2891.7 Q 1235.5 2892.8 1359.1 2891.6 Q 1373 2891.9 1373.1 2906.2 Q 1372.8 2952 1372.8 2998.1 Q 1372.8 3012.1 1359.2 3011.9 Q 1235.5 3012.4 1112.3 3012.4 Q 1098 3012 1098.2 2998 Q 1097.9 2952 1098 2905.7 Q 1098.3 2891.8 1112.3 2891.8 Z" fill="none" stroke="#5F4294" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 259 360 Q 259 387.9 259 416 Q 259 428 271 428 Q 510.8 427.8 762.5 428 Q 774.5 428 774.5 440 Q 774.1 461.3 774.5 494" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 769.6 485.5 L 774.5 494 L 779.4 485.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 774.5 566 Q 774.3 1624.1 774.5 2682" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 769.6 2673.5 L 774.5 2682 L 779.4 2673.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 632.5 154 Q 632.7 780.4 632.5 1407 Q 632.5 1419 644.5 1419 Q 697.7 1418.9 762.5 1419 Q 774.5 1419 774.5 1431 Q 774.6 2050.5 774.5 2682" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 769.6 2673.5 L 774.5 2682 L 779.4 2673.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 941.5 2952 Q 949.1 2951.6 956.6 2952 Q 967.5 2952 967.5 2941.1 Q 967.2 2858.9 967.5 2765 Q 967.5 2753 955.5 2753 Q 944.3 2753 921.5 2753" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 930 2748.1 L 921.5 2753 L 930 2757.9" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 774.5 2788 Q 774.9 2815.7 774.5 2844 Q 774.5 2856 786.5 2856 Q 999.1 2856.2 1223.5 2856 Q 1235.5 2856 1235.5 2868 Q 1235.8 2889.3 1235.5 2922" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1230.6 2913.5 L 1235.5 2922 L 1240.5 2913.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1235.5 2994 Q 1235.5 3022.2 1235.5 3050 Q 1235.5 3062 1223.5 3062 Q 1011.2 3062.1 786.5 3062 Q 774.5 3062 774.5 3074 Q 774.5 3095.3 774.5 3128" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 769.6 3119.5 L 774.5 3128 L 779.4 3119.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 774.5 3200 Q 774.8 3227.8 774.5 3256 Q 774.5 3268 762.5 3268 Q 472.9 3267.9 172 3268 Q 160 3268 160 3280 Q 160.4 3300.8 160 3334" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 155.1 3325.5 L 160 3334 L 164.9 3325.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 774.5 3200 Q 774.8 3227.8 774.5 3256 Q 774.5 3268 762.5 3268 Q 579.9 3268.3 386 3268 Q 374 3268 374 3280 Q 373.9 3301.2 374 3334" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 369.1 3325.5 L 374 3334 L 378.9 3325.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 916 154 Q 915.9 182 916 210 Q 916 222 904 222 Q 593.2 222.2 271 222 Q 259 222 259 234 Q 259.2 254.9 259 288" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" />
+  <path d="M 254.1 279.5 L 259 288 L 263.9 279.5" fill="none" stroke="#667085" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="Nav" data-shape="rectangle">
+  <rect x="185.5" y="296" width="155" height="66" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 191.7 292.1 Q 259 291.4 326.7 292.2 Q 336.6 292.2 336.7 301.8 Q 336.6 325 336.8 348.2 Q 336.3 358.1 326.7 358.3 Q 259 358.4 191.3 357.8 Q 181.3 358.1 181.6 347.9 Q 182 325 181.3 302.1 Q 181.4 291.8 191.7 291.9 Z" fill="#eef4fa" stroke="none" />
+  <rect x="191.5" y="295" width="135" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 191.7 292.1 Q 259 291.4 326.7 292.2 Q 336.6 292.2 336.7 301.8 Q 336.6 325 336.8 348.2 Q 336.3 358.1 326.7 358.3 Q 259 358.4 191.3 357.8 Q 181.3 358.1 181.6 347.9 Q 182 325 181.3 302.1 Q 181.4 291.8 191.7 291.9 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 191.7 292.2 Q 259 292.6 326.2 292 Q 336.4 291.8 336.9 302 Q 336.9 325 336.7 348.3 Q 336.6 357.7 326.3 357.7 Q 259 357.3 191.6 358 Q 181.4 357.7 181.6 348.1 Q 181.7 325 181.4 302 Q 181.8 292.2 191.8 292.1 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="259" y="320" text-anchor="middle" font-size="13">顶部导航栏</text>
+    <text class="sk-sub" x="259" y="339" text-anchor="middle" font-size="11.4">(🪄 AI 回填 专属按钮)</text>
+  </g>
+  <g class="node" data-id="Card" data-shape="rectangle">
+  <rect x="68" y="3342" width="192" height="66" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 73.8 3338.2 Q 160 3337.9 246.3 3338 Q 255.9 3338 256 3348.2 Q 255.5 3371 256 3393.8 Q 255.7 3403.7 245.8 3404.3 Q 160 3403.4 74 3404.2 Q 63.9 3404.1 63.7 3394 Q 63.4 3371 64 3348.2 Q 64.2 3337.9 73.8 3338.2 Z" fill="#edf7f3" stroke="none" />
+  <rect x="74" y="3341" width="172" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.8 3338.2 Q 160 3337.9 246.3 3338 Q 255.9 3338 256 3348.2 Q 255.5 3371 256 3393.8 Q 255.7 3403.7 245.8 3404.3 Q 160 3403.4 74 3404.2 Q 63.9 3404.1 63.7 3394 Q 63.4 3371 64 3348.2 Q 64.2 3337.9 73.8 3338.2 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.7 3338.1 Q 160 3337.4 245.8 3338.3 Q 256 3337.9 255.6 3347.8 Q 256.6 3371 256 3394 Q 255.9 3403.8 246.1 3404.1 Q 160 3404 74.1 3404.4 Q 64 3404.3 63.8 3393.9 Q 63.7 3371 64.3 3348.1 Q 64.3 3337.8 74.2 3337.8 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="160" y="3366" text-anchor="middle" font-size="13">文章卡片列表</text>
+    <text class="sk-sub" x="160" y="3385" text-anchor="middle" font-size="11.4">(展示 100 字导读 &amp; 智能标签)</text>
+  </g>
+  <g class="node" data-id="Reader" data-shape="rectangle">
+  <rect x="298" y="3342" width="160" height="66" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 303.9 3338 Q 374 3337.8 443.9 3338.1 Q 453.9 3338.1 454 3348.2 Q 453.4 3371 454 3394.2 Q 454.1 3404.2 444.3 3404 Q 374 3404.1 304.2 3403.8 Q 294 3404.1 293.9 3393.8 Q 294 3371 294.3 3348.2 Q 294.1 3338 303.8 3337.7 Z" fill="#fff6e3" stroke="none" />
+  <rect x="304" y="3341" width="140" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 303.9 3338 Q 374 3337.8 443.9 3338.1 Q 453.9 3338.1 454 3348.2 Q 453.4 3371 454 3394.2 Q 454.1 3404.2 444.3 3404 Q 374 3404.1 304.2 3403.8 Q 294 3404.1 293.9 3393.8 Q 294 3371 294.3 3348.2 Q 294.1 3338 303.8 3337.7 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 304 3337.6 Q 374 3338.7 443.7 3338.1 Q 453.8 3338.1 454 3347.7 Q 453.7 3371 454.4 3393.8 Q 453.9 3404.1 444.1 3404.1 Q 374 3404.1 303.7 3404.3 Q 294 3404.3 293.9 3394 Q 294.4 3371 294.3 3348 Q 293.7 3338.2 304 3338.2 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="374" y="3366" text-anchor="middle" font-size="13">文章详情页</text>
+    <text class="sk-sub" x="374" y="3385" text-anchor="middle" font-size="11.4">(📖 导读 黄金阅读提示)</text>
+  </g>
+  <g class="node" data-id="BGTask" data-shape="rectangle">
+  <rect x="514" y="90" width="245" height="66" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 519.9 86 Q 632.5 86.2 745.1 85.8 Q 755 86.1 755 96.1 Q 755.4 119 754.7 142.1 Q 754.9 151.9 745 151.8 Q 632.5 151.8 519.8 151.8 Q 510.2 152 509.9 141.8 Q 510.1 119 509.9 95.7 Q 509.9 85.8 520 85.9 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="520" y="89" width="225" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 519.9 86 Q 632.5 86.2 745.1 85.8 Q 755 86.1 755 96.1 Q 755.4 119 754.7 142.1 Q 754.9 151.9 745 151.8 Q 632.5 151.8 519.8 151.8 Q 510.2 152 509.9 141.8 Q 510.1 119 509.9 95.7 Q 509.9 85.8 520 85.9 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 520 85.7 Q 632.5 86.4 745.3 86 Q 754.8 86.3 754.8 95.7 Q 755.3 119 755.2 142.3 Q 755 151.8 744.7 152.3 Q 632.5 151.3 520.3 151.7 Q 510 152.3 510.1 142.3 Q 510.3 119 509.7 95.9 Q 510.1 85.7 520.2 85.6 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="632.5" y="114" text-anchor="middle" font-size="13">BackgroundTasks 异步后台任务</text>
+    <text class="sk-sub" x="632.5" y="133" text-anchor="middle" font-size="11.4">(发布即返回，后台静默生成)</text>
+  </g>
+  <g class="node" data-id="BackfillAPI" data-shape="rectangle">
+  <rect x="657" y="502" width="243" height="66" rx="10" ry="10" fill="#e0cecb" />
+  <path d="M 662.8 497.7 Q 774.5 497.5 885.8 498.3 Q 896.2 498.1 896.1 508.1 Q 895.6 531 895.9 553.9 Q 896.2 563.8 886.1 564 Q 774.5 563.6 663.2 564 Q 653.2 564.1 652.8 554.1 Q 653.3 531 653 507.9 Q 652.9 497.9 662.9 498.2 Z" fill="#fdeeeb" stroke="none" />
+  <rect x="663" y="501" width="223" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 662.8 497.7 Q 774.5 497.5 885.8 498.3 Q 896.2 498.1 896.1 508.1 Q 895.6 531 895.9 553.9 Q 896.2 563.8 886.1 564 Q 774.5 563.6 663.2 564 Q 653.2 564.1 652.8 554.1 Q 653.3 531 653 507.9 Q 652.9 497.9 662.9 498.2 Z" fill="none" stroke="#8f5046" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 662.9 498.3 Q 774.5 498.4 885.8 498.4 Q 895.8 497.8 895.8 507.9 Q 895.8 531 896 553.8 Q 895.7 564 885.8 563.7 Q 774.5 564.7 662.7 564.4 Q 652.8 564 653 553.9 Q 653.4 531 652.9 507.7 Q 652.9 497.8 663.1 498.1 Z" fill="none" stroke="#8f5046" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="774.5" y="526" text-anchor="middle" font-size="13">批量回填引擎 (/api/ai/backfill)</text>
+    <text class="sk-sub" x="774.5" y="545" text-anchor="middle" font-size="11.4">(自动扫描历史旧文章 / 幂等限速)</text>
+  </g>
+  <g class="node" data-id="StatusAPI" data-shape="rectangle">
+  <rect x="797" y="90" width="246" height="66" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 803.2 85.9 Q 916 86.2 1029.3 86.2 Q 1038.9 86.1 1038.9 96.1 Q 1038.5 119 1039.3 142.2 Q 1038.9 152.2 1028.7 151.7 Q 916 152.4 803.1 152 Q 793.2 151.8 793.2 142.2 Q 793.1 119 793 95.8 Q 793.1 86 803 86 Z" fill="#eef4fa" stroke="none" />
+  <rect x="803" y="89" width="226" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 803.2 85.9 Q 916 86.2 1029.3 86.2 Q 1038.9 86.1 1038.9 96.1 Q 1038.5 119 1039.3 142.2 Q 1038.9 152.2 1028.7 151.7 Q 916 152.4 803.1 152 Q 793.2 151.8 793.2 142.2 Q 793.1 119 793 95.8 Q 793.1 86 803 86 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 802.8 86 Q 916 85.7 1029.3 86 Q 1039.1 86 1038.9 96.3 Q 1039.6 119 1039.2 142.2 Q 1038.9 152 1029.2 152.3 Q 916 151.9 803.2 152.2 Q 792.9 152.3 793.1 142.2 Q 792.9 119 792.7 95.9 Q 792.7 86.2 803.3 86.4 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="916" y="114" text-anchor="middle" font-size="13">AI 可用性探测 (/api/ai/status)</text>
+    <text class="sk-sub" x="916" y="133" text-anchor="middle" font-size="11.4">(未配 Key 时优雅降级，不崩业务)</text>
+  </g>
+  <g class="node" data-id="LLMClient" data-shape="rectangle">
+  <rect x="635.5" y="2724" width="286" height="66" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 641.4 2720.2 Q 774.5 2720 907.3 2720 Q 917.3 2720.2 917.7 2730 Q 917.2 2753 917.5 2776.2 Q 917.3 2785.8 907.6 2786.2 Q 774.5 2785.8 641.3 2786 Q 631.7 2785.8 631.7 2775.9 Q 631.7 2753 631.6 2729.8 Q 631.3 2720.2 641.6 2720.2 Z" fill="#edf7f3" stroke="none" />
+  <rect x="641.5" y="2723" width="266" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 641.4 2720.2 Q 774.5 2720 907.3 2720 Q 917.3 2720.2 917.7 2730 Q 917.2 2753 917.5 2776.2 Q 917.3 2785.8 907.6 2786.2 Q 774.5 2785.8 641.3 2786 Q 631.7 2785.8 631.7 2775.9 Q 631.7 2753 631.6 2729.8 Q 631.3 2720.2 641.6 2720.2 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 641.6 2720 Q 774.5 2720.8 907.6 2720.4 Q 917.3 2719.9 917.5 2730.3 Q 917.9 2753 917.7 2776.2 Q 917.7 2786.3 907.3 2786.2 Q 774.5 2786.8 641.3 2785.7 Q 631.4 2785.8 631.8 2776 Q 631.1 2753 631.1 2730.2 Q 631.4 2719.8 641.5 2719.6 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="774.5" y="2748" text-anchor="middle" font-size="13">OpenAI 兼容客户端</text>
+    <text class="sk-sub" x="774.5" y="2767" text-anchor="middle" font-size="11.4">(统一 SDK / 一行切换 DeepSeek / Kimi / 通义)</text>
+  </g>
+  <g class="node" data-id="JSONParser" data-shape="rectangle">
+  <rect x="653.5" y="3136" width="250" height="66" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 659.2 3132.2 Q 774.5 3131.5 889.5 3132.2 Q 899.7 3131.9 899.5 3141.9 Q 899.6 3165 899.3 3188 Q 899.7 3198 889.4 3197.9 Q 774.5 3197.5 659.7 3198.2 Q 649.5 3197.9 649.7 3188.2 Q 649.7 3165 649.7 3142.1 Q 649.5 3131.9 659.5 3132.1 Z" fill="#fff6e3" stroke="none" />
+  <rect x="659.5" y="3135" width="230" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 659.2 3132.2 Q 774.5 3131.5 889.5 3132.2 Q 899.7 3131.9 899.5 3141.9 Q 899.6 3165 899.3 3188 Q 899.7 3198 889.4 3197.9 Q 774.5 3197.5 659.7 3198.2 Q 649.5 3197.9 649.7 3188.2 Q 649.7 3165 649.7 3142.1 Q 649.5 3131.9 659.5 3132.1 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 659.7 3132.1 Q 774.5 3131.4 889.5 3132.4 Q 899.7 3132.2 899.8 3142.1 Q 899.2 3165 899.3 3188.1 Q 899.6 3198.2 889.6 3198.1 Q 774.5 3198.2 659.2 3198.4 Q 649.8 3198 649.9 3187.7 Q 650.2 3165 649.5 3142 Q 649.3 3132 659.2 3131.9 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="774.5" y="3160" text-anchor="middle" font-size="13">结构化输出解析器</text>
+    <text class="sk-sub" x="774.5" y="3179" text-anchor="middle" font-size="11.4">(严格输出纯 JSON 对象 / 失败自愈兜底)</text>
+  </g>
+  <g class="node" data-id="LLM" data-shape="rectangle">
+  <rect x="1126" y="2930" width="227" height="66" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 1132.2 2926 Q 1235.5 2925.7 1339 2925.9 Q 1349 2925.8 1348.8 2935.9 Q 1348.8 2959 1348.7 2982.2 Q 1348.9 2992.2 1338.9 2992 Q 1235.5 2992.4 1132 2992.1 Q 1122.2 2991.8 1121.8 2982 Q 1122.4 2959 1122.1 2936.1 Q 1122 2926.1 1132.2 2926.3 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="1132" y="2929" width="207" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 1132.2 2926 Q 1235.5 2925.7 1339 2925.9 Q 1349 2925.8 1348.8 2935.9 Q 1348.8 2959 1348.7 2982.2 Q 1348.9 2992.2 1338.9 2992 Q 1235.5 2992.4 1132 2992.1 Q 1122.2 2991.8 1121.8 2982 Q 1122.4 2959 1122.1 2936.1 Q 1122 2926.1 1132.2 2926.3 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1131.7 2926.2 Q 1235.5 2925.6 1339.1 2926.1 Q 1348.9 2926.1 1349.2 2935.9 Q 1348.9 2959 1349.3 2981.7 Q 1349 2991.7 1339.3 2992.1 Q 1235.5 2992.3 1131.8 2992.3 Q 1122.2 2991.7 1121.8 2982 Q 1121.6 2959 1122.1 2935.9 Q 1121.9 2926.3 1132.3 2926.3 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1235.5" y="2954" text-anchor="middle" font-size="13">大模型推理引擎</text>
+    <text class="sk-sub" x="1235.5" y="2973" text-anchor="middle" font-size="11.4">(提炼 100 字导读 + 3~5 个精准标签)</text>
+  </g>
+  <g class="subgraph-tape" data-id="Client">
+    <rect x="60" y="247" width="193.7" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="245" width="193.7" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="154.9" y="261.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">前端客户端 (单文件 HTML)</text>
+  </g>
+  <g class="subgraph-tape" data-id="BackendAPI">
+    <rect x="506" y="41" width="205.4" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="504" y="39" width="205.4" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="606.7" y="55.8" text-anchor="middle" font-size="12.4" fill="#246A5A">FastAPI 业务引擎 (main.py)</text>
+  </g>
+  <g class="subgraph-tape" data-id="AIService">
+    <rect x="627.5" y="2675" width="206.7" height="25" rx="7" fill="#F2DC9B" opacity="0.65" />
+    <rect x="625.5" y="2673" width="206.7" height="25" rx="7" fill="#FCE9B1" stroke="#9C6A0F" stroke-width="1.4" />
+    <text class="sk-title" x="728.9" y="2689.8" text-anchor="middle" font-size="12.4" fill="#9C6A0F">AI 智能中枢 (ai_service.py)</text>
+  </g>
+  <g class="subgraph-tape" data-id="LLMCloud">
+    <rect x="1116" y="2881" width="257.1" height="25" rx="7" fill="#D8C6F0" opacity="0.65" />
+    <rect x="1114" y="2879" width="257.1" height="25" rx="7" fill="#E4D6F6" stroke="#5F4294" stroke-width="1.4" />
+    <text class="sk-title" x="1242.5" y="2895.8" text-anchor="middle" font-size="12.4" fill="#5F4294">大模型云端 (DeepSeek / 通义 / Kimi)</text>
+  </g>
 </svg>

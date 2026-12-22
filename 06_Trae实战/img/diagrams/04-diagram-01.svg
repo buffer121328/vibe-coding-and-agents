@@ -1,92 +1,132 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 749.7159999999999 655.2" width="749.7159999999999" height="655.2" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Client" data-label="前端客户端 (单文件 HTML)">
-  <rect x="121.93775" y="40" width="505.21299999999997" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="121.93775" y="40" width="505.21299999999997" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="133.93775" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">前端客户端 (单文件 HTML)</text>
-</g>
-<g class="subgraph" data-id="BackendAPI" data-label="FastAPI 业务引擎">
-  <rect x="108.22925000000004" y="205.8" width="533.3709999999999" height="207.60000000000002" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="108.22925000000004" y="205.8" width="533.3709999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="120.22925000000004" y="219.8" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">FastAPI 业务引擎</text>
-</g>
-<g class="subgraph" data-id="Database" data-label="SQLite 数据持久层">
-  <rect x="40" y="465.40000000000003" width="669.7159999999999" height="149.8" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="465.40000000000003" width="669.7159999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="479.40000000000003" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">SQLite 数据持久层</text>
-</g>
-<polyline class="edge" data-from="Grid" data-to="PageAPI" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="252.27875,137.8 252.27874999999997,187.8 245.23925,187.8 245.23925,249.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Reader" data-to="SocialAPI" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="500.88525,137.8 500.88525,187.8 507.92474999999996,187.8 507.92474999999996,249.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="BatchCount" data-to="T_Post" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="245.23925000000003,397.40000000000003 245.23925000000003,453.40000000000003 117.72999999999999,453.40000000000003 117.72999999999999,545.4000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="BatchCount" data-to="T_Like" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="245.23925000000003,397.40000000000003 245.23925000000003,453.40000000000003 319.65349999999995,453.40000000000003 319.65349999999995,545.4000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="BatchCount" data-to="T_Comment" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="245.23925000000003,397.40000000000003 245.23925000000003,453.40000000000003 576.7814999999999,453.40000000000003 576.7814999999999,545.4000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="SocialAPI" data-to="T_Like" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="507.9247499999999,303.6 507.9247499999999,424.50000000000006 319.65349999999995,424.50000000000006 319.65349999999995,545.4000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="SocialAPI" data-to="T_Comment" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="507.9247499999999,303.6 507.9247499999999,424.50000000000006 576.7814999999999,424.50000000000006 576.7814999999999,545.4000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="PageAPI" data-to="BatchCount" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="245.23925,303.6 245.23925000000003,343.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="Grid" data-label="3×3 首页文章网格
-(点赞徽标 / 评论计数 / 分页条)" data-shape="rectangle">
-  <rect x="137.93775" y="84" width="228.682" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="252.27875" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="252.27875" dy="-3.9000000000000012">3×3 首页文章网格</tspan><tspan x="252.27875" dy="16.900000000000002">(点赞徽标 / 评论计数 / 分页条)</tspan></text>
-</g>
-<g class="node" data-id="Reader" data-label="文章阅读器
-(点赞心形按钮 / 楼层评论区)" data-shape="rectangle">
-  <rect x="390.61975" y="84" width="220.53099999999998" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="500.88525" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="500.88525" dy="-3.9000000000000012">文章阅读器</tspan><tspan x="500.88525" dy="16.900000000000002">(点赞心形按钮 / 楼层评论区)</tspan></text>
-</g>
-<g class="node" data-id="PageAPI" data-label="参数化分页引擎 (GET /api/posts)
-(翻页菜单 / Page &amp; PageSize)" data-shape="rectangle">
-  <rect x="124.22925000000004" y="249.8" width="242.01999999999992" height="53.800000000000004" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="245.23925" y="276.7" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="245.23925" dy="-3.9000000000000012">参数化分页引擎 (GET /api/posts)</tspan><tspan x="245.23925" dy="16.900000000000002">(翻页菜单 / Page &amp; PageSize)</tspan></text>
-</g>
-<g class="node" data-id="SocialAPI" data-label="社交互动中枢 (Like &amp; Comment)
-(防刷幂等点赞 / 楼层升序排序)" data-shape="rectangle">
-  <rect x="390.2492499999999" y="249.8" width="235.35099999999997" height="53.800000000000004" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="507.9247499999999" y="276.7" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="507.9247499999999" dy="-3.9000000000000012">社交互动中枢 (Like &amp; Comment)</tspan><tspan x="507.9247499999999" dy="16.900000000000002">(防刷幂等点赞 / 楼层升序排序)</tspan></text>
-</g>
-<g class="node" data-id="BatchCount" data-label="批量聚合统计 (_post_counts)
-(IN + GROUP BY 告别 N+1 慢查询)" data-shape="rectangle">
-  <rect x="126.45225000000003" y="343.6" width="237.57399999999996" height="53.800000000000004" rx="0" ry="0" fill="#FCE9E6" stroke="#B65C4A" stroke-width="0.75" />
-  <text x="245.23925000000003" y="370.5" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="245.23925000000003" dy="-3.9000000000000012">批量聚合统计 (_post_counts)</tspan><tspan x="245.23925000000003" dy="16.900000000000002">(IN + GROUP BY 告别 N+1 慢查询)</tspan></text>
-</g>
-<g class="node" data-id="T_Post" data-label="posts 表
-(文章元数据)" data-shape="rectangle">
-  <rect x="56" y="545.4000000000001" width="123.46" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="117.72999999999999" y="572.3000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="117.72999999999999" dy="-3.9000000000000012">posts 表</tspan><tspan x="117.72999999999999" dy="16.900000000000002">(文章元数据)</tspan></text>
-</g>
-<g class="node" data-id="T_Like" data-label="likes 表 (唯一约束)
-(实名制投票箱: 防止狂按刷赞)" data-shape="rectangle">
-  <rect x="203.45999999999998" y="545.4000000000001" width="232.38699999999997" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="319.65349999999995" y="572.3000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="319.65349999999995" dy="-3.9000000000000012">likes 表 (唯一约束)</tspan><tspan x="319.65349999999995" dy="16.900000000000002">(实名制投票箱: 防止狂按刷赞)</tspan></text>
-</g>
-<g class="node" data-id="T_Comment" data-label="comments 表 (一对多)
-(房号登记表: 按时间排 1楼/2楼)" data-shape="rectangle">
-  <rect x="459.847" y="545.4000000000001" width="233.869" height="53.800000000000004" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="576.7814999999999" y="572.3000000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="576.7814999999999" dy="-3.9000000000000012">comments 表 (一对多)</tspan><tspan x="576.7814999999999" dy="16.900000000000002">(房号登记表: 按时间排 1楼/2楼)</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 718 746" width="718" height="746" role="img" aria-label="04-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="718" height="746" fill="#FCF9F2" />
+  <rect width="718" height="746" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="702" height="730" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Client">
+  <path d="M 134.4 52.1 Q 356 51.6 577.8 51.8 Q 591.4 51.9 591.2 66 Q 591.3 112 591.6 157.7 Q 591.4 171.9 577.8 172.2 Q 356 172.5 134.8 172.1 Q 120.6 171.8 120.2 158 Q 120.3 112 120.9 66.2 Q 120.6 51.8 134.5 52 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 134.4 52.1 Q 356 51.6 577.8 51.8 Q 591.4 51.9 591.2 66 Q 591.3 112 591.6 157.7 Q 591.4 171.9 577.8 172.2 Q 356 172.5 134.8 172.1 Q 120.6 171.8 120.2 158 Q 120.3 112 120.9 66.2 Q 120.6 51.8 134.5 52 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="BackendAPI">
+  <path d="M 83.3 257.8 Q 356 257.3 628.7 258.3 Q 642.7 257.9 643.3 272.3 Q 642.6 375 642.8 478.2 Q 642.9 492.1 629 491.8 Q 356 492 82.9 492.2 Q 69 492.1 68.7 477.7 Q 69.7 375 69.1 271.8 Q 69.2 258.2 82.9 258.2 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 83.3 257.8 Q 356 257.3 628.7 258.3 Q 642.7 257.9 643.3 272.3 Q 642.6 375 642.8 478.2 Q 642.9 492.1 629 491.8 Q 356 492 82.9 492.2 Q 69 492.1 68.7 477.7 Q 69.7 375 69.1 271.8 Q 69.2 258.2 82.9 258.2 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="Database">
+  <path d="M 55.8 577.8 Q 356 578.1 656.1 577.8 Q 670 578.1 669.8 591.9 Q 670.4 638 669.8 683.9 Q 670.1 697.7 656.1 698.1 Q 356 697.5 55.7 697.6 Q 41.9 697.8 42.1 683.9 Q 41.8 638 42 592 Q 42.2 578 55.7 577.7 Z" fill="#fdf6e3" stroke="none" />
+  <path d="M 55.8 577.8 Q 356 578.1 656.1 577.8 Q 670 578.1 669.8 591.9 Q 670.4 638 669.8 683.9 Q 670.1 697.7 656.1 698.1 Q 356 697.5 55.7 697.6 Q 41.9 697.8 42.1 683.9 Q 41.8 638 42 592 Q 42.2 578 55.7 577.7 Z" fill="none" stroke="#9C6A0F" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 243 154 Q 243.1 183.1 243 211.9 Q 243 222 232.9 222 Q 236.3 222.2 229.1 222 Q 219 222 219 232.1 Q 219.2 254.7 219 288" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 214.1 279.5 L 219 288 L 223.9 279.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 475.5 154 Q 475.4 182 475.5 210.5 Q 475.5 222 487.1 222 Q 483.1 222 491.5 222 Q 503 222 503 233.6 Q 502.7 254.6 503 288" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 498.1 279.5 L 503 288 L 507.9 279.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 219 360 Q 219.2 366 219 372.8 Q 219 382 228.2 382 Q 283.6 381.7 347.6 382 Q 356 382 356 390.4 Q 356 392.3 356 402" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 351.1 393.5 L 356 402 L 360.9 393.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 356 474 Q 356.2 502.3 356 530 Q 356 542 344 542 Q 242.9 541.8 130 542 Q 118 542 118 554 Q 117.8 574.7 118 608" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 113.1 599.5 L 118 608 L 122.9 599.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 356 474 Q 355.8 502 356 530 Q 356 542 344 542 Q 337.8 542.4 319 542 Q 307 542 307 554 Q 306.7 575.2 307 608" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 302.1 599.5 L 307 608 L 311.9 599.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 356 474 Q 356.3 501.7 356 530 Q 356 542 368 542 Q 444.8 541.6 533 542 Q 545 542 545 554 Q 544.6 575.2 545 608" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 540.1 599.5 L 545 608 L 549.9 599.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 503 360 Q 503.4 416.3 503 473 Q 503 485 491 485 Q 411 484.9 319 485 Q 307 485 307 497 Q 307 546.4 307 608" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 302.1 599.5 L 307 608 L 311.9 599.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 503 360 Q 503.4 416.2 503 473 Q 503 485 515 485 Q 517.9 484.8 533 485 Q 545 485 545 497 Q 545.3 546.8 545 608" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 540.1 599.5 L 545 608 L 549.9 599.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="Grid" data-shape="rectangle">
+  <rect x="146.5" y="90" width="201" height="66" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 152.7 86.1 Q 243 86.4 333.7 86.1 Q 343.4 86 343.4 96 Q 343.5 119 343.5 141.9 Q 343.4 152 333.7 151.9 Q 243 151.9 152.3 152 Q 142.3 152 142.8 142 Q 143 119 142.5 95.8 Q 142.5 85.9 152.3 86.2 Z" fill="#eef4fa" stroke="none" />
+  <rect x="152.5" y="89" width="181" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 152.7 86.1 Q 243 86.4 333.7 86.1 Q 343.4 86 343.4 96 Q 343.5 119 343.5 141.9 Q 343.4 152 333.7 151.9 Q 243 151.9 152.3 152 Q 142.3 152 142.8 142 Q 143 119 142.5 95.8 Q 142.5 85.9 152.3 86.2 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 152.5 86 Q 243 86.8 333.5 85.6 Q 343.3 86.1 343.6 96.3 Q 343.8 119 343.1 141.8 Q 343.7 151.9 333.2 151.6 Q 243 151.5 152.7 152.1 Q 142.2 151.9 142.3 142.1 Q 142.2 119 142.2 95.8 Q 142.2 86.1 152.8 86.3 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="243" y="114" text-anchor="middle" font-size="13">3×3 首页文章网格</text>
+    <text class="sk-sub" x="243" y="133" text-anchor="middle" font-size="11.4">(点赞徽标 / 评论计数 / 分页条)</text>
+  </g>
+  <g class="node" data-id="Reader" data-shape="rectangle">
+  <rect x="385.5" y="90" width="188" height="66" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 391.4 86 Q 475.5 85.8 559.4 86.1 Q 569.4 86.1 569.5 96.2 Q 568.9 119 569.5 142.2 Q 569.6 152.2 559.8 152 Q 475.5 152.1 391.7 151.8 Q 381.5 152.1 381.4 141.8 Q 381.5 119 381.8 96.2 Q 381.6 86 391.3 85.7 Z" fill="#edf7f3" stroke="none" />
+  <rect x="391.5" y="89" width="168" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 391.4 86 Q 475.5 85.8 559.4 86.1 Q 569.4 86.1 569.5 96.2 Q 568.9 119 569.5 142.2 Q 569.6 152.2 559.8 152 Q 475.5 152.1 391.7 151.8 Q 381.5 152.1 381.4 141.8 Q 381.5 119 381.8 96.2 Q 381.6 86 391.3 85.7 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 391.5 85.6 Q 475.5 86.7 559.2 86.1 Q 569.3 86.1 569.5 95.7 Q 569.2 119 569.9 141.8 Q 569.4 152.1 559.6 152.1 Q 475.5 152.1 391.2 152.3 Q 381.5 152.3 381.4 142 Q 381.9 119 381.8 96 Q 381.2 86.2 391.5 86.2 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="475.5" y="114" text-anchor="middle" font-size="13">文章阅读器</text>
+    <text class="sk-sub" x="475.5" y="133" text-anchor="middle" font-size="11.4">(点赞心形按钮 / 楼层评论区)</text>
+  </g>
+  <g class="node" data-id="PageAPI" data-shape="rectangle">
+  <rect x="95" y="296" width="256" height="66" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 100.9 292.3 Q 219 292.4 336.8 291.9 Q 347 291.9 346.8 301.8 Q 346.9 325 347.1 347.9 Q 346.9 357.9 337 358.2 Q 219 357.7 100.8 358.2 Q 91.3 358 91.1 348.3 Q 90.9 325 90.9 301.9 Q 90.9 292 101.1 291.8 Z" fill="#fff6e3" stroke="none" />
+  <rect x="101" y="295" width="236" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 100.9 292.3 Q 219 292.4 336.8 291.9 Q 347 291.9 346.8 301.8 Q 346.9 325 347.1 347.9 Q 346.9 357.9 337 358.2 Q 219 357.7 100.8 358.2 Q 91.3 358 91.1 348.3 Q 90.9 325 90.9 301.9 Q 90.9 292 101.1 291.8 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 100.9 291.8 Q 219 292.4 337.1 292.3 Q 347.3 291.7 347.4 302.2 Q 347.5 325 346.6 347.9 Q 347.1 358.3 337 357.8 Q 219 358.6 101 358.2 Q 91.2 357.9 90.7 348.1 Q 90.5 325 91.4 302.1 Q 90.9 292.1 101.1 292.1 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="219" y="320" text-anchor="middle" font-size="13">参数化分页引擎 (GET /api/posts)</text>
+    <text class="sk-sub" x="219" y="339" text-anchor="middle" font-size="11.4">(翻页菜单 / Page &amp; PageSize)</text>
+  </g>
+  <g class="node" data-id="SocialAPI" data-shape="rectangle">
+  <rect x="389" y="296" width="236" height="66" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 395.2 292.1 Q 503 292.5 610.9 292.2 Q 621.2 291.8 620.7 302.2 Q 620.9 325 620.8 348 Q 621.2 357.9 611.1 358.3 Q 503 358.4 395 357.8 Q 384.8 357.8 384.8 347.9 Q 384.9 325 385.1 302 Q 385.1 291.8 395 292.1 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="395" y="295" width="216" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 395.2 292.1 Q 503 292.5 610.9 292.2 Q 621.2 291.8 620.7 302.2 Q 620.9 325 620.8 348 Q 621.2 357.9 611.1 358.3 Q 503 358.4 395 357.8 Q 384.8 357.8 384.8 347.9 Q 384.9 325 385.1 302 Q 385.1 291.8 395 292.1 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 394.9 292 Q 503 291.3 610.7 291.7 Q 620.7 292 621 301.9 Q 621.7 325 621.2 348.1 Q 621.3 358.2 610.7 357.8 Q 503 357.3 394.7 358.4 Q 385.2 358 384.8 348.3 Q 384.3 325 384.9 301.9 Q 385.1 292.1 395.3 291.9 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="503" y="320" text-anchor="middle" font-size="13">社交互动中枢 (Like &amp; Comment)</text>
+    <text class="sk-sub" x="503" y="339" text-anchor="middle" font-size="11.4">(防刷幂等点赞 / 楼层升序排序)</text>
+  </g>
+  <g class="node" data-id="BatchCount" data-shape="rectangle">
+  <rect x="246" y="410" width="228" height="66" rx="10" ry="10" fill="#e0cecb" />
+  <path d="M 252.1 406.1 Q 356 405.6 460 405.8 Q 469.8 405.8 470.3 416 Q 469.7 439 469.8 461.9 Q 469.8 472 460.2 471.8 Q 356 472.6 251.8 471.9 Q 242 472.1 242 462 Q 242.2 439 242 416.3 Q 242.1 405.8 251.8 406.2 Z" fill="#fdeeeb" stroke="none" />
+  <rect x="252" y="409" width="208" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 252.1 406.1 Q 356 405.6 460 405.8 Q 469.8 405.8 470.3 416 Q 469.7 439 469.8 461.9 Q 469.8 472 460.2 471.8 Q 356 472.6 251.8 471.9 Q 242 472.1 242 462 Q 242.2 439 242 416.3 Q 242.1 405.8 251.8 406.2 Z" fill="none" stroke="#8f5046" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 252.3 406.1 Q 356 406 460.1 405.7 Q 469.9 406.2 469.7 416.2 Q 470.6 439 469.6 462.2 Q 469.9 471.9 460.3 472 Q 356 472.2 252.1 471.6 Q 242.2 471.7 242.2 462.1 Q 241.3 439 241.8 416.2 Q 242.1 405.9 252.3 406.2 Z" fill="none" stroke="#8f5046" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="356" y="434" text-anchor="middle" font-size="13">批量聚合统计 (_post_counts)</text>
+    <text class="sk-sub" x="356" y="453" text-anchor="middle" font-size="11.4">(IN + GROUP BY 告别 N+1 慢查询)</text>
+  </g>
+  <g class="node" data-id="T_Post" data-shape="rectangle">
+  <rect x="68" y="616" width="108" height="66" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 74 612.3 Q 118 611.7 162.1 611.8 Q 172 612 171.8 621.9 Q 171.8 645 171.8 668 Q 171.9 678.1 162.1 678.1 Q 118 678.1 74 677.7 Q 64.2 678.3 64 668.1 Q 63.6 645 64.1 622 Q 64.2 612.2 74.2 612.3 Z" fill="#eef4fa" stroke="none" />
+  <rect x="74" y="615" width="88" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74 612.3 Q 118 611.7 162.1 611.8 Q 172 612 171.8 621.9 Q 171.8 645 171.8 668 Q 171.9 678.1 162.1 678.1 Q 118 678.1 74 677.7 Q 64.2 678.3 64 668.1 Q 63.6 645 64.1 622 Q 64.2 612.2 74.2 612.3 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.9 612 Q 118 612.2 162.2 611.6 Q 171.8 612.2 172 621.9 Q 172.1 645 172.3 668 Q 171.7 677.7 162.1 678.2 Q 118 677.3 74.1 678.2 Q 63.7 678.2 64 668.1 Q 63.7 645 64.1 621.8 Q 64 611.7 74.2 612.4 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="118" y="640" text-anchor="middle" font-size="13">posts 表</text>
+    <text class="sk-sub" x="118" y="659" text-anchor="middle" font-size="11.4">(文章元数据)</text>
+  </g>
+  <g class="node" data-id="T_Like" data-shape="rectangle">
+  <rect x="214" y="616" width="194" height="66" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 220.1 612.1 Q 307 612.1 393.8 611.9 Q 403.9 612.1 404.3 622.2 Q 404 645 403.7 668.1 Q 404.2 677.8 393.8 677.8 Q 307 677.4 220 678.3 Q 210.2 678 209.7 668.2 Q 210.3 645 209.9 622.3 Q 209.8 612.1 220.1 611.9 Z" fill="#edf7f3" stroke="none" />
+  <rect x="220" y="615" width="174" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 220.1 612.1 Q 307 612.1 393.8 611.9 Q 403.9 612.1 404.3 622.2 Q 404 645 403.7 668.1 Q 404.2 677.8 393.8 677.8 Q 307 677.4 220 678.3 Q 210.2 678 209.7 668.2 Q 210.3 645 209.9 622.3 Q 209.8 612.1 220.1 611.9 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 219.8 612.3 Q 307 611.6 393.9 612.4 Q 403.7 611.8 403.9 622.2 Q 404.5 645 404.4 668.2 Q 404.3 678 393.8 678.2 Q 307 678.2 220 677.8 Q 209.9 678.2 210 667.7 Q 210.6 645 210.1 622.2 Q 210.2 612.3 220.3 612.2 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="307" y="640" text-anchor="middle" font-size="13">likes 表 (唯一约束)</text>
+    <text class="sk-sub" x="307" y="659" text-anchor="middle" font-size="11.4">(实名制投票箱: 防止狂按刷赞)</text>
+  </g>
+  <g class="node" data-id="T_Comment" data-shape="rectangle">
+  <rect x="446" y="616" width="206" height="66" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 452.1 611.9 Q 545 611.5 638.2 611.7 Q 648.3 612.2 648.1 621.8 Q 647.5 645 648.1 667.9 Q 648 677.7 638.1 677.9 Q 545 678.3 452.2 678.1 Q 442.2 678.1 442 668 Q 441.5 645 442.3 622.1 Q 442.1 612.2 451.9 611.8 Z" fill="#fff6e3" stroke="none" />
+  <rect x="452" y="615" width="186" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 452.1 611.9 Q 545 611.5 638.2 611.7 Q 648.3 612.2 648.1 621.8 Q 647.5 645 648.1 667.9 Q 648 677.7 638.1 677.9 Q 545 678.3 452.2 678.1 Q 442.2 678.1 442 668 Q 441.5 645 442.3 622.1 Q 442.1 612.2 451.9 611.8 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 452.1 611.7 Q 545 611.3 638.2 612.2 Q 648.1 612.1 648.2 622.1 Q 648.4 645 648.1 667.7 Q 647.7 678 637.9 678.2 Q 545 678.8 452.3 678.1 Q 442.1 678.1 442.2 667.9 Q 442 645 441.8 622.2 Q 442.3 612.2 452.2 612.3 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="545" y="640" text-anchor="middle" font-size="13">comments 表 (一对多)</text>
+    <text class="sk-sub" x="545" y="659" text-anchor="middle" font-size="11.4">(房号登记表: 按时间排 1楼/2楼)</text>
+  </g>
+  <g class="subgraph-tape" data-id="Client">
+    <rect x="138.5" y="41" width="193.7" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="136.5" y="39" width="193.7" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="233.4" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">前端客户端 (单文件 HTML)</text>
+  </g>
+  <g class="subgraph-tape" data-id="BackendAPI">
+    <rect x="87" y="247" width="145.8" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="85" y="245" width="145.8" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="157.9" y="261.8" text-anchor="middle" font-size="12.4" fill="#246A5A">FastAPI 业务引擎</text>
+  </g>
+  <g class="subgraph-tape" data-id="Database">
+    <rect x="60" y="567" width="147.5" height="25" rx="7" fill="#F2DC9B" opacity="0.65" />
+    <rect x="58" y="565" width="147.5" height="25" rx="7" fill="#FCE9B1" stroke="#9C6A0F" stroke-width="1.4" />
+    <text class="sk-title" x="131.8" y="581.8" text-anchor="middle" font-size="12.4" fill="#9C6A0F">SQLite 数据持久层</text>
+  </g>
 </svg>

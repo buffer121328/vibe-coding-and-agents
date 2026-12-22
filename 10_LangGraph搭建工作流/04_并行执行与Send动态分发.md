@@ -13,7 +13,7 @@ LangGraph 按超步推进。一个节点有多条出边时，下游会在**同�
 <!-- 图表源文件：img/diagrams/04-diagram-01.mmd；视觉风格：Linear 紫色科技感 -->
 <p align="center">
   <a href="img/diagrams/04-diagram-01.svg">
-    <img src="img/diagrams/04-diagram-01.svg" alt="规划节点同时分出查航班、查酒店、查天气" width="760">
+    <img src="img/diagrams/04-diagram-01.svg" alt="规划节点同时分出查航班、查酒店、查天气" width="526" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -102,7 +102,7 @@ builder.add_conditional_edges("planner", dispatch)
 <!-- 图表源文件：img/diagrams/04-diagram-02.mmd；视觉风格：House 浅色 -->
 <p align="center">
   <a href="img/diagrams/04-diagram-02.svg">
-    <img src="img/diagrams/04-diagram-02.svg" alt="Send 按城市动态派发多个查询实例" width="760">
+    <img src="img/diagrams/04-diagram-02.svg" alt="Send 按城市动态派发多个查询实例" width="920" style="max-width:100%;height:auto;">
   </a>
 </p>
 

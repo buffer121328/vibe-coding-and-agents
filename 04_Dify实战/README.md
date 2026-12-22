@@ -29,7 +29,7 @@
 
 <p align="center">
   <a href="img/diagrams/overview-diagram-01.svg">
-    <img src="img/diagrams/overview-diagram-01.svg" alt="章节内容概览" width="760">
+    <img src="img/diagrams/overview-diagram-01.svg" alt="章节内容概览" width="697" style="max-width:100%;height:auto;">
   </a>
 </p>
 

@@ -1,70 +1,81 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 386 483.6" width="386" height="483.6" style="--bg:#eff1f5;--fg:#4c4f69;--line:#9ca0b0;--accent:#8839ef;--muted:#9ca0b0;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<polyline class="edge" data-from="User" data-to="Model" data-style="normal" data-arrow-start="false" data-arrow-end="true" points="81,72.9 81,118.9 106,118.9 106,164.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Model" data-to="Route" data-style="normal" data-arrow-start="false" data-arrow-end="true" points="106,201.8 106,247.8 101,247.8 101,293.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="Model" data-to="Route" data-label="输出 tool_calls">
-  <rect x="59.78202819824219" y="236.8" width="87.43594360351562" height="22" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="103.5" y="247.8" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.85">输出 tool_calls</text>
-</g>
-<polyline class="edge" data-from="Route" data-to="Tools" data-style="normal" data-arrow-start="false" data-arrow-end="true" points="101,330.7 101,376.70000000000005 112,376.70000000000005 112,422.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="Route" data-to="Tools" data-label="调用工具">
-  <rect x="77.5" y="365.70000000000005" width="58" height="22" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="106.5" y="376.70000000000005" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.85">调用工具</text>
-</g>
-<polyline class="edge" data-from="Tools" data-to="Model" data-style="normal" data-arrow-start="false" data-arrow-end="true" points="188,441.15000000000003 204,441.15000000000003 204,183.35 176,183.35" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="Tools" data-to="Model" data-label="结果回填">
-  <rect x="175" y="301.25" width="58" height="22" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="204" y="312.25" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.85">结果回填</text>
-</g>
-<polyline class="edge" data-from="Route" data-to="Finish" data-style="normal" data-arrow-start="false" data-arrow-end="true" points="101,330.7 101,376.70000000000005 303,376.70000000000005 303,422.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="Route" data-to="Finish" data-label="直接回答">
-  <rect x="173" y="365.70000000000005" width="58" height="22" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="202" y="376.70000000000005" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.85">直接回答</text>
-</g>
-<g class="node" data-id="User" data-label="用户提问" data-shape="rectangle">
-  <rect x="36" y="36" width="90" height="36.9" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="81" y="54.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="81" dy="4.55">用户提问</tspan></text>
-</g>
-<g class="node" data-id="Model" data-label="大模型节点 (思考)" data-shape="rectangle">
-  <rect x="36" y="164.9" width="140" height="36.9" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="106" y="183.35" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="106" dy="4.55">大模型节点 (思考)</tspan></text>
-</g>
-<g class="node" data-id="Route" data-label="tools_condition" data-shape="diamond">
-  <polygon points="101,281.8 137,312.25 101,342.7 65,312.25" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="101" y="312.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="101" dy="4.55">tools_condition</tspan></text>
-</g>
-<g class="node" data-id="Tools" data-label="ToolNode 执行工具" data-shape="rectangle">
-  <rect x="36" y="422.70000000000005" width="152" height="36.9" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="112" y="441.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="112" dy="4.55">ToolNode 执行工具</tspan></text>
-</g>
-<g class="node" data-id="Finish" data-label="最终回答 END" data-shape="rectangle">
-  <rect x="244" y="422.70000000000005" width="118" height="36.9" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="303" y="441.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="303" dy="4.55">最终回答 END</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 454 549" width="454" height="549" role="img" aria-label="08-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="454" height="549" fill="#FCF9F2" />
+  <rect width="454" height="549" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="438" height="533" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <path d="M 133 95 Q 133.2 132.8 133 171" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 128.1 162.5 L 133 171 L 137.9 162.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 133 224 Q 133.2 262.1 133 300" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 128.1 291.5 L 133 300 L 137.9 291.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 133 378 Q 133.1 413 133 448" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 128.1 439.5 L 133 448 L 137.9 439.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 212.5 475.5 Q 223.7 475.3 234.5 475.5 Q 246.5 475.5 246.5 463.5 Q 246.2 342.6 246.5 210.5 Q 246.5 198.5 234.5 198.5 Q 229 198.5 211.5 198.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 220 193.6 L 211.5 198.5 L 220 203.4" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 133 378 Q 133.2 388.1 133 399 Q 133 411 145 411 Q 231.7 411.1 331 411 Q 343 411 343 423 Q 342.9 429.5 343 448" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 338.1 439.5 L 343 448 L 347.9 439.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="User" data-shape="rectangle">
+  <rect x="83" y="50" width="108" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 89.2 46.3 Q 133 46.4 176.9 45.7 Q 187.1 46.1 186.7 55.8 Q 187.3 69.5 187 82.8 Q 187.1 93 177.2 93.1 Q 133 93 89.2 93 Q 79 92.9 79.2 83.2 Q 79 69.5 78.8 55.9 Q 79.1 46.1 89.2 45.9 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="89" y="49" width="88" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 89.2 46.3 Q 133 46.4 176.9 45.7 Q 187.1 46.1 186.7 55.8 Q 187.3 69.5 187 82.8 Q 187.1 93 177.2 93.1 Q 133 93 89.2 93 Q 79 92.9 79.2 83.2 Q 79 69.5 78.8 55.9 Q 79.1 46.1 89.2 45.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 88.7 45.9 Q 133 45.9 177.3 45.9 Q 187.2 46 187.3 55.8 Q 187.7 69.5 186.8 82.8 Q 187.3 92.8 177.1 92.8 Q 133 92.2 88.7 92.9 Q 79.2 93 79 83 Q 79.5 69.5 78.9 55.8 Q 79.1 46.2 88.7 46.2 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="133" y="74" text-anchor="middle" font-size="13">用户提问</text>
+  </g>
+  <g class="node" data-id="Model" data-shape="rectangle">
+  <rect x="62.5" y="179" width="149" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 68.5 174.8 Q 133 174.4 197.5 174.7 Q 207.6 174.9 207.2 185.2 Q 207.3 198.5 207.8 211.8 Q 207.3 221.8 197.3 221.9 Q 133 222.2 68.3 222.2 Q 58.5 221.9 58.7 212 Q 59.1 198.5 58.5 184.7 Q 58.3 175.1 68.3 175.3 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="68.5" y="178" width="129" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 68.5 174.8 Q 133 174.4 197.5 174.7 Q 207.6 174.9 207.2 185.2 Q 207.3 198.5 207.8 211.8 Q 207.3 221.8 197.3 221.9 Q 133 222.2 68.3 222.2 Q 58.5 221.9 58.7 212 Q 59.1 198.5 58.5 184.7 Q 58.3 175.1 68.3 175.3 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 68.5 174.8 Q 133 175.6 197.3 174.9 Q 207.4 174.8 207.9 184.9 Q 207.2 198.5 207.7 211.9 Q 207.4 222.1 197.3 221.8 Q 133 221.3 68.4 221.8 Q 58.2 222.2 58.4 212.2 Q 58 198.5 58.8 184.8 Q 58.8 174.9 68.6 175.3 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="133" y="203" text-anchor="middle" font-size="13">大模型节点 (思考)</text>
+  </g>
+  <g class="node" data-id="Route" data-shape="diamond">
+  <path d="M 136 299 L 233 340 L 136 381 L 39 340 Z" fill="#F2DC9B" stroke="#F2DC9B" stroke-width="6" stroke-linejoin="round" />
+  <path d="M 132.4 296.1 Q 180.7 316.1 230.5 337.5 Q 181.2 357 133 377.7 Q 83.7 357.2 35.8 336.8 Q 84.4 316.9 132.4 296.1 Z" fill="#FFF3CE" stroke="#9C6A0F" stroke-width="1.9" stroke-linejoin="round" />
+  <path d="M 133 296.8 Q 181.3 317.7 230.1 337.5 Q 181.2 358.5 132.3 377.9 Q 84.6 357.9 35.4 336.4 Q 84.9 317.4 133 296.8 Z" fill="none" stroke="#9C6A0F" stroke-width="0.9" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="133" y="341.5" text-anchor="middle" font-size="13">tools_condition</text>
+  </g>
+  <g class="node" data-id="Tools" data-shape="rectangle">
+  <rect x="57.5" y="456" width="159" height="47" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 63.7 452 Q 133 452 202.6 452 Q 212.7 451.9 212.6 462 Q 212.7 475.5 212.4 489.2 Q 212.3 498.9 202.8 499.1 Q 133 498.9 63.5 499.1 Q 53.4 499 53.4 489.1 Q 53.4 475.5 53.7 461.8 Q 53.7 451.8 63.4 451.7 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="63.5" y="455" width="139" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 63.7 452 Q 133 452 202.6 452 Q 212.7 451.9 212.6 462 Q 212.7 475.5 212.4 489.2 Q 212.3 498.9 202.8 499.1 Q 133 498.9 63.5 499.1 Q 53.4 499 53.4 489.1 Q 53.4 475.5 53.7 461.8 Q 53.7 451.8 63.4 451.7 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 63.7 451.9 Q 133 451.3 202.6 452.3 Q 212.6 452.3 212.9 462.2 Q 212.2 475.5 212.3 488.9 Q 212.5 498.9 202.5 498.9 Q 133 499.1 63.7 499.1 Q 53.5 498.9 53.3 489 Q 53.3 475.5 53.3 462.1 Q 53.8 452 63.6 452.2 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="133" y="480" text-anchor="middle" font-size="13">ToolNode 执行工具</text>
+  </g>
+  <g class="node" data-id="Finish" data-shape="rectangle">
+  <rect x="284" y="456" width="126" height="47" rx="10" ry="10" fill="#F2C5BB" />
+  <path d="M 290.1 452.2 Q 343 452.6 395.8 451.7 Q 405.8 451.8 406.3 461.8 Q 406.3 475.5 405.7 489 Q 406 499.3 395.8 499.1 Q 343 498.4 290 498.8 Q 279.8 498.9 280.1 489.2 Q 280.6 475.5 280.3 461.9 Q 279.8 451.9 290.2 451.9 Z" fill="#FDE6E1" stroke="none" />
+  <rect x="290" y="455" width="106" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 290.1 452.2 Q 343 452.6 395.8 451.7 Q 405.8 451.8 406.3 461.8 Q 406.3 475.5 405.7 489 Q 406 499.3 395.8 499.1 Q 343 498.4 290 498.8 Q 279.8 498.9 280.1 489.2 Q 280.6 475.5 280.3 461.9 Q 279.8 451.9 290.2 451.9 Z" fill="none" stroke="#A84232" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 289.9 452.4 Q 343 452.6 396.3 451.9 Q 405.7 451.8 406 462.2 Q 406.5 475.5 406.2 489.2 Q 406.3 498.7 396.2 499.2 Q 343 499.5 289.8 498.7 Q 280.3 499 280.3 488.9 Q 279.4 475.5 280.2 462 Q 280.2 451.8 290.3 452.2 Z" fill="none" stroke="#A84232" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="343" y="480" text-anchor="middle" font-size="13">最终回答 END</text>
+  </g>
+  <g class="edge-label">
+    <rect x="82" y="251" width="101.9" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="133" y="266" text-anchor="middle" font-size="11.4">输出 tool_calls</text>
+  </g>
+  <g class="edge-label">
+    <rect x="100.3" y="402" width="65.4" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="133" y="417" text-anchor="middle" font-size="11.4">调用工具</text>
+  </g>
+  <g class="edge-label">
+    <rect x="213.8" y="326" width="65.4" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="246.5" y="341" text-anchor="middle" font-size="11.4">结果回填</text>
+  </g>
+  <g class="edge-label">
+    <rect x="205.3" y="400" width="65.4" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="238" y="415" text-anchor="middle" font-size="11.4">直接回答</text>
+  </g>
 </svg>

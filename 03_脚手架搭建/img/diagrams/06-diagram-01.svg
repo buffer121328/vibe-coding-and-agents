@@ -1,68 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 574.4685 501.70000000000005" width="574.4685" height="501.70000000000005" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="HookFlow" data-label="Hooks 拦截与触发工作流">
-  <rect x="40" y="40" width="494.46849999999995" height="421.70000000000005" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="40" width="494.46849999999995" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Hooks 拦截与触发工作流</text>
-</g>
-<polyline class="edge" data-from="Event" data-to="Pre" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="274.63725,120.9 274.63725,160.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Pre" data-to="Run" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="检查通过" points="327.44741666666664,214.70000000000002 327.44741666666664,226.70000000000002 382.26800000000003,226.70000000000002 382.26800000000003,315" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Pre" data-to="Block" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="检查不通过" points="221.82708333333335,214.70000000000002 221.82708333333335,226.70000000000002 167.00650000000002,226.70000000000002 167.00650000000002,315" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Run" data-to="Post" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="382.26800000000003,351.90000000000003 382.26800000000003,391.90000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="Pre" data-to="Run" data-label="检查通过">
-  <rect x="349.26800000000003" y="249.70000000000002" width="65.17" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="381.853" y="264.85" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">检查通过</text>
-</g>
-<g class="edge-label" data-from="Pre" data-to="Block" data-label="检查不通过">
-  <rect x="128.0065" y="249.70000000000002" width="77.05000000000001" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="166.5315" y="264.85" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">检查不通过</text>
-</g>
-<g class="node" data-id="Event" data-label="准备执行动作 (例如：提交代码 / Agent 调用终端)" data-shape="rectangle">
-  <rect x="100.64575000000002" y="84" width="347.98299999999995" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="274.63725" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">准备执行动作 (例如：提交代码 / Agent 调用终端)</text>
-</g>
-<g class="node" data-id="Pre" data-label="🚨 Pre-Hook (前置拦截钩子)
-自动运行代码语法检查 / 拦截高危删库命令" data-shape="rectangle">
-  <rect x="116.20675" y="160.9" width="316.861" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="274.63725" y="187.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="274.63725" dy="-3.9000000000000012">🚨 Pre-Hook (前置拦截钩子)</tspan><tspan x="274.63725" dy="16.900000000000002">自动运行代码语法检查 / 拦截高危删库命令</tspan></text>
-</g>
-<g class="node" data-id="Run" data-label="正式执行核心动作" data-shape="rectangle">
-  <rect x="302.01300000000003" y="315" width="160.51" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="382.26800000000003" y="333.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">正式执行核心动作</text>
-</g>
-<g class="node" data-id="Block" data-label="❌ 当场拦截并报错提示修正" data-shape="rectangle">
-  <rect x="56" y="315" width="222.013" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="167.00650000000002" y="333.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">❌ 当场拦截并报错提示修正</text>
-</g>
-<g class="node" data-id="Post" data-label="✨ Post-Hook (后置收尾钩子)
-自动格式化代码 / 记录操作审计日志" data-shape="rectangle">
-  <rect x="246.0675" y="391.90000000000003" width="272.40099999999995" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="382.268" y="418.8" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="382.268" dy="-3.9000000000000012">✨ Post-Hook (后置收尾钩子)</tspan><tspan x="382.268" dy="16.900000000000002">自动格式化代码 / 记录操作审计日志</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 534 524" width="534" height="524" role="img" aria-label="06-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="534" height="524" fill="#FCF9F2" />
+  <rect width="534" height="524" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="518" height="508" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="HookFlow">
+  <path d="M 56.3 51.8 Q 264 51.5 472.1 52.2 Q 486.2 52.2 486.1 66.3 Q 485.5 264 486.2 462.1 Q 485.8 475.8 472.2 476.1 Q 264 476.7 56.3 475.8 Q 42.2 476.1 42.2 462.3 Q 42.1 264 41.7 66.2 Q 41.8 52 55.8 51.6 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 56.3 51.8 Q 264 51.5 472.1 52.2 Q 486.2 52.2 486.1 66.3 Q 485.5 264 486.2 462.1 Q 485.8 475.8 472.2 476.1 Q 264 476.7 56.3 475.8 Q 42.2 476.1 42.2 462.3 Q 42.1 264 41.7 66.2 Q 41.8 52 55.8 51.6 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 264 135 Q 264.4 155.8 264 177" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 259.1 168.5 L 264 177 L 268.9 168.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 264 249 Q 263.8 255.6 264 261.8 Q 264 271 254.8 271 Q 205.6 271.3 147.4 271 Q 139 271 139 279.4 Q 139.2 281.4 139 291" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 134.1 282.5 L 139 291 L 143.9 282.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 264 249 Q 263.9 255.4 264 261.8 Q 264 271 273.2 271 Q 307.1 270.7 349.6 271 Q 358 271 358 279.4 Q 358.2 281.3 358 291" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 353.1 282.5 L 358 291 L 362.9 282.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 139 344 Q 138.9 350.6 139 356.8 Q 139 366 148.2 366 Q 197.2 366.2 255.6 366 Q 264 366 264 374.4 Q 264.3 375.8 264 386" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 259.1 377.5 L 264 386 L 268.9 377.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="Event" data-shape="rectangle">
+  <rect x="92" y="90" width="352" height="47" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 98.2 86.1 Q 264 86.3 429.8 85.8 Q 440.1 86 440 95.9 Q 439.9 109.5 440.1 122.8 Q 440.1 132.9 430.1 132.8 Q 264 133.5 98.2 133.3 Q 87.9 132.9 87.8 123.2 Q 88.4 109.5 88.1 96.3 Q 88 85.8 97.8 86 Z" fill="#eef4fa" stroke="none" />
+  <rect x="98" y="89" width="332" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 98.2 86.1 Q 264 86.3 429.8 85.8 Q 440.1 86 440 95.9 Q 439.9 109.5 440.1 122.8 Q 440.1 132.9 430.1 132.8 Q 264 133.5 98.2 133.3 Q 87.9 132.9 87.8 123.2 Q 88.4 109.5 88.1 96.3 Q 88 85.8 97.8 86 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 97.7 86.1 Q 264 85.3 429.8 85.9 Q 440 85.7 440.4 96.2 Q 440.5 109.5 440.3 122.9 Q 440 132.9 430.1 132.9 Q 264 133.7 98.2 133.3 Q 88.2 133.1 88.3 122.9 Q 87.7 109.5 88 95.7 Q 87.9 85.7 98 86.2 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="264" y="114" text-anchor="middle" font-size="13">准备执行动作 (例如：提交代码 / Agent 调用终端)</text>
+  </g>
+  <g class="node" data-id="Pre" data-shape="rectangle">
+  <rect x="136.5" y="185" width="263" height="66" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 142.5 181.1 Q 264 180.8 385.8 181 Q 395.5 180.9 395.8 191 Q 396.1 214 395.5 237 Q 395.7 247.2 385.4 246.7 Q 264 246.7 142.4 246.9 Q 132.7 247.1 132.3 237.3 Q 132.6 214 132.3 191.1 Q 132.5 181.1 142.3 181.2 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="142.5" y="184" width="243" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 142.5 181.1 Q 264 180.8 385.8 181 Q 395.5 180.9 395.8 191 Q 396.1 214 395.5 237 Q 395.7 247.2 385.4 246.7 Q 264 246.7 142.4 246.9 Q 132.7 247.1 132.3 237.3 Q 132.6 214 132.3 191.1 Q 132.5 181.1 142.3 181.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 142.6 181.2 Q 264 181.2 385.7 181.1 Q 395.5 180.9 395.5 191 Q 396.2 214 395.5 236.8 Q 395.6 246.9 385.2 246.7 Q 264 247 142.4 246.8 Q 132.7 246.9 132.2 236.7 Q 132.9 214 132.3 191.1 Q 132.3 180.9 142.3 180.8 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="264" y="209" text-anchor="middle" font-size="13">🚨 Pre-Hook (前置拦截钩子)</text>
+    <text class="sk-sub" x="264" y="228" text-anchor="middle" font-size="11.4">自动运行代码语法检查 / 拦截高危删库命令</text>
+  </g>
+  <g class="node" data-id="Run" data-shape="rectangle">
+  <rect x="68" y="299" width="150" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 73.8 294.8 Q 139 295.6 203.9 295.2 Q 214.2 294.8 213.9 305.1 Q 214.3 318.5 213.9 331.8 Q 213.8 342.1 203.8 341.7 Q 139 341.8 74.2 342 Q 64.3 341.9 63.8 331.9 Q 64.4 318.5 64.2 305.1 Q 64.3 295.2 74.2 295.3 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="298" width="130" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.8 294.8 Q 139 295.6 203.9 295.2 Q 214.2 294.8 213.9 305.1 Q 214.3 318.5 213.9 331.8 Q 213.8 342.1 203.8 341.7 Q 139 341.8 74.2 342 Q 64.3 341.9 63.8 331.9 Q 64.4 318.5 64.2 305.1 Q 64.3 295.2 74.2 295.3 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.8 295.3 Q 139 294.5 203.7 295.2 Q 214.1 295.1 214.1 305.1 Q 213.3 318.5 214.1 331.7 Q 214.2 341.9 204.2 342 Q 139 341.9 74.3 341.7 Q 64 341.8 64 332.1 Q 64.1 318.5 64.2 305.3 Q 63.9 295.2 73.7 295.3 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="139" y="323" text-anchor="middle" font-size="13">正式执行核心动作</text>
+  </g>
+  <g class="node" data-id="Block" data-shape="rectangle">
+  <rect x="256" y="299" width="212" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 262.1 295.1 Q 358 295 454.2 294.8 Q 464.2 295.2 463.9 304.8 Q 464 318.5 463.8 332.1 Q 463.8 342.2 454 342 Q 358 342.2 262 342 Q 251.9 342.1 252.1 331.9 Q 251.6 318.5 252.1 305.1 Q 251.8 295 261.9 294.9 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="262" y="298" width="192" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 262.1 295.1 Q 358 295 454.2 294.8 Q 464.2 295.2 463.9 304.8 Q 464 318.5 463.8 332.1 Q 463.8 342.2 454 342 Q 358 342.2 262 342 Q 251.9 342.1 252.1 331.9 Q 251.6 318.5 252.1 305.1 Q 251.8 295 261.9 294.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 262.3 295.4 Q 358 294.6 454.1 295.2 Q 463.7 295.1 463.6 305.1 Q 463.6 318.5 464.3 332.2 Q 464.3 342.1 453.9 341.6 Q 358 341.5 261.7 342 Q 252.2 341.8 251.8 332 Q 252.3 318.5 252.3 305 Q 251.9 295.1 262.3 295.3 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="358" y="323" text-anchor="middle" font-size="13">❌ 当场拦截并报错提示修正</text>
+  </g>
+  <g class="node" data-id="Post" data-shape="rectangle">
+  <rect x="154" y="394" width="228" height="66" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 160.2 390.1 Q 264 389.8 367.9 390 Q 378.1 390.3 378.2 400.1 Q 377.5 423 378.1 446.1 Q 378.2 455.8 367.9 455.8 Q 264 456.6 159.9 456 Q 150.2 455.8 150.1 445.9 Q 150.2 423 150.2 399.8 Q 149.8 389.8 160 390.3 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="160" y="393" width="208" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 160.2 390.1 Q 264 389.8 367.9 390 Q 378.1 390.3 378.2 400.1 Q 377.5 423 378.1 446.1 Q 378.2 455.8 367.9 455.8 Q 264 456.6 159.9 456 Q 150.2 455.8 150.1 445.9 Q 150.2 423 150.2 399.8 Q 149.8 389.8 160 390.3 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 160 390 Q 264 390.8 368.3 389.7 Q 378 390.2 378.2 400 Q 378.3 423 377.9 446.1 Q 378.1 456.1 368 456.2 Q 264 455.9 159.9 455.9 Q 150.3 455.8 150.2 446.2 Q 150.5 423 149.7 399.8 Q 150.1 389.9 159.7 390.1 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="264" y="418" text-anchor="middle" font-size="13">✨ Post-Hook (后置收尾钩子)</text>
+    <text class="sk-sub" x="264" y="437" text-anchor="middle" font-size="11.4">自动格式化代码 / 记录操作审计日志</text>
+  </g>
+  <g class="subgraph-tape" data-id="HookFlow">
+    <rect x="60" y="41" width="181.1" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="181.1" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="148.5" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">Hooks 拦截与触发工作流</text>
+  </g>
+  <g class="edge-label">
+    <rect x="168.8" y="260" width="65.4" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="201.5" y="275" text-anchor="middle" font-size="11.4">检查通过</text>
+  </g>
+  <g class="edge-label">
+    <rect x="272.4" y="260" width="77.2" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="311" y="275" text-anchor="middle" font-size="11.4">检查不通过</text>
+  </g>
 </svg>

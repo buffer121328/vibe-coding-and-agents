@@ -27,7 +27,7 @@
 <!-- 图表源文件：img/diagrams/13-diagram-01.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/13-diagram-01.svg">
-    <img src="img/diagrams/13-diagram-01.svg" alt="🏗️ 收官整合：一台属于你的「个人 Mini-Agent」" width="760">
+    <img src="img/diagrams/13-diagram-01.svg" alt="🏗️ 收官整合：一台属于你的「个人 Mini-Agent」" width="427" style="max-width:100%;height:auto;">
   </a>
 </p>
 

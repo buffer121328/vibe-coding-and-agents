@@ -1,79 +1,115 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520.0039999999999 816.1" width="520.0039999999999" height="816.1" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Phase1" data-label="第一阶段：宏观规划 (Planner)">
-  <rect x="157.81899999999996" y="122.9" width="204.36599999999999" height="190.70000000000002" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="157.81899999999996" y="122.9" width="204.36599999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="169.81899999999996" y="136.9" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">第一阶段：宏观规划 (Planner)</text>
-</g>
-<g class="subgraph" data-id="Phase2" data-label="第二阶段：流水线逐项攻克 (Executor)">
-  <rect x="40" y="365.6" width="440.0039999999999" height="327.6" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="365.6" width="440.0039999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="379.6" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">第二阶段：流水线逐项攻克 (Executor)</text>
-</g>
-<polyline class="edge" data-from="Goal" data-to="Planner" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="260.00199999999995,76.9 260.00199999999995,166.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="TodoList" data-to="S1" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="260.00199999999995,297.6 260.00199999999995,409.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="S4" data-to="FinalOutput" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="260.00199999999995,677.2 260.00199999999995,739.2" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Planner" data-to="TodoList" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="260.00199999999995,203.8 260.00199999999995,243.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="S1" data-to="S2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="260.00199999999995,446.5 260.00199999999995,486.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="S2" data-to="S3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="260.00199999999995,523.4000000000001 260.00199999999995,563.4000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="S3" data-to="S4" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="260.00199999999995,600.3000000000001 260.00199999999995,640.3000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="Goal" data-label="用户宏观目标：'策划一顿简单健康的周末晚餐'" data-shape="stadium">
-  <rect x="87.86299999999997" y="40" width="344.27799999999996" height="36.900000000000006" rx="18.450000000000003" ry="18.450000000000003" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="260.00199999999995" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">用户宏观目标：&#39;策划一顿简单健康的周末晚餐&#39;</text>
-</g>
-<g class="node" data-id="FinalOutput" data-label="🎯 输出一份可落地的晚餐执行方案" data-shape="stadium">
-  <rect x="126.76549999999997" y="739.2" width="266.47299999999996" height="36.900000000000006" rx="18.450000000000003" ry="18.450000000000003" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="260.00199999999995" y="757.6500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">🎯 输出一份可落地的晚餐执行方案</text>
-</g>
-<g class="node" data-id="Planner" data-label="Planner" data-shape="rectangle">
-  <rect x="215.31499999999994" y="166.9" width="89.374" height="36.900000000000006" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="260.00199999999995" y="185.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">Planner</text>
-</g>
-<g class="node" data-id="TodoList" data-label="&quot;📋 生成 Todo 清单：
-[1. 明确饮食需求" data-shape="rectangle">
-  <rect x="173.81899999999996" y="243.8" width="172.36599999999999" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="260.00199999999995" y="270.7" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="260.00199999999995" dy="-3.9000000000000012">&quot;📋 生成 Todo 清单：</tspan><tspan x="260.00199999999995" dy="16.900000000000002">[1. 明确饮食需求</tspan></text>
-</g>
-<g class="node" data-id="S1" data-label="执行 Task 1: 明确饮食需求 (状态 -&gt; in_progress -&gt; completed)" data-shape="rectangle">
-  <rect x="56" y="409.6" width="408.0039999999999" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="260.00199999999995" y="428.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">执行 Task 1: 明确饮食需求 (状态 -&gt; in_progress -&gt; completed)</text>
-</g>
-<g class="node" data-id="S2" data-label="执行 Task 2: 设计健康菜单 (带入 Task 1 产出上下文)" data-shape="rectangle">
-  <rect x="78.60049999999998" y="486.5" width="362.80299999999994" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="260.00199999999995" y="504.95" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">执行 Task 2: 设计健康菜单 (带入 Task 1 产出上下文)</text>
-</g>
-<g class="node" data-id="S3" data-label="执行 Task 3: 制定采购清单 (带入前序累积上下文)" data-shape="rectangle">
-  <rect x="84.15799999999999" y="563.4000000000001" width="351.68799999999993" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="260.00199999999995" y="581.8500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">执行 Task 3: 制定采购清单 (带入前序累积上下文)</text>
-</g>
-<g class="node" data-id="S4" data-label="执行 Task 4: 编排烹饪流程 (终结并汇总交付)" data-shape="rectangle">
-  <rect x="98.97799999999998" y="640.3000000000001" width="322.04799999999994" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="260.00199999999995" y="658.7500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">执行 Task 4: 编排烹饪流程 (终结并汇总交付)</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 579 1030" width="579" height="1030" role="img" aria-label="03-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="579" height="1030" fill="#FCF9F2" />
+  <rect width="579" height="1030" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="563" height="1014" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Phase1">
+  <path d="M 69 164.6 Q 286.5 165 504.2 165.1 Q 517.8 165 518 179.2 Q 517.6 282 517.7 384.8 Q 517.8 399.1 504 399.4 Q 286.5 398.4 69 399 Q 55.2 398.9 55.1 384.9 Q 54.7 282 54.9 178.8 Q 55.1 165.2 69.3 164.9 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 69 164.6 Q 286.5 165 504.2 165.1 Q 517.8 165 518 179.2 Q 517.6 282 517.7 384.8 Q 517.8 399.1 504 399.4 Q 286.5 398.4 69 399 Q 55.2 398.9 55.1 384.9 Q 54.7 282 54.9 178.8 Q 55.1 165.2 69.3 164.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="Phase2">
+  <path d="M 56.2 485.2 Q 286.5 485.5 516.9 485.3 Q 531.3 485.1 531.2 498.9 Q 531.1 678 530.8 856.7 Q 531.2 870.7 516.8 870.8 Q 286.5 870.5 56.2 870.9 Q 42.3 871.2 41.9 856.7 Q 42.5 678 42.2 499.3 Q 41.8 485.2 55.8 485 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 56.2 485.2 Q 286.5 485.5 516.9 485.3 Q 531.3 485.1 531.2 498.9 Q 531.1 678 530.8 856.7 Q 531.2 870.7 516.8 870.8 Q 286.5 870.5 56.2 870.9 Q 42.3 871.2 41.9 856.7 Q 42.5 678 42.2 499.3 Q 41.8 485.2 55.8 485 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 286.5 95 Q 286.9 144.8 286.5 195" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 281.6 186.5 L 286.5 195 L 291.4 186.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 286.5 267 Q 286.2 287.8 286.5 309" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 281.6 300.5 L 286.5 309 L 291.4 300.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 286.5 381 Q 286.3 447.6 286.5 515" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 281.6 506.5 L 286.5 515 L 291.4 506.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 286.5 568 Q 286.7 588.6 286.5 610" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 281.6 601.5 L 286.5 610 L 291.4 601.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 286.5 663 Q 286.4 683.8 286.5 705" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 281.6 696.5 L 286.5 705 L 291.4 696.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 286.5 758 Q 286.5 778.8 286.5 800" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 281.6 791.5 L 286.5 800 L 291.4 791.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 286.5 853 Q 286.4 890.8 286.5 929" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 281.6 920.5 L 286.5 929 L 291.4 920.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="Goal" data-shape="stadium">
+  <rect x="125.5" y="50" width="330" height="47" rx="22" ry="22" fill="#c7d2dd" />
+  <path d="M 133.5 46.2 Q 286.5 46.5 439.5 45.7 Q 451.7 46.1 451.6 57.6 Q 451.8 69.5 451.6 81.1 Q 451.7 92.9 439.5 92.7 Q 286.5 93 133.2 93 Q 121.3 93.1 121.8 81.3 Q 121.9 69.5 121.4 57.9 Q 121.3 46 133.1 45.8 Z" fill="#eef4fa" stroke="none" />
+  <rect x="143.5" y="49" width="286" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 133.5 46.2 Q 286.5 46.5 439.5 45.7 Q 451.7 46.1 451.6 57.6 Q 451.8 69.5 451.6 81.1 Q 451.7 92.9 439.5 92.7 Q 286.5 93 133.2 93 Q 121.3 93.1 121.8 81.3 Q 121.9 69.5 121.4 57.9 Q 121.3 46 133.1 45.8 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 133.2 45.8 Q 286.5 46.4 439.5 46 Q 451.5 45.8 451.5 57.5 Q 452.1 69.5 451.3 81 Q 451.2 93.3 440.1 92.8 Q 286.5 93.3 133.3 93.3 Q 121.2 93.1 121.4 81.6 Q 121.4 69.5 121.3 57.7 Q 121.8 46.2 133.1 46.2 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="286.5" y="74" text-anchor="middle" font-size="13">用户宏观目标：'策划一顿简单健康的周末晚餐'</text>
+  </g>
+  <g class="node" data-id="Planner" data-shape="rectangle">
+  <rect x="212.5" y="203" width="156" height="66" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 218.4 199 Q 286.5 199 354.6 199.2 Q 364.3 198.9 364.6 208.9 Q 364.3 232 364.7 254.9 Q 364.4 265.2 354.6 264.9 Q 286.5 264.9 218.4 265.1 Q 208.5 264.9 208.5 254.8 Q 208.6 232 208.3 209.3 Q 208.7 199 218.5 198.9 Z" fill="#edf7f3" stroke="none" />
+  <rect x="218.5" y="202" width="136" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 218.4 199 Q 286.5 199 354.6 199.2 Q 364.3 198.9 364.6 208.9 Q 364.3 232 364.7 254.9 Q 364.4 265.2 354.6 264.9 Q 286.5 264.9 218.4 265.1 Q 208.5 264.9 208.5 254.8 Q 208.6 232 208.3 209.3 Q 208.7 199 218.5 198.9 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 218.6 199.2 Q 286.5 198.5 354.7 198.8 Q 364.3 199.3 364.5 208.8 Q 364 232 364.1 255.2 Q 364.8 264.8 354.4 265.1 Q 286.5 265 218.5 265.4 Q 208.6 265.2 208.4 255.1 Q 207.9 232 208.5 209.2 Q 208.8 199.3 218.3 199 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="286.5" y="227" text-anchor="middle" font-size="13">🧠 大模型意图拆解</text>
+    <text class="sk-sub" x="286.5" y="246" text-anchor="middle" font-size="11.4">生成结构化 Todo 数组</text>
+  </g>
+  <g class="node" data-id="TodoList" data-shape="rectangle">
+  <rect x="81" y="317" width="419" height="66" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 86.9 313 Q 286.5 313.5 486.1 312.7 Q 496 312.8 495.9 322.9 Q 496.2 346 496 368.9 Q 495.8 379.2 486.2 379 Q 286.5 379 87.1 378.9 Q 77.2 379.2 77.1 368.8 Q 76.8 346 76.8 323.2 Q 77 313.1 87.2 313 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="87" y="316" width="399" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 86.9 313 Q 286.5 313.5 486.1 312.7 Q 496 312.8 495.9 322.9 Q 496.2 346 496 368.9 Q 495.8 379.2 486.2 379 Q 286.5 379 87.1 378.9 Q 77.2 379.2 77.1 368.8 Q 76.8 346 76.8 323.2 Q 77 313.1 87.2 313 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 86.7 313.2 Q 286.5 312.7 486.2 312.8 Q 495.8 312.9 495.6 322.9 Q 495.5 346 496.2 369 Q 496.2 379.3 486.1 378.8 Q 286.5 378.5 86.8 379.3 Q 76.9 379 77.3 368.7 Q 76.7 346 77 322.9 Q 76.7 313.1 86.8 312.7 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="286.5" y="341" text-anchor="middle" font-size="13">📋 生成 Todo 清单：</text>
+    <text class="sk-sub" x="286.5" y="360" text-anchor="middle" font-size="11.4">[1. 明确饮食需求] [2. 设计健康菜单] [3. 制定采购清单] [4. 编排烹饪流程]</text>
+  </g>
+  <g class="node" data-id="S1" data-shape="rectangle">
+  <rect x="68" y="523" width="445" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 73.8 518.8 Q 286.5 519.1 499.1 519.1 Q 509 518.9 508.8 529.2 Q 509.3 542.5 509.1 556.1 Q 508.8 566.2 499.2 565.8 Q 286.5 566.5 74.2 566.3 Q 64 566.2 63.8 556.1 Q 63.8 542.5 64 529.2 Q 64.2 519.2 74.1 518.8 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="74" y="522" width="425" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.8 518.8 Q 286.5 519.1 499.1 519.1 Q 509 518.9 508.8 529.2 Q 509.3 542.5 509.1 556.1 Q 508.8 566.2 499.2 565.8 Q 286.5 566.5 74.2 566.3 Q 64 566.2 63.8 556.1 Q 63.8 542.5 64 529.2 Q 64.2 519.2 74.1 518.8 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.8 519.3 Q 286.5 518.5 499 518.7 Q 509 519 509 529 Q 508.8 542.5 509 556.1 Q 509 566.1 499.3 565.6 Q 286.5 566.4 74.2 565.7 Q 64 566.3 63.7 556.3 Q 63.6 542.5 63.6 528.9 Q 63.9 519.3 74 519.1 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="286.5" y="547" text-anchor="middle" font-size="13">执行 Task 1: 明确饮食需求 (状态 -&gt; in_progress -&gt; completed)</text>
+  </g>
+  <g class="node" data-id="S2" data-shape="rectangle">
+  <rect x="103.5" y="618" width="374" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 109.7 614.1 Q 286.5 614 463.6 614.1 Q 473.3 614.2 473.6 624 Q 473.6 637.5 473.5 650.8 Q 473.4 660.9 463.6 661.2 Q 286.5 661.1 109.5 661 Q 99.2 660.9 99.7 650.9 Q 99.3 637.5 99.8 624 Q 99.5 614.1 109.4 614.2 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="109.5" y="617" width="354" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 109.7 614.1 Q 286.5 614 463.6 614.1 Q 473.3 614.2 473.6 624 Q 473.6 637.5 473.5 650.8 Q 473.4 660.9 463.6 661.2 Q 286.5 661.1 109.5 661 Q 99.2 660.9 99.7 650.9 Q 99.3 637.5 99.8 624 Q 99.5 614.1 109.4 614.2 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 109.5 613.8 Q 286.5 613.3 463.7 614.2 Q 473.5 614.2 473.8 624.2 Q 473.2 637.5 473.8 650.9 Q 473.8 660.7 463.3 661.1 Q 286.5 660.6 109.7 660.7 Q 99.6 661.3 99.5 651.1 Q 99.7 637.5 99.8 623.7 Q 99.6 613.8 109.8 614 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="286.5" y="642" text-anchor="middle" font-size="13">执行 Task 2: 设计健康菜单 (带入 Task 1 产出上下文)</text>
+  </g>
+  <g class="node" data-id="S3" data-shape="rectangle">
+  <rect x="116" y="713" width="349" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 121.8 709 Q 286.5 708.5 451.2 709 Q 460.8 709.1 461.3 718.9 Q 460.7 732.5 461 746 Q 460.9 756.2 450.8 755.9 Q 286.5 755.6 122 755.9 Q 112 756.1 112.1 746.1 Q 111.5 732.5 112 719.2 Q 111.9 708.8 122.1 708.7 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="122" y="712" width="329" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 121.8 709 Q 286.5 708.5 451.2 709 Q 460.8 709.1 461.3 718.9 Q 460.7 732.5 461 746 Q 460.9 756.2 450.8 755.9 Q 286.5 755.6 122 755.9 Q 112 756.1 112.1 746.1 Q 111.5 732.5 112 719.2 Q 111.9 708.8 122.1 708.7 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 121.8 708.8 Q 286.5 709.8 451.2 709.3 Q 461 709.1 460.8 718.9 Q 461 732.5 461.3 746.1 Q 461.1 756.3 450.8 755.9 Q 286.5 755.8 122.1 756.4 Q 112.2 756 111.7 745.8 Q 111.6 732.5 111.8 718.9 Q 112.1 708.8 122.2 709.3 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="286.5" y="737" text-anchor="middle" font-size="13">执行 Task 3: 制定采购清单 (带入前序累积上下文)</text>
+  </g>
+  <g class="node" data-id="S4" data-shape="rectangle">
+  <rect x="130" y="808" width="321" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 136.2 803.7 Q 286.5 803.6 436.9 804.3 Q 446.8 804.2 447.2 813.9 Q 447.4 827.5 447.3 840.8 Q 447.1 851.2 437.2 850.8 Q 286.5 850.6 135.8 851.2 Q 126.1 850.9 126.1 840.8 Q 126.5 827.5 125.8 813.9 Q 126.1 804.1 135.8 803.7 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="136" y="807" width="301" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 136.2 803.7 Q 286.5 803.6 436.9 804.3 Q 446.8 804.2 447.2 813.9 Q 447.4 827.5 447.3 840.8 Q 447.1 851.2 437.2 850.8 Q 286.5 850.6 135.8 851.2 Q 126.1 850.9 126.1 840.8 Q 126.5 827.5 125.8 813.9 Q 126.1 804.1 135.8 803.7 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 136.2 804.4 Q 286.5 803.5 436.8 804.1 Q 447.3 804.3 447.1 814 Q 447.5 827.5 447 841 Q 447.3 850.8 437.1 851.1 Q 286.5 850.7 135.7 851.2 Q 126 850.8 125.9 840.8 Q 125.3 827.5 126.3 814.2 Q 125.9 803.9 136.2 803.8 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="286.5" y="832" text-anchor="middle" font-size="13">执行 Task 4: 编排烹饪流程 (终结并汇总交付)</text>
+  </g>
+  <g class="node" data-id="FinalOutput" data-shape="stadium">
+  <rect x="162.5" y="937" width="256" height="47" rx="22" ry="22" fill="#B7E0D1" />
+  <path d="M 170.1 933.2 Q 286.5 932.6 402.7 933.1 Q 414.3 932.8 414.5 944.8 Q 414.7 956.5 414.7 968.5 Q 414.5 980.2 402.8 980.3 Q 286.5 979.6 170 979.7 Q 158.5 980.2 158.3 968.1 Q 158.3 956.5 158.6 944.7 Q 158.7 933.1 170.3 933.3 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="180.5" y="936" width="212" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 170.1 933.2 Q 286.5 932.6 402.7 933.1 Q 414.3 932.8 414.5 944.8 Q 414.7 956.5 414.7 968.5 Q 414.5 980.2 402.8 980.3 Q 286.5 979.6 170 979.7 Q 158.5 980.2 158.3 968.1 Q 158.3 956.5 158.6 944.7 Q 158.7 933.1 170.3 933.3 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 170.1 933.4 Q 286.5 932.3 403 933.2 Q 414.3 933.1 414.6 944.8 Q 414.6 956.5 414.2 968.5 Q 414.2 980.3 402.8 979.7 Q 286.5 979.9 170.2 980.1 Q 158.7 980.2 158.6 968.3 Q 158.8 956.5 158.4 944.6 Q 158.5 932.7 170 933.2 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="286.5" y="961" text-anchor="middle" font-size="13">🎯 输出一份可落地的晚餐执行方案</text>
+  </g>
+  <g class="subgraph-tape" data-id="Phase1">
+    <rect x="73" y="154" width="215.9" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="71" y="152" width="215.9" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="179" y="168.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">第一阶段：宏观规划 (Planner)</text>
+  </g>
+  <g class="subgraph-tape" data-id="Phase2">
+    <rect x="60" y="474" width="267.6" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="58" y="472" width="267.6" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="191.8" y="488.8" text-anchor="middle" font-size="12.4" fill="#246A5A">第二阶段：流水线逐项攻克 (Executor)</text>
+  </g>
 </svg>

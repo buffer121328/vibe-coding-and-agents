@@ -13,7 +13,7 @@
 <!-- 图表源文件：img/diagrams/02-diagram-01.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/02-diagram-01.svg">
-    <img src="img/diagrams/02-diagram-01.svg" alt="🍳 什么是 ReAct？大模型的“试错自愈小马达”" width="760">
+    <img src="img/diagrams/02-diagram-01.svg" alt="🍳 什么是 ReAct？大模型的“试错自愈小马达”" width="406" style="max-width:100%;height:auto;">
   </a>
 </p>
 

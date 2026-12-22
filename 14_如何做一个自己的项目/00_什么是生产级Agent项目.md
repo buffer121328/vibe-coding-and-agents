@@ -15,7 +15,7 @@
 <!-- 图表源文件：img/diagrams/00-diagram-01.mmd；视觉风格：Pastel 多巴胺 -->
 <p align="center">
   <a href="img/diagrams/00-diagram-01.svg">
-    <img src="img/diagrams/00-diagram-01.svg" alt="🎭 面试中常见的工程问题：培训班项目的“三连崩”" width="960">
+    <img src="img/diagrams/00-diagram-01.svg" alt="🎭 面试中常见的工程问题：培训班项目的“三连崩”" width="920" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -33,7 +33,7 @@
 <!-- 图表源文件：img/diagrams/00-diagram-02.mmd；视觉风格：Stripe 紫蓝 -->
 <p align="center">
   <a href="img/diagrams/00-diagram-02.svg">
-    <img src="img/diagrams/00-diagram-02.svg" alt="📏 生产级 Agent 项目“七维验收维度”判定框架" width="760">
+    <img src="img/diagrams/00-diagram-02.svg" alt="📏 生产级 Agent 项目“七维验收维度”判定框架" width="360" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -100,7 +100,7 @@
 <!-- 图表源文件：img/diagrams/00-diagram-03.mmd；视觉风格：Pastel 多巴胺 -->
 <p align="center">
   <a href="img/diagrams/00-diagram-03.svg">
-    <img src="img/diagrams/00-diagram-03.svg" alt="个人开发者拼“横”拼不过大厂，只能拼“纵”" width="960">
+    <img src="img/diagrams/00-diagram-03.svg" alt="个人开发者拼“横”拼不过大厂，只能拼“纵”" width="685" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -144,7 +144,7 @@
 <!-- 图表源文件：img/diagrams/00-diagram-04.mmd；视觉风格：Macaron 马卡龙 -->
 <p align="center">
   <a href="img/diagrams/00-diagram-04.svg">
-    <img src="img/diagrams/00-diagram-04.svg" alt="🧭 从 Demo 到生产级：为什么非读 01、02 不可？" width="960">
+    <img src="img/diagrams/00-diagram-04.svg" alt="🧭 从 Demo 到生产级：为什么非读 01、02 不可？" width="960" style="max-width:100%;height:auto;">
   </a>
 </p>
 

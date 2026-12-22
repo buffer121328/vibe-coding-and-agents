@@ -1,91 +1,138 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 989.06 770.3" width="989.06" height="770.3" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Agent" data-label="🤖 Agent 主流程 (只负责 emit，不关心谁在看)">
-  <rect x="323.0635" y="40" width="342.93299999999994" height="404.5" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="323.0635" y="40" width="342.93299999999994" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="335.0635" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">🤖 Agent 主流程 (只负责 emit，不关心谁在看)</text>
-</g>
-<g class="subgraph" data-id="Bus" data-label="📡 EventBus 事件总线 (subscribe / emit 广播)">
-  <rect x="281.19699999999995" y="490.5" width="426.666" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="281.19699999999995" y="490.5" width="426.666" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="293.19699999999995" y="504.5" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">📡 EventBus 事件总线 (subscribe / emit 广播)</text>
-</g>
-<g class="subgraph" data-id="Subscribers" data-label="👀 各司其职的订阅者">
-  <rect x="40" y="633.4" width="909.06" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="633.4" width="909.06" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="647.4" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">👀 各司其职的订阅者</text>
-</g>
-<polyline class="edge" data-from="Agent" data-to="BUS" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="494.53,444.5 494.53,534.5" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="BUS" data-to="Subscribers" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="494.53,571.4 494.53,633.4" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="A" data-to="B" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="494.53,120.9 494.53,160.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="B" data-to="C" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="519.1821666666666,197.8 519.1821666666666,209.8 538.11975,209.8 538.11975,237.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="C" data-to="D" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="538.11975,274.70000000000005 538.11975,286.70000000000005 522.1461666666667,286.70000000000005 522.1461666666667,314.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="D" data-to="B" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="466.9138333333333,314.70000000000005 466.9138333333333,286.70000000000005 450.94024999999993,286.70000000000005 450.94024999999993,209.8 469.8778333333333,209.8 469.8778333333333,197.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="D" data-to="E" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="494.53,351.6 494.53,391.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="A" data-label="agent_start 任务启动" data-shape="rectangle">
-  <rect x="409.45849999999996" y="84" width="170.143" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="494.53" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">agent_start 任务启动</text>
-</g>
-<g class="node" data-id="B" data-label="llm_call LLM 推理" data-shape="rectangle">
-  <rect x="420.57349999999997" y="160.9" width="147.913" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="494.53" y="179.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">llm_call LLM 推理</text>
-</g>
-<g class="node" data-id="C" data-label="tool_call 工具执行" data-shape="rectangle">
-  <rect x="461.94024999999993" y="237.8" width="152.359" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="538.11975" y="256.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">tool_call 工具执行</text>
-</g>
-<g class="node" data-id="D" data-label="tool_result 工具结果" data-shape="rectangle">
-  <rect x="411.6814999999999" y="314.70000000000005" width="165.697" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="494.5299999999999" y="333.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">tool_result 工具结果</text>
-</g>
-<g class="node" data-id="E" data-label="compact 上下文压缩 / error 报错 / finish 完成" data-shape="rectangle">
-  <rect x="339.0635" y="391.6" width="310.93299999999994" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="494.53" y="410.05" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">compact 上下文压缩 / error 报错 / finish 完成</text>
-</g>
-<g class="node" data-id="BUS" data-label="把事件分发给精确匹配者 + 通配(*)订阅者，并写入历史" data-shape="rectangle">
-  <rect x="297.19699999999995" y="534.5" width="394.666" height="36.900000000000006" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="494.53" y="552.95" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">把事件分发给精确匹配者 + 通配(*)订阅者，并写入历史</text>
-</g>
-<g class="node" data-id="S1" data-label="💰 TokenCostAudit 费用审计" data-shape="rectangle">
-  <rect x="277.55999999999995" y="677.4" width="215.34399999999997" height="36.900000000000006" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="385.2319999999999" y="695.85" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">💰 TokenCostAudit 费用审计</text>
-</g>
-<g class="node" data-id="S2" data-label="📜 TraceRecorder 轨迹回放" data-shape="rectangle">
-  <rect x="516.904" y="677.4" width="215.344" height="36.900000000000006" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="624.576" y="695.85" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">📜 TraceRecorder 轨迹回放</text>
-</g>
-<g class="node" data-id="S3" data-label="🖥️ Gradio 实时进度面板" data-shape="rectangle">
-  <rect x="56" y="677.4" width="197.55999999999997" height="36.900000000000006" rx="0" ry="0" fill="#FCE9E6" stroke="#B65C4A" stroke-width="0.75" />
-  <text x="154.77999999999997" y="695.85" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">🖥️ Gradio 实时进度面板</text>
-</g>
-<g class="node" data-id="S4" data-label="🎯 EvalSuite 评估统计" data-shape="rectangle">
-  <rect x="756.2479999999999" y="677.4" width="176.81199999999998" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="844.6539999999999" y="695.85" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">🎯 EvalSuite 评估统计</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1086 955" width="1086" height="955" role="img" aria-label="12-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="1086" height="955" fill="#FCF9F2" />
+  <rect width="1086" height="955" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="1070" height="939" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Agent">
+  <path d="M 361.3 52 Q 540 52 718.4 51.6 Q 732.2 51.9 732.7 66.3 Q 732.4 292.5 732.7 518.8 Q 732.4 533.3 718.4 532.7 Q 540 532.7 361.6 533.4 Q 347.8 533.1 347.2 519.3 Q 347.4 292.5 347.8 66.2 Q 347.8 51.8 361.3 52.3 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 361.3 52 Q 540 52 718.4 51.6 Q 732.2 51.9 732.7 66.3 Q 732.4 292.5 732.7 518.8 Q 732.4 533.3 718.4 532.7 Q 540 532.7 361.6 533.4 Q 347.8 533.1 347.2 519.3 Q 347.4 292.5 347.8 66.2 Q 347.8 51.8 361.3 52.3 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="Bus">
+  <path d="M 341.1 619.1 Q 540 618.8 738.9 619.1 Q 752.9 618.7 753.3 633.2 Q 752.7 669.5 752.9 705.9 Q 752.8 720.2 739 720 Q 540 720.1 341.1 720.3 Q 326.7 720.1 327.2 706.1 Q 327 669.5 327.1 632.9 Q 326.9 619.2 340.7 619.3 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 341.1 619.1 Q 540 618.8 738.9 619.1 Q 752.9 618.7 753.3 633.2 Q 752.7 669.5 752.9 705.9 Q 752.8 720.2 739 720 Q 540 720.1 341.1 720.3 Q 326.7 720.1 327.2 706.1 Q 327 669.5 327.1 632.9 Q 326.9 619.2 340.7 619.3 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="Subscribers">
+  <path d="M 55.9 806.2 Q 540 806.3 1024 806 Q 1037.9 805.9 1037.6 820.1 Q 1037.4 856.5 1038 892.8 Q 1038.2 906.8 1023.9 906.7 Q 540 906.9 56.1 907 Q 41.8 907.1 41.7 892.8 Q 41.7 856.5 41.7 820 Q 41.7 806 56 806.1 Z" fill="#fdf6e3" stroke="none" />
+  <path d="M 55.9 806.2 Q 540 806.3 1024 806 Q 1037.9 805.9 1037.6 820.1 Q 1037.4 856.5 1038 892.8 Q 1038.2 906.8 1023.9 906.7 Q 540 906.9 56.1 907 Q 41.8 907.1 41.7 892.8 Q 41.7 856.5 41.7 820 Q 41.7 806 56 806.1 Z" fill="none" stroke="#9C6A0F" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 540 135 Q 539.6 156.4 540 177" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 535.1 168.5 L 540 177 L 544.9 168.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 540 230 Q 539.8 250.8 540 272" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 535.1 263.5 L 540 272 L 544.9 263.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 540 325 Q 540.4 346.3 540 367" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 535.1 358.5 L 540 367 L 544.9 358.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 628 394.5 Q 691 394.5 754.5 394.5 Q 766.5 394.5 766.5 382.5 Q 766.9 305.3 766.5 216.5 Q 766.5 204.5 754.5 204.5 Q 693.9 204.7 620.5 204.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 629 199.6 L 620.5 204.5 L 629 209.4" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 540 420 Q 539.6 441 540 462" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 535.1 453.5 L 540 462 L 544.9 453.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 540 535 Q 540.4 591.6 540 649" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 535.1 640.5 L 540 649 L 544.9 640.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 540 702 Q 539.7 751.9 540 802" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 535.1 793.5 L 540 802 L 544.9 793.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="A" data-shape="rectangle">
+  <rect x="453" y="90" width="182" height="47" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 458.8 86.1 Q 540 86.2 621.1 85.8 Q 630.9 86 630.7 95.8 Q 630.5 109.5 630.8 123 Q 630.9 132.8 620.9 132.9 Q 540 133.5 458.8 133.2 Q 448.9 132.9 449.1 122.9 Q 449.2 109.5 449.1 96 Q 448.8 86.2 459 85.7 Z" fill="#eef4fa" stroke="none" />
+  <rect x="459" y="89" width="162" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 458.8 86.1 Q 540 86.2 621.1 85.8 Q 630.9 86 630.7 95.8 Q 630.5 109.5 630.8 123 Q 630.9 132.8 620.9 132.9 Q 540 133.5 458.8 133.2 Q 448.9 132.9 449.1 122.9 Q 449.2 109.5 449.1 96 Q 448.8 86.2 459 85.7 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 459.1 85.8 Q 540 85.9 620.8 85.7 Q 631.2 86 630.7 96.1 Q 631.7 109.5 630.8 122.7 Q 631 133 621.1 133.3 Q 540 132.9 458.9 133.2 Q 448.9 133.2 449.4 123.3 Q 448.4 109.5 448.9 95.7 Q 449.1 85.9 459 86.3 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="540" y="114" text-anchor="middle" font-size="13">agent_start 任务启动</text>
+  </g>
+  <g class="node" data-id="B" data-shape="rectangle">
+  <rect x="467.5" y="185" width="153" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 473.4 181.3 Q 540 181.6 606.4 181.3 Q 616.5 181.2 616.5 190.7 Q 616.9 204.5 616.3 218.1 Q 616.3 227.8 606.7 227.8 Q 540 227.6 473.6 227.7 Q 463.4 228.2 463.4 218.2 Q 463.2 204.5 463.2 191.1 Q 463.6 180.8 473.4 181 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="473.5" y="184" width="133" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 473.4 181.3 Q 540 181.6 606.4 181.3 Q 616.5 181.2 616.5 190.7 Q 616.9 204.5 616.3 218.1 Q 616.3 227.8 606.7 227.8 Q 540 227.6 473.6 227.7 Q 463.4 228.2 463.4 218.2 Q 463.2 204.5 463.2 191.1 Q 463.6 180.8 473.4 181 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 473.7 181 Q 540 181.2 606.3 181.1 Q 616.5 180.8 616.5 191.1 Q 616.5 204.5 616.5 218.1 Q 616.7 228.1 606.4 228.2 Q 540 227.8 473.2 228.2 Q 463.4 228.3 463.8 218.1 Q 463.3 204.5 463.5 190.9 Q 463.5 181.2 473.6 181.1 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="540" y="209" text-anchor="middle" font-size="13">llm_call LLM 推理</text>
+  </g>
+  <g class="node" data-id="C" data-shape="rectangle">
+  <rect x="465" y="280" width="158" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 470.9 276.2 Q 540 276.2 609.1 275.7 Q 618.9 275.9 618.8 286 Q 618.5 299.5 618.9 313.1 Q 619.2 322.9 609.2 323.2 Q 540 322.9 471.1 323.1 Q 460.9 323 460.8 313.2 Q 461.2 299.5 461.2 285.9 Q 461 276 471 275.8 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="471" y="279" width="138" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 470.9 276.2 Q 540 276.2 609.1 275.7 Q 618.9 275.9 618.8 286 Q 618.5 299.5 618.9 313.1 Q 619.2 322.9 609.2 323.2 Q 540 322.9 471.1 323.1 Q 460.9 323 460.8 313.2 Q 461.2 299.5 461.2 285.9 Q 461 276 471 275.8 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 470.9 276 Q 540 275.6 608.7 275.8 Q 619.1 276.2 619 285.7 Q 618.5 299.5 618.8 312.9 Q 618.8 323 608.9 323 Q 540 322.7 470.8 322.6 Q 460.7 322.9 461.2 312.9 Q 460.8 299.5 461.2 286 Q 461.2 275.9 470.9 275.8 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="540" y="304" text-anchor="middle" font-size="13">tool_call 工具执行</text>
+  </g>
+  <g class="node" data-id="D" data-shape="rectangle">
+  <rect x="456" y="375" width="176" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 461.8 371.1 Q 540 370.7 617.8 371.1 Q 627.8 370.8 628.2 381.2 Q 628.2 394.5 627.8 408.1 Q 628 417.8 618.2 418.2 Q 540 417.8 461.8 417.8 Q 452 418 452.3 407.8 Q 452.2 394.5 452 380.8 Q 452.2 371 462.3 370.9 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="462" y="374" width="156" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 461.8 371.1 Q 540 370.7 617.8 371.1 Q 627.8 370.8 628.2 381.2 Q 628.2 394.5 627.8 408.1 Q 628 417.8 618.2 418.2 Q 540 417.8 461.8 417.8 Q 452 418 452.3 407.8 Q 452.2 394.5 452 380.8 Q 452.2 371 462.3 370.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 462.1 370.8 Q 540 370.7 618.3 371 Q 627.7 370.7 628.1 380.8 Q 628.5 394.5 627.8 408.2 Q 628.3 418.1 617.9 418.2 Q 540 418 462.3 418.2 Q 452.1 418.2 451.6 407.8 Q 452.6 394.5 451.9 381.1 Q 452.3 371 461.8 370.7 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="540" y="399" text-anchor="middle" font-size="13">tool_result 工具结果</text>
+  </g>
+  <g class="node" data-id="E" data-shape="rectangle">
+  <rect x="373.5" y="470" width="341" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 379.5 465.9 Q 540 465.7 700.3 465.9 Q 710.6 466.1 710.5 476.1 Q 710.2 489.5 710.4 502.9 Q 710.7 513.1 700.5 513.3 Q 540 513 379.6 513.1 Q 369.5 512.8 369.7 503.1 Q 369.9 489.5 369.8 476.2 Q 369.7 466.1 379.3 465.8 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="379.5" y="469" width="321" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 379.5 465.9 Q 540 465.7 700.3 465.9 Q 710.6 466.1 710.5 476.1 Q 710.2 489.5 710.4 502.9 Q 710.7 513.1 700.5 513.3 Q 540 513 379.6 513.1 Q 369.5 512.8 369.7 503.1 Q 369.9 489.5 369.8 476.2 Q 369.7 466.1 379.3 465.8 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 379.6 466.3 Q 540 466.4 700.6 465.8 Q 710.7 465.7 710.8 476 Q 711.2 489.5 710.7 502.7 Q 710.6 512.8 700.6 512.8 Q 540 513.3 379.5 513.3 Q 369.3 513.2 369.3 502.8 Q 369.4 489.5 369.6 475.8 Q 369.6 465.9 379.4 466.3 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="540" y="494" text-anchor="middle" font-size="13">compact 上下文压缩 / error 报错 / finish 完成</text>
+  </g>
+  <g class="node" data-id="BUS" data-shape="rectangle">
+  <rect x="353" y="657" width="382" height="47" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 358.8 653.1 Q 540 652.4 720.9 653.2 Q 730.7 652.9 731 663.1 Q 730.9 676.5 730.8 690.2 Q 730.9 699.8 721.2 700.1 Q 540 700.4 358.9 699.9 Q 348.8 700.2 349.3 689.8 Q 349.4 676.5 348.8 663.1 Q 349.1 652.8 358.9 653.2 Z" fill="#edf7f3" stroke="none" />
+  <rect x="359" y="656" width="362" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 358.8 653.1 Q 540 652.4 720.9 653.2 Q 730.7 652.9 731 663.1 Q 730.9 676.5 730.8 690.2 Q 730.9 699.8 721.2 700.1 Q 540 700.4 358.9 699.9 Q 348.8 700.2 349.3 689.8 Q 349.4 676.5 348.8 663.1 Q 349.1 652.8 358.9 653.2 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 358.9 653 Q 540 652.6 721.2 653 Q 730.9 653.3 731 663 Q 731.2 676.5 731.2 690 Q 730.9 700.2 721.1 700.4 Q 540 699.8 359.3 699.6 Q 348.9 700.1 349.2 689.9 Q 348.5 676.5 349.2 663.3 Q 349.3 653.2 359 652.9 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="540" y="681" text-anchor="middle" font-size="13">把事件分发给精确匹配者 + 通配(*)订阅者，并写入历史</text>
+  </g>
+  <g class="node" data-id="S1" data-shape="rectangle">
+  <rect x="68" y="844" width="228" height="47" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 73.8 839.8 Q 178 840.1 282.1 840.1 Q 292 839.9 291.8 850.2 Q 292.3 863.5 292.1 877.1 Q 291.8 887.2 282.2 886.8 Q 178 887.5 74.2 887.3 Q 64 887.2 63.8 877.1 Q 63.8 863.5 64 850.2 Q 64.2 840.2 74.1 839.8 Z" fill="#fff6e3" stroke="none" />
+  <rect x="74" y="843" width="208" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.8 839.8 Q 178 840.1 282.1 840.1 Q 292 839.9 291.8 850.2 Q 292.3 863.5 292.1 877.1 Q 291.8 887.2 282.2 886.8 Q 178 887.5 74.2 887.3 Q 64 887.2 63.8 877.1 Q 63.8 863.5 64 850.2 Q 64.2 840.2 74.1 839.8 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.8 840.3 Q 178 839.5 282 839.7 Q 292 840 292 850 Q 291.8 863.5 292 877.1 Q 292 887.1 282.3 886.6 Q 178 887.4 74.2 886.7 Q 64 887.3 63.7 877.3 Q 63.6 863.5 63.6 849.9 Q 63.9 840.3 74 840.1 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="178" y="868" text-anchor="middle" font-size="13">💰 TokenCostAudit 费用审计</text>
+  </g>
+  <g class="node" data-id="S2" data-shape="rectangle">
+  <rect x="334" y="844" width="221" height="47" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 340.2 840.1 Q 440.5 840 541.1 840.1 Q 550.8 840.2 551.1 850 Q 551.1 863.5 551 876.8 Q 550.9 886.9 541.1 887.2 Q 440.5 887.1 340 887 Q 329.7 886.9 330.2 876.9 Q 329.8 863.5 330.3 850 Q 330 840.1 339.9 840.2 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="340" y="843" width="201" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 340.2 840.1 Q 440.5 840 541.1 840.1 Q 550.8 840.2 551.1 850 Q 551.1 863.5 551 876.8 Q 550.9 886.9 541.1 887.2 Q 440.5 887.1 340 887 Q 329.7 886.9 330.2 876.9 Q 329.8 863.5 330.3 850 Q 330 840.1 339.9 840.2 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 340 839.8 Q 440.5 839.3 541.2 840.2 Q 551 840.2 551.3 850.2 Q 550.7 863.5 551.3 876.9 Q 551.3 886.7 540.8 887.1 Q 440.5 886.6 340.2 886.7 Q 330.1 887.3 330 877.1 Q 330.2 863.5 330.3 849.7 Q 330.1 839.8 340.3 840 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="440.5" y="868" text-anchor="middle" font-size="13">📜 TraceRecorder 轨迹回放</text>
+  </g>
+  <g class="node" data-id="S3" data-shape="rectangle">
+  <rect x="593" y="844" width="205" height="47" rx="10" ry="10" fill="#e0cecb" />
+  <path d="M 598.8 840 Q 691.5 839.5 784.2 840 Q 793.8 840.1 794.3 849.9 Q 793.7 863.5 794 877 Q 793.9 887.2 783.8 886.9 Q 691.5 886.6 599 886.9 Q 589 887.1 589.1 877.1 Q 588.5 863.5 589 850.2 Q 588.9 839.8 599.1 839.7 Z" fill="#fdeeeb" stroke="none" />
+  <rect x="599" y="843" width="185" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 598.8 840 Q 691.5 839.5 784.2 840 Q 793.8 840.1 794.3 849.9 Q 793.7 863.5 794 877 Q 793.9 887.2 783.8 886.9 Q 691.5 886.6 599 886.9 Q 589 887.1 589.1 877.1 Q 588.5 863.5 589 850.2 Q 588.9 839.8 599.1 839.7 Z" fill="none" stroke="#8f5046" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 598.8 839.8 Q 691.5 840.8 784.2 840.3 Q 794 840.1 793.8 849.9 Q 794 863.5 794.3 877.1 Q 794.1 887.3 783.8 886.9 Q 691.5 886.8 599.1 887.4 Q 589.2 887 588.7 876.8 Q 588.6 863.5 588.8 849.9 Q 589.1 839.8 599.2 840.3 Z" fill="none" stroke="#8f5046" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="691.5" y="868" text-anchor="middle" font-size="13">🖥️ Gradio 实时进度面板</text>
+  </g>
+  <g class="node" data-id="S4" data-shape="rectangle">
+  <rect x="836" y="844" width="184" height="47" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 842.2 839.7 Q 924 839.6 1005.9 840.3 Q 1015.8 840.2 1016.2 849.9 Q 1016.4 863.5 1016.3 876.8 Q 1016.1 887.2 1006.2 886.8 Q 924 886.6 841.8 887.2 Q 832.1 886.9 832.1 876.8 Q 832.5 863.5 831.8 849.9 Q 832.1 840.1 841.8 839.7 Z" fill="#eef4fa" stroke="none" />
+  <rect x="842" y="843" width="164" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 842.2 839.7 Q 924 839.6 1005.9 840.3 Q 1015.8 840.2 1016.2 849.9 Q 1016.4 863.5 1016.3 876.8 Q 1016.1 887.2 1006.2 886.8 Q 924 886.6 841.8 887.2 Q 832.1 886.9 832.1 876.8 Q 832.5 863.5 831.8 849.9 Q 832.1 840.1 841.8 839.7 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 842.2 840.4 Q 924 839.5 1005.8 840.1 Q 1016.3 840.3 1016.1 850 Q 1016.5 863.5 1016 877 Q 1016.3 886.8 1006.1 887.1 Q 924 886.7 841.7 887.2 Q 832 886.8 831.9 876.8 Q 831.3 863.5 832.3 850.2 Q 831.9 839.9 842.2 839.8 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="924" y="868" text-anchor="middle" font-size="13">🎯 EvalSuite 评估统计</text>
+  </g>
+  <g class="subgraph-tape" data-id="Agent">
+    <rect x="365.5" y="41" width="313.7" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="363.5" y="39" width="313.7" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="520.3" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">🤖 Agent 主流程 (只负责 emit，不关心谁在看)</text>
+  </g>
+  <g class="subgraph-tape" data-id="Bus">
+    <rect x="345" y="608" width="321.3" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="343" y="606" width="321.3" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="503.6" y="622.8" text-anchor="middle" font-size="12.4" fill="#246A5A">📡 EventBus 事件总线 (subscribe / emit 广播)</text>
+  </g>
+  <g class="subgraph-tape" data-id="Subscribers">
+    <rect x="60" y="795" width="157.8" height="25" rx="7" fill="#F2DC9B" opacity="0.65" />
+    <rect x="58" y="793" width="157.8" height="25" rx="7" fill="#FCE9B1" stroke="#9C6A0F" stroke-width="1.4" />
+    <text class="sk-title" x="136.9" y="809.8" text-anchor="middle" font-size="12.4" fill="#9C6A0F">👀 各司其职的订阅者</text>
+  </g>
 </svg>

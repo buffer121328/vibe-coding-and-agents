@@ -1,72 +1,100 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 308.078 680.1" width="308.078" height="680.1" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="EngineWorld" data-label="原厂底模大脑 (Engine)">
-  <rect x="40" y="40" width="225.114" height="279.6" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="40" width="225.114" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">原厂底模大脑 (Engine)</text>
-</g>
-<g class="subgraph" data-id="AgentWorld" data-label="原厂专属智能体 (Transmission &amp; Chassis)">
-  <rect x="40" y="343.6" width="228.07799999999997" height="296.5" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="343.6" width="228.07799999999997" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="357.6" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">原厂专属智能体 (Transmission &amp; Chassis)</text>
-</g>
-<g class="node" data-id="GPT" data-label="OpenAI GPT-5.x / 5.6 系列" data-shape="rectangle">
-  <rect x="75.82175" y="144.9" width="193.114" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="172.37875" y="163.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">OpenAI GPT-5.x / 5.6 系列</text>
-</g>
-<g class="node" data-id="Claude" data-label="Anthropic Claude 5 系列" data-shape="rectangle">
-  <rect x="75.82175" y="205.8" width="184.96300000000002" height="36.900000000000006" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="168.30325" y="224.25" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">Anthropic Claude 5 系列</text>
-</g>
-<g class="node" data-id="DeepSeek" data-label="DeepSeek V4 系列" data-shape="rectangle">
-  <rect x="75.82175" y="84" width="154.582" height="36.900000000000006" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="153.11275" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">DeepSeek V4 系列</text>
-</g>
-<g class="node" data-id="Grok" data-label="xAI Grok 4.x 系列" data-shape="rectangle">
-  <rect x="75.82175" y="266.70000000000005" width="144.949" height="36.900000000000006" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="148.29625" y="285.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">xAI Grok 4.x 系列</text>
-</g>
-<g class="node" data-id="Codex" data-label="OpenAI Codex
-(已并入 ChatGPT 桌面端)" data-shape="rectangle">
-  <rect x="75.82175" y="448.5" width="196.07799999999997" height="53.800000000000004" rx="0" ry="0" fill="#FCE9E6" stroke="#B65C4A" stroke-width="0.75" />
-  <text x="173.86075" y="475.4" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="173.86075" dy="-3.9000000000000012">OpenAI Codex</tspan><tspan x="173.86075" dy="16.900000000000002">(已并入 ChatGPT 桌面端)</tspan></text>
-</g>
-<g class="node" data-id="ClaudeCode" data-label="Claude Code" data-shape="rectangle">
-  <rect x="75.82175" y="526.3000000000001" width="116.79099999999998" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="134.21724999999998" y="544.7500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">Claude Code</text>
-</g>
-<g class="node" data-id="DSHarness" data-label="OpenCode / Hermes Agent" data-shape="rectangle">
-  <rect x="75.82175" y="387.6" width="194.59599999999995" height="36.900000000000006" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="173.11974999999995" y="406.05" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">OpenCode / Hermes Agent</text>
-</g>
-<g class="node" data-id="CursorGrok" data-label="Cursor / Grok Build" data-shape="rectangle">
-  <rect x="75.82175" y="587.2" width="154.582" height="36.900000000000006" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="153.11275" y="605.6500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">Cursor / Grok Build</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 398 833" width="398" height="833" role="img" aria-label="01-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="398" height="833" fill="#FCF9F2" />
+  <rect width="398" height="833" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="382" height="817" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="EngineWorld">
+  <path d="M 82.6 52.3 Q 199.7 52.4 317 52.3 Q 330.4 51.7 330.4 66.1 Q 330.6 230 330.4 394 Q 330.7 408.1 316.8 407.8 Q 199.7 408.6 82.4 408 Q 68.7 407.9 69 394.1 Q 68.1 230 68.5 66.1 Q 68.7 52 82.6 52.1 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 82.6 52.3 Q 199.7 52.4 317 52.3 Q 330.4 51.7 330.4 66.1 Q 330.6 230 330.4 394 Q 330.7 408.1 316.8 407.8 Q 199.7 408.6 82.4 408 Q 68.7 407.9 69 394.1 Q 68.1 230 68.5 66.1 Q 68.7 52 82.6 52.1 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="AgentWorld">
+  <path d="M 56.1 409.7 Q 195.7 410.1 335.2 409.8 Q 349.1 409.8 349.1 424 Q 348.7 597.5 349.5 770.7 Q 349.2 785 335.3 784.6 Q 195.7 784.9 56.2 784.7 Q 42.1 785.1 41.7 770.8 Q 41.7 597.5 42.3 424.2 Q 42.2 410.2 56.2 409.9 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 56.1 409.7 Q 195.7 410.1 335.2 409.8 Q 349.1 409.8 349.1 424 Q 348.7 597.5 349.5 770.7 Q 349.2 785 335.3 784.6 Q 195.7 784.9 56.2 784.7 Q 42.1 785.1 41.7 770.8 Q 41.7 597.5 42.3 424.2 Q 42.2 410.2 56.2 409.9 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="node" data-id="GPT" data-shape="rectangle">
+  <rect x="94.7" y="90" width="218" height="47" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 100.9 85.9 Q 199.7 86.5 298.6 85.9 Q 308.7 86.1 308.9 96.2 Q 308.3 109.5 308.7 123.2 Q 308.5 133 298.5 132.8 Q 199.7 132.6 100.7 132.7 Q 90.8 133.1 90.9 123 Q 91.1 109.5 90.5 96.1 Q 90.8 85.9 100.7 86.2 Z" fill="#eef4fa" stroke="none" />
+  <rect x="100.7" y="89" width="198" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 100.9 85.9 Q 199.7 86.5 298.6 85.9 Q 308.7 86.1 308.9 96.2 Q 308.3 109.5 308.7 123.2 Q 308.5 133 298.5 132.8 Q 199.7 132.6 100.7 132.7 Q 90.8 133.1 90.9 123 Q 91.1 109.5 90.5 96.1 Q 90.8 85.9 100.7 86.2 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 100.5 86 Q 199.7 85.4 298.5 85.8 Q 308.6 86.3 308.3 95.9 Q 309.1 109.5 308.3 123.2 Q 308.7 132.9 298.4 132.9 Q 199.7 132.7 100.9 132.8 Q 90.5 133.3 90.8 123.2 Q 91.3 109.5 90.9 96 Q 90.7 85.9 100.6 85.8 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="199.7" y="114" text-anchor="middle" font-size="13">OpenAI GPT-5.x / 5.6 系列</text>
+  </g>
+  <g class="node" data-id="Claude" data-shape="rectangle">
+  <rect x="94.7" y="175" width="199" height="47" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 100.5 170.9 Q 190.2 170.4 279.6 170.8 Q 289.5 170.9 289.6 180.9 Q 289.8 194.5 289.5 208 Q 289.7 218.2 279.9 218.1 Q 190.2 217.8 100.8 217.8 Q 90.7 217.8 90.8 207.9 Q 90.9 194.5 90.4 180.9 Q 90.9 171 100.8 170.7 Z" fill="#edf7f3" stroke="none" />
+  <rect x="100.7" y="174" width="179" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 100.5 170.9 Q 190.2 170.4 279.6 170.8 Q 289.5 170.9 289.6 180.9 Q 289.8 194.5 289.5 208 Q 289.7 218.2 279.9 218.1 Q 190.2 217.8 100.8 217.8 Q 90.7 217.8 90.8 207.9 Q 90.9 194.5 90.4 180.9 Q 90.9 171 100.8 170.7 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 100.5 170.9 Q 190.2 171.6 279.8 171.2 Q 289.4 171.2 290 181.3 Q 290.4 194.5 289.4 207.9 Q 289.9 218.1 279.9 217.6 Q 190.2 217.2 100.6 218.2 Q 90.7 218.3 90.8 208.1 Q 91.3 194.5 91 180.9 Q 90.5 171 100.5 170.7 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="190.2" y="199" text-anchor="middle" font-size="13">Anthropic Claude 5 系列</text>
+  </g>
+  <g class="node" data-id="DeepSeek" data-shape="rectangle">
+  <rect x="94.7" y="260" width="156" height="47" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 100.6 256.2 Q 168.7 255.4 236.5 255.9 Q 246.8 256 246.8 266.2 Q 246.9 279.5 246.7 293.1 Q 246.8 303.1 236.9 302.7 Q 168.7 303 100.9 303.1 Q 90.7 302.9 90.9 293 Q 90.8 279.5 90.8 266 Q 90.6 255.9 100.8 255.9 Z" fill="#fff6e3" stroke="none" />
+  <rect x="100.7" y="259" width="136" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 100.6 256.2 Q 168.7 255.4 236.5 255.9 Q 246.8 256 246.8 266.2 Q 246.9 279.5 246.7 293.1 Q 246.8 303.1 236.9 302.7 Q 168.7 303 100.9 303.1 Q 90.7 302.9 90.9 293 Q 90.8 279.5 90.8 266 Q 90.6 255.9 100.8 255.9 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 100.5 255.8 Q 168.7 256.4 236.6 255.7 Q 246.4 255.8 246.4 265.7 Q 246.5 279.5 247 292.9 Q 246.9 303.3 236.8 302.7 Q 168.7 302.9 100.9 303.4 Q 90.7 302.8 90.9 293.3 Q 90.5 279.5 90.9 265.8 Q 90.5 255.9 100.6 255.6 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="168.7" y="284" text-anchor="middle" font-size="13">DeepSeek V4 系列</text>
+  </g>
+  <g class="node" data-id="Grok" data-shape="rectangle">
+  <rect x="94.7" y="345" width="157" height="47" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 100.5 341.2 Q 169.2 340.8 237.6 341.3 Q 247.9 341.3 247.9 351 Q 247.4 364.5 247.6 377.9 Q 247.5 388.2 237.9 388 Q 169.2 387.4 100.8 387.7 Q 90.9 388.1 90.5 377.9 Q 90.2 364.5 90.6 351 Q 90.8 340.8 100.5 341 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="100.7" y="344" width="137" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 100.5 341.2 Q 169.2 340.8 237.6 341.3 Q 247.9 341.3 247.9 351 Q 247.4 364.5 247.6 377.9 Q 247.5 388.2 237.9 388 Q 169.2 387.4 100.8 387.7 Q 90.9 388.1 90.5 377.9 Q 90.2 364.5 90.6 351 Q 90.8 340.8 100.5 341 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 101 340.8 Q 169.2 340.8 237.6 341.2 Q 247.9 341.3 247.7 350.7 Q 247.2 364.5 247.7 378.2 Q 248 388.1 237.7 387.7 Q 169.2 388 100.7 387.7 Q 90.6 388.1 90.6 377.7 Q 90.4 364.5 90.5 351.2 Q 90.7 341.2 100.5 341 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="169.2" y="369" text-anchor="middle" font-size="13">xAI Grok 4.x 系列</text>
+  </g>
+  <g class="node" data-id="Codex" data-shape="rectangle">
+  <rect x="94.7" y="448" width="173" height="66" rx="10" ry="10" fill="#e0cecb" />
+  <path d="M 100.9 443.9 Q 177.2 443.8 253.7 443.7 Q 263.6 444.1 264 453.9 Q 263.9 477 263.9 500.2 Q 263.8 510.2 253.7 510.1 Q 177.2 509.7 100.6 509.8 Q 90.5 510.2 90.5 499.9 Q 90.5 477 90.5 453.9 Q 90.8 443.9 100.9 444 Z" fill="#fdeeeb" stroke="none" />
+  <rect x="100.7" y="447" width="153" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 100.9 443.9 Q 177.2 443.8 253.7 443.7 Q 263.6 444.1 264 453.9 Q 263.9 477 263.9 500.2 Q 263.8 510.2 253.7 510.1 Q 177.2 509.7 100.6 509.8 Q 90.5 510.2 90.5 499.9 Q 90.5 477 90.5 453.9 Q 90.8 443.9 100.9 444 Z" fill="none" stroke="#8f5046" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 100.5 444 Q 177.2 444.7 253.6 444.3 Q 263.7 443.8 263.5 454.3 Q 263.6 477 263.4 500.2 Q 263.5 510.2 254 509.8 Q 177.2 509.4 100.8 510 Q 90.6 510.1 91 500.3 Q 90.5 477 90.3 453.8 Q 90.9 443.7 100.6 443.8 Z" fill="none" stroke="#8f5046" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="177.2" y="472" text-anchor="middle" font-size="13">OpenAI Codex</text>
+    <text class="sk-sub" x="177.2" y="491" text-anchor="middle" font-size="11.4">(已并入 ChatGPT 桌面端)</text>
+  </g>
+  <g class="node" data-id="ClaudeCode" data-shape="rectangle">
+  <rect x="94.7" y="552" width="118" height="47" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 100.6 548 Q 149.7 548.3 198.7 548.1 Q 208.7 548 208.9 558 Q 208.1 571.5 208.9 585 Q 208.5 594.9 198.5 595.3 Q 149.7 595 100.7 595.1 Q 90.9 595.2 90.6 585.2 Q 90.3 571.5 90.9 558.3 Q 90.7 548 100.9 547.8 Z" fill="#eef4fa" stroke="none" />
+  <rect x="100.7" y="551" width="98" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 100.6 548 Q 149.7 548.3 198.7 548.1 Q 208.7 548 208.9 558 Q 208.1 571.5 208.9 585 Q 208.5 594.9 198.5 595.3 Q 149.7 595 100.7 595.1 Q 90.9 595.2 90.6 585.2 Q 90.3 571.5 90.9 558.3 Q 90.7 548 100.9 547.8 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 100.8 548 Q 149.7 547.9 198.6 547.8 Q 208.7 547.7 208.7 557.8 Q 208.3 571.5 208.4 585 Q 208.8 594.9 198.8 595.3 Q 149.7 595.3 100.9 595 Q 90.6 594.7 90.5 584.7 Q 91.4 571.5 90.4 558 Q 90.8 547.7 100.5 548.3 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="149.7" y="576" text-anchor="middle" font-size="13">Claude Code</text>
+  </g>
+  <g class="node" data-id="DSHarness" data-shape="rectangle">
+  <rect x="94.7" y="637" width="210" height="47" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 100.7 633.2 Q 195.7 633.1 290.7 632.8 Q 300.5 632.7 301 642.8 Q 300.7 656.5 300.7 670.2 Q 300.4 680.1 290.6 680 Q 195.7 680.2 100.8 679.9 Q 90.7 680.2 90.6 670 Q 90.8 656.5 90.8 642.9 Q 90.5 632.8 100.8 632.8 Z" fill="#edf7f3" stroke="none" />
+  <rect x="100.7" y="636" width="190" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 100.7 633.2 Q 195.7 633.1 290.7 632.8 Q 300.5 632.7 301 642.8 Q 300.7 656.5 300.7 670.2 Q 300.4 680.1 290.6 680 Q 195.7 680.2 100.8 679.9 Q 90.7 680.2 90.6 670 Q 90.8 656.5 90.8 642.9 Q 90.5 632.8 100.8 632.8 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 100.7 633 Q 195.7 633.8 290.6 633.1 Q 300.7 633 300.5 643.1 Q 300.1 656.5 300.9 669.7 Q 300.4 679.8 291 679.8 Q 195.7 679.5 100.5 679.7 Q 90.8 679.8 91 669.8 Q 90.6 656.5 91.1 642.7 Q 90.9 632.7 100.7 632.8 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="195.7" y="661" text-anchor="middle" font-size="13">OpenCode / Hermes Agent</text>
+  </g>
+  <g class="node" data-id="CursorGrok" data-shape="rectangle">
+  <rect x="94.7" y="722" width="171" height="47" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 100.8 718.2 Q 176.2 718.1 251.4 717.8 Q 261.6 718.2 261.7 728.1 Q 261.2 741.5 261.5 755.1 Q 261.9 764.9 251.5 764.7 Q 176.2 764.8 100.9 765.1 Q 90.7 765.1 90.4 754.8 Q 90.6 741.5 90.5 728.1 Q 90.6 718 100.7 718.1 Z" fill="#fff6e3" stroke="none" />
+  <rect x="100.7" y="721" width="151" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 100.8 718.2 Q 176.2 718.1 251.4 717.8 Q 261.6 718.2 261.7 728.1 Q 261.2 741.5 261.5 755.1 Q 261.9 764.9 251.5 764.7 Q 176.2 764.8 100.9 765.1 Q 90.7 765.1 90.4 754.8 Q 90.6 741.5 90.5 728.1 Q 90.6 718 100.7 718.1 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 100.6 718.3 Q 176.2 717.8 251.8 717.8 Q 261.4 718.1 261.4 727.8 Q 262.2 741.5 261.8 755 Q 261.5 765 252 765.3 Q 176.2 764.3 100.6 765.2 Q 90.4 765.2 90.4 754.8 Q 90.6 741.5 90.7 728.1 Q 90.9 718.1 100.7 718.4 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="176.2" y="746" text-anchor="middle" font-size="13">Cursor / Grok Build</text>
+  </g>
+  <g class="subgraph-tape" data-id="EngineWorld">
+    <rect x="86.7" y="41" width="167.2" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="84.7" y="39" width="167.2" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="168.3" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">原厂底模大脑 (Engine)</text>
+  </g>
+  <g class="subgraph-tape" data-id="AgentWorld">
+    <rect x="60" y="399" width="289.4" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="58" y="397" width="289.4" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="202.7" y="413.8" text-anchor="middle" font-size="12.4" fill="#246A5A">原厂专属智能体 (Transmission &amp; Chassis)</text>
+  </g>
 </svg>

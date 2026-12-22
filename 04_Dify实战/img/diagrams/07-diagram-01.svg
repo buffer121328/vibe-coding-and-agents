@@ -1,131 +1,201 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 671.5759999999999 1562.3319999999999" width="671.5759999999999" height="1562.3319999999999" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Stage1" data-label="阶段一：输入解析与状态加锁">
-  <rect x="278.46344999999997" y="40" width="308.5469999999999" height="566.632" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="278.46344999999997" y="40" width="308.5469999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="290.46344999999997" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">阶段一：输入解析与状态加锁</text>
-</g>
-<g class="subgraph" data-id="Stage2" data-label="阶段二：多专家多视角并行会诊 (Parallel Review)">
-  <rect x="40" y="658.632" width="581.536" height="207.60000000000002" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="658.632" width="581.536" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="672.632" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">阶段二：多专家多视角并行会诊 (Parallel Review)</text>
-</g>
-<g class="subgraph" data-id="Stage3" data-label="阶段三：圆桌会议与终极收敛">
-  <rect x="174.91034999999997" y="918.232" width="402.21299999999997" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="174.91034999999997" y="918.232" width="402.21299999999997" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="186.91034999999997" y="932.232" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">阶段三：圆桌会议与终极收敛</text>
-</g>
-<g class="subgraph" data-id="Stage4" data-label="阶段四：A4 双栏视觉生成与安全交付">
-  <rect x="199.36334999999997" y="1084.032" width="353.30699999999996" height="438.29999999999995" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="199.36334999999997" y="1084.032" width="353.30699999999996" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="211.36334999999997" y="1098.032" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">阶段四：A4 双栏视觉生成与安全交付</text>
-</g>
-<polyline class="edge" data-from="D" data-to="E" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="463.19444999999996,590.632 463.19444999999996,646.632 180.71499999999997,646.632 180.71499999999997,702.632" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="D" data-to="F" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="463.19444999999996,590.632 463.19444999999996,646.632 467.48299999999995,646.632 467.48299999999995,702.632" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="E" data-to="H" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="180.71499999999997,756.4319999999999 180.71499999999997,776.432 376.01685,776.432 376.01685,962.232" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="F" data-to="H" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="467.48299999999995,756.4319999999999 467.48299999999995,906.232 376.01685,906.232 376.01685,962.232" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="G" data-to="H" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="259.317,850.232 259.317,906.232 376.01685,906.232 376.01685,962.232" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="D" data-to="H" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="463.19444999999996,590.632 463.19444999999996,646.632 376.01685,646.632 376.01685,962.232" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="H" data-to="I" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="376.01685,1016.0319999999999 376.01685,1128.032" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="A" data-to="B" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="463.1944499999999,120.9 463.1944499999999,160.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="B" data-to="C" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="首次解析" points="427.2557833333333,340.5933333333333 427.2557833333333,388.5319999999999 403.61744999999996,388.5319999999999 403.61744999999996,476.83199999999994" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="C" data-to="D" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="403.61744999999996,513.732 403.61744999999996,525.732 434.96078333333327,525.732 434.96078333333327,553.732" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="B" data-to="D" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="已提取" points="499.1331166666666,340.59333333333325 499.1331166666666,388.5319999999999 522.77145,388.5319999999999 522.77145,525.732 491.4281166666666,525.732 491.4281166666666,553.732" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="E" data-to="G" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="180.71499999999997,756.4319999999999 180.71499999999997,776.432 259.317,776.432 259.317,796.432" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="I" data-to="J" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="376.01685,1181.8319999999999 376.01685,1221.8319999999999" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="J" data-to="K" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="376.01685,1275.632 376.01685,1315.632" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="K" data-to="L" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="376.01685,1352.532 376.01685,1392.532" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="L" data-to="M" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="376.01685,1429.4319999999998 376.01685,1469.4319999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="B" data-to="C" data-label="首次解析">
-  <rect x="370.61745" y="411.5319999999999" width="65.17" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="403.20245" y="426.6819999999999" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">首次解析</text>
-</g>
-<g class="edge-label" data-from="B" data-to="D" data-label="已提取">
-  <rect x="495.77144999999996" y="411.5319999999999" width="53.29" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="522.4164499999999" y="426.6819999999999" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">已提取</text>
-</g>
-<g class="node" data-id="A" data-label="设为简历 (Assigner)" data-shape="rectangle">
-  <rect x="380.3459499999999" y="84" width="165.697" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="463.1944499999999" y="102.45" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">设为简历 (Assigner)</text>
-</g>
-<g class="node" data-id="B" data-label="简历是否已提取 (If-Else)" data-shape="diamond">
-  <polygon points="463.1944499999999,160.90000000000003 571.0104499999999,268.716 463.1944499999999,376.532 355.37844999999993,268.716" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="463.1944499999999" y="268.716" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">简历是否已提取 (If-Else)</text>
-</g>
-<g class="node" data-id="C" data-label="文档提取器 (PDF/Word/TXT)" data-shape="rectangle">
-  <rect x="294.46344999999997" y="476.83199999999994" width="218.30799999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="403.61744999999996" y="495.2819999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">文档提取器 (PDF/Word/TXT)</text>
-</g>
-<g class="node" data-id="D" data-label="简历信息提取 (LLM)" data-shape="rectangle">
-  <rect x="378.49344999999994" y="553.732" width="169.402" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="463.19444999999996" y="572.182" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">简历信息提取 (LLM)</text>
-</g>
-<g class="node" data-id="E" data-label="JD匹配分析师
-(4大维度诊断 + 技能缺口 + JSON)" data-shape="rectangle">
-  <rect x="56" y="702.632" width="249.42999999999998" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="180.71499999999997" y="729.5319999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="180.71499999999997" dy="-3.9000000000000012">JD匹配分析师</tspan><tspan x="180.71499999999997" dy="16.900000000000002">(4大维度诊断 + 技能缺口 + JSON)</tspan></text>
-</g>
-<g class="node" data-id="F" data-label="HR审核专家
-(6秒初筛 + 顾虑标记 + 通过率 + JSON)" data-shape="rectangle">
-  <rect x="329.42999999999995" y="702.632" width="276.106" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="467.48299999999995" y="729.5319999999999" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="467.48299999999995" dy="-3.9000000000000012">HR审核专家</tspan><tspan x="467.48299999999995" dy="16.900000000000002">(6秒初筛 + 顾虑标记 + 通过率 + JSON)</tspan></text>
-</g>
-<g class="node" data-id="G" data-label="内容优化师
-(STAR法则改写 + 量化指标注入 + JSON)" data-shape="rectangle">
-  <rect x="113.113" y="796.432" width="292.408" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="259.317" y="823.332" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="259.317" dy="-3.9000000000000012">内容优化师</tspan><tspan x="259.317" dy="16.900000000000002">(STAR法则改写 + 量化指标注入 + JSON)</tspan></text>
-</g>
-<g class="node" data-id="H" data-label="圆桌式复盘 (LLM: DeepSeek-Pro)
-三方意见裁决 + 缺口补齐 + 生成终极 Markdown 简历" data-shape="rectangle">
-  <rect x="190.91034999999997" y="962.232" width="370.21299999999997" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="376.01685" y="989.132" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="376.01685" dy="-3.9000000000000012">圆桌式复盘 (LLM: DeepSeek-Pro)</tspan><tspan x="376.01685" dy="16.900000000000002">三方意见裁决 + 缺口补齐 + 生成终极 Markdown 简历</tspan></text>
-</g>
-<g class="node" data-id="I" data-label="简历 HTML 生成 (LLM)
-A4 黄金比例 + 深色左栏 + 白底主内容" data-shape="rectangle">
-  <rect x="237.59334999999996" y="1128.032" width="276.847" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="376.01685" y="1154.932" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="376.01685" dy="-3.9000000000000012">简历 HTML 生成 (LLM)</tspan><tspan x="376.01685" dy="16.900000000000002">A4 黄金比例 + 深色左栏 + 白底主内容</tspan></text>
-</g>
-<g class="node" data-id="J" data-label="代码清洗 (Python3 Code)
-结构化安全气囊 + 实体反转义 + A4 容器兜底" data-shape="rectangle">
-  <rect x="215.36334999999997" y="1221.8319999999999" width="321.30699999999996" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="376.01685" y="1248.732" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="376.01685" dy="-3.9000000000000012">代码清洗 (Python3 Code)</tspan><tspan x="376.01685" dy="16.900000000000002">结构化安全气囊 + 实体反转义 + A4 容器兜底</tspan></text>
-</g>
-<g class="node" data-id="K" data-label="简历 HTML (Tool 节点: md_to_html)" data-shape="rectangle">
-  <rect x="251.67235" y="1315.632" width="248.68899999999994" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="376.01685" y="1334.082" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">简历 HTML (Tool 节点: md_to_html)</text>
-</g>
-<g class="node" data-id="L" data-label="清空简历模式 (Assigner: 解除手环)" data-shape="rectangle">
-  <rect x="246.11484999999996" y="1392.532" width="259.804" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="376.01685" y="1410.982" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">清空简历模式 (Assigner: 解除手环)</text>
-</g>
-<g class="node" data-id="M" data-label="输出简历 (Answer: 交付下载卡片)" data-shape="rectangle">
-  <rect x="250.56084999999996" y="1469.4319999999998" width="250.91199999999998" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="376.01685" y="1487.8819999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">输出简历 (Answer: 交付下载卡片)</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 629 1636" width="629" height="1636" role="img" aria-label="07-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="629" height="1636" fill="#FCF9F2" />
+  <rect width="629" height="1636" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="613" height="1620" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Stage1">
+  <path d="M 175 51.9 Q 311.5 52.1 447.9 51.7 Q 461.9 51.7 461.6 66.2 Q 462.4 254.5 462 442.9 Q 461.8 457.3 448.3 456.7 Q 311.5 457.2 175 457.3 Q 161.3 457.1 160.8 442.7 Q 161.6 254.5 161.3 66.1 Q 160.9 52 174.8 52.2 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 175 51.9 Q 311.5 52.1 447.9 51.7 Q 461.9 51.7 461.6 66.2 Q 462.4 254.5 462 442.9 Q 461.8 457.3 448.3 456.7 Q 311.5 457.2 175 457.3 Q 161.3 457.1 160.8 442.7 Q 161.6 254.5 161.3 66.1 Q 160.9 52 174.8 52.2 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="Stage2">
+  <path d="M 55.7 542.8 Q 311.5 543.3 566.8 542.6 Q 581.2 542.7 581.3 557 Q 580.6 660 581.3 763 Q 581.3 777.1 566.8 777 Q 311.5 776.7 55.7 776.8 Q 42.2 777.2 41.7 762.8 Q 42.4 660 42.1 557 Q 42.2 543 55.8 543.4 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 55.7 542.8 Q 311.5 543.3 566.8 542.6 Q 581.2 542.7 581.3 557 Q 580.6 660 581.3 763 Q 581.3 777.1 566.8 777 Q 311.5 776.7 55.7 776.8 Q 42.2 777.2 41.7 762.8 Q 42.4 660 42.1 557 Q 42.2 543 55.8 543.4 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="Stage3">
+  <path d="M 146.5 863.3 Q 311.5 863.5 476.6 863.1 Q 490.8 862.7 490.6 877.2 Q 490.9 923 490.3 969 Q 490.8 983 476.5 983.4 Q 311.5 982.7 146.4 982.7 Q 132.6 983.1 132.4 969 Q 132.4 923 132.7 877 Q 132.6 863.1 146.4 862.7 Z" fill="#fdf6e3" stroke="none" />
+  <path d="M 146.5 863.3 Q 311.5 863.5 476.6 863.1 Q 490.8 862.7 490.6 877.2 Q 490.9 923 490.3 969 Q 490.8 983 476.5 983.4 Q 311.5 982.7 146.4 982.7 Q 132.6 983.1 132.4 969 Q 132.4 923 132.7 877 Q 132.6 863.1 146.4 862.7 Z" fill="none" stroke="#9C6A0F" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="Stage4">
+  <path d="M 168 1068.9 Q 311.5 1069.3 454.8 1068.7 Q 469.1 1069.2 469.4 1082.9 Q 468.6 1328.5 469.2 1573.9 Q 469.2 1587.9 455.1 1587.9 Q 311.5 1587.3 168.3 1588.1 Q 153.9 1588 154.2 1574.2 Q 154 1328.5 153.7 1082.7 Q 154 1068.8 167.9 1068.6 Z" fill="#f7f1f5" stroke="none" />
+  <path d="M 168 1068.9 Q 311.5 1069.3 454.8 1068.7 Q 469.1 1069.2 469.4 1082.9 Q 468.6 1328.5 469.2 1573.9 Q 469.2 1587.9 455.1 1587.9 Q 311.5 1587.3 168.3 1588.1 Q 153.9 1588 154.2 1574.2 Q 154 1328.5 153.7 1082.7 Q 154 1068.8 167.9 1068.6 Z" fill="none" stroke="#5F4294" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 311.5 135 Q 311.1 156.4 311.5 177" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 306.6 168.5 L 311.5 177 L 316.4 168.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 311.5 255 Q 311.3 272.8 311.5 291" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 306.6 282.5 L 311.5 291 L 316.4 282.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 311.5 344 Q 311.9 365.3 311.5 386" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 306.6 377.5 L 311.5 386 L 316.4 377.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 311.5 255 Q 311.4 320.3 311.5 386" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 306.6 377.5 L 311.5 386 L 316.4 377.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 311.5 439 Q 311.1 467 311.5 495 Q 311.5 507 299.5 507 Q 247.8 507.3 184 507 Q 172 507 172 519 Q 171.9 540.4 172 573" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 167.1 564.5 L 172 573 L 176.9 564.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 311.5 439 Q 311.1 467.2 311.5 495 Q 311.5 507 323.5 507 Q 369.2 507.3 426.5 507 Q 438.5 507 438.5 519 Q 438.3 540.3 438.5 573" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 433.6 564.5 L 438.5 573 L 443.4 564.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 172 645 Q 172.2 651.1 172 657.8 Q 172 667 181.2 667 Q 237.2 666.6 303.1 667 Q 311.5 667 311.5 675.4 Q 311.6 676.8 311.5 687" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 306.6 678.5 L 311.5 687 L 316.4 678.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 172 645 Q 171.9 701.2 172 758 Q 172 770 184 770 Q 236.1 769.9 299.5 770 Q 311.5 770 311.5 782 Q 311.5 831.7 311.5 893" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 306.6 884.5 L 311.5 893 L 316.4 884.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 438.5 645 Q 438.7 701.2 438.5 758 Q 438.5 770 426.5 770 Q 380.6 770.1 323.5 770 Q 311.5 770 311.5 782 Q 311.7 831.3 311.5 893" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 306.6 884.5 L 311.5 893 L 316.4 884.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 311.5 759 Q 311.8 825.9 311.5 893" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 306.6 884.5 L 311.5 893 L 316.4 884.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 311.5 439 Q 311.7 665.9 311.5 893" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 306.6 884.5 L 311.5 893 L 316.4 884.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 311.5 965 Q 311.3 1032.3 311.5 1099" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 306.6 1090.5 L 311.5 1099 L 316.4 1090.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 311.5 1171 Q 311.6 1192.1 311.5 1213" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 306.6 1204.5 L 311.5 1213 L 316.4 1204.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 311.5 1285 Q 311.3 1305.7 311.5 1327" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 306.6 1318.5 L 311.5 1327 L 316.4 1318.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 311.5 1380 Q 311.9 1401 311.5 1422" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 306.6 1413.5 L 311.5 1422 L 316.4 1413.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 311.5 1475 Q 311.8 1496.4 311.5 1517" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 306.6 1508.5 L 311.5 1517 L 316.4 1508.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="A" data-shape="rectangle">
+  <rect x="232" y="90" width="167" height="47" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 237.8 86.1 Q 311.5 86.2 385.1 85.8 Q 394.9 86 394.7 95.8 Q 394.5 109.5 394.8 123 Q 394.9 132.8 384.9 132.9 Q 311.5 133.5 237.8 133.2 Q 227.9 132.9 228.1 122.9 Q 228.2 109.5 228.1 96 Q 227.8 86.2 238 85.7 Z" fill="#eef4fa" stroke="none" />
+  <rect x="238" y="89" width="147" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 237.8 86.1 Q 311.5 86.2 385.1 85.8 Q 394.9 86 394.7 95.8 Q 394.5 109.5 394.8 123 Q 394.9 132.8 384.9 132.9 Q 311.5 133.5 237.8 133.2 Q 227.9 132.9 228.1 122.9 Q 228.2 109.5 228.1 96 Q 227.8 86.2 238 85.7 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 238.1 85.8 Q 311.5 85.9 384.8 85.7 Q 395.2 86 394.7 96.1 Q 395.7 109.5 394.8 122.7 Q 395 133 385.1 133.3 Q 311.5 132.9 237.9 133.2 Q 227.9 133.2 228.4 123.3 Q 227.4 109.5 227.9 95.7 Q 228.1 85.9 238 86.3 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="311.5" y="114" text-anchor="middle" font-size="13">设为简历 (Assigner)</text>
+  </g>
+  <g class="node" data-id="B" data-shape="diamond">
+  <path d="M 314.5 176 L 449 217 L 314.5 258 L 180 217 Z" fill="#C3D9F0" stroke="#C3D9F0" stroke-width="6" stroke-linejoin="round" />
+  <path d="M 311.1 173.6 Q 378.2 194.2 446.7 213.7 Q 378.9 234.5 312.2 255 Q 244.2 234 177.5 213.9 Q 245 193.3 311.1 173.6 Z" fill="#E3F0FC" stroke="#2B5B84" stroke-width="1.9" stroke-linejoin="round" />
+  <path d="M 310.9 173.5 Q 377.1 193.9 445.1 213.7 Q 379 233.5 312.3 254.6 Q 244.4 234 177.6 213.6 Q 244.9 193.6 310.9 173.5 Z" fill="none" stroke="#2B5B84" stroke-width="0.9" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="311.5" y="218.5" text-anchor="middle" font-size="13">简历是否已提取 (If-Else)</text>
+  </g>
+  <g class="node" data-id="C" data-shape="rectangle">
+  <rect x="202" y="299" width="227" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 207.9 295.2 Q 311.5 295.2 415.1 294.7 Q 424.9 294.9 424.8 305 Q 424.5 318.5 424.9 332.1 Q 425.2 341.9 415.2 342.2 Q 311.5 341.9 208.1 342.1 Q 197.9 342 197.8 332.2 Q 198.2 318.5 198.2 304.9 Q 198 295 208 294.8 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="208" y="298" width="207" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 207.9 295.2 Q 311.5 295.2 415.1 294.7 Q 424.9 294.9 424.8 305 Q 424.5 318.5 424.9 332.1 Q 425.2 341.9 415.2 342.2 Q 311.5 341.9 208.1 342.1 Q 197.9 342 197.8 332.2 Q 198.2 318.5 198.2 304.9 Q 198 295 208 294.8 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 207.9 295 Q 311.5 294.6 414.7 294.8 Q 425.1 295.2 425 304.7 Q 424.5 318.5 424.8 331.9 Q 424.8 342 414.9 342 Q 311.5 341.7 207.8 341.6 Q 197.7 341.9 198.2 331.9 Q 197.8 318.5 198.2 305 Q 198.2 294.9 207.9 294.8 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="311.5" y="323" text-anchor="middle" font-size="13">文档提取器 (PDF/Word/TXT)</text>
+  </g>
+  <g class="node" data-id="D" data-shape="rectangle">
+  <rect x="232.5" y="394" width="166" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 238.3 390.1 Q 311.5 389.7 384.3 390.1 Q 394.3 389.8 394.7 400.2 Q 394.7 413.5 394.3 427.1 Q 394.5 436.8 384.7 437.2 Q 311.5 436.8 238.3 436.8 Q 228.5 437 228.8 426.8 Q 228.7 413.5 228.5 399.8 Q 228.7 390 238.8 389.9 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="238.5" y="393" width="146" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 238.3 390.1 Q 311.5 389.7 384.3 390.1 Q 394.3 389.8 394.7 400.2 Q 394.7 413.5 394.3 427.1 Q 394.5 436.8 384.7 437.2 Q 311.5 436.8 238.3 436.8 Q 228.5 437 228.8 426.8 Q 228.7 413.5 228.5 399.8 Q 228.7 390 238.8 389.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 238.6 389.8 Q 311.5 389.7 384.8 390 Q 394.2 389.7 394.6 399.8 Q 395 413.5 394.3 427.2 Q 394.8 437.1 384.4 437.2 Q 311.5 437 238.8 437.2 Q 228.6 437.2 228.1 426.8 Q 229.1 413.5 228.4 400.1 Q 228.8 390 238.3 389.7 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="311.5" y="418" text-anchor="middle" font-size="13">简历信息提取 (LLM)</text>
+  </g>
+  <g class="node" data-id="E" data-shape="rectangle">
+  <rect x="68" y="581" width="216" height="66" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 74 576.9 Q 172 576.7 269.8 576.9 Q 280.1 577.1 280 587.1 Q 279.7 610 279.9 632.9 Q 280.2 643.1 270 643.3 Q 172 643 74.1 643.1 Q 64 642.8 64.2 633.1 Q 64.4 610 64.3 587.2 Q 64.2 577.1 73.8 576.8 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="74" y="580" width="196" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74 576.9 Q 172 576.7 269.8 576.9 Q 280.1 577.1 280 587.1 Q 279.7 610 279.9 632.9 Q 280.2 643.1 270 643.3 Q 172 643 74.1 643.1 Q 64 642.8 64.2 633.1 Q 64.4 610 64.3 587.2 Q 64.2 577.1 73.8 576.8 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.1 577.3 Q 172 577.4 270.1 576.8 Q 280.2 576.7 280.3 587 Q 280.7 610 280.2 632.7 Q 280.1 642.8 270.1 642.8 Q 172 643.3 74 643.3 Q 63.8 643.2 63.8 632.8 Q 63.9 610 64.1 586.8 Q 64.1 576.9 73.9 577.3 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="172" y="605" text-anchor="middle" font-size="13">JD匹配分析师</text>
+    <text class="sk-sub" x="172" y="624" text-anchor="middle" font-size="11.4">(4大维度诊断 + 技能缺口 + JSON)</text>
+  </g>
+  <g class="node" data-id="F" data-shape="rectangle">
+  <rect x="322" y="581" width="241" height="66" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 328.2 577.2 Q 438.5 577.6 549 577 Q 558.7 577.2 558.9 587 Q 559.3 610 558.8 632.8 Q 559.1 643 549.1 643.1 Q 438.5 643.6 327.8 643 Q 317.9 642.8 318.3 633.1 Q 318.5 610 317.8 587 Q 318 576.9 327.8 577.2 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="328" y="580" width="221" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 328.2 577.2 Q 438.5 577.6 549 577 Q 558.7 577.2 558.9 587 Q 559.3 610 558.8 632.8 Q 559.1 643 549.1 643.1 Q 438.5 643.6 327.8 643 Q 317.9 642.8 318.3 633.1 Q 318.5 610 317.8 587 Q 318 576.9 327.8 577.2 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 327.9 577.2 Q 438.5 576.6 549 577.3 Q 559.1 576.8 559.2 587.1 Q 559.1 610 559.3 632.9 Q 558.8 642.8 549.2 642.6 Q 438.5 642.8 328.3 642.6 Q 317.9 643 317.8 633.2 Q 318.3 610 317.7 587.2 Q 317.7 577 327.9 576.9 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="438.5" y="605" text-anchor="middle" font-size="13">HR审核专家</text>
+    <text class="sk-sub" x="438.5" y="624" text-anchor="middle" font-size="11.4">(6秒初筛 + 顾虑标记 + 通过率 + JSON)</text>
+  </g>
+  <g class="node" data-id="G" data-shape="rectangle">
+  <rect x="189.5" y="695" width="252" height="66" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 195.2 690.8 Q 311.5 690.6 427.3 690.9 Q 437.5 691.1 437.5 700.8 Q 437.7 724 437.4 746.9 Q 437.7 756.9 427.6 757 Q 311.5 756.4 195.5 756.9 Q 185.7 757 185.4 747 Q 185.3 724 185.3 701.2 Q 185.5 690.8 195.4 691.1 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="195.5" y="694" width="232" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 195.2 690.8 Q 311.5 690.6 427.3 690.9 Q 437.5 691.1 437.5 700.8 Q 437.7 724 437.4 746.9 Q 437.7 756.9 427.6 757 Q 311.5 756.4 195.5 756.9 Q 185.7 757 185.4 747 Q 185.3 724 185.3 701.2 Q 185.5 690.8 195.4 691.1 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 195.2 690.7 Q 311.5 691.7 427.4 690.9 Q 437.2 690.8 437.6 701 Q 438 724 437.1 746.8 Q 437.8 757.3 427.8 757.3 Q 311.5 757.5 195.3 756.9 Q 185.5 756.8 185.8 747.3 Q 186.1 724 185.5 701.2 Q 185.5 690.8 195.6 691.1 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="311.5" y="719" text-anchor="middle" font-size="13">内容优化师</text>
+    <text class="sk-sub" x="311.5" y="738" text-anchor="middle" font-size="11.4">(STAR法则改写 + 量化指标注入 + JSON)</text>
+  </g>
+  <g class="node" data-id="H" data-shape="rectangle">
+  <rect x="158.5" y="901" width="314" height="66" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 164.4 896.8 Q 311.5 897.2 458.6 897 Q 468.4 896.8 468.6 906.9 Q 468.4 930 468.4 952.9 Q 468.4 963.1 458.6 962.7 Q 311.5 962.9 164.6 962.9 Q 154.7 963.1 154.7 953.1 Q 154.6 930 154.8 907 Q 154.3 896.9 164.5 896.7 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="164.5" y="900" width="294" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 164.4 896.8 Q 311.5 897.2 458.6 897 Q 468.4 896.8 468.6 906.9 Q 468.4 930 468.4 952.9 Q 468.4 963.1 458.6 962.7 Q 311.5 962.9 164.6 962.9 Q 154.7 963.1 154.7 953.1 Q 154.6 930 154.8 907 Q 154.3 896.9 164.5 896.7 Z" fill="none" stroke="#9C6A0F" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 164.5 897.2 Q 311.5 897.7 458.6 897.2 Q 468.2 897.3 468.8 907.1 Q 468 930 468.4 952.8 Q 468.7 963.1 458.2 963 Q 311.5 962.8 164.5 962.8 Q 154.7 963.2 154.5 953.1 Q 154.9 930 154.3 906.9 Q 154.3 897.1 164.6 897 Z" fill="none" stroke="#9C6A0F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="311.5" y="925" text-anchor="middle" font-size="13">圆桌式复盘 (LLM: DeepSeek-Pro)</text>
+    <text class="sk-sub" x="311.5" y="944" text-anchor="middle" font-size="11.4">三方意见裁决 + 缺口补齐 + 生成终极 Markdown 简历</text>
+  </g>
+  <g class="node" data-id="I" data-shape="rectangle">
+  <rect x="198" y="1107" width="235" height="66" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 204.2 1103 Q 311.5 1103.4 419.2 1103.1 Q 428.9 1102.8 429.1 1113 Q 428.7 1136 429.2 1158.9 Q 429.1 1168.8 419.2 1168.7 Q 311.5 1168.6 203.9 1169.3 Q 193.8 1169.3 194 1159.1 Q 193.6 1136 194 1112.7 Q 194 1102.7 203.8 1103.3 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="204" y="1106" width="215" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 204.2 1103 Q 311.5 1103.4 419.2 1103.1 Q 428.9 1102.8 429.1 1113 Q 428.7 1136 429.2 1158.9 Q 429.1 1168.8 419.2 1168.7 Q 311.5 1168.6 203.9 1169.3 Q 193.8 1169.3 194 1159.1 Q 193.6 1136 194 1112.7 Q 194 1102.7 203.8 1103.3 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 204 1102.9 Q 311.5 1102.9 418.7 1103.1 Q 429.1 1103 428.8 1112.8 Q 429.4 1136 429.3 1159.2 Q 429.1 1169.2 419.1 1168.7 Q 311.5 1168.7 204.3 1169.3 Q 194 1168.9 194.2 1159.2 Q 194.3 1136 194.3 1112.8 Q 194.2 1103.3 204.3 1103.3 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="311.5" y="1131" text-anchor="middle" font-size="13">简历 HTML 生成 (LLM)</text>
+    <text class="sk-sub" x="311.5" y="1150" text-anchor="middle" font-size="11.4">A4 黄金比例 + 深色左栏 + 白底主内容</text>
+  </g>
+  <g class="node" data-id="J" data-shape="rectangle">
+  <rect x="180" y="1221" width="271" height="66" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 186.2 1217.1 Q 311.5 1217.5 436.8 1217.1 Q 447.2 1216.9 446.9 1226.9 Q 446.8 1250 446.9 1273.2 Q 447.3 1282.9 437.1 1282.9 Q 311.5 1283.1 185.9 1283.1 Q 175.9 1283.2 176.2 1272.8 Q 176.5 1250 175.9 1227.2 Q 175.7 1217.1 185.8 1216.7 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="186" y="1220" width="251" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 186.2 1217.1 Q 311.5 1217.5 436.8 1217.1 Q 447.2 1216.9 446.9 1226.9 Q 446.8 1250 446.9 1273.2 Q 447.3 1282.9 437.1 1282.9 Q 311.5 1283.1 185.9 1283.1 Q 175.9 1283.2 176.2 1272.8 Q 176.5 1250 175.9 1227.2 Q 175.7 1217.1 185.8 1216.7 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 186 1217.4 Q 311.5 1217 437.1 1216.8 Q 447.2 1217.2 447.2 1226.9 Q 447.2 1250 447.1 1273.3 Q 446.9 1282.9 436.7 1282.9 Q 311.5 1283.7 186.1 1282.8 Q 175.8 1282.7 175.8 1273.3 Q 176.5 1250 176.3 1227.2 Q 176 1217.3 186.2 1216.9 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="311.5" y="1245" text-anchor="middle" font-size="13">代码清洗 (Python3 Code)</text>
+    <text class="sk-sub" x="311.5" y="1264" text-anchor="middle" font-size="11.4">结构化安全气囊 + 实体反转义 + A4 容器兜底</text>
+  </g>
+  <g class="node" data-id="K" data-shape="rectangle">
+  <rect x="182" y="1335" width="267" height="47" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 188 1331.1 Q 311.5 1331.2 435.2 1331.1 Q 445.1 1330.9 445.1 1341.3 Q 445.3 1354.5 445.2 1368.1 Q 445 1377.9 435 1378.3 Q 311.5 1378.4 187.7 1378.1 Q 178.2 1377.9 178 1368 Q 177.5 1354.5 177.7 1341 Q 177.9 1330.9 187.9 1331.1 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="188" y="1334" width="247" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 188 1331.1 Q 311.5 1331.2 435.2 1331.1 Q 445.1 1330.9 445.1 1341.3 Q 445.3 1354.5 445.2 1368.1 Q 445 1377.9 435 1378.3 Q 311.5 1378.4 187.7 1378.1 Q 178.2 1377.9 178 1368 Q 177.5 1354.5 177.7 1341 Q 177.9 1330.9 187.9 1331.1 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 187.8 1330.7 Q 311.5 1330.9 434.7 1331.1 Q 445.1 1330.8 445.3 1341.2 Q 445.5 1354.5 444.9 1368.2 Q 445.1 1377.9 435.1 1378.2 Q 311.5 1378.6 188.2 1377.9 Q 177.8 1377.8 177.9 1367.7 Q 178.6 1354.5 177.7 1340.7 Q 177.9 1331.1 187.7 1331.3 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="311.5" y="1359" text-anchor="middle" font-size="13">简历 HTML (Tool 节点: md_to_html)</text>
+  </g>
+  <g class="node" data-id="L" data-shape="rectangle">
+  <rect x="185" y="1430" width="261" height="47" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 190.8 1425.8 Q 311.5 1426 432 1425.9 Q 441.8 1425.7 441.9 1436 Q 441.9 1449.5 442.1 1463.2 Q 442.2 1473.1 432.1 1472.9 Q 311.5 1473 190.9 1473.3 Q 181.1 1473.1 180.7 1462.8 Q 181.4 1449.5 181.1 1435.8 Q 181.2 1425.8 191 1426.2 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="191" y="1429" width="241" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 190.8 1425.8 Q 311.5 1426 432 1425.9 Q 441.8 1425.7 441.9 1436 Q 441.9 1449.5 442.1 1463.2 Q 442.2 1473.1 432.1 1472.9 Q 311.5 1473 190.9 1473.3 Q 181.1 1473.1 180.7 1462.8 Q 181.4 1449.5 181.1 1435.8 Q 181.2 1425.8 191 1426.2 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 191.3 1426.3 Q 311.5 1425.3 432.2 1425.6 Q 442 1425.8 442.1 1435.9 Q 441.9 1449.5 441.6 1463.2 Q 441.8 1472.8 431.8 1473.1 Q 311.5 1473.8 191.1 1473.3 Q 181.2 1473.2 181.2 1462.8 Q 181.6 1449.5 181.3 1435.7 Q 181 1426 191.2 1426.2 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="311.5" y="1454" text-anchor="middle" font-size="13">清空简历模式 (Assigner: 解除手环)</text>
+  </g>
+  <g class="node" data-id="M" data-shape="rectangle">
+  <rect x="191" y="1525" width="249" height="47" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 197.2 1520.7 Q 311.5 1520.6 426 1520.8 Q 435.8 1521 435.7 1531.1 Q 435.6 1544.5 435.9 1557.9 Q 435.8 1568.1 425.7 1567.9 Q 311.5 1568.1 196.8 1567.8 Q 187.3 1567.9 186.8 1557.8 Q 187 1544.5 187.1 1530.9 Q 186.8 1521.2 197.2 1521 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="197" y="1524" width="229" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 197.2 1520.7 Q 311.5 1520.6 426 1520.8 Q 435.8 1521 435.7 1531.1 Q 435.6 1544.5 435.9 1557.9 Q 435.8 1568.1 425.7 1567.9 Q 311.5 1568.1 196.8 1567.8 Q 187.3 1567.9 186.8 1557.8 Q 187 1544.5 187.1 1530.9 Q 186.8 1521.2 197.2 1521 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 196.9 1520.9 Q 311.5 1520.3 426.1 1521.1 Q 435.8 1520.7 436.1 1531.2 Q 436.4 1544.5 436.1 1558.3 Q 435.9 1567.8 425.8 1567.9 Q 311.5 1568.5 196.7 1568.2 Q 187.1 1568.2 187 1557.8 Q 187 1544.5 187.1 1530.7 Q 187.3 1521.1 197.1 1521.3 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="311.5" y="1549" text-anchor="middle" font-size="13">输出简历 (Answer: 交付下载卡片)</text>
+  </g>
+  <g class="subgraph-tape" data-id="Stage1">
+    <rect x="179" y="41" width="206.8" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="177" y="39" width="206.8" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="280.4" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">阶段一：输入解析与状态加锁</text>
+  </g>
+  <g class="subgraph-tape" data-id="Stage2">
+    <rect x="60" y="532" width="333.9" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="58" y="530" width="333.9" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="224.9" y="546.8" text-anchor="middle" font-size="12.4" fill="#246A5A">阶段二：多专家多视角并行会诊 (Parallel Review)</text>
+  </g>
+  <g class="subgraph-tape" data-id="Stage3">
+    <rect x="150.5" y="852" width="206.8" height="25" rx="7" fill="#F2DC9B" opacity="0.65" />
+    <rect x="148.5" y="850" width="206.8" height="25" rx="7" fill="#FCE9B1" stroke="#9C6A0F" stroke-width="1.4" />
+    <text class="sk-title" x="251.9" y="866.8" text-anchor="middle" font-size="12.4" fill="#9C6A0F">阶段三：圆桌会议与终极收敛</text>
+  </g>
+  <g class="subgraph-tape" data-id="Stage4">
+    <rect x="172" y="1058" width="255.5" height="25" rx="7" fill="#D8C6F0" opacity="0.65" />
+    <rect x="170" y="1056" width="255.5" height="25" rx="7" fill="#E4D6F6" stroke="#5F4294" stroke-width="1.4" />
+    <text class="sk-title" x="297.7" y="1072.8" text-anchor="middle" font-size="12.4" fill="#5F4294">阶段四：A4 双栏视觉生成与安全交付</text>
+  </g>
+  <g class="edge-label">
+    <rect x="272.4" y="262" width="78.3" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="311.5" y="277" text-anchor="middle" font-size="11.4">&quot;首次解析&quot;</text>
+  </g>
+  <g class="edge-label">
+    <rect x="278.3" y="309.5" width="66.4" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="311.5" y="324.5" text-anchor="middle" font-size="11.4">&quot;已提取&quot;</text>
+  </g>
 </svg>

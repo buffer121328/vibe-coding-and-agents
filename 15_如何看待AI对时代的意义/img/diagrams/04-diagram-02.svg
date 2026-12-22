@@ -1,46 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420.11999999999995 315.4" width="420.11999999999995" height="315.4" style="--bg:#282a36;--fg:#f8f8f2;--line:#6272a4;--accent:#bd93f9;--muted:#6272a4;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Extremes" data-label="⚠️ AI 时代的两大认知误区">
-  <rect x="36" y="36" width="348.11999999999995" height="243.4" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="36" y="36" width="348.11999999999995" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="48" y="50" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">⚠️ AI 时代的两大认知误区</text>
-</g>
-<g class="node" data-id="E1" data-label="❌ 极端一：傲慢与排斥
-'AI 写的全是垃圾，我坚决不用！'
-(结果：被善用工具的高效同行降维打击)" data-shape="rectangle">
-  <rect x="55.705" y="80" width="301.29999999999995" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="206.35499999999996" y="115.35" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="206.35499999999996" dy="-12.350000000000001">❌ 极端一：傲慢与排斥</tspan><tspan x="206.35499999999996" dy="16.900000000000002">&#39;AI 写的全是垃圾，我坚决不用！&#39;</tspan><tspan x="206.35499999999996" dy="16.900000000000002">(结果：被善用工具的高效同行降维打击)</tspan></text>
-</g>
-<g class="node" data-id="E2" data-label="❌ 极端二：迷信与盲从
-'AI 无所不能，我什么底层都不用学了！'
-(结果：变成毫无排障与审查能力的空心人)" data-shape="rectangle">
-  <rect x="55.705" y="192.7" width="316.11999999999995" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="213.765" y="228.04999999999998" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="213.765" dy="-12.350000000000001">❌ 极端二：迷信与盲从</tspan><tspan x="213.765" dy="16.900000000000002">&#39;AI 无所不能，我什么底层都不用学了！&#39;</tspan><tspan x="213.765" dy="16.900000000000002">(结果：变成毫无排障与审查能力的空心人)</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 392 362" width="392" height="362" role="img" aria-label="04-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="392" height="362" fill="#FCF9F2" />
+  <rect width="392" height="362" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="376" height="346" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Extremes">
+  <path d="M 56.2 52 Q 193 51.4 330 52.2 Q 343.8 52.3 344.3 66.3 Q 343.5 183 344.2 300.1 Q 344.2 314.3 329.8 313.9 Q 193 314.7 56 314 Q 42 314 42.4 299.9 Q 42.1 183 42 65.7 Q 42 52.2 55.8 52.3 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 56.2 52 Q 193 51.4 330 52.2 Q 343.8 52.3 344.3 66.3 Q 343.5 183 344.2 300.1 Q 344.2 314.3 329.8 313.9 Q 193 314.7 56 314 Q 42 314 42.4 299.9 Q 42.1 183 42 65.7 Q 42 52.2 55.8 52.3 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="node" data-id="E1" data-shape="rectangle">
+  <rect x="68" y="90" width="246" height="85" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 74 86 Q 187 86.6 300 86.1 Q 309.9 85.9 309.8 95.9 Q 310.2 128.5 310 161 Q 310.2 171.2 300.2 171.2 Q 187 171.2 74 170.9 Q 63.8 171.1 64.3 160.7 Q 64.3 128.5 63.7 95.9 Q 63.9 85.9 74.2 86.1 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="89" width="226" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74 86 Q 187 86.6 300 86.1 Q 309.9 85.9 309.8 95.9 Q 310.2 128.5 310 161 Q 310.2 171.2 300.2 171.2 Q 187 171.2 74 170.9 Q 63.8 171.1 64.3 160.7 Q 64.3 128.5 63.7 95.9 Q 63.9 85.9 74.2 86.1 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.3 85.9 Q 187 85.3 300 86.1 Q 310.1 86.2 310.4 96.2 Q 309.9 128.5 310 161.3 Q 309.8 171 300.2 170.7 Q 187 171.1 73.9 171.1 Q 63.9 171.2 63.9 161.2 Q 64.3 128.5 64.3 95.8 Q 63.7 85.7 74.1 86.3 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="187" y="114" text-anchor="middle" font-size="13">❌ 极端一：傲慢与排斥</text>
+    <text class="sk-sub" x="187" y="133" text-anchor="middle" font-size="11.4">'AI 写的全是垃圾，我坚决不用！'</text>
+    <text class="sk-sub" x="187" y="152" text-anchor="middle" font-size="11.4">(结果：被善用工具的高效同行降维打击)</text>
+  </g>
+  <g class="node" data-id="E2" data-shape="rectangle">
+  <rect x="68" y="213" width="258" height="85" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 74.2 208.8 Q 193 209.1 312 209.2 Q 322 208.9 322.3 219 Q 321.8 251.5 322.1 284.2 Q 322.3 293.8 312.2 294.3 Q 193 294.2 74.2 293.7 Q 64.1 293.8 63.7 283.8 Q 63.5 251.5 63.8 219.1 Q 64.1 209.1 73.9 208.7 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="212" width="238" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74.2 208.8 Q 193 209.1 312 209.2 Q 322 208.9 322.3 219 Q 321.8 251.5 322.1 284.2 Q 322.3 293.8 312.2 294.3 Q 193 294.2 74.2 293.7 Q 64.1 293.8 63.7 283.8 Q 63.5 251.5 63.8 219.1 Q 64.1 209.1 73.9 208.7 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.3 209.2 Q 193 209.1 312.3 209.3 Q 321.9 209.1 322.2 219.2 Q 321.8 251.5 321.9 283.9 Q 321.8 293.8 312.3 294.3 Q 193 294.5 74 294.3 Q 63.7 294.1 63.8 284.2 Q 64.4 251.5 64 218.8 Q 63.9 209.3 73.8 209.1 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="193" y="237" text-anchor="middle" font-size="13">❌ 极端二：迷信与盲从</text>
+    <text class="sk-sub" x="193" y="256" text-anchor="middle" font-size="11.4">'AI 无所不能，我什么底层都不用学了！'</text>
+    <text class="sk-sub" x="193" y="275" text-anchor="middle" font-size="11.4">(结果：变成毫无排障与审查能力的空心人)</text>
+  </g>
+  <g class="subgraph-tape" data-id="Extremes">
+    <rect x="60" y="41" width="206.4" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="206.4" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="161.2" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">⚠️ AI 时代的两大认知误区</text>
+  </g>
 </svg>

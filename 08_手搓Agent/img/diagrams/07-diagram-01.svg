@@ -1,58 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 373.89 509" width="373.89" height="509" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<polyline class="edge" data-from="Call" data-to="Pre" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="186.945,76.9 186.945,116.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Pre" data-to="Exec" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="186.945,187.60000000000002 186.945,227.60000000000002" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Exec" data-to="Post" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="186.945,281.40000000000003 186.945,321.40000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Post" data-to="Return" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="186.945,392.1 186.945,432.1" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="Call" data-label="Agent 发起工具调用" data-shape="rectangle">
-  <rect x="103.3555" y="40" width="167.17899999999997" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="186.945" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">Agent 发起工具调用</text>
-</g>
-<g class="node" data-id="Pre" data-label="1. 🪝 PreToolUse Hooks
-- 参数合法性预检
-- 记录起始时间戳 _start_time" data-shape="rectangle">
-  <rect x="78.16150000000002" y="116.9" width="217.56699999999995" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="186.945" y="152.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="186.945" dy="-12.350000000000001">1. 🪝 PreToolUse Hooks</tspan><tspan x="186.945" dy="16.900000000000002">- 参数合法性预检</tspan><tspan x="186.945" dy="16.900000000000002">- 记录起始时间戳 _start_time</tspan></text>
-</g>
-<g class="node" data-id="Exec" data-label="2. ⚡ 纯粹的业务工具函数执行
-(例如: 查询数据库 / 请求外部 API)" data-shape="rectangle">
-  <rect x="62.60050000000001" y="227.60000000000002" width="248.68899999999996" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="186.945" y="254.50000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="186.945" dy="-3.9000000000000012">2. ⚡ 纯粹的业务工具函数执行</tspan><tspan x="186.945" dy="16.900000000000002">(例如: 查询数据库 / 请求外部 API)</tspan></text>
-</g>
-<g class="node" data-id="Post" data-label="3. 🪝 PostToolUse Hooks
-- 自动正则脱敏 (隐藏 sk-xxx / password)
-- 计算耗时并追加遥测标记" data-shape="rectangle">
-  <rect x="43.70500000000001" y="321.40000000000003" width="286.47999999999996" height="70.7" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="186.945" y="356.75000000000006" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="186.945" dy="-12.350000000000001">3. 🪝 PostToolUse Hooks</tspan><tspan x="186.945" dy="16.900000000000002">- 自动正则脱敏 (隐藏 sk-xxx / password)</tspan><tspan x="186.945" dy="16.900000000000002">- 计算耗时并追加遥测标记</tspan></text>
-</g>
-<g class="node" data-id="Return" data-label="4. 📦 清洗后的安全结果回填模型上下文" data-shape="rectangle">
-  <rect x="40" y="432.1" width="293.89" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="186.945" y="450.55" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">4. 📦 清洗后的安全结果回填模型上下文</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 377 618" width="377" height="618" role="img" aria-label="07-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="377" height="618" fill="#FCF9F2" />
+  <rect width="377" height="618" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="361" height="602" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <path d="M 185.5 95 Q 185.9 116.2 185.5 137" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 180.6 128.5 L 185.5 137 L 190.4 128.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 185.5 228 Q 185.2 249.1 185.5 270" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 180.6 261.5 L 185.5 270 L 190.4 261.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 185.5 342 Q 185.5 362.6 185.5 384" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 180.6 375.5 L 185.5 384 L 190.4 375.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 185.5 475 Q 185.2 495.8 185.5 517" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 180.6 508.5 L 185.5 517 L 190.4 508.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="Call" data-shape="rectangle">
+  <rect x="106.5" y="50" width="166" height="47" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 112.3 45.9 Q 185.5 46.4 258.3 46.1 Q 268.7 46.2 268.5 55.9 Q 268.1 69.5 268.6 83 Q 268.5 93 258.3 92.9 Q 185.5 93.1 112.3 92.9 Q 102.2 93.1 102.6 83.2 Q 102.6 69.5 102.8 56.1 Q 102.5 46.1 112.7 45.8 Z" fill="#eef4fa" stroke="none" />
+  <rect x="112.5" y="49" width="146" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 112.3 45.9 Q 185.5 46.4 258.3 46.1 Q 268.7 46.2 268.5 55.9 Q 268.1 69.5 268.6 83 Q 268.5 93 258.3 92.9 Q 185.5 93.1 112.3 92.9 Q 102.2 93.1 102.6 83.2 Q 102.6 69.5 102.8 56.1 Q 102.5 46.1 112.7 45.8 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 112.4 46.3 Q 185.5 45.4 258.2 45.8 Q 268.3 46.2 268.2 56.1 Q 268.6 69.5 268.8 82.9 Q 268.8 93.2 258.5 93.2 Q 185.5 92.8 112.8 93 Q 102.7 93 102.9 83.1 Q 102.7 69.5 102.6 56.2 Q 102.7 45.9 112.2 45.8 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="185.5" y="74" text-anchor="middle" font-size="13">Agent 发起工具调用</text>
+  </g>
+  <g class="node" data-id="Pre" data-shape="rectangle">
+  <rect x="89" y="145" width="201" height="85" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 95 141.1 Q 185.5 140.8 276.3 141 Q 286 140.9 286.3 151 Q 286.6 183.5 286 216 Q 286.2 226.2 275.9 225.7 Q 185.5 225.7 94.9 225.9 Q 85.2 226.1 84.8 216.3 Q 85.1 183.5 84.8 151.1 Q 85 141.1 94.8 141.2 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="95" y="144" width="181" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 95 141.1 Q 185.5 140.8 276.3 141 Q 286 140.9 286.3 151 Q 286.6 183.5 286 216 Q 286.2 226.2 275.9 225.7 Q 185.5 225.7 94.9 225.9 Q 85.2 226.1 84.8 216.3 Q 85.1 183.5 84.8 151.1 Q 85 141.1 94.8 141.2 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 95.1 141.2 Q 185.5 141.2 276.2 141.1 Q 286 140.9 286 151 Q 286.7 183.5 286 215.8 Q 286.1 225.9 275.7 225.7 Q 185.5 226 94.9 225.8 Q 85.2 225.9 84.7 215.7 Q 85.4 183.5 84.8 151.1 Q 84.8 140.9 94.8 140.8 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="185.5" y="169" text-anchor="middle" font-size="13">1. 🪝 PreToolUse Hooks</text>
+    <text class="sk-sub" x="185.5" y="188" text-anchor="middle" font-size="11.4">- 参数合法性预检</text>
+    <text class="sk-sub" x="185.5" y="207" text-anchor="middle" font-size="11.4">- 记录起始时间戳 _start_time</text>
+  </g>
+  <g class="node" data-id="Exec" data-shape="rectangle">
+  <rect x="75" y="278" width="229" height="66" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 80.8 273.7 Q 185.5 273.9 290.2 274.1 Q 299.9 274.2 299.8 284 Q 299.6 307 300 330.1 Q 299.8 339.9 290.2 340.2 Q 185.5 340.4 81 340.3 Q 71.2 339.9 70.9 329.9 Q 70.7 307 70.7 284 Q 71.1 274.2 81.1 274.3 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="81" y="277" width="209" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 80.8 273.7 Q 185.5 273.9 290.2 274.1 Q 299.9 274.2 299.8 284 Q 299.6 307 300 330.1 Q 299.8 339.9 290.2 340.2 Q 185.5 340.4 81 340.3 Q 71.2 339.9 70.9 329.9 Q 70.7 307 70.7 284 Q 71.1 274.2 81.1 274.3 Z" fill="none" stroke="#9C6A0F" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 80.9 273.9 Q 185.5 273.7 290.2 274.4 Q 299.9 274.1 300.1 283.9 Q 300.3 307 300.2 330.2 Q 300.2 339.7 290.1 339.8 Q 185.5 340.1 81 339.8 Q 71.2 340.3 71.4 330.3 Q 71.5 307 71.2 283.7 Q 70.9 273.7 81 273.9 Z" fill="none" stroke="#9C6A0F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="185.5" y="302" text-anchor="middle" font-size="13">2. ⚡ 纯粹的业务工具函数执行</text>
+    <text class="sk-sub" x="185.5" y="321" text-anchor="middle" font-size="11.4">(例如: 查询数据库 / 请求外部 API)</text>
+  </g>
+  <g class="node" data-id="Post" data-shape="rectangle">
+  <rect x="60" y="392" width="259" height="85" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 66.2 388.1 Q 185.5 387.8 304.9 388 Q 315.1 388.3 315.2 398.1 Q 314.5 430.5 315.1 463.1 Q 315.2 472.8 304.9 472.8 Q 185.5 473.6 65.9 473 Q 56.2 472.8 56.1 462.9 Q 56.2 430.5 56.2 397.8 Q 55.8 387.8 66 388.3 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="66" y="391" width="239" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 66.2 388.1 Q 185.5 387.8 304.9 388 Q 315.1 388.3 315.2 398.1 Q 314.5 430.5 315.1 463.1 Q 315.2 472.8 304.9 472.8 Q 185.5 473.6 65.9 473 Q 56.2 472.8 56.1 462.9 Q 56.2 430.5 56.2 397.8 Q 55.8 387.8 66 388.3 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 66 388 Q 185.5 388.8 305.3 387.7 Q 315 388.2 315.2 398 Q 315.3 430.5 314.9 463.1 Q 315.1 473.1 305 473.2 Q 185.5 472.9 65.9 472.9 Q 56.3 472.8 56.2 463.2 Q 56.5 430.5 55.7 397.8 Q 56.1 387.9 65.7 388.1 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="185.5" y="416" text-anchor="middle" font-size="13">3. 🪝 PostToolUse Hooks</text>
+    <text class="sk-sub" x="185.5" y="435" text-anchor="middle" font-size="11.4">- 自动正则脱敏 (隐藏 sk-xxx / password)</text>
+    <text class="sk-sub" x="185.5" y="454" text-anchor="middle" font-size="11.4">- 计算耗时并追加遥测标记</text>
+  </g>
+  <g class="node" data-id="Return" data-shape="rectangle">
+  <rect x="46" y="525" width="287" height="47" rx="10" ry="10" fill="#F2C5BB" />
+  <path d="M 52.3 521 Q 185.5 520.9 319 520.9 Q 328.9 520.9 328.8 530.9 Q 328.7 544.5 329.1 558.1 Q 328.9 568 319.1 568.3 Q 185.5 567.7 52.2 567.8 Q 42.3 567.8 41.8 558 Q 42.4 544.5 41.7 531 Q 42.1 521.1 51.9 521 Z" fill="#FDE6E1" stroke="none" />
+  <rect x="52" y="524" width="267" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 52.3 521 Q 185.5 520.9 319 520.9 Q 328.9 520.9 328.8 530.9 Q 328.7 544.5 329.1 558.1 Q 328.9 568 319.1 568.3 Q 185.5 567.7 52.2 567.8 Q 42.3 567.8 41.8 558 Q 42.4 544.5 41.7 531 Q 42.1 521.1 51.9 521 Z" fill="none" stroke="#A84232" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 51.9 521.1 Q 185.5 521.5 318.9 521 Q 329.2 521.1 328.6 531.1 Q 328.3 544.5 328.6 558.3 Q 328.9 567.9 319.1 567.9 Q 185.5 568.7 52.1 568.1 Q 41.9 567.9 42.2 558.1 Q 42.5 544.5 42.3 531.3 Q 42.3 521.2 52 520.8 Z" fill="none" stroke="#A84232" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="185.5" y="549" text-anchor="middle" font-size="13">4. 📦 清洗后的安全结果回填模型上下文</text>
+  </g>
 </svg>

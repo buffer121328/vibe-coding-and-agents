@@ -1,63 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 679.47 612.5" width="679.47" height="612.5" style="--bg:#eff1f5;--fg:#4c4f69;--line:#9ca0b0;--accent:#8839ef;--muted:#9ca0b0;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="ErrorDiag" data-label="错题多维知识图谱诊断">
-  <rect x="36" y="36" width="607.47" height="282.70000000000005" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="36" y="36" width="607.47" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="48" y="50" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">错题多维知识图谱诊断</text>
-</g>
-<g class="subgraph" data-id="AdaptiveTutor" data-label="自适应陪练智能体">
-  <rect x="132.7005000000001" y="386.70000000000005" width="414.06899999999985" height="189.8" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="132.7005000000001" y="386.70000000000005" width="414.06899999999985" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="144.7005000000001" y="400.70000000000005" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">自适应陪练智能体</text>
-</g>
-<polyline class="edge" data-from="D2" data-to="T1" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="339.735,302.70000000000005 339.735,430.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Q" data-to="D1" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="339.735,116.9 339.735,172.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="D1" data-to="D2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="339.735,209.8 339.735,265.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="T1" data-to="T2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="339.735,467.6 339.735,523.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="Q" data-label="学生做错了一道高一立体几何大题" data-shape="rectangle">
-  <rect x="207.61" y="80" width="264.25" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="339.735" y="98.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">学生做错了一道高一立体几何大题</text>
-</g>
-<g class="node" data-id="D1" data-label="AI 深入分析解题草稿步骤" data-shape="rectangle">
-  <rect x="237.62050000000005" y="172.9" width="204.22899999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="339.735" y="191.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">AI 深入分析解题草稿步骤</text>
-</g>
-<g class="node" data-id="D2" data-label="精准定位病灶：并非立体几何定理未掌握，而是初中三角函数诱导公式运用错误！" data-shape="rectangle">
-  <rect x="52" y="265.8" width="575.47" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="339.735" y="284.25" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">精准定位病灶：并非立体几何定理未掌握，而是初中三角函数诱导公式运用错误！</text>
-</g>
-<g class="node" data-id="T1" data-label="苏格拉底式启发提问：'回忆一下 sin(π - α) 等于多少？'" data-shape="rectangle">
-  <rect x="148.7005000000001" y="430.70000000000005" width="382.06899999999985" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="339.735" y="449.15000000000003" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">苏格拉底式启发提问：&#39;回忆一下 sin(π - α) 等于多少？&#39;</text>
-</g>
-<g class="node" data-id="T2" data-label="智能动态生成 3 道同类型基础变式题靶向巩固" data-shape="rectangle">
-  <rect x="172.042" y="523.6" width="335.386" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="339.735" y="542.0500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">智能动态生成 3 道同类型基础变式题靶向巩固</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 681 673" width="681" height="673" role="img" aria-label="02-diagram-04.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="681" height="673" fill="#FCF9F2" />
+  <rect width="681" height="673" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="665" height="657" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="ErrorDiag">
+  <path d="M 56 52.1 Q 337.5 51.8 619.2 52.2 Q 632.8 51.8 633.2 66.1 Q 632.7 197.5 632.9 328.9 Q 633 342.8 619.3 342.9 Q 337.5 343.3 56.2 343.2 Q 42.3 343.2 42.3 328.8 Q 41.9 197.5 42 66 Q 42.1 51.8 56.1 51.8 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 56 52.1 Q 337.5 51.8 619.2 52.2 Q 632.8 51.8 633.2 66.1 Q 632.7 197.5 632.9 328.9 Q 633 342.8 619.3 342.9 Q 337.5 343.3 56.2 343.2 Q 42.3 343.2 42.3 328.8 Q 41.9 197.5 42 66 Q 42.1 51.8 56.1 51.8 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="AdaptiveTutor">
+  <path d="M 136.8 428.8 Q 337.5 428.4 538.1 429.3 Q 552.1 429.1 552 443.1 Q 552.5 527 552.2 611.3 Q 551.7 624.9 538.3 624.9 Q 337.5 624.3 137 625.1 Q 123.1 625.2 122.8 611.3 Q 123.2 527 123.2 442.8 Q 123.2 429.2 137 428.8 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 136.8 428.8 Q 337.5 428.4 538.1 429.3 Q 552.1 429.1 552 443.1 Q 552.5 527 552.2 611.3 Q 551.7 624.9 538.3 624.9 Q 337.5 624.3 137 625.1 Q 123.1 625.2 122.8 611.3 Q 123.2 527 123.2 442.8 Q 123.2 429.2 137 428.8 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 337.5 135 Q 337.5 156.1 337.5 177" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 332.6 168.5 L 337.5 177 L 342.4 168.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 337.5 230 Q 337.8 250.6 337.5 272" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 332.6 263.5 L 337.5 272 L 342.4 263.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 337.5 325 Q 337.1 392.3 337.5 459" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 332.6 450.5 L 337.5 459 L 342.4 450.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 337.5 512 Q 337.1 532.9 337.5 554" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 332.6 545.5 L 337.5 554 L 342.4 545.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="Q" data-shape="rectangle">
+  <rect x="217" y="90" width="249" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 223.3 86 Q 337.5 85.9 451.9 86.2 Q 461.8 85.8 461.9 95.9 Q 462 109.5 462.1 123.1 Q 462.3 132.9 452.2 132.8 Q 337.5 133.4 223 133 Q 212.9 133.2 212.7 123 Q 212.6 109.5 212.9 95.8 Q 212.9 86 223 85.7 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="223" y="89" width="229" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 223.3 86 Q 337.5 85.9 451.9 86.2 Q 461.8 85.8 461.9 95.9 Q 462 109.5 462.1 123.1 Q 462.3 132.9 452.2 132.8 Q 337.5 133.4 223 133 Q 212.9 133.2 212.7 123 Q 212.6 109.5 212.9 95.8 Q 212.9 86 223 85.7 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 223.2 85.8 Q 337.5 85.7 451.7 86.1 Q 462.2 86.2 462.2 95.8 Q 461.7 109.5 462 123.3 Q 462.1 132.9 451.8 132.9 Q 337.5 132.7 222.9 133 Q 213.2 133 213.2 122.9 Q 213.1 109.5 213.4 96.2 Q 213 86.2 222.7 85.9 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="337.5" y="114" text-anchor="middle" font-size="13">学生做错了一道高一立体几何大题</text>
+  </g>
+  <g class="node" data-id="D1" data-shape="rectangle">
+  <rect x="241" y="185" width="201" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 247.1 180.9 Q 337.5 180.5 428.1 181.1 Q 438.1 180.9 438 191.3 Q 437.8 204.5 437.9 218.1 Q 437.9 228.3 428.1 227.7 Q 337.5 228.4 246.9 227.7 Q 237.2 227.9 237.3 217.9 Q 236.4 204.5 237.2 191 Q 236.8 181.1 246.9 180.9 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="247" y="184" width="181" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 247.1 180.9 Q 337.5 180.5 428.1 181.1 Q 438.1 180.9 438 191.3 Q 437.8 204.5 437.9 218.1 Q 437.9 228.3 428.1 227.7 Q 337.5 228.4 246.9 227.7 Q 237.2 227.9 237.3 217.9 Q 236.4 204.5 237.2 191 Q 236.8 181.1 246.9 180.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 247.3 180.8 Q 337.5 181.7 428.1 181 Q 437.8 181.2 437.8 191.2 Q 438 204.5 438.2 218 Q 438.2 227.7 428.2 228 Q 337.5 228.3 247.1 228.2 Q 236.9 227.9 236.8 218 Q 236.9 204.5 237.3 191.1 Q 237.2 180.9 246.9 180.8 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="337.5" y="209" text-anchor="middle" font-size="13">AI 深入分析解题草稿步骤</text>
+  </g>
+  <g class="node" data-id="D2" data-shape="rectangle">
+  <rect x="68" y="280" width="547" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 73.9 276.1 Q 337.5 276.6 600.8 276.2 Q 611 276.2 611.1 286 Q 611.3 299.5 611.3 312.8 Q 611.1 323.2 600.8 322.7 Q 337.5 322.7 73.8 322.9 Q 63.8 322.9 63.9 312.8 Q 64.1 299.5 63.9 285.8 Q 64 276.1 73.8 276.1 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="279" width="527" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.9 276.1 Q 337.5 276.6 600.8 276.2 Q 611 276.2 611.1 286 Q 611.3 299.5 611.3 312.8 Q 611.1 323.2 600.8 322.7 Q 337.5 322.7 73.8 322.9 Q 63.8 322.9 63.9 312.8 Q 64.1 299.5 63.9 285.8 Q 64 276.1 73.8 276.1 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 73.7 276.2 Q 337.5 276.5 601.2 276.1 Q 611 275.7 610.6 285.9 Q 610.3 299.5 610.9 313.1 Q 610.9 323.1 600.8 323.3 Q 337.5 323.3 73.7 322.7 Q 63.9 322.9 63.6 313.2 Q 64.5 299.5 63.9 286.2 Q 63.8 276.2 74.3 275.6 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="337.5" y="304" text-anchor="middle" font-size="13">精准定位病灶：并非立体几何定理未掌握，而是初中三角函数诱导公式运用错误！</text>
+  </g>
+  <g class="node" data-id="T1" data-shape="rectangle">
+  <rect x="149" y="467" width="385" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 155.2 462.7 Q 337.5 463.6 520.2 463.3 Q 529.7 462.8 530.1 472.8 Q 530.5 486.5 529.9 499.9 Q 530 510.1 519.9 509.9 Q 337.5 510.1 155 510 Q 145 510.1 144.7 499.8 Q 144.6 486.5 145.3 473 Q 145.2 463 155.1 463.3 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="155" y="466" width="365" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 155.2 462.7 Q 337.5 463.6 520.2 463.3 Q 529.7 462.8 530.1 472.8 Q 530.5 486.5 529.9 499.9 Q 530 510.1 519.9 509.9 Q 337.5 510.1 155 510 Q 145 510.1 144.7 499.8 Q 144.6 486.5 145.3 473 Q 145.2 463 155.1 463.3 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 155.3 463.3 Q 337.5 463.3 519.9 462.9 Q 530.2 463.1 529.7 473.3 Q 530 486.5 530.3 500.2 Q 529.9 510 520.2 510.4 Q 337.5 510.4 154.9 510 Q 144.7 510.2 145.1 500.3 Q 144.8 486.5 145.4 473 Q 145.1 462.7 154.8 463.2 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="337.5" y="491" text-anchor="middle" font-size="13">苏格拉底式启发提问：'回忆一下 sin(π - α) 等于多少？'</text>
+  </g>
+  <g class="node" data-id="T2" data-shape="rectangle">
+  <rect x="180" y="562" width="323" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 186 558.1 Q 337.5 558.2 489 558.1 Q 498.8 558.3 499 568.1 Q 498.9 581.5 499.1 595 Q 499 605.1 489.2 604.9 Q 337.5 604.9 186.1 605 Q 175.9 605.1 175.8 595 Q 175.9 581.5 176.1 568 Q 176.2 557.8 186 557.7 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="186" y="561" width="303" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 186 558.1 Q 337.5 558.2 489 558.1 Q 498.8 558.3 499 568.1 Q 498.9 581.5 499.1 595 Q 499 605.1 489.2 604.9 Q 337.5 604.9 186.1 605 Q 175.9 605.1 175.8 595 Q 175.9 581.5 176.1 568 Q 176.2 557.8 186 557.7 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 186.1 557.8 Q 337.5 558.2 488.9 557.9 Q 498.9 558.2 498.7 568.1 Q 499.1 581.5 499.1 594.9 Q 499.2 604.9 488.9 604.7 Q 337.5 604.6 186.2 604.7 Q 176 604.9 175.8 595 Q 175.9 581.5 176.3 568 Q 176 558.1 186.2 558.3 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="337.5" y="586" text-anchor="middle" font-size="13">智能动态生成 3 道同类型基础变式题靶向巩固</text>
+  </g>
+  <g class="subgraph-tape" data-id="ErrorDiag">
+    <rect x="60" y="41" width="165.6" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="165.6" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="140.8" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">错题多维知识图谱诊断</text>
+  </g>
+  <g class="subgraph-tape" data-id="AdaptiveTutor">
+    <rect x="141" y="418" width="138.1" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="139" y="416" width="138.1" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="208" y="432.8" text-anchor="middle" font-size="12.4" fill="#246A5A">自适应陪练智能体</text>
+  </g>
 </svg>

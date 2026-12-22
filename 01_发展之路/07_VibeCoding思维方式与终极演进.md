@@ -15,7 +15,7 @@
 <!-- 图表源文件：img/diagrams/07-diagram-01.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/07-diagram-01.svg">
-    <img src="img/diagrams/07-diagram-01.svg" alt="本节概念与流程示意图 1" width="960">
+    <img src="img/diagrams/07-diagram-01.svg" alt="本节概念与流程示意图 1" width="797" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -39,7 +39,7 @@ Vibe Coding 可以发生在其中多种工具里。用聊天制作一个原型�
 <!-- 图表源文件：img/diagrams/07-diagram-02.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/07-diagram-02.svg">
-    <img src="img/diagrams/07-diagram-02.svg" alt="本节概念与流程示意图 2" width="760">
+    <img src="img/diagrams/07-diagram-02.svg" alt="本节概念与流程示意图 2" width="330" style="max-width:100%;height:auto;">
   </a>
 </p>
 

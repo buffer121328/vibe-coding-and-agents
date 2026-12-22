@@ -1,87 +1,114 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1477.5169999999998 447.40000000000003" width="1477.5169999999998" height="447.40000000000003" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="HQ" data-label="Trae 现代化作战总指挥部 (Trae IDE)">
-  <rect x="830.1642499999998" y="199.8" width="458.1595" height="207.60000000000002" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="830.1642499999998" y="199.8" width="458.1595" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="842.1642499999998" y="213.8" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Trae 现代化作战总指挥部 (Trae IDE)</text>
-</g>
-<g class="subgraph" data-id="ContextNetwork" data-label="智能体高敏锐度上下文网络">
-  <rect x="40" y="40" width="1106.1659999999997" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="40" width="1106.1659999999997" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">智能体高敏锐度上下文网络</text>
-</g>
-<g class="subgraph" data-id="Fuel" data-label="项目动力中枢">
-  <rect x="1170.1659999999997" y="40" width="267.351" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="1170.1659999999997" y="40" width="267.351" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="1182.1659999999997" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">项目动力中枢</text>
-</g>
-<polyline class="edge" data-from="Fuel" data-to="HQ" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1303.8415,153.8 1303.8415,181.8 953.4622499999998,181.8 953.4622499999998,199.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="ContextNetwork" data-to="AgentCore" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="593.0829999999999,153.8 593.0829999999999,181.8 943.4622499999998,181.8 943.4622499999998,243.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Tree" data-to="DiffView" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="1162.0582499999998,297.6 1162.0582499999998,337.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="Tree" data-label="项目资源管理器
-(经典文件树 &amp; 语法高亮)" data-shape="rectangle">
-  <rect x="1064.7602499999998" y="243.8" width="194.59599999999998" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="1162.0582499999998" y="270.7" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="1162.0582499999998" dy="-3.9000000000000012">项目资源管理器</tspan><tspan x="1162.0582499999998" dy="16.900000000000002">(经典文件树 &amp; 语法高亮)</tspan></text>
-</g>
-<g class="node" data-id="AgentCore" data-label="Trae Agent 智能体中枢
-(理解上下文 &amp; 意图协同)" data-shape="rectangle">
-  <rect x="846.1642499999998" y="243.8" width="194.59599999999998" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="943.4622499999998" y="270.7" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="943.4622499999998" dy="-3.9000000000000012">Trae Agent 智能体中枢</tspan><tspan x="943.4622499999998" dy="16.900000000000002">(理解上下文 &amp; 意图协同)</tspan></text>
-</g>
-<g class="node" data-id="DiffView" data-label="高精密 Diff 审查视窗
-(单文件精准撤销 / 代码比对)" data-shape="rectangle">
-  <rect x="1051.7927499999998" y="337.6" width="220.53099999999998" height="53.800000000000004" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="1162.0582499999998" y="364.5" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="1162.0582499999998" dy="-3.9000000000000012">高精密 Diff 审查视窗</tspan><tspan x="1162.0582499999998" dy="16.900000000000002">(单文件精准撤销 / 代码比对)</tspan></text>
-</g>
-<g class="node" data-id="CG" data-label="CodeGraph MCP 语义图谱
-(全息战术地形图 / 符号依赖索引)" data-shape="rectangle">
-  <rect x="307.19999999999993" y="84" width="250.17099999999996" height="53.800000000000004" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="432.2854999999999" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="432.2854999999999" dy="-3.9000000000000012">CodeGraph MCP 语义图谱</tspan><tspan x="432.2854999999999" dy="16.900000000000002">(全息战术地形图 / 符号依赖索引)</tspan></text>
-</g>
-<g class="node" data-id="OS" data-label="OpenSpec 规格演进蓝图
-(阶段作战任务书 / openspec init 适配)" data-shape="rectangle">
-  <rect x="581.3709999999999" y="84" width="270.919" height="53.800000000000004" rx="0" ry="0" fill="#FCE9E6" stroke="#B65C4A" stroke-width="0.75" />
-  <text x="716.8304999999998" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="716.8304999999998" dy="-3.9000000000000012">OpenSpec 规格演进蓝图</tspan><tspan x="716.8304999999998" dy="16.900000000000002">(阶段作战任务书 / openspec init 适配)</tspan></text>
-</g>
-<g class="node" data-id="Ref" data-label="reference/ 历史已验收归档
-(区分历史资产与新迭代规格)" data-shape="rectangle">
-  <rect x="56" y="84" width="227.19999999999996" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="169.59999999999997" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="169.59999999999997" dy="-3.9000000000000012">reference/ 历史已验收归档</tspan><tspan x="169.59999999999997" dy="16.900000000000002">(区分历史资产与新迭代规格)</tspan></text>
-</g>
-<g class="node" data-id="Rules" data-label="AGENTS.md &amp; .trae/rules/
-(最高纪律红线 &amp; 按需模块化规则)" data-shape="rectangle">
-  <rect x="876.2899999999997" y="84" width="253.87599999999998" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="1003.2279999999997" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="1003.2279999999997" dy="-3.9000000000000012">AGENTS.md &amp; .trae/rules/</tspan><tspan x="1003.2279999999997" dy="16.900000000000002">(最高纪律红线 &amp; 按需模块化规则)</tspan></text>
-</g>
-<g class="node" data-id="UV" data-label="uv 极速包管理器
-(秒级依赖解析 / 纯净虚拟环境)" data-shape="rectangle">
-  <rect x="1186.1659999999997" y="84" width="235.35099999999997" height="53.800000000000004" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="1303.8414999999998" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="1303.8414999999998" dy="-3.9000000000000012">uv 极速包管理器</tspan><tspan x="1303.8414999999998" dy="16.900000000000002">(秒级依赖解析 / 纯净虚拟环境)</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1131 508" width="1131" height="508" role="img" aria-label="02-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="1131" height="508" fill="#FCF9F2" />
+  <rect width="1131" height="508" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="1115" height="492" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="HQ">
+  <path d="M 49.7 38 Q 565.5 38.7 1081.3 37.9 Q 1095 37.7 1095.3 52 Q 1095.7 98 1095 144.2 Q 1094.7 157.9 1081.1 158.2 Q 565.5 158.3 49.7 158.1 Q 36.2 157.8 35.9 143.9 Q 35.5 98 35.7 52 Q 36.2 38.3 49.9 37.9 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 49.7 38 Q 565.5 38.7 1081.3 37.9 Q 1095 37.7 1095.3 52 Q 1095.7 98 1095 144.2 Q 1094.7 157.9 1081.1 158.2 Q 565.5 158.3 49.7 158.1 Q 36.2 157.8 35.9 143.9 Q 35.5 98 35.7 52 Q 36.2 38.3 49.9 37.9 Z" fill="none" stroke="#5d7b99" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="27" width="268.9" height="26" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="54" y="25" width="268.9" height="26" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="188.5" y="42.2" text-anchor="middle" font-size="12.6" fill="#2B5B84">Trae 现代化作战总指挥部 (Trae IDE)</text>
+  </g>
+  <g class="subgraph" data-id="ContextNetwork">
+  <path d="M 50 195.8 Q 565.5 195.5 1081.3 196.4 Q 1095 196.1 1094.8 210 Q 1094.6 256 1095.1 301.9 Q 1094.8 315.9 1080.9 316.3 Q 565.5 316.2 50.2 315.7 Q 36.2 316.1 35.8 301.7 Q 36.2 256 36 209.9 Q 35.8 196.1 49.8 195.8 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 50 195.8 Q 565.5 195.5 1081.3 196.4 Q 1095 196.1 1094.8 210 Q 1094.6 256 1095.1 301.9 Q 1094.8 315.9 1080.9 316.3 Q 565.5 316.2 50.2 315.7 Q 36.2 316.1 35.8 301.7 Q 36.2 256 36 209.9 Q 35.8 196.1 49.8 195.8 Z" fill="none" stroke="#598482" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="185" width="197.7" height="26" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="54" y="183" width="197.7" height="26" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="152.9" y="200.2" text-anchor="middle" font-size="12.6" fill="#246A5A">智能体高敏锐度上下文网络</text>
+  </g>
+  <g class="subgraph" data-id="Fuel">
+  <path d="M 50.1 354.3 Q 565.5 354.3 1081.1 353.8 Q 1095.1 354 1094.7 367.7 Q 1095.7 414 1095 460 Q 1095.2 473.7 1081.3 474 Q 565.5 473.5 50 474.4 Q 36 474 36.2 460.1 Q 36.2 414 35.9 368.3 Q 36.1 354.2 50.2 353.8 Z" fill="#fdf6e3" stroke="none" />
+  <path d="M 50.1 354.3 Q 565.5 354.3 1081.1 353.8 Q 1095.1 354 1094.7 367.7 Q 1095.7 414 1095 460 Q 1095.2 473.7 1081.3 474 Q 565.5 473.5 50 474.4 Q 36 474 36.2 460.1 Q 36.2 414 35.9 368.3 Q 36.1 354.2 50.2 353.8 Z" fill="none" stroke="#9b8458" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="343" width="113.9" height="26" rx="7" fill="#F2DC9B" opacity="0.65" />
+    <rect x="54" y="341" width="113.9" height="26" rx="7" fill="#FCE9B1" stroke="#9C6A0F" stroke-width="1.4" />
+    <text class="sk-title" x="110.9" y="358.2" text-anchor="middle" font-size="12.6" fill="#9C6A0F">项目动力中枢</text>
+  </g>
+  <path d="M 565.4 475.9 Q 566.1 447.8 565.3 419.6 Q 566 391.4 565.3 363.3 Q 565.9 335.1 565.3 306.9 Q 565.5 278.7 565.3 250.5 Q 565.5 222.3 565.7 194.1 Q 565.7 165.9 565.6 137.8 Q 565.1 109.6 565.5 81.4 Q 565.3 53.2 565.5 25" fill="none" stroke="#9C6A0F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 571 34.5 L 565.5 25 L 560 34.5" fill="none" stroke="#9C6A0F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 423.5 106.1 Q 445.8 106.5 468 106.2 Q 490.3 106.3 512.5 106.1 Q 534.8 105.4 557 106.1 Q 579.3 105.8 601.5 106.3 Q 623.8 106.2 646 106.3 Q 668.3 105.8 690.5 106.1" fill="none" stroke="#2B5B84" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 682.5 110.6 L 690.5 106 L 682.5 101.4" fill="none" stroke="#2B5B84" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="Tree">
+  <rect x="254.5" y="76" width="170" height="68" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 260.6 72.3 Q 335.5 72.4 410.6 71.9 Q 420.5 71.9 420.8 82 Q 420.3 106 420.5 130.1 Q 420.7 140.2 410.5 139.7 Q 335.5 140.6 260.3 140 Q 250.5 139.9 250.4 130.1 Q 250.8 106 250.5 81.9 Q 250.5 71.8 260.6 72 Z" fill="#eef4fa" stroke="none" />
+  <rect x="260.5" y="75" width="150" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 260.6 72.3 Q 335.5 72.4 410.6 71.9 Q 420.5 71.9 420.8 82 Q 420.3 106 420.5 130.1 Q 420.7 140.2 410.5 139.7 Q 335.5 140.6 260.3 140 Q 250.5 139.9 250.4 130.1 Q 250.8 106 250.5 81.9 Q 250.5 71.8 260.6 72 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 260.3 72.1 Q 335.5 72.6 410.8 71.9 Q 420.5 72 420.6 82.3 Q 420.2 106 420.4 130.3 Q 420.6 139.9 410.6 140.1 Q 335.5 139.9 260.4 140 Q 250.5 140 250.6 130.3 Q 250.4 106 250.2 82 Q 250.4 72 260.6 72.1 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="335.5" y="101" text-anchor="middle" font-size="13">项目资源管理器</text>
+    <text class="sk-sub" x="335.5" y="120" text-anchor="middle" font-size="11.4">(经典文件树 &amp; 语法高亮)</text>
+  </g>
+  <g class="node" data-id="AgentCore">
+  <rect x="468.5" y="76" width="186" height="68" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 474.5 72 Q 557.5 72.1 640.6 71.9 Q 650.4 72.2 650.5 81.9 Q 650.9 106 650.8 129.9 Q 650.7 140.2 640.5 140.3 Q 557.5 139.4 474.6 140.1 Q 464.3 140.2 464.5 130.1 Q 464.1 106 464.6 82 Q 464.7 72.3 474.8 72.1 Z" fill="#edf7f3" stroke="none" />
+  <rect x="474.5" y="75" width="166" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 474.5 72 Q 557.5 72.1 640.6 71.9 Q 650.4 72.2 650.5 81.9 Q 650.9 106 650.8 129.9 Q 650.7 140.2 640.5 140.3 Q 557.5 139.4 474.6 140.1 Q 464.3 140.2 464.5 130.1 Q 464.1 106 464.6 82 Q 464.7 72.3 474.8 72.1 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 474.3 71.8 Q 557.5 71.7 640.8 72.3 Q 650.5 71.9 650.3 81.9 Q 650.6 106 650.7 130.1 Q 650.5 139.9 640.3 139.8 Q 557.5 140.4 474.4 140.3 Q 464.2 139.9 464.3 129.9 Q 464.8 106 464.6 81.8 Q 464.2 71.7 474.6 72.3 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="557.5" y="101" text-anchor="middle" font-size="13">Trae Agent 智能体中枢</text>
+    <text class="sk-sub" x="557.5" y="120" text-anchor="middle" font-size="11.4">(理解上下文 &amp; 意图协同)</text>
+  </g>
+  <g class="node" data-id="DiffView">
+  <rect x="698.5" y="76" width="186" height="68" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 704.3 71.9 Q 787.5 72.5 870.6 72.1 Q 880.6 72.2 880.2 82.1 Q 880.8 106 880.5 130.2 Q 880.7 140.2 870.7 140.1 Q 787.5 140.2 704.7 140 Q 694.4 139.7 694.4 129.8 Q 694.7 106 694.6 82.2 Q 694.6 72.2 704.3 72.1 Z" fill="#fff6e3" stroke="none" />
+  <rect x="704.5" y="75" width="166" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 704.3 71.9 Q 787.5 72.5 870.6 72.1 Q 880.6 72.2 880.2 82.1 Q 880.8 106 880.5 130.2 Q 880.7 140.2 870.7 140.1 Q 787.5 140.2 704.7 140 Q 694.4 139.7 694.4 129.8 Q 694.7 106 694.6 82.2 Q 694.6 72.2 704.3 72.1 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 704.7 72 Q 787.5 71.6 870.8 71.7 Q 880.7 72.1 880.5 82.2 Q 880.3 106 880.1 129.9 Q 880.7 139.9 870.5 140.2 Q 787.5 140.2 704.3 139.7 Q 694.3 140.1 694.8 130.1 Q 694.2 106 694.4 81.8 Q 694.4 72 704.4 71.7 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="787.5" y="101" text-anchor="middle" font-size="13">高精密 Diff 审查视窗</text>
+    <text class="sk-sub" x="787.5" y="120" text-anchor="middle" font-size="11.4">(单文件精准撤销 / 代码比对)</text>
+  </g>
+  <g class="node" data-id="CG">
+  <rect x="64" y="234" width="210" height="68" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 70.1 230.1 Q 165 229.8 260.2 229.8 Q 269.8 230.1 270 240.1 Q 269.9 264 269.9 288.2 Q 269.8 297.9 259.9 298 Q 165 297.8 69.8 297.8 Q 60.1 297.8 59.7 288.2 Q 60.2 264 59.7 239.9 Q 60 230.1 70.2 230.3 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="70" y="233" width="190" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 70.1 230.1 Q 165 229.8 260.2 229.8 Q 269.8 230.1 270 240.1 Q 269.9 264 269.9 288.2 Q 269.8 297.9 259.9 298 Q 165 297.8 69.8 297.8 Q 60.1 297.8 59.7 288.2 Q 60.2 264 59.7 239.9 Q 60 230.1 70.2 230.3 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 70.1 230.2 Q 165 229.5 260.1 230.2 Q 270 230.3 269.9 239.8 Q 270.3 264 269.6 287.9 Q 269.8 298.2 260.1 298.1 Q 165 298.1 69.7 298.2 Q 59.8 298.3 60 287.7 Q 59.4 264 59.9 240.2 Q 60.1 230.2 70.2 229.9 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="165" y="259" text-anchor="middle" font-size="13">CodeGraph MCP 语义图谱</text>
+    <text class="sk-sub" x="165" y="278" text-anchor="middle" font-size="11.4">(全息战术地形图 / 符号依赖索引)</text>
+  </g>
+  <g class="node" data-id="OS">
+  <rect x="318" y="234" width="241" height="68" rx="10" ry="10" fill="#e0cecb" />
+  <path d="M 324 229.7 Q 434.5 230.3 545.2 230.1 Q 555.2 230.3 555.2 239.9 Q 555.5 264 554.9 288.1 Q 555 298 544.9 298.2 Q 434.5 297.6 324 298.3 Q 314.1 298.1 314.2 288 Q 313.7 264 313.8 239.9 Q 314 229.8 324.2 229.8 Z" fill="#fdeeeb" stroke="none" />
+  <rect x="324" y="233" width="221" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 324 229.7 Q 434.5 230.3 545.2 230.1 Q 555.2 230.3 555.2 239.9 Q 555.5 264 554.9 288.1 Q 555 298 544.9 298.2 Q 434.5 297.6 324 298.3 Q 314.1 298.1 314.2 288 Q 313.7 264 313.8 239.9 Q 314 229.8 324.2 229.8 Z" fill="none" stroke="#8f5046" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 323.8 230.1 Q 434.5 230.3 545.3 230.4 Q 554.7 230.3 554.9 239.9 Q 555.2 264 555 288 Q 554.9 298 545 298.3 Q 434.5 297.3 324.1 298 Q 314.3 298.1 314.2 287.7 Q 313.6 264 313.6 239.7 Q 313.9 229.7 324.3 229.8 Z" fill="none" stroke="#8f5046" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="434.5" y="259" text-anchor="middle" font-size="13">OpenSpec 规格演进蓝图</text>
+    <text class="sk-sub" x="434.5" y="278" text-anchor="middle" font-size="11.4">(阶段作战任务书 / openspec init 适配)</text>
+  </g>
+  <g class="node" data-id="Ref">
+  <rect x="603" y="234" width="215" height="68" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 609 230.1 Q 706.5 230.2 803.8 230 Q 814.2 229.8 814.1 240.1 Q 814.4 264 813.8 288.2 Q 814.2 297.8 804.1 297.9 Q 706.5 297.8 609.2 297.7 Q 599.1 297.8 599.1 288.1 Q 599 264 599.2 240.3 Q 598.7 229.8 609.3 230.1 Z" fill="#eef4fa" stroke="none" />
+  <rect x="609" y="233" width="195" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 609 230.1 Q 706.5 230.2 803.8 230 Q 814.2 229.8 814.1 240.1 Q 814.4 264 813.8 288.2 Q 814.2 297.8 804.1 297.9 Q 706.5 297.8 609.2 297.7 Q 599.1 297.8 599.1 288.1 Q 599 264 599.2 240.3 Q 598.7 229.8 609.3 230.1 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 608.8 230.4 Q 706.5 230.6 804 229.7 Q 814.1 230 814.2 240.3 Q 814 264 814.3 288.2 Q 813.9 297.8 804.3 298.4 Q 706.5 297.8 608.7 298.1 Q 599.3 298.1 598.7 287.7 Q 599.4 264 599 240.2 Q 598.9 230.1 609.1 229.9 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="706.5" y="259" text-anchor="middle" font-size="13">reference/ 历史已验收归档</text>
+    <text class="sk-sub" x="706.5" y="278" text-anchor="middle" font-size="11.4">(区分历史资产与新迭代规格)</text>
+  </g>
+  <g class="node" data-id="Rules">
+  <rect x="862" y="234" width="213" height="68" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 868.2 230.2 Q 964.5 230 1060.7 230.2 Q 1071.2 229.8 1071.1 239.8 Q 1070.6 264 1070.7 288.1 Q 1071.2 297.8 1060.8 298.1 Q 964.5 298.1 868 298.2 Q 858.2 297.9 858 288.2 Q 857.6 264 857.8 239.8 Q 858.3 230.1 867.9 229.9 Z" fill="#edf7f3" stroke="none" />
+  <rect x="868" y="233" width="193" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 868.2 230.2 Q 964.5 230 1060.7 230.2 Q 1071.2 229.8 1071.1 239.8 Q 1070.6 264 1070.7 288.1 Q 1071.2 297.8 1060.8 298.1 Q 964.5 298.1 868 298.2 Q 858.2 297.9 858 288.2 Q 857.6 264 857.8 239.8 Q 858.3 230.1 867.9 229.9 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 868.3 229.7 Q 964.5 229.6 1060.9 230.2 Q 1071.3 230.1 1070.7 240.1 Q 1070.6 264 1071.2 288.3 Q 1070.9 297.7 1061 298 Q 964.5 297.2 868.1 298.2 Q 858.2 297.8 858.3 287.8 Q 858 264 858.1 239.7 Q 857.9 230.1 867.8 230 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="964.5" y="259" text-anchor="middle" font-size="13">AGENTS.md &amp; .trae/rules/</text>
+    <text class="sk-sub" x="964.5" y="278" text-anchor="middle" font-size="11.4">(最高纪律红线 &amp; 按需模块化规则)</text>
+  </g>
+  <g class="node" data-id="UV">
+  <rect x="470.5" y="392" width="198" height="68" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 476.5 387.8 Q 565.5 388.5 654.4 387.9 Q 664.7 387.8 664.3 397.7 Q 664 422 664.8 445.9 Q 664.3 456 654.6 456 Q 565.5 456.2 476.3 455.8 Q 466.7 455.8 466.5 445.8 Q 466.3 422 466.4 397.8 Q 466.8 387.8 476.5 387.7 Z" fill="#fff6e3" stroke="none" />
+  <rect x="476.5" y="391" width="178" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 476.5 387.8 Q 565.5 388.5 654.4 387.9 Q 664.7 387.8 664.3 397.7 Q 664 422 664.8 445.9 Q 664.3 456 654.6 456 Q 565.5 456.2 476.3 455.8 Q 466.7 455.8 466.5 445.8 Q 466.3 422 466.4 397.8 Q 466.8 387.8 476.5 387.7 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 476.2 387.6 Q 565.5 388 654.6 388.4 Q 664.7 387.8 664.7 397.9 Q 664.1 422 664.6 446.1 Q 664.4 456 654.8 456 Q 565.5 456.1 476.6 455.6 Q 466.7 455.9 466.5 446.3 Q 466.7 422 466.2 398.1 Q 466.7 387.9 476.4 388.3 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="565.5" y="417" text-anchor="middle" font-size="13">uv 极速包管理器</text>
+    <text class="sk-sub" x="565.5" y="436" text-anchor="middle" font-size="11.4">(秒级依赖解析 / 纯净虚拟环境)</text>
+  </g>
 </svg>

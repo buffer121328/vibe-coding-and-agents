@@ -25,7 +25,7 @@ db_result = save_to_db(parsed_result)
 <!-- 图表源文件：img/diagrams/03-diagram-01.mmd；视觉风格：学术彩色版（蓝、青、金、紫、珊瑚） -->
 <p align="center">
   <a href="img/diagrams/03-diagram-01.svg">
-    <img src="img/diagrams/03-diagram-01.svg" alt="2. LCEL 组合、并行与回退" width="760">
+    <img src="img/diagrams/03-diagram-01.svg" alt="2. LCEL 组合、并行与回退" width="568" style="max-width:100%;height:auto;">
   </a>
 </p>
 

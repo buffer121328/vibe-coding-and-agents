@@ -1,99 +1,128 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1441.2970000000003 487.9" width="1441.2970000000003" height="487.9" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Execution" data-label="Agent 自主闭环执行与反馈">
-  <rect x="138.00000000000017" y="268.1" width="1084.677" height="96.9" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="138.00000000000017" y="268.1" width="1084.677" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="150.00000000000017" y="282.1" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">Agent 自主闭环执行与反馈</text>
-</g>
-<polyline class="edge" data-from="User" data-to="Brain" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="721.1585,76.9 721.1585,116.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Execution" data-to="Finish" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="468.04150000000016,365 468.0415000000002,411" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Brain" data-to="T1" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="调用眼睛工具" points="772.6221250000001,153.8 772.6221250000001,189.8 1057.944,189.8 1057.944,250.10000000000002 1040.0955000000001,250.10000000000002 1040.0955000000001,312.1" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="T1" data-to="Brain" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="环境反馈" points="1040.0955000000001,349 1040.0955000000001,383 1232.6770000000001,383 1232.6770000000001,177.79999999999998 824.08575,177.79999999999998 824.08575,153.79999999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Brain" data-to="T2" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="调用手脚工具" points="721.1585,153.8 721.1585,189.8 703.3100000000002,189.8 703.3100000000002,312.1" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="T2" data-to="Brain" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="环境反馈：骑手已送达" points="703.3100000000002,349 703.3100000000002,395 1337.3470000000002,395 1337.3470000000002,165.79999999999998 875.549375,165.79999999999998 875.549375,153.79999999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Brain" data-to="T3" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="调用烹饪工具" points="618.23125,153.8 618.23125,177.8 268.47,177.8 268.47,250.10000000000002 232.7730000000002,250.10000000000002 232.77300000000017,312.1" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="T3" data-to="Brain" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="调用温度计观察：中心温度偏低" points="232.77300000000017,349 232.7730000000002,383 128,383 128,165.79999999999998 566.7676250000001,165.79999999999998 566.7676250000001,153.79999999999998" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Brain" data-to="T4" data-style="solid" data-arrow-start="false" data-arrow-end="true" data-label="反思修正" points="669.6948750000001,153.8 669.6948750000001,189.8 452.1745,189.8 452.1745,250.10000000000002 434.3260000000001,250.10000000000002 434.32600000000014,312.1" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="edge-label" data-from="Brain" data-to="T1" data-label="调用眼睛工具">
-  <rect x="1013.4440000000001" y="196.8" width="88.93" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="1057.909" y="211.95000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">调用眼睛工具</text>
-</g>
-<g class="edge-label" data-from="T1" data-to="Brain" data-label="环境反馈">
-  <rect x="1199.6770000000001" y="196.8" width="65.17" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="1232.2620000000002" y="211.95000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">环境反馈</text>
-</g>
-<g class="edge-label" data-from="Brain" data-to="T2" data-label="调用手脚工具">
-  <rect x="658.8100000000002" y="196.8" width="88.93" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="703.2750000000002" y="211.95000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">调用手脚工具</text>
-</g>
-<g class="edge-label" data-from="T2" data-to="Brain" data-label="环境反馈：骑手已送达">
-  <rect x="1268.8470000000002" y="357.70000000000005" width="136.45000000000002" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="1337.0720000000001" y="372.85" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">环境反馈：骑手已送达</text>
-</g>
-<g class="edge-label" data-from="Brain" data-to="T3" data-label="调用烹饪工具">
-  <rect x="223.97000000000006" y="196.8" width="88.93" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="268.43500000000006" y="211.95000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">调用烹饪工具</text>
-</g>
-<g class="edge-label" data-from="T3" data-to="Brain" data-label="调用温度计观察：中心温度偏低">
-  <rect x="36" y="196.8" width="183.97000000000003" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="127.98500000000001" y="211.95000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">调用温度计观察：中心温度偏低</text>
-</g>
-<g class="edge-label" data-from="Brain" data-to="T4" data-label="反思修正">
-  <rect x="419.1745" y="196.8" width="65.17" height="30.3" rx="2" ry="2" fill="var(--bg)" stroke="var(--_inner-stroke)" stroke-width="1" />
-  <text x="451.7595" y="211.95000000000002" text-anchor="middle" font-size="11" font-weight="400" fill="var(--_text-sec)" dy="3.8499999999999996">反思修正</text>
-</g>
-<g class="node" data-id="User" data-label="用户下达宏观需求：'今晚做一顿丰盛的牛排晚餐'" data-shape="stadium">
-  <rect x="541.6095" y="40" width="359.09799999999996" height="36.900000000000006" rx="18.450000000000003" ry="18.450000000000003" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="721.1585" y="58.45" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">用户下达宏观需求：&#39;今晚做一顿丰盛的牛排晚餐&#39;</text>
-</g>
-<g class="node" data-id="Brain" data-label="【1. 大脑规划】拆解步骤：看冰箱 ➔ 采购缺料 ➔ 烹饪 ➔ 摆盘" data-shape="rectangle">
-  <rect x="515.3040000000001" y="116.9" width="411.70899999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="721.1585" y="135.35000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">【1. 大脑规划】拆解步骤：看冰箱 ➔ 采购缺料 ➔ 烹饪 ➔ 摆盘</text>
-</g>
-<g class="node" data-id="Finish" data-label="牛排大餐烹饪完成，请主人享用！" data-shape="stadium">
-  <rect x="335.9165000000002" y="411" width="264.25" height="36.900000000000006" rx="18.450000000000003" ry="18.450000000000003" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="468.0415000000002" y="429.45" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">牛排大餐烹饪完成，请主人享用！</text>
-</g>
-<g class="node" data-id="T1" data-label="打开冰箱摄像头检查 (发现缺黑椒汁和西兰花)" data-shape="rectangle">
-  <rect x="873.5140000000001" y="312.1" width="333.16299999999995" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="1040.0955000000001" y="330.55" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">打开冰箱摄像头检查 (发现缺黑椒汁和西兰花)</text>
-</g>
-<g class="node" data-id="T2" data-label="打开买菜 App 自动下单黑椒汁与西兰花" data-shape="rectangle">
-  <rect x="557.1060000000002" y="312.1" width="292.40799999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="703.3100000000002" y="330.55" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">打开买菜 App 自动下单黑椒汁与西兰花</text>
-</g>
-<g class="node" data-id="T3" data-label="开火煎牛排 3 分钟" data-shape="rectangle">
-  <rect x="154.00000000000017" y="312.1" width="157.546" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="232.77300000000017" y="330.55" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">开火煎牛排 3 分钟</text>
-</g>
-<g class="node" data-id="T4" data-label="补煎 1 分钟并浇上黑椒汁" data-shape="rectangle">
-  <rect x="335.54600000000016" y="312.1" width="197.55999999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="434.32600000000014" y="330.55" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">补煎 1 分钟并浇上黑椒汁</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1541 622" width="1541" height="622" role="img" aria-label="04-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="1541" height="622" fill="#FCF9F2" />
+  <rect width="1541" height="622" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="1525" height="606" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Execution">
+  <path d="M 56.2 198.8 Q 733.5 198.5 1410.7 199.4 Q 1424.8 199 1424.9 213 Q 1424.5 314 1424.8 415.3 Q 1425 429.1 1410.7 429.1 Q 733.5 429.4 55.7 429.4 Q 42 429.1 42.2 414.8 Q 41.7 314 42.2 213.1 Q 42.2 199.2 55.8 198.9 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 56.2 198.8 Q 733.5 198.5 1410.7 199.4 Q 1424.8 199 1424.9 213 Q 1424.5 314 1424.8 415.3 Q 1425 429.1 1410.7 429.1 Q 733.5 429.4 55.7 429.4 Q 42 429.1 42.2 414.8 Q 41.7 314 42.2 213.1 Q 42.2 199.2 55.8 198.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 733.5 95 Q 733.1 161.6 733.5 229" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 728.6 220.5 L 733.5 229 L 738.4 220.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 733.5 282 Q 733.9 295.8 733.5 309 Q 733.5 321 721.5 321 Q 485 321.3 236 321 Q 224 321 224 333 Q 224.2 339.7 224 358" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 219.1 349.5 L 224 358 L 228.9 349.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 384 385.5 Q 915.2 385.6 1447 385.5 Q 1459 385.5 1459 373.5 Q 1459.1 327.2 1459 268.5 Q 1459 256.5 1447 256.5 Q 1207.2 256.6 955.5 256.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 964 251.6 L 955.5 256.5 L 964 261.4" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 733.5 282 Q 733.9 295.8 733.5 309 Q 733.5 321 721.5 321 Q 700.5 321 667 321 Q 655 321 655 333 Q 654.9 339.7 655 358" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 650.1 349.5 L 655 358 L 659.9 349.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 796 385.5 Q 1133.2 385.7 1471 385.5 Q 1483 385.5 1483 373.5 Q 1482.6 327.3 1483 268.5 Q 1483 256.5 1471 256.5 Q 1218.8 256.2 955.5 256.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 964 251.6 L 955.5 256.5 L 964 261.4" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 733.5 282 Q 733.5 295.5 733.5 309 Q 733.5 321 745.5 321 Q 861.7 320.6 990 321 Q 1002 321 1002 333 Q 1001.8 339.3 1002 358" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 997.1 349.5 L 1002 358 L 1006.9 349.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1078 385.5 Q 1286.2 385.7 1495 385.5 Q 1507 385.5 1507 373.5 Q 1506.6 327.4 1507 268.5 Q 1507 256.5 1495 256.5 Q 1231.3 256.8 955.5 256.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 964 251.6 L 955.5 256.5 L 964 261.4" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 733.5 282 Q 733.4 295.2 733.5 309 Q 733.5 321 745.5 321 Q 1013.3 321.3 1293.5 321 Q 1305.5 321 1305.5 333 Q 1305.6 339.7 1305.5 358" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1300.6 349.5 L 1305.5 358 L 1310.4 349.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 733.5 431 Q 733.9 475.8 733.5 521" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 728.6 512.5 L 733.5 521 L 738.4 512.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="User" data-shape="stadium">
+  <rect x="565.5" y="50" width="344" height="47" rx="22" ry="22" fill="#c7d2dd" />
+  <path d="M 573.5 46.3 Q 733.5 46.4 893.6 45.7 Q 905.6 46.1 905.2 57.6 Q 905.8 69.5 905.5 81 Q 905.6 93 893.9 93.1 Q 733.5 93 573.5 93 Q 561.5 92.9 561.7 81.5 Q 561.5 69.5 561.3 57.7 Q 561.6 46.1 573.5 45.9 Z" fill="#eef4fa" stroke="none" />
+  <rect x="583.5" y="49" width="300" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 573.5 46.3 Q 733.5 46.4 893.6 45.7 Q 905.6 46.1 905.2 57.6 Q 905.8 69.5 905.5 81 Q 905.6 93 893.9 93.1 Q 733.5 93 573.5 93 Q 561.5 92.9 561.7 81.5 Q 561.5 69.5 561.3 57.7 Q 561.6 46.1 573.5 45.9 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 573 45.9 Q 733.5 45.9 894 45.9 Q 905.7 46 905.8 57.6 Q 906.2 69.5 905.3 81.1 Q 905.8 92.8 893.8 92.8 Q 733.5 92.2 573 92.9 Q 561.7 93 561.5 81.2 Q 562 69.5 561.4 57.6 Q 561.6 46.2 572.9 46.2 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="733.5" y="74" text-anchor="middle" font-size="13">用户下达宏观需求：'今晚做一顿丰盛的牛排晚餐'</text>
+  </g>
+  <g class="node" data-id="Brain" data-shape="rectangle">
+  <rect x="519.5" y="237" width="436" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 525.3 232.9 Q 733.5 233 941.7 233.1 Q 951.3 233.2 951.8 243.2 Q 951.2 256.5 951.2 270 Q 951.7 280 941.5 280.2 Q 733.5 280.2 525.7 279.9 Q 515.5 280.1 515.6 269.9 Q 515.7 256.5 515.3 243.1 Q 515.4 232.8 525.7 232.8 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="525.5" y="236" width="416" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 525.3 232.9 Q 733.5 233 941.7 233.1 Q 951.3 233.2 951.8 243.2 Q 951.2 256.5 951.2 270 Q 951.7 280 941.5 280.2 Q 733.5 280.2 525.7 279.9 Q 515.5 280.1 515.6 269.9 Q 515.7 256.5 515.3 243.1 Q 515.4 232.8 525.7 232.8 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 525.2 232.7 Q 733.5 233.2 941.6 232.8 Q 951.6 232.9 951.7 243.1 Q 951.3 256.5 951.6 269.9 Q 951.7 280.3 941.4 280.1 Q 733.5 280.1 525.2 280.4 Q 515.8 280 515.6 269.9 Q 515 256.5 515.4 242.8 Q 515.5 233 525.5 232.9 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="733.5" y="261" text-anchor="middle" font-size="13">【1. 大脑规划】拆解步骤：看冰箱 ➔ 采购缺料 ➔ 烹饪 ➔ 摆盘</text>
+  </g>
+  <g class="node" data-id="T1" data-shape="rectangle">
+  <rect x="68" y="366" width="320" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 74.2 361.7 Q 224 362.6 374.2 362.3 Q 383.7 361.8 384.1 371.8 Q 384.5 385.5 383.9 398.9 Q 384 409.1 373.9 408.9 Q 224 409.1 74 409 Q 64 409.1 63.7 398.8 Q 63.6 385.5 64.3 372 Q 64.2 362 74.1 362.3 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="365" width="300" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 74.2 361.7 Q 224 362.6 374.2 362.3 Q 383.7 361.8 384.1 371.8 Q 384.5 385.5 383.9 398.9 Q 384 409.1 373.9 408.9 Q 224 409.1 74 409 Q 64 409.1 63.7 398.8 Q 63.6 385.5 64.3 372 Q 64.2 362 74.1 362.3 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.3 362.3 Q 224 362.3 373.9 361.9 Q 384.2 362.1 383.7 372.3 Q 384 385.5 384.3 399.2 Q 383.9 409 374.2 409.4 Q 224 409.4 73.9 409 Q 63.7 409.2 64.1 399.3 Q 63.8 385.5 64.4 372 Q 64.1 361.7 73.8 362.2 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="224" y="390" text-anchor="middle" font-size="13">打开冰箱摄像头检查 (发现缺黑椒汁和西兰花)</text>
+  </g>
+  <g class="node" data-id="T2" data-shape="rectangle">
+  <rect x="518" y="366" width="282" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 524 362.1 Q 655 362.2 786 362.1 Q 795.8 362.3 796 372.1 Q 795.9 385.5 796.1 399 Q 796 409.1 786.2 408.9 Q 655 408.9 524.1 409 Q 513.9 409.1 513.8 399 Q 513.9 385.5 514.1 372 Q 514.2 361.8 524 361.7 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="524" y="365" width="262" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 524 362.1 Q 655 362.2 786 362.1 Q 795.8 362.3 796 372.1 Q 795.9 385.5 796.1 399 Q 796 409.1 786.2 408.9 Q 655 408.9 524.1 409 Q 513.9 409.1 513.8 399 Q 513.9 385.5 514.1 372 Q 514.2 361.8 524 361.7 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 524.1 361.8 Q 655 362.2 785.9 361.9 Q 795.9 362.2 795.7 372.1 Q 796.1 385.5 796.1 398.9 Q 796.2 408.9 785.9 408.7 Q 655 408.6 524.2 408.7 Q 514 408.9 513.8 399 Q 513.9 385.5 514.3 372 Q 514 362.1 524.2 362.3 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="655" y="390" text-anchor="middle" font-size="13">打开买菜 App 自动下单黑椒汁与西兰花</text>
+  </g>
+  <g class="node" data-id="T3" data-shape="rectangle">
+  <rect x="930" y="366" width="152" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 935.8 362 Q 1002 362.1 1067.8 362.3 Q 1078.2 361.9 1078.1 372.1 Q 1077.6 385.5 1077.9 399 Q 1078.1 408.9 1068 409 Q 1002 408.7 935.8 409.3 Q 926 408.8 925.9 399.1 Q 926.5 385.5 926.1 371.8 Q 926.2 362.2 936 361.8 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="936" y="365" width="132" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 935.8 362 Q 1002 362.1 1067.8 362.3 Q 1078.2 361.9 1078.1 372.1 Q 1077.6 385.5 1077.9 399 Q 1078.1 408.9 1068 409 Q 1002 408.7 935.8 409.3 Q 926 408.8 925.9 399.1 Q 926.5 385.5 926.1 371.8 Q 926.2 362.2 936 361.8 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 935.9 362.3 Q 1002 361.8 1068.3 361.9 Q 1077.9 361.8 1077.8 371.9 Q 1077.5 385.5 1078.4 399.2 Q 1078.2 408.8 1067.9 409.1 Q 1002 408.6 936 409.3 Q 926.2 408.7 925.8 398.8 Q 926.1 385.5 926.2 372.2 Q 926.2 362.2 936.3 362 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1002" y="390" text-anchor="middle" font-size="13">开火煎牛排 3 分钟</text>
+  </g>
+  <g class="node" data-id="T4" data-shape="rectangle">
+  <rect x="1212" y="366" width="195" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 1218 362.3 Q 1305.5 362.3 1392.9 362.3 Q 1403.1 362 1403.1 372.1 Q 1403.5 385.5 1403.1 399 Q 1402.9 409.2 1392.8 409.2 Q 1305.5 408.4 1217.7 408.9 Q 1207.9 409.3 1207.9 399 Q 1207.4 385.5 1208.2 372.2 Q 1208 361.8 1218.2 362 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="1218" y="365" width="175" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 1218 362.3 Q 1305.5 362.3 1392.9 362.3 Q 1403.1 362 1403.1 372.1 Q 1403.5 385.5 1403.1 399 Q 1402.9 409.2 1392.8 409.2 Q 1305.5 408.4 1217.7 408.9 Q 1207.9 409.3 1207.9 399 Q 1207.4 385.5 1208.2 372.2 Q 1208 361.8 1218.2 362 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 1218 361.7 Q 1305.5 362.8 1393.3 361.8 Q 1403.2 362.2 1403.4 371.8 Q 1402.7 385.5 1403.2 399.3 Q 1402.8 409 1392.8 409.1 Q 1305.5 408.4 1218 408.7 Q 1207.8 408.9 1207.9 399 Q 1208.5 385.5 1207.6 371.9 Q 1207.8 361.8 1217.9 362.3 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="1305.5" y="390" text-anchor="middle" font-size="13">补煎 1 分钟并浇上黑椒汁</text>
+  </g>
+  <g class="node" data-id="Finish" data-shape="stadium">
+  <rect x="613" y="529" width="249" height="47" rx="22" ry="22" fill="#C3D9F0" />
+  <path d="M 620.8 525.2 Q 733.5 525.6 846 524.7 Q 857.8 524.8 858.3 536.6 Q 858.3 548.5 857.7 560.3 Q 858 572.3 846 572.1 Q 733.5 571.4 620.7 571.8 Q 608.8 571.9 609.1 560.4 Q 609.6 548.5 609.3 536.7 Q 608.8 524.9 620.9 524.9 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="631" y="528" width="205" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 620.8 525.2 Q 733.5 525.6 846 524.7 Q 857.8 524.8 858.3 536.6 Q 858.3 548.5 857.7 560.3 Q 858 572.3 846 572.1 Q 733.5 571.4 620.7 571.8 Q 608.8 571.9 609.1 560.4 Q 609.6 548.5 609.3 536.7 Q 608.8 524.9 620.9 524.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 620.6 525.4 Q 733.5 525.6 846.5 524.9 Q 857.7 524.8 858 537 Q 858.5 548.5 858.2 560.5 Q 858.3 571.7 846.5 572.2 Q 733.5 572.5 620.6 571.7 Q 609.3 572 609.3 560.1 Q 608.4 548.5 609.2 536.8 Q 609.2 524.8 621 525.2 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="733.5" y="553" text-anchor="middle" font-size="13">牛排大餐烹饪完成，请主人享用！</text>
+  </g>
+  <g class="subgraph-tape" data-id="Execution">
+    <rect x="60" y="188" width="194.8" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="186" width="194.8" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="155.4" y="202.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">Agent 自主闭环执行与反馈</text>
+  </g>
+  <g class="edge-label">
+    <rect x="434.2" y="310" width="89.1" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="478.8" y="325" text-anchor="middle" font-size="11.4">调用眼睛工具</text>
+  </g>
+  <g class="edge-label">
+    <rect x="888.8" y="374.5" width="65.4" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="921.5" y="389.5" text-anchor="middle" font-size="11.4">环境反馈</text>
+  </g>
+  <g class="edge-label">
+    <rect x="649.7" y="310" width="89.1" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="694.3" y="325" text-anchor="middle" font-size="11.4">调用手脚工具</text>
+  </g>
+  <g class="edge-label">
+    <rect x="1071.3" y="374.5" width="136.5" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="1139.5" y="389.5" text-anchor="middle" font-size="11.4">环境反馈：骑手已送达</text>
+  </g>
+  <g class="edge-label">
+    <rect x="823.2" y="310" width="89.1" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="867.8" y="325" text-anchor="middle" font-size="11.4">调用烹饪工具</text>
+  </g>
+  <g class="edge-label">
+    <rect x="1139.3" y="245.5" width="183.8" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="1231.3" y="260.5" text-anchor="middle" font-size="11.4">调用温度计观察：中心温度偏低</text>
+  </g>
+  <g class="edge-label">
+    <rect x="986.8" y="310" width="65.4" height="22" rx="11" fill="#FFFDF8" stroke="#C7BEB0" stroke-width="1.2" opacity="0.97" />
+    <text class="sk-edge-lbl" x="1019.5" y="325" text-anchor="middle" font-size="11.4">反思修正</text>
+  </g>
 </svg>

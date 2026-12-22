@@ -1,59 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 659.3059999999999 341.6" width="659.3059999999999" height="341.6" style="--bg:#eff1f5;--fg:#4c4f69;--line:#9ca0b0;--accent:#8839ef;--muted:#9ca0b0;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Horizontal" data-label="❌ 横向通用（个人硬刚大厂 = 送死）">
-  <rect x="36" y="36" width="520.6159999999999" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="36" y="36" width="520.6159999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="48" y="50" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">❌ 横向通用（个人硬刚大厂 = 送死）</text>
-</g>
-<g class="subgraph" data-id="Vertical" data-label="✅ 纵向垂直（个人以小博大）">
-  <rect x="36" y="191.8" width="587.3059999999999" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="36" y="191.8" width="587.3059999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="48" y="205.8" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">✅ 纵向垂直（个人以小博大）</text>
-</g>
-<polyline class="edge" data-from="H1" data-to="H2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="279.19999999999993,106.9 331.19999999999993,106.9" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="V1" data-to="V2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="323.65999999999997,262.70000000000005 375.65999999999997,262.70000000000005" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="H1" data-label="'我要做一个通用 AI 智能助手'" data-shape="rectangle">
-  <rect x="52" y="88.45" width="227.19999999999996" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="165.59999999999997" y="106.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&#39;我要做一个通用 AI 智能助手&#39;</text>
-</g>
-<g class="node" data-id="H2" data-label="与豆包 / ChatGPT 正面竞争
-无数据、无场景、无壁垒" data-shape="rectangle">
-  <rect x="331.19999999999993" y="80" width="209.41599999999994" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="435.9079999999999" y="106.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="435.9079999999999" dy="-3.9000000000000012">与豆包 / ChatGPT 正面竞争</tspan><tspan x="435.9079999999999" dy="16.900000000000002">无数据、无场景、无壁垒</tspan></text>
-</g>
-<g class="node" data-id="V1" data-label="'我要做二手钢琴鉴定的 AI 估价助手'" data-shape="rectangle">
-  <rect x="52" y="244.25" width="271.65999999999997" height="36.900000000000006" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="187.82999999999998" y="262.7" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)" dy="4.55">&#39;我要做二手钢琴鉴定的 AI 估价助手&#39;</text>
-</g>
-<g class="node" data-id="V2" data-label="垂直行业知识 + 真实交易数据
-用户刚需明确、竞品不屑做" data-shape="rectangle">
-  <rect x="375.65999999999997" y="235.8" width="231.646" height="53.800000000000004" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="491.48299999999995" y="262.7" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="491.48299999999995" dy="-3.9000000000000012">垂直行业知识 + 真实交易数据</tspan><tspan x="491.48299999999995" dy="16.900000000000002">用户刚需明确、竞品不屑做</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 685 342" width="685" height="342" role="img" aria-label="00-diagram-03.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="685" height="342" fill="#FCF9F2" />
+  <rect width="685" height="342" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="669" height="326" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Horizontal">
+  <path d="M 56.3 51.9 Q 336.5 52.3 617.3 52.3 Q 630.7 52.2 630.8 65.9 Q 630.6 112 631.1 157.7 Q 630.9 171.8 617.2 171.6 Q 336.5 171.3 55.7 171.9 Q 41.8 171.7 42 158.1 Q 42.3 112 42.2 66 Q 42.1 51.7 55.9 51.8 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 56.3 51.9 Q 336.5 52.3 617.3 52.3 Q 630.7 52.2 630.8 65.9 Q 630.6 112 631.1 157.7 Q 630.9 171.8 617.2 171.6 Q 336.5 171.3 55.7 171.9 Q 41.8 171.7 42 158.1 Q 42.3 112 42.2 66 Q 42.1 51.7 55.9 51.8 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="Vertical">
+  <path d="M 56 174.1 Q 339.5 174.6 623 174.2 Q 636.7 173.8 637.3 188 Q 637.1 234 637.4 280.1 Q 637.2 293.8 623 293.8 Q 339.5 293.3 56 293.9 Q 41.8 294.1 42.3 279.8 Q 42.1 234 42.3 187.9 Q 42.3 174.2 56 174.2 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 56 174.1 Q 339.5 174.6 623 174.2 Q 636.7 173.8 637.3 188 Q 637.1 234 637.4 280.1 Q 637.2 293.8 623 293.8 Q 339.5 293.3 56 293.9 Q 41.8 294.1 42.3 279.8 Q 42.1 234 42.3 187.9 Q 42.3 174.2 56 174.2 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 295 119 Q 341.1 119.4 388 119" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 379.5 123.9 L 388 119 L 379.5 114.1" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 338 241 Q 363 241.2 388 241" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 379.5 245.9 L 388 241 L 379.5 236.1" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="H1" data-shape="rectangle">
+  <rect x="68" y="99.5" width="229" height="47" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 73.7 95.4 Q 178.5 95.5 283.2 95.2 Q 293 95.7 292.8 105.7 Q 293.5 119 293.1 132.6 Q 293.2 142.7 283.1 142.5 Q 178.5 142.2 73.8 142.6 Q 64.2 142.3 64 132.4 Q 64.4 119 64.1 105.4 Q 64 95.5 74.2 95.3 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="74" y="98.5" width="209" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.7 95.4 Q 178.5 95.5 283.2 95.2 Q 293 95.7 292.8 105.7 Q 293.5 119 293.1 132.6 Q 293.2 142.7 283.1 142.5 Q 178.5 142.2 73.8 142.6 Q 64.2 142.3 64 132.4 Q 64.4 119 64.1 105.4 Q 64 95.5 74.2 95.3 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.3 95.6 Q 178.5 96 282.8 95.8 Q 293 95.3 293 105.2 Q 292.5 119 292.8 132.6 Q 293.1 142.5 283 142.2 Q 178.5 142.8 74.2 142.8 Q 63.9 142.7 64.4 132.6 Q 63.3 119 64.2 105.6 Q 63.9 95.3 74 95.5 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="178.5" y="123.5" text-anchor="middle" font-size="13">'我要做一个通用 AI 智能助手'</text>
+  </g>
+  <g class="node" data-id="H2" data-shape="rectangle">
+  <rect x="396" y="90" width="217" height="66" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 402.1 86.1 Q 500.5 86.2 599.2 86.2 Q 608.9 86 609.1 96.2 Q 609 119 609.3 142.3 Q 608.8 152.1 599.1 152.1 Q 500.5 151.8 401.9 151.7 Q 391.9 152.2 391.9 142 Q 391.5 119 392 95.9 Q 391.9 86 402 86 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="402" y="89" width="197" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 402.1 86.1 Q 500.5 86.2 599.2 86.2 Q 608.9 86 609.1 96.2 Q 609 119 609.3 142.3 Q 608.8 152.1 599.1 152.1 Q 500.5 151.8 401.9 151.7 Q 391.9 152.2 391.9 142 Q 391.5 119 392 95.9 Q 391.9 86 402 86 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 402 86 Q 500.5 86.3 598.7 86 Q 609.2 86.1 609.3 96.1 Q 608.7 119 608.9 141.8 Q 608.8 152 598.7 151.9 Q 500.5 152.2 402 151.6 Q 391.9 152.2 392.3 142 Q 392 119 391.9 96.1 Q 392.2 85.7 401.8 85.8 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="500.5" y="114" text-anchor="middle" font-size="13">与豆包 / ChatGPT 正面竞争</text>
+    <text class="sk-sub" x="500.5" y="133" text-anchor="middle" font-size="11.4">无数据、无场景、无壁垒</text>
+  </g>
+  <g class="node" data-id="V1" data-shape="rectangle">
+  <rect x="68" y="221.5" width="272" height="47" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 73.8 217.5 Q 200 217.5 326 217.6 Q 335.8 217.5 335.8 227.8 Q 336.4 241 335.9 254.6 Q 336.3 264.5 326.2 264.6 Q 200 264.6 74.2 264.5 Q 64 264.7 63.9 254.3 Q 63.6 241 63.9 227.4 Q 64 217.6 74.2 217.7 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="74" y="220.5" width="252" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 73.8 217.5 Q 200 217.5 326 217.6 Q 335.8 217.5 335.8 227.8 Q 336.4 241 335.9 254.6 Q 336.3 264.5 326.2 264.6 Q 200 264.6 74.2 264.5 Q 64 264.7 63.9 254.3 Q 63.6 241 63.9 227.4 Q 64 217.6 74.2 217.7 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 74.2 217.8 Q 200 216.9 325.8 217.8 Q 336 217.6 336.2 227.4 Q 336 241 335.9 254.3 Q 335.9 264.6 325.7 264.3 Q 200 264.2 73.9 264.3 Q 64 264.4 63.6 254.3 Q 63.9 241 64.4 227.2 Q 64.1 217.8 73.7 217.5 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="200" y="245.5" text-anchor="middle" font-size="13">'我要做二手钢琴鉴定的 AI 估价助手'</text>
+  </g>
+  <g class="node" data-id="V2" data-shape="rectangle">
+  <rect x="396" y="212" width="223" height="66" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 402.2 208 Q 503.5 208 604.9 207.9 Q 615.1 208.1 614.7 217.8 Q 615.1 241 614.9 264.1 Q 614.8 274.2 605 274.1 Q 503.5 273.9 401.9 274.2 Q 391.8 274.2 391.8 263.9 Q 392.4 241 392.3 218.2 Q 391.8 208 402 208.1 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="402" y="211" width="203" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 402.2 208 Q 503.5 208 604.9 207.9 Q 615.1 208.1 614.7 217.8 Q 615.1 241 614.9 264.1 Q 614.8 274.2 605 274.1 Q 503.5 273.9 401.9 274.2 Q 391.8 274.2 391.8 263.9 Q 392.4 241 392.3 218.2 Q 391.8 208 402 208.1 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 401.8 207.6 Q 503.5 207.7 605.3 207.7 Q 614.8 207.9 614.7 218.3 Q 615.6 241 614.7 263.7 Q 614.9 274 605.2 273.8 Q 503.5 273.2 401.9 274.3 Q 392.1 273.8 392.3 263.8 Q 392.1 241 392 217.9 Q 392.2 208 401.9 208 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="503.5" y="236" text-anchor="middle" font-size="13">垂直行业知识 + 真实交易数据</text>
+    <text class="sk-sub" x="503.5" y="255" text-anchor="middle" font-size="11.4">用户刚需明确、竞品不屑做</text>
+  </g>
+  <g class="subgraph-tape" data-id="Horizontal">
+    <rect x="60" y="41" width="254.8" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="58" y="39" width="254.8" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="185.4" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">❌ 横向通用（个人硬刚大厂 = 送死）</text>
+  </g>
+  <g class="subgraph-tape" data-id="Vertical">
+    <rect x="60" y="163" width="211.8" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="58" y="161" width="211.8" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="163.9" y="177.8" text-anchor="middle" font-size="12.4" fill="#246A5A">✅ 纵向垂直（个人以小博大）</text>
+  </g>
 </svg>

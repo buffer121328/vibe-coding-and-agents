@@ -1,87 +1,117 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540.012 809" width="540.012" height="809" style="--bg:#F8FAFC;--fg:#17324D;--line:#6B7A90;--accent:#2F6F9F;--muted:#52667A;--surface:#EAF2FB;--border:#6B8FB3;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto%20Sans%20SC:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Noto Sans SC', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Phase1" data-label="1. 意图萌发 (User Intent)">
-  <rect x="141.14699999999996" y="40" width="257.71799999999996" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="141.14699999999996" y="40" width="257.71799999999996" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="153.14699999999996" y="54" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">1. 意图萌发 (User Intent)</text>
-</g>
-<g class="subgraph" data-id="Phase2" data-label="2. Plan 模式：需求对齐会 (Interactive Clarification)">
-  <rect x="61.859999999999985" y="193.8" width="416.2919999999999" height="207.60000000000002" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="61.859999999999985" y="193.8" width="416.2919999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="73.85999999999999" y="207.8" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">2. Plan 模式：需求对齐会 (Interactive Clarification)</text>
-</g>
-<g class="subgraph" data-id="Phase3" data-label="3. Build 模式：特种兵极速交付 (Skills-Driven Coding)">
-  <rect x="40" y="441.40000000000003" width="460.0119999999999" height="173.8" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="40" y="441.40000000000003" width="460.0119999999999" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="52" y="455.40000000000003" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">3. Build 模式：特种兵极速交付 (Skills-Driven Coding)</text>
-</g>
-<g class="subgraph" data-id="Phase4" data-label="4. 即时反馈与验收 (Instant Feedback)">
-  <rect x="85.20149999999995" y="655.2" width="369.609" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="85.20149999999995" y="655.2" width="369.609" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="97.20149999999995" y="669.2" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.199999999999999">4. 即时反馈与验收 (Instant Feedback)</text>
-</g>
-<polyline class="edge" data-from="Phase1" data-to="Phase2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="270.006,153.8 270.006,193.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Phase2" data-to="Phase3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="270.006,401.40000000000003 270.006,441.40000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Phase3" data-to="Phase4" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="270.006,615.2 270.006,655.2" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="B1" data-to="B2" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="270.006,291.6 270.006,331.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="C1" data-to="C3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="390.41899999999987,522.3000000000001 390.41899999999987,542.3000000000001 277.41599999999994,542.3000000000001 277.41599999999994,562.3000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="C2" data-to="C3" data-style="solid" data-arrow-start="false" data-arrow-end="true" points="164.41299999999995,522.3000000000001 164.41299999999995,542.3000000000001 277.41599999999994,542.3000000000001 277.41599999999994,562.3000000000001" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="A" data-label="用户模糊灵感
-'想做一个解压木鱼和番茄钟'" data-shape="rectangle">
-  <rect x="157.14699999999996" y="84" width="225.71799999999996" height="53.800000000000004" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="270.006" y="110.9" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="270.006" dy="-3.9000000000000012">用户模糊灵感</tspan><tspan x="270.006" dy="16.900000000000002">&#39;想做一个解压木鱼和番茄钟&#39;</tspan></text>
-</g>
-<g class="node" data-id="B1" data-label="OpenCode 提问交互
-(单应用还是双应用? 交互偏好? 核心功能?)" data-shape="rectangle">
-  <rect x="113.42799999999997" y="237.8" width="313.15599999999995" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="270.006" y="264.7" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="270.006" dy="-3.9000000000000012">OpenCode 提问交互</tspan><tspan x="270.006" dy="16.900000000000002">(单应用还是双应用? 交互偏好? 核心功能?)</tspan></text>
-</g>
-<g class="node" data-id="B2" data-label="技术蓝图锁定
-(Tailwind CDN + Web Audio + Canvas 粒子 + LocalStorage)" data-shape="rectangle">
-  <rect x="77.85999999999999" y="331.6" width="384.2919999999999" height="53.800000000000004" rx="0" ry="0" fill="#FFF4DC" stroke="#B47A1F" stroke-width="0.75" />
-  <text x="270.006" y="358.5" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="270.006" dy="-3.9000000000000012">技术蓝图锁定</tspan><tspan x="270.006" dy="16.900000000000002">(Tailwind CDN + Web Audio + Canvas 粒子 + LocalStorage)</tspan></text>
-</g>
-<g class="node" data-id="C1" data-label="挂载 single-file-app 规范" data-shape="rectangle">
-  <rect x="296.8259999999999" y="485.40000000000003" width="187.18599999999998" height="36.900000000000006" rx="0" ry="0" fill="#F0EBFA" stroke="#7357A6" stroke-width="0.75" />
-  <text x="390.41899999999987" y="503.85" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">挂载 single-file-app 规范</text>
-</g>
-<g class="node" data-id="C2" data-label="挂载 html5-canvas-artist 技能" data-shape="rectangle">
-  <rect x="56" y="485.40000000000003" width="216.82599999999994" height="36.900000000000006" rx="0" ry="0" fill="#FCE9E6" stroke="#B65C4A" stroke-width="0.75" />
-  <text x="164.41299999999995" y="503.85" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">挂载 html5-canvas-artist 技能</text>
-</g>
-<g class="node" data-id="C3" data-label="生成 cyber-muyu.html &amp; pomodoro-clock.html" data-shape="rectangle">
-  <rect x="126.39549999999994" y="562.3000000000001" width="302.041" height="36.900000000000006" rx="0" ry="0" fill="#E8F1FB" stroke="#3A6EA5" stroke-width="0.75" />
-  <text x="277.41599999999994" y="580.7500000000001" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D" dy="4.55">生成 cyber-muyu.html &amp; pomodoro-clock.html</text>
-</g>
-<g class="node" data-id="D" data-label="浏览器双击秒开
-(60fps 动效 / 纯原生合成音效 / 本地数据持久化)" data-shape="rectangle">
-  <rect x="101.20149999999995" y="699.2" width="337.609" height="53.800000000000004" rx="0" ry="0" fill="#E7F5F1" stroke="#2B8A78" stroke-width="0.75" />
-  <text x="270.006" y="726.1" text-anchor="middle" font-size="13" font-weight="500" fill="#17324D"><tspan x="270.006" dy="-3.9000000000000012">浏览器双击秒开</tspan><tspan x="270.006" dy="16.900000000000002">(60fps 动效 / 纯原生合成音效 / 本地数据持久化)</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 982 647" width="982" height="647" role="img" aria-label="03-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="982" height="647" fill="#FCF9F2" />
+  <rect width="982" height="647" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="966" height="631" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Phase1">
+  <path d="M 49.7 38.1 Q 491 37.9 932.2 38.2 Q 946 38.1 946.2 51.8 Q 945.7 98 945.9 144.1 Q 945.8 158.2 931.9 157.6 Q 491 158.2 50 158.1 Q 35.7 158.1 35.6 144.2 Q 35.8 98 35.7 52.1 Q 36.2 38.2 50.2 38.3 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 49.7 38.1 Q 491 37.9 932.2 38.2 Q 946 38.1 946.2 51.8 Q 945.7 98 945.9 144.1 Q 945.8 158.2 931.9 157.6 Q 491 158.2 50 158.1 Q 35.7 158.1 35.6 144.2 Q 35.8 98 35.7 52.1 Q 36.2 38.2 50.2 38.3 Z" fill="none" stroke="#5d7b99" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="27" width="199.3" height="26" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="54" y="25" width="199.3" height="26" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="153.7" y="42.2" text-anchor="middle" font-size="12.6" fill="#2B5B84">1. 意图萌发 (User Intent)</text>
+  </g>
+  <g class="subgraph" data-id="Phase2">
+  <path d="M 50 196.2 Q 491 196.6 932.1 196 Q 945.7 195.8 946.1 209.8 Q 946 256 946.4 301.8 Q 946.3 315.8 932.3 315.8 Q 491 316.4 49.8 315.8 Q 36 315.9 35.8 301.8 Q 35.9 256 36.2 209.8 Q 36 196.1 49.8 196.3 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 50 196.2 Q 491 196.6 932.1 196 Q 945.7 195.8 946.1 209.8 Q 946 256 946.4 301.8 Q 946.3 315.8 932.3 315.8 Q 491 316.4 49.8 315.8 Q 36 315.9 35.8 301.8 Q 35.9 256 36.2 209.8 Q 36 196.1 49.8 196.3 Z" fill="none" stroke="#598482" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="185" width="379.8" height="26" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="54" y="183" width="379.8" height="26" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="243.9" y="200.2" text-anchor="middle" font-size="12.6" fill="#246A5A">2. Plan 模式：需求对齐会 (Interactive Clarification)</text>
+  </g>
+  <g class="subgraph" data-id="Phase3">
+  <path d="M 49.8 353.8 Q 491 354 932.3 353.9 Q 945.9 353.7 945.9 368 Q 945.4 404.5 946.2 441.3 Q 945.9 455.1 932 455.3 Q 491 454.8 50.2 454.8 Q 35.8 455 35.7 440.9 Q 36.4 404.5 35.6 368 Q 36.1 353.7 50.2 354 Z" fill="#fdf6e3" stroke="none" />
+  <path d="M 49.8 353.8 Q 491 354 932.3 353.9 Q 945.9 353.7 945.9 368 Q 945.4 404.5 946.2 441.3 Q 945.9 455.1 932 455.3 Q 491 454.8 50.2 454.8 Q 35.8 455 35.7 440.9 Q 36.4 404.5 35.6 368 Q 36.1 353.7 50.2 354 Z" fill="none" stroke="#9b8458" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="343" width="376" height="26" rx="7" fill="#F2DC9B" opacity="0.65" />
+    <rect x="54" y="341" width="376" height="26" rx="7" fill="#FCE9B1" stroke="#9C6A0F" stroke-width="1.4" />
+    <text class="sk-title" x="242" y="358.2" text-anchor="middle" font-size="12.6" fill="#9C6A0F">3. Build 模式：特种兵极速交付 (Skills-Driven Coding)</text>
+  </g>
+  <g class="subgraph" data-id="Phase4">
+  <path d="M 50 493.3 Q 491 493.2 932.3 492.7 Q 945.7 493.1 946.2 507 Q 946.4 553 946.2 598.8 Q 945.7 612.8 931.9 613.1 Q 491 613.3 50.2 613.4 Q 36.3 613.2 35.7 598.7 Q 36.3 553 36.3 507.2 Q 36.2 493.2 50 492.8 Z" fill="#f7f1f5" stroke="none" />
+  <path d="M 50 493.3 Q 491 493.2 932.3 492.7 Q 945.7 493.1 946.2 507 Q 946.4 553 946.2 598.8 Q 945.7 612.8 931.9 613.1 Q 491 613.3 50.2 613.4 Q 36.3 613.2 35.7 598.7 Q 36.3 553 36.3 507.2 Q 36.2 493.2 50 492.8 Z" fill="none" stroke="#7a6ea2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="482" width="279.2" height="26" rx="7" fill="#D8C6F0" opacity="0.65" />
+    <rect x="54" y="480" width="279.2" height="26" rx="7" fill="#E4D6F6" stroke="#5F4294" stroke-width="1.4" />
+    <text class="sk-title" x="193.6" y="497.2" text-anchor="middle" font-size="12.6" fill="#5F4294">4. 即时反馈与验收 (Instant Feedback)</text>
+  </g>
+  <path d="M 491 160.2 Q 490.9 171.5 490.9 183" fill="none" stroke="#2B5B84" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 485.5 173.5 L 491 183 L 496.5 173.5" fill="none" stroke="#2B5B84" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 423 264 Q 441.5 263.4 460 264.1" fill="none" stroke="#246A5A" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 452 268.6 L 460 264 L 452 259.4" fill="none" stroke="#246A5A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 490.9 318.2 Q 491.6 329.5 491 341" fill="none" stroke="#246A5A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 485.5 331.5 L 491 341 L 496.5 331.5" fill="none" stroke="#246A5A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 265.9 412.4 Q 289 412 312 412.3 Q 335 412.5 358 412.4 Q 381 412.6 404 412.7 Q 427 412 450 412.5 Q 473 413 496 412.7 Q 519 412.5 542 412.2 Q 565 412.1 588 412.6" fill="none" stroke="#9C6A0F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 580 417.1 L 588 412.5 L 580 407.9" fill="none" stroke="#9C6A0F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 550.8 412.4 Q 569.5 412.6 588 412.5" fill="none" stroke="#9C6A0F" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 580 417.1 L 588 412.5 L 580 407.9" fill="none" stroke="#9C6A0F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 490.9 456.8 Q 491.2 468.5 491.1 480" fill="none" stroke="#9C6A0F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 485.5 470.5 L 491 480 L 496.5 470.5" fill="none" stroke="#9C6A0F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="A">
+  <rect x="403" y="76" width="184" height="68" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 408.8 72.1 Q 491 72.2 573.1 71.8 Q 582.9 72 582.7 81.8 Q 582.5 106 582.8 130 Q 582.9 139.8 572.9 139.9 Q 491 140.5 408.8 140.2 Q 398.9 139.9 399.1 129.9 Q 399.2 106 399.1 82 Q 398.8 72.2 409 71.7 Z" fill="#eef4fa" stroke="none" />
+  <rect x="409" y="75" width="164" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 408.8 72.1 Q 491 72.2 573.1 71.8 Q 582.9 72 582.7 81.8 Q 582.5 106 582.8 130 Q 582.9 139.8 572.9 139.9 Q 491 140.5 408.8 140.2 Q 398.9 139.9 399.1 129.9 Q 399.2 106 399.1 82 Q 398.8 72.2 409 71.7 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 409.1 71.8 Q 491 71.9 572.8 71.7 Q 583.2 72 582.7 82.1 Q 583.7 106 582.8 129.7 Q 583 140 573.1 140.3 Q 491 139.9 408.9 140.2 Q 398.9 140.2 399.4 130.3 Q 398.4 106 398.9 81.7 Q 399.1 71.9 409 72.3 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="491" y="101" text-anchor="middle" font-size="13">用户模糊灵感</text>
+    <text class="sk-sub" x="491" y="120" text-anchor="middle" font-size="11.4">'想做一个解压木鱼和番茄钟'</text>
+  </g>
+  <g class="node" data-id="B1">
+  <rect x="166" y="234" width="258" height="68" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 172 230.1 Q 291 230.1 409.9 229.9 Q 420.1 229.8 420.1 240.1 Q 420.4 264 420.1 288 Q 419.9 297.8 410.1 297.8 Q 291 297.9 172.2 297.8 Q 161.9 298.3 162.2 288.2 Q 161.5 264 161.8 240 Q 161.9 230.1 172.1 229.9 Z" fill="#edf7f3" stroke="none" />
+  <rect x="172" y="233" width="238" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 172 230.1 Q 291 230.1 409.9 229.9 Q 420.1 229.8 420.1 240.1 Q 420.4 264 420.1 288 Q 419.9 297.8 410.1 297.8 Q 291 297.9 172.2 297.8 Q 161.9 298.3 162.2 288.2 Q 161.5 264 161.8 240 Q 161.9 230.1 172.1 229.9 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 172.2 229.8 Q 291 230.7 410.1 229.9 Q 419.8 230.1 419.7 239.8 Q 420.3 264 420 288 Q 420.3 298.2 409.9 297.9 Q 291 297.6 171.9 297.7 Q 162 298.2 162.2 287.8 Q 161.5 264 162.1 239.8 Q 162 229.8 172.3 230 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="291" y="259" text-anchor="middle" font-size="13">OpenCode 提问交互</text>
+    <text class="sk-sub" x="291" y="278" text-anchor="middle" font-size="11.4">(单应用还是双应用? 交互偏好? 核心功能?)</text>
+  </g>
+  <g class="node" data-id="B2">
+  <rect x="468" y="234" width="356" height="68" rx="10" ry="10" fill="#dfd4c3" />
+  <path d="M 474 229.9 Q 642 230.5 810.1 230.1 Q 820.2 230 820.1 240.3 Q 819.5 264 820.3 287.9 Q 819.8 298 809.8 297.8 Q 642 297.5 474.1 297.8 Q 464.2 298.1 463.8 287.9 Q 463.7 264 464.2 239.9 Q 463.8 229.8 474.2 230.2 Z" fill="#fff6e3" stroke="none" />
+  <rect x="474" y="233" width="336" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 474 229.9 Q 642 230.5 810.1 230.1 Q 820.2 230 820.1 240.3 Q 819.5 264 820.3 287.9 Q 819.8 298 809.8 297.8 Q 642 297.5 474.1 297.8 Q 464.2 298.1 463.8 287.9 Q 463.7 264 464.2 239.9 Q 463.8 229.8 474.2 230.2 Z" fill="none" stroke="#8e6527" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 474 230 Q 642 230.8 810.1 229.7 Q 820 230.2 820.1 240.1 Q 819.5 264 820.3 287.7 Q 820.1 298.2 810.3 297.8 Q 642 297.2 473.8 297.8 Q 464.2 297.8 464.1 288 Q 463.5 264 463.8 240 Q 464.2 230.3 474.1 230.1 Z" fill="none" stroke="#8e6527" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="642" y="259" text-anchor="middle" font-size="13">技术蓝图锁定</text>
+    <text class="sk-sub" x="642" y="278" text-anchor="middle" font-size="11.4">(Tailwind CDN + Web Audio + Canvas 粒子 + LocalStorage)</text>
+  </g>
+  <g class="node" data-id="C1">
+  <rect x="64" y="392" width="203" height="49" rx="10" ry="10" fill="#d2cdde" />
+  <path d="M 69.9 387.8 Q 161.5 388.2 253.2 388.2 Q 263 388.1 263.1 397.9 Q 262.5 412.5 263.3 426.9 Q 262.8 436.8 253 436.9 Q 161.5 436.4 70.1 437.1 Q 60.2 436.8 59.7 426.9 Q 59.6 412.5 59.9 398.1 Q 60.3 387.8 70.1 387.7 Z" fill="#f4f0fa" stroke="none" />
+  <rect x="70" y="391" width="183" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 69.9 387.8 Q 161.5 388.2 253.2 388.2 Q 263 388.1 263.1 397.9 Q 262.5 412.5 263.3 426.9 Q 262.8 436.8 253 436.9 Q 161.5 436.4 70.1 437.1 Q 60.2 436.8 59.7 426.9 Q 59.6 412.5 59.9 398.1 Q 60.3 387.8 70.1 387.7 Z" fill="none" stroke="#5f4c88" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 70.2 388.2 Q 161.5 388 253.2 388.1 Q 262.8 387.8 263.1 398.3 Q 262.9 412.5 263.1 427 Q 262.7 436.9 253 437.4 Q 161.5 437.8 70 437 Q 59.8 437.2 60.3 427.3 Q 60.2 412.5 60.3 398 Q 60.3 387.9 70.2 388 Z" fill="none" stroke="#5f4c88" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="161.5" y="417" text-anchor="middle" font-size="13">挂载 single-file-app 规范</text>
+  </g>
+  <g class="node" data-id="C2">
+  <rect x="311" y="392" width="241" height="49" rx="10" ry="10" fill="#e0cecb" />
+  <path d="M 316.8 387.9 Q 427.5 388 537.9 387.8 Q 548.1 388.1 548.2 397.9 Q 547.4 412.5 547.7 427.3 Q 548.2 437.1 537.9 437.2 Q 427.5 436.7 317.2 437.2 Q 307.1 436.9 307.2 426.8 Q 306.7 412.5 306.9 398 Q 307 387.8 317.2 388.2 Z" fill="#fdeeeb" stroke="none" />
+  <rect x="317" y="391" width="221" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 316.8 387.9 Q 427.5 388 537.9 387.8 Q 548.1 388.1 548.2 397.9 Q 547.4 412.5 547.7 427.3 Q 548.2 437.1 537.9 437.2 Q 427.5 436.7 317.2 437.2 Q 307.1 436.9 307.2 426.8 Q 306.7 412.5 306.9 398 Q 307 387.8 317.2 388.2 Z" fill="none" stroke="#8f5046" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 317 387.8 Q 427.5 388.1 538.3 388.3 Q 547.7 387.8 547.8 398.1 Q 548.5 412.5 548 427 Q 548.1 436.8 537.9 437 Q 427.5 437.6 317 436.8 Q 306.7 437 306.8 426.8 Q 307.1 412.5 307.1 397.7 Q 307.1 387.8 316.8 388 Z" fill="none" stroke="#8f5046" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="427.5" y="417" text-anchor="middle" font-size="13">挂载 html5-canvas-artist 技能</text>
+  </g>
+  <g class="node" data-id="C3">
+  <rect x="596" y="392" width="330" height="49" rx="10" ry="10" fill="#c7d2dd" />
+  <path d="M 602.2 388.1 Q 757 388.3 911.8 388.2 Q 921.8 387.9 921.9 398.2 Q 922.5 412.5 922.1 427.2 Q 922 437 912.1 437.3 Q 757 437.5 601.8 437.3 Q 592 436.8 592.3 427 Q 592.4 412.5 592.2 397.8 Q 591.9 388.1 602 387.7 Z" fill="#eef4fa" stroke="none" />
+  <rect x="602" y="391" width="310" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 602.2 388.1 Q 757 388.3 911.8 388.2 Q 921.8 387.9 921.9 398.2 Q 922.5 412.5 922.1 427.2 Q 922 437 912.1 437.3 Q 757 437.5 601.8 437.3 Q 592 436.8 592.3 427 Q 592.4 412.5 592.2 397.8 Q 591.9 388.1 602 387.7 Z" fill="none" stroke="#365d87" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 602.1 388.3 Q 757 387.4 911.9 387.7 Q 922.3 388.2 922.2 397.9 Q 921.9 412.5 921.7 426.7 Q 921.8 437.2 912.1 436.6 Q 757 437.4 602 437.2 Q 592.2 437.3 591.8 427 Q 592.4 412.5 591.7 398.1 Q 592 387.7 601.8 388 Z" fill="none" stroke="#365d87" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="757" y="417" text-anchor="middle" font-size="13">生成 cyber-muyu.html &amp; pomodoro-clock.html</text>
+  </g>
+  <g class="node" data-id="D">
+  <rect x="347.5" y="531" width="295" height="68" rx="10" ry="10" fill="#c4d7d4" />
+  <path d="M 353.3 527.1 Q 491 526.7 628.3 527.1 Q 638.3 526.8 638.7 537.2 Q 638.7 561 638.3 585.1 Q 638.5 594.8 628.7 595.2 Q 491 594.8 353.3 594.8 Q 343.5 595 343.8 584.8 Q 343.7 561 343.5 536.8 Q 343.7 527 353.8 526.9 Z" fill="#edf7f3" stroke="none" />
+  <rect x="353.5" y="530" width="275" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 353.3 527.1 Q 491 526.7 628.3 527.1 Q 638.3 526.8 638.7 537.2 Q 638.7 561 638.3 585.1 Q 638.5 594.8 628.7 595.2 Q 491 594.8 353.3 594.8 Q 343.5 595 343.8 584.8 Q 343.7 561 343.5 536.8 Q 343.7 527 353.8 526.9 Z" fill="none" stroke="#2b7167" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 353.6 526.8 Q 491 526.7 628.8 527 Q 638.2 526.7 638.6 536.8 Q 639 561 638.3 585.2 Q 638.8 595.1 628.4 595.2 Q 491 595 353.8 595.2 Q 343.6 595.2 343.1 584.8 Q 344.1 561 343.4 537.1 Q 343.8 527 353.3 526.7 Z" fill="none" stroke="#2b7167" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="491" y="556" text-anchor="middle" font-size="13">浏览器双击秒开</text>
+    <text class="sk-sub" x="491" y="575" text-anchor="middle" font-size="11.4">(60fps 动效 / 纯原生合成音效 / 本地数据持久化)</text>
+  </g>
 </svg>

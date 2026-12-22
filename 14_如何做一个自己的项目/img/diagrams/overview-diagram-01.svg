@@ -1,88 +1,123 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 574 858.8" width="574" height="858.8" style="--bg:#eff1f5;--fg:#4c4f69;--line:#9ca0b0;--accent:#8839ef;--muted:#9ca0b0;background:var(--bg)">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Inter%2C%20PingFang%20SC%2C%20Microsoft%20YaHei%2C%20sans-serif:wght@400;500;600;700&amp;display=swap');
-  text { font-family: 'Inter, PingFang SC, Microsoft YaHei, sans-serif', system-ui, sans-serif; }
-  svg {
-    /* Derived from --bg and --fg (overridable via --line, --accent, etc.) */
-    --_text:          var(--fg);
-    --_text-sec:      var(--muted, color-mix(in srgb, var(--fg) 60%, var(--bg)));
-    --_text-muted:    var(--muted, color-mix(in srgb, var(--fg) 40%, var(--bg)));
-    --_text-faint:    color-mix(in srgb, var(--fg) 25%, var(--bg));
-    --_line:          var(--line, color-mix(in srgb, var(--fg) 50%, var(--bg)));
-    --_arrow:         var(--accent, color-mix(in srgb, var(--fg) 85%, var(--bg)));
-    --_node-fill:     var(--surface, color-mix(in srgb, var(--fg) 3%, var(--bg)));
-    --_node-stroke:   var(--border, color-mix(in srgb, var(--fg) 20%, var(--bg)));
-    --_group-fill:    var(--bg);
-    --_group-hdr:     color-mix(in srgb, var(--fg) 5%, var(--bg));
-    --_inner-stroke:  color-mix(in srgb, var(--fg) 12%, var(--bg));
-    --_key-badge:     color-mix(in srgb, var(--fg) 10%, var(--bg));
-  }
-</style>
-<defs>
-  <marker id="arrowhead" markerWidth="8" markerHeight="5" refX="7" refY="2.5" orient="auto">
-    <polygon points="0 0, 8 2.5, 0 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-  <marker id="arrowhead-start" markerWidth="8" markerHeight="5" refX="1" refY="2.5" orient="auto-start-reverse">
-    <polygon points="8 0, 0 2.5, 8 5" fill="var(--_arrow)" stroke="var(--_arrow)" stroke-width="0.75" stroke-linejoin="round" />
-  </marker>
-</defs>
-<g class="subgraph" data-id="Part0" data-label="开篇：生产级 vs 玩具 Demo + 垂直领域护城河">
-  <rect x="20" y="-8" width="437" height="113.8" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="20" y="-8" width="437" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="32" y="6" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.2">开篇：生产级 vs 玩具 Demo + 垂直领域护城河</text>
-</g>
-<g class="subgraph" data-id="Part1" data-label="第一部分：开源选型与借力（站在巨人肩膀上）">
-  <rect x="20" y="137.8" width="351" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="20" y="137.8" width="351" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="32" y="151.8" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.2">第一部分：开源选型与借力（站在巨人肩膀上）</text>
-</g>
-<g class="subgraph" data-id="Part2" data-label="第二部分：传统业务系统的 AI 赋能改造">
-  <rect x="20" y="283.6" width="459" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="20" y="283.6" width="459" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="32" y="297.6" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.2">第二部分：传统业务系统的 AI 赋能改造</text>
-</g>
-<g class="subgraph" data-id="Part3" data-label="第三部分：数据困境破局与出彩功能设计">
-  <rect x="20" y="429.40000000000003" width="466" height="113.80000000000001" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="20" y="429.40000000000003" width="466" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="32" y="443.40000000000003" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.2">第三部分：数据困境破局与出彩功能设计</text>
-</g>
-<g class="subgraph" data-id="Part4" data-label="第四部分：求职通关、小模型降本与开源贡献">
-  <rect x="20" y="575.2" width="514" height="113.79999999999995" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="20" y="575.2" width="514" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="32" y="589.2" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.2">第四部分：求职通关、小模型降本与开源贡献</text>
-</g>
-<g class="subgraph" data-id="Part5" data-label="第五部分：如何让自己不可替代">
-  <rect x="20" y="721" width="530" height="113.79999999999995" rx="0" ry="0" fill="var(--_group-fill)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <rect x="20" y="721" width="530" height="28" rx="0" ry="0" fill="var(--_group-hdr)" stroke="var(--_node-stroke)" stroke-width="1" />
-  <text x="32" y="735" font-size="12" font-weight="600" fill="var(--_text-sec)" dy="4.2">第五部分：如何让自己不可替代</text>
-</g>
-<polyline class="edge" data-from="Part0" data-to="Part1" data-style="normal" data-arrow-start="false" data-arrow-end="true" points="238.5,105.8 238.5,121.80000000000001 195.5,121.80000000000001 195.5,137.8" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Part1" data-to="Part2" data-style="normal" data-arrow-start="false" data-arrow-end="true" points="195.5,251.60000000000002 195.5,267.6 249.5,267.6 249.5,283.6" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Part2" data-to="Part3" data-style="normal" data-arrow-start="false" data-arrow-end="true" points="249.5,397.40000000000003 249.5,413.40000000000003 253,413.40000000000003 253,429.40000000000003" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Part3" data-to="Part4" data-style="normal" data-arrow-start="false" data-arrow-end="true" points="253,543.2 253,559.2 277,559.2 277,575.2" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<polyline class="edge" data-from="Part4" data-to="Part5" data-style="normal" data-arrow-start="false" data-arrow-end="true" points="277,689 277,705 285,705 285,721" fill="none" stroke="var(--_line)" stroke-width="1" marker-end="url(#arrowhead)" />
-<g class="node" data-id="A0" data-label="00 什么是生产级 Agent 项目\n(七维分水岭 / 垂直领域深耕 / 培训班项目体检 / 引出 01·02)" data-shape="rectangle">
-  <rect x="36" y="36" width="405" height="53.8" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="238.5" y="62.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="238.5" dy="-3.8999999999999995">00 什么是生产级 Agent 项目</tspan><tspan x="238.5" dy="16.9">(七维分水岭 / 垂直领域深耕 / 培训班项目体检 / 引出 01·02)</tspan></text>
-</g>
-<g class="node" data-id="A1" data-label="01 开源选型与二次开发\n(四维筛选法 / 协议避坑图解 / 优雅改造工作流)" data-shape="rectangle">
-  <rect x="36" y="181.8" width="319" height="53.8" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="195.5" y="208.70000000000002" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="195.5" dy="-3.8999999999999995">01 开源选型与二次开发</tspan><tspan x="195.5" dy="16.9">(四维筛选法 / 协议避坑图解 / 优雅改造工作流)</tspan></text>
-</g>
-<g class="node" data-id="B1" data-label="02 传统业务 AI 赋能\n(电商导购与客服 / CRM 智能跟进 / 教育自适应 / 架构嫁接手术)" data-shape="rectangle">
-  <rect x="36" y="327.6" width="427" height="53.8" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="249.5" y="354.5" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="249.5" dy="-3.8999999999999995">02 传统业务 AI 赋能</tspan><tspan x="249.5" dy="16.9">(电商导购与客服 / CRM 智能跟进 / 教育自适应 / 架构嫁接手术)</tspan></text>
-</g>
-<g class="node" data-id="C1" data-label="03 数据困境与业务深耕\n(真实数据破局 4 招 / 拒绝代码堆叠 / Three.js 旅行助手惊艳改造)" data-shape="rectangle">
-  <rect x="36" y="473.40000000000003" width="434" height="53.8" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="253" y="500.3" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="253" dy="-3.8999999999999995">03 数据困境与业务深耕</tspan><tspan x="253" dy="16.9">(真实数据破局 4 招 / 拒绝代码堆叠 / Three.js 旅行助手惊艳改造)</tspan></text>
-</g>
-<g class="node" data-id="D1" data-label="04 求职与能力进阶\n(垂直微调 SFT / SLM 端侧小模型极致降本 / 开源 PR 贡献 / 简历 STAR)" data-shape="rectangle">
-  <rect x="36" y="619.2" width="482" height="53.8" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="277" y="646.1" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="277" dy="-3.8999999999999995">04 求职与能力进阶</tspan><tspan x="277" dy="16.9">(垂直微调 SFT / SLM 端侧小模型极致降本 / 开源 PR 贡献 / 简历 STAR)</tspan></text>
-</g>
-<g class="node" data-id="E1" data-label="05 如何让自己不可替代\n(AI 替代边界 / 拒绝 Yes &amp; Continue / 捡起 Web 基本功 / 架构与容量思维)" data-shape="rectangle">
-  <rect x="36" y="765" width="498" height="53.8" rx="0" ry="0" fill="var(--_node-fill)" stroke="var(--_node-stroke)" stroke-width="0.75" />
-  <text x="285" y="791.9" text-anchor="middle" font-size="13" font-weight="500" fill="var(--_text)"><tspan x="285" dy="-3.8999999999999995">05 如何让自己不可替代</tspan><tspan x="285" dy="16.9">(AI 替代边界 / 拒绝 Yes &amp; Continue / 捡起 Web 基本功 / 架构与容量思维)</tspan></text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 552 982" width="552" height="982" role="img" aria-label="overview-diagram-01.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="552" height="982" fill="#FCF9F2" />
+  <rect width="552" height="982" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="536" height="966" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="Part0">
+  <path d="M 49.7 37.9 Q 276 37.3 502.1 37.9 Q 516.1 38.1 516.2 51.9 Q 515.7 98 515.9 143.8 Q 515.8 158.1 502.3 158.3 Q 276 158.4 49.7 157.7 Q 36 157.7 36 143.8 Q 35.8 98 35.9 52 Q 35.8 37.8 50.1 38.1 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 49.7 37.9 Q 276 37.3 502.1 37.9 Q 516.1 38.1 516.2 51.9 Q 515.7 98 515.9 143.8 Q 515.8 158.1 502.3 158.3 Q 276 158.4 49.7 157.7 Q 36 157.7 36 143.8 Q 35.8 98 35.9 52 Q 35.8 37.8 50.1 38.1 Z" fill="none" stroke="#5d7b99" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="27" width="314.8" height="26" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="54" y="25" width="314.8" height="26" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="211.4" y="42.2" text-anchor="middle" font-size="12.6" fill="#2B5B84">开篇：生产级 vs 玩具 Demo + 垂直领域护城河</text>
+  </g>
+  <g class="subgraph" data-id="Part1">
+  <path d="M 50.3 196.4 Q 276 196.5 502.3 196.2 Q 516.2 195.9 515.8 209.9 Q 516.1 256 515.9 302 Q 516 315.9 502 316.4 Q 276 316.1 49.8 316.3 Q 36 315.7 36.3 302.3 Q 35.4 256 35.8 210.2 Q 36.1 195.9 50.1 196 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 50.3 196.4 Q 276 196.5 502.3 196.2 Q 516.2 195.9 515.8 209.9 Q 516.1 256 515.9 302 Q 516 315.9 502 316.4 Q 276 316.1 49.8 316.3 Q 36 315.7 36.3 302.3 Q 35.4 256 35.8 210.2 Q 36.1 195.9 50.1 196 Z" fill="none" stroke="#598482" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="185" width="323.5" height="26" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="54" y="183" width="323.5" height="26" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="215.7" y="200.2" text-anchor="middle" font-size="12.6" fill="#246A5A">第一部分：开源选型与借力（站在巨人肩膀上）</text>
+  </g>
+  <g class="subgraph" data-id="Part2">
+  <path d="M 50.1 353.8 Q 276 354.1 501.7 353.7 Q 515.8 354.3 516.2 367.8 Q 516.2 414 516.3 460 Q 515.7 473.8 501.7 474 Q 276 473.8 49.9 473.8 Q 35.9 474.2 35.7 459.7 Q 36.3 414 35.8 367.8 Q 35.9 353.9 50.2 353.6 Z" fill="#fdf6e3" stroke="none" />
+  <path d="M 50.1 353.8 Q 276 354.1 501.7 353.7 Q 515.8 354.3 516.2 367.8 Q 516.2 414 516.3 460 Q 515.7 473.8 501.7 474 Q 276 473.8 49.9 473.8 Q 35.9 474.2 35.7 459.7 Q 36.3 414 35.8 367.8 Q 35.9 353.9 50.2 353.6 Z" fill="none" stroke="#9b8458" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="343" width="280.2" height="26" rx="7" fill="#F2DC9B" opacity="0.65" />
+    <rect x="54" y="341" width="280.2" height="26" rx="7" fill="#FCE9B1" stroke="#9C6A0F" stroke-width="1.4" />
+    <text class="sk-title" x="194.1" y="358.2" text-anchor="middle" font-size="12.6" fill="#9C6A0F">第二部分：传统业务系统的 AI 赋能改造</text>
+  </g>
+  <g class="subgraph" data-id="Part3">
+  <path d="M 50.3 512.2 Q 276 512.2 502.2 511.9 Q 516.2 512 515.9 525.9 Q 515.7 572 516.3 618 Q 516 632 502 631.7 Q 276 632.6 50.3 632.1 Q 36.2 632.1 35.8 617.8 Q 35.3 572 35.9 525.9 Q 36.3 511.8 50.2 512.2 Z" fill="#f7f1f5" stroke="none" />
+  <path d="M 50.3 512.2 Q 276 512.2 502.2 511.9 Q 516.2 512 515.9 525.9 Q 515.7 572 516.3 618 Q 516 632 502 631.7 Q 276 632.6 50.3 632.1 Q 36.2 632.1 35.8 617.8 Q 35.3 572 35.9 525.9 Q 36.3 511.8 50.2 512.2 Z" fill="none" stroke="#7a6ea2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="501" width="281.6" height="26" rx="7" fill="#D8C6F0" opacity="0.65" />
+    <rect x="54" y="499" width="281.6" height="26" rx="7" fill="#E4D6F6" stroke="#5F4294" stroke-width="1.4" />
+    <text class="sk-title" x="194.8" y="516.2" text-anchor="middle" font-size="12.6" fill="#5F4294">第三部分：数据困境破局与出彩功能设计</text>
+  </g>
+  <g class="subgraph" data-id="Part4">
+  <path d="M 49.8 670.2 Q 276 669.4 502.2 670.2 Q 516.3 670 515.8 683.8 Q 515.5 730 516.2 775.9 Q 516.3 790.2 502.1 790.2 Q 276 789.8 49.8 790.1 Q 35.9 790.2 36.4 776.3 Q 36.5 730 35.7 684.3 Q 35.7 669.9 50.3 670.1 Z" fill="#fcf1eb" stroke="none" />
+  <path d="M 49.8 670.2 Q 276 669.4 502.2 670.2 Q 516.3 670 515.8 683.8 Q 515.5 730 516.2 775.9 Q 516.3 790.2 502.1 790.2 Q 276 789.8 49.8 790.1 Q 35.9 790.2 36.4 776.3 Q 36.5 730 35.7 684.3 Q 35.7 669.9 50.3 670.1 Z" fill="none" stroke="#a26e6c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="659" width="309.5" height="26" rx="7" fill="#F2C5BB" opacity="0.65" />
+    <rect x="54" y="657" width="309.5" height="26" rx="7" fill="#FAD5CC" stroke="#A84232" stroke-width="1.4" />
+    <text class="sk-title" x="208.8" y="674.2" text-anchor="middle" font-size="12.6" fill="#A84232">第四部分：求职通关、小模型降本与开源贡献</text>
+  </g>
+  <g class="subgraph" data-id="Part5">
+  <path d="M 50 827.7 Q 276 828.8 502.3 828.3 Q 516.3 827.9 515.7 841.7 Q 516 888 516.3 933.9 Q 516 947.7 501.8 948.3 Q 276 947.8 50.1 948.4 Q 36 948.1 35.8 934.2 Q 35.3 888 36.2 841.8 Q 36.3 828 50.1 828.1 Z" fill="#f6f6f3" stroke="none" />
+  <path d="M 50 827.7 Q 276 828.8 502.3 828.3 Q 516.3 827.9 515.7 841.7 Q 516 888 516.3 933.9 Q 516 947.7 501.8 948.3 Q 276 947.8 50.1 948.4 Q 36 948.1 35.8 934.2 Q 35.3 888 36.2 841.8 Q 36.3 828 50.1 828.1 Z" fill="none" stroke="#6c788a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+    <rect x="56" y="817" width="225.7" height="26" rx="7" fill="#CFD7E2" opacity="0.65" />
+    <rect x="54" y="815" width="225.7" height="26" rx="7" fill="#DFE5ED" stroke="#475569" stroke-width="1.4" />
+    <text class="sk-title" x="166.8" y="832.2" text-anchor="middle" font-size="12.6" fill="#475569">第五部分：如何让自己不可替代</text>
+  </g>
+  <path d="M 276 160.1 Q 275.6 171.5 275.9 183" fill="none" stroke="#2B5B84" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 270.5 173.5 L 276 183 L 281.5 173.5" fill="none" stroke="#2B5B84" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 276 317.9 Q 276.6 329.5 276 341" fill="none" stroke="#246A5A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 270.5 331.5 L 276 341 L 281.5 331.5" fill="none" stroke="#246A5A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 276 476 Q 275.4 487.5 276.1 499" fill="none" stroke="#9C6A0F" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 270.5 489.5 L 276 499 L 281.5 489.5" fill="none" stroke="#9C6A0F" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 276 634.1 Q 276.5 645.5 276.1 657" fill="none" stroke="#5F4294" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 270.5 647.5 L 276 657 L 281.5 647.5" fill="none" stroke="#5F4294" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 275.9 792 Q 275.8 803.5 276.1 815" fill="none" stroke="#A84232" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" opacity="1" />
+  <path d="M 270.5 805.5 L 276 815 L 281.5 805.5" fill="none" stroke="#A84232" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="A0">
+  <rect x="101.5" y="76" width="357" height="68" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 107.7 71.7 Q 276 72.6 444.5 71.8 Q 454.3 72.2 454.4 82 Q 454.2 106 454.7 130.1 Q 454.3 139.8 444.6 140.3 Q 276 140.3 107.7 140.2 Q 97.2 139.8 97.3 129.8 Q 97.3 106 97.2 82 Q 97.6 71.8 107.5 72 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="107.5" y="75" width="337" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 107.7 71.7 Q 276 72.6 444.5 71.8 Q 454.3 72.2 454.4 82 Q 454.2 106 454.7 130.1 Q 454.3 139.8 444.6 140.3 Q 276 140.3 107.7 140.2 Q 97.2 139.8 97.3 129.8 Q 97.3 106 97.2 82 Q 97.6 71.8 107.5 72 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 107.6 71.8 Q 276 72.5 444.6 72.1 Q 454.7 72 454.8 82 Q 454.4 106 454.9 129.8 Q 454.5 139.8 444.8 139.8 Q 276 139.3 107.6 139.9 Q 97.8 140.3 97.5 129.7 Q 98.2 106 97.7 81.8 Q 97.8 72.2 107.8 71.8 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="276" y="101" text-anchor="middle" font-size="13">00 什么是生产级 Agent 项目</text>
+    <text class="sk-sub" x="276" y="120" text-anchor="middle" font-size="11.4">(七维分水岭 / 垂直领域深耕 / 培训班项目体检 / 引出 01·02)</text>
+  </g>
+  <g class="node" data-id="A1">
+  <rect x="139" y="234" width="282" height="68" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 144.9 230.2 Q 276 230 406.8 229.8 Q 416.8 229.9 416.9 240.2 Q 417.5 264 417.1 288.2 Q 417.2 298 406.9 298 Q 276 298.2 144.8 298.3 Q 135 298.3 135.1 288 Q 135.2 264 134.9 239.9 Q 135.1 230.2 144.8 229.9 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="145" y="233" width="262" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 144.9 230.2 Q 276 230 406.8 229.8 Q 416.8 229.9 416.9 240.2 Q 417.5 264 417.1 288.2 Q 417.2 298 406.9 298 Q 276 298.2 144.8 298.3 Q 135 298.3 135.1 288 Q 135.2 264 134.9 239.9 Q 135.1 230.2 144.8 229.9 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 144.7 230.3 Q 276 229.6 406.9 230.1 Q 416.8 230.1 417.4 240 Q 416.6 264 416.9 288 Q 417.3 297.9 407.1 298.3 Q 276 297.6 145.3 298.3 Q 135.1 298 135.3 287.9 Q 135 264 134.6 240.2 Q 135.2 230.1 145.3 229.8 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="276" y="259" text-anchor="middle" font-size="13">01 开源选型与二次开发</text>
+    <text class="sk-sub" x="276" y="278" text-anchor="middle" font-size="11.4">(四维筛选法 / 协议避坑图解 / 优雅改造工作流)</text>
+  </g>
+  <g class="node" data-id="B1">
+  <rect x="94" y="392" width="372" height="68" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 100 388.1 Q 276 388.1 451.9 387.9 Q 462.1 387.8 462.1 398.1 Q 462.4 422 462.1 446 Q 461.9 455.8 452.1 455.8 Q 276 455.9 100.2 455.8 Q 89.9 456.3 90.2 446.2 Q 89.5 422 89.8 398 Q 89.9 388.1 100.1 387.9 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="100" y="391" width="352" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 100 388.1 Q 276 388.1 451.9 387.9 Q 462.1 387.8 462.1 398.1 Q 462.4 422 462.1 446 Q 461.9 455.8 452.1 455.8 Q 276 455.9 100.2 455.8 Q 89.9 456.3 90.2 446.2 Q 89.5 422 89.8 398 Q 89.9 388.1 100.1 387.9 Z" fill="none" stroke="#9C6A0F" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 100.2 387.8 Q 276 388.7 452.1 387.9 Q 461.8 388.1 461.7 397.8 Q 462.3 422 462 446 Q 462.3 456.2 451.9 455.9 Q 276 455.6 99.9 455.7 Q 90 456.2 90.2 445.8 Q 89.5 422 90.1 397.8 Q 90 387.8 100.3 388 Z" fill="none" stroke="#9C6A0F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="276" y="417" text-anchor="middle" font-size="13">02 传统业务 AI 赋能</text>
+    <text class="sk-sub" x="276" y="436" text-anchor="middle" font-size="11.4">(电商导购与客服 / CRM 智能跟进 / 教育自适应 / 架构嫁接手术)</text>
+  </g>
+  <g class="node" data-id="C1">
+  <rect x="87.5" y="550" width="385" height="68" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 93.4 545.8 Q 276 546.2 458.7 546.2 Q 468.5 546.1 468.6 555.9 Q 468 580 468.8 603.9 Q 468.3 613.8 458.5 613.9 Q 276 613.4 93.6 614.1 Q 83.7 613.8 83.2 603.9 Q 83.1 580 83.4 556.1 Q 83.8 545.8 93.6 545.7 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="93.5" y="549" width="365" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 93.4 545.8 Q 276 546.2 458.7 546.2 Q 468.5 546.1 468.6 555.9 Q 468 580 468.8 603.9 Q 468.3 613.8 458.5 613.9 Q 276 613.4 93.6 614.1 Q 83.7 613.8 83.2 603.9 Q 83.1 580 83.4 556.1 Q 83.8 545.8 93.6 545.7 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 93.7 546.2 Q 276 546 458.7 546.1 Q 468.3 545.8 468.6 556.3 Q 468.4 580 468.6 604 Q 468.2 613.9 458.5 614.4 Q 276 614.8 93.5 614 Q 83.3 614.2 83.8 604.3 Q 83.7 580 83.8 556 Q 83.8 545.9 93.7 546 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="276" y="575" text-anchor="middle" font-size="13">03 数据困境与业务深耕</text>
+    <text class="sk-sub" x="276" y="594" text-anchor="middle" font-size="11.4">(真实数据破局 4 招 / 拒绝代码堆叠 / Three.js 旅行助手惊艳改造)</text>
+  </g>
+  <g class="node" data-id="D1">
+  <rect x="70" y="708" width="420" height="68" rx="10" ry="10" fill="#F2C5BB" />
+  <path d="M 76.1 703.9 Q 276 703.5 476.1 704.1 Q 486.1 703.9 486 714.3 Q 485.8 738 485.9 762.1 Q 485.9 772.3 476.1 771.7 Q 276 772.4 75.9 771.7 Q 66.2 771.9 66.3 761.9 Q 65.4 738 66.2 714 Q 65.8 704.1 75.9 703.9 Z" fill="#FDE6E1" stroke="none" />
+  <rect x="76" y="707" width="400" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 76.1 703.9 Q 276 703.5 476.1 704.1 Q 486.1 703.9 486 714.3 Q 485.8 738 485.9 762.1 Q 485.9 772.3 476.1 771.7 Q 276 772.4 75.9 771.7 Q 66.2 771.9 66.3 761.9 Q 65.4 738 66.2 714 Q 65.8 704.1 75.9 703.9 Z" fill="none" stroke="#A84232" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 76.3 703.8 Q 276 704.7 476.1 704 Q 485.8 704.2 485.8 714.2 Q 486 738 486.2 762 Q 486.2 771.7 476.2 772 Q 276 772.3 76.1 772.2 Q 65.9 771.9 65.8 762 Q 65.9 738 66.3 714.1 Q 66.2 703.9 75.9 703.8 Z" fill="none" stroke="#A84232" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="276" y="733" text-anchor="middle" font-size="13">04 求职与能力进阶</text>
+    <text class="sk-sub" x="276" y="752" text-anchor="middle" font-size="11.4">(垂直微调 SFT / SLM 端侧小模型极致降本 / 开源 PR 贡献 / 简历 STAR)</text>
+  </g>
+  <g class="node" data-id="E1">
+  <rect x="64" y="866" width="432" height="68" rx="10" ry="10" fill="#CFD7E2" />
+  <path d="M 70 862 Q 276 862.6 482 862.1 Q 491.9 861.9 491.8 871.9 Q 492.2 896 492 920 Q 492.2 930.2 482.2 930.2 Q 276 930.2 70 929.9 Q 59.8 930.1 60.3 919.7 Q 60.3 896 59.7 871.9 Q 59.9 861.9 70.2 862.1 Z" fill="#EEF1F5" stroke="none" />
+  <rect x="70" y="865" width="412" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 70 862 Q 276 862.6 482 862.1 Q 491.9 861.9 491.8 871.9 Q 492.2 896 492 920 Q 492.2 930.2 482.2 930.2 Q 276 930.2 70 929.9 Q 59.8 930.1 60.3 919.7 Q 60.3 896 59.7 871.9 Q 59.9 861.9 70.2 862.1 Z" fill="none" stroke="#475569" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 70.3 861.9 Q 276 861.3 482 862.1 Q 492.1 862.2 492.4 872.2 Q 491.9 896 492 920.3 Q 491.8 930 482.2 929.7 Q 276 930.1 69.9 930.1 Q 59.9 930.2 59.9 920.2 Q 60.3 896 60.3 871.8 Q 59.7 861.7 70.1 862.3 Z" fill="none" stroke="#475569" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="276" y="891" text-anchor="middle" font-size="13">05 如何让自己不可替代</text>
+    <text class="sk-sub" x="276" y="910" text-anchor="middle" font-size="11.4">(AI 替代边界 / 拒绝 Yes &amp; Continue / 捡起 Web 基本功 / 架构与容量思维)</text>
+  </g>
 </svg>
