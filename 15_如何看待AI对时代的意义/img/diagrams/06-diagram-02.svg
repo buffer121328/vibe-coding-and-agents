@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1115 426" width="1115" height="426" role="img" aria-label="06-diagram-02.svg">
+  <defs>
+    <pattern id="paper-dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.05" fill="#E2DACB" />
+    </pattern>
+  </defs>
+  <style>
+    text { font-family: 'LXGW WenKai', 'Klee One', 'SF Compact Rounded', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .sk-title { font-weight: 700; fill: #2B303A; }
+    .sk-node { font-weight: 600; fill: #2B303A; }
+    .sk-sub { font-weight: 400; fill: #555E6E; }
+    .sk-edge-lbl { font-weight: 500; fill: #555E6E; }
+  </style>
+  <rect width="1115" height="426" fill="#FCF9F2" />
+  <rect width="1115" height="426" fill="url(#paper-dots)" opacity="0.72" />
+  <rect x="8" y="8" width="1099" height="410" rx="14" fill="none" stroke="#E2DACB" stroke-width="1.2" opacity="0.85" />
+  <g class="subgraph" data-id="S1">
+  <path d="M 124.1 51.6 Q 254.5 51.9 385 52 Q 399.2 52.1 399.3 66.2 Q 399.1 112 398.8 158.3 Q 399.3 171.9 384.8 171.7 Q 254.5 171.6 123.8 172.3 Q 110.2 172.2 110 157.9 Q 110.4 112 110.2 66.1 Q 110.1 52.1 124 51.9 Z" fill="#f2f5f6" stroke="none" />
+  <path d="M 124.1 51.6 Q 254.5 51.9 385 52 Q 399.2 52.1 399.3 66.2 Q 399.1 112 398.8 158.3 Q 399.3 171.9 384.8 171.7 Q 254.5 171.6 123.8 172.3 Q 110.2 172.2 110 157.9 Q 110.4 112 110.2 66.1 Q 110.1 52.1 124 51.9 Z" fill="none" stroke="#2B5B84" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="S2">
+  <path d="M 514.8 52 Q 644 51.5 773.2 51.7 Q 786.9 51.8 787.3 66 Q 787.6 112 786.9 157.9 Q 786.8 171.8 773.2 171.8 Q 644 172.3 514.7 171.7 Q 500.9 172 501.1 158.2 Q 500.7 112 501 66 Q 500.9 52.1 515 51.9 Z" fill="#f0f6ef" stroke="none" />
+  <path d="M 514.8 52 Q 644 51.5 773.2 51.7 Q 786.9 51.8 787.3 66 Q 787.6 112 786.9 157.9 Q 786.8 171.8 773.2 171.8 Q 644 172.3 514.7 171.7 Q 500.9 172 501.1 158.2 Q 500.7 112 501 66 Q 500.9 52.1 515 51.9 Z" fill="none" stroke="#246A5A" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <g class="subgraph" data-id="S3">
+  <path d="M 826.7 52 Q 939.4 52.2 1052.7 52.2 Q 1066.4 52 1066.6 66.3 Q 1066.1 112 1066.3 157.9 Q 1066.7 172.2 1052.6 171.9 Q 939.4 172 826.3 172.2 Q 812.5 171.9 812.2 158 Q 811.8 112 812.3 65.7 Q 812.6 52.2 826.5 52.1 Z" fill="#fdf6e3" stroke="none" />
+  <path d="M 826.7 52 Q 939.4 52.2 1052.7 52.2 Q 1066.4 52 1066.6 66.3 Q 1066.1 112 1066.3 157.9 Q 1066.7 172.2 1052.6 171.9 Q 939.4 172 826.3 172.2 Q 812.5 171.9 812.2 158 Q 811.8 112 812.3 65.7 Q 812.6 52.2 826.5 52.1 Z" fill="none" stroke="#9C6A0F" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 5" />
+  </g>
+  <path d="M 254.5 154 Q 254.9 192.2 254.5 230" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 249.6 221.5 L 254.5 230 L 259.4 221.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 644 154 Q 643.9 167.9 644 181 Q 644 193 632 193 Q 455.1 193.3 266.5 193 Q 254.5 193 254.5 205 Q 254.2 211.4 254.5 230" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 249.6 221.5 L 254.5 230 L 259.4 221.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 939.4 154 Q 939.8 167.1 939.4 181 Q 939.4 193 927.4 193 Q 602.8 192.7 266.5 193 Q 254.5 193 254.5 205 Q 254.9 211.3 254.5 230" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 249.6 221.5 L 254.5 230 L 259.4 221.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 254.5 283 Q 254.8 304.1 254.5 325" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 249.6 316.5 L 254.5 325 L 259.4 316.5" fill="none" stroke="#475061" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <g class="node" data-id="G1" data-shape="rectangle">
+  <rect x="136" y="90" width="245" height="66" rx="10" ry="10" fill="#C3D9F0" />
+  <path d="M 142.1 85.9 Q 254.5 85.4 367 86.2 Q 377.2 86.3 377.2 95.8 Q 377.2 119 376.8 142 Q 376.8 151.8 366.9 152.1 Q 254.5 152.5 142.1 152.1 Q 132.2 152 132 142.3 Q 131.4 119 132.3 96 Q 132 85.9 142.2 86.3 Z" fill="#E3F0FC" stroke="none" />
+  <rect x="142" y="89" width="225" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 142.1 85.9 Q 254.5 85.4 367 86.2 Q 377.2 86.3 377.2 95.8 Q 377.2 119 376.8 142 Q 376.8 151.8 366.9 152.1 Q 254.5 152.5 142.1 152.1 Q 132.2 152 132 142.3 Q 131.4 119 132.3 96 Q 132 85.9 142.2 86.3 Z" fill="none" stroke="#2B5B84" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 142.2 86.1 Q 254.5 86.8 367.2 86 Q 377.3 86.2 376.8 96 Q 377.4 119 377.1 142 Q 376.8 151.9 367.1 152 Q 254.5 151.7 142 152.4 Q 132.1 151.8 132.3 141.7 Q 131.6 119 132 96 Q 132 86.2 141.8 86 Z" fill="none" stroke="#2B5B84" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="254.5" y="114" text-anchor="middle" font-size="13">云端执行环境 + 长期记忆</text>
+    <text class="sk-sub" x="254.5" y="133" text-anchor="middle" font-size="11.4">授权工具登录 / 定时任务 / 多 Bot 群聊</text>
+  </g>
+  <g class="node" data-id="M1" data-shape="rectangle">
+  <rect x="527" y="90" width="242" height="66" rx="10" ry="10" fill="#B7E0D1" />
+  <path d="M 533 86 Q 644 85.8 755.1 85.8 Q 764.9 85.9 764.9 96.2 Q 764.5 119 765.2 142 Q 764.9 152.3 754.9 152.1 Q 644 151.5 533 152 Q 522.9 151.8 522.8 142.1 Q 522.7 119 522.7 95.9 Q 523.1 86.2 533 85.7 Z" fill="#DFF3EC" stroke="none" />
+  <rect x="533" y="89" width="222" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 533 86 Q 644 85.8 755.1 85.8 Q 764.9 85.9 764.9 96.2 Q 764.5 119 765.2 142 Q 764.9 152.3 754.9 152.1 Q 644 151.5 533 152 Q 522.9 151.8 522.8 142.1 Q 522.7 119 522.7 95.9 Q 523.1 86.2 533 85.7 Z" fill="none" stroke="#246A5A" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 532.8 86 Q 644 85.5 755 86.1 Q 764.9 86.1 765.2 95.9 Q 764.8 119 765.2 142.3 Q 764.7 151.8 755.1 151.8 Q 644 152.5 533.3 151.9 Q 522.9 152.3 523.1 141.9 Q 522.6 119 523.4 95.8 Q 523.1 86.3 533.2 86.4 Z" fill="none" stroke="#246A5A" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="644" y="114" text-anchor="middle" font-size="13">独立安全虚拟机 + 完整浏览器</text>
+    <text class="sk-sub" x="644" y="133" text-anchor="middle" font-size="11.4">离线打理日历 / 邮件 / 比价 / 目标追踪</text>
+  </g>
+  <g class="node" data-id="X1" data-shape="rectangle">
+  <rect x="838.4" y="90" width="210" height="66" rx="10" ry="10" fill="#F2DC9B" />
+  <path d="M 844.2 86.2 Q 939.4 86.4 1034.3 85.8 Q 1044.6 86.3 1044.3 96.1 Q 1044.8 119 1044.4 141.8 Q 1044.3 152.2 1034.2 152 Q 939.4 152.6 844.5 152 Q 834.7 152.2 834.2 141.9 Q 834 119 834.4 96 Q 834.3 85.8 844.6 86.2 Z" fill="#FFF3CE" stroke="none" />
+  <rect x="844.4" y="89" width="190" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 844.2 86.2 Q 939.4 86.4 1034.3 85.8 Q 1044.6 86.3 1044.3 96.1 Q 1044.8 119 1044.4 141.8 Q 1044.3 152.2 1034.2 152 Q 939.4 152.6 844.5 152 Q 834.7 152.2 834.2 141.9 Q 834 119 834.4 96 Q 834.3 85.8 844.6 86.2 Z" fill="none" stroke="#9C6A0F" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 844.5 85.8 Q 939.4 86.4 1034.6 86.1 Q 1044.3 85.7 1044.1 96.1 Q 1044 119 1044.1 142.1 Q 1044.2 151.7 1034.6 152.2 Q 939.4 152 844.1 152 Q 834.3 152.1 834.3 142.1 Q 834.7 119 834.5 96.2 Q 834.2 86 844.6 85.8 Z" fill="none" stroke="#9C6A0F" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="939.4" y="114" text-anchor="middle" font-size="13">打通抖音 / 飞书 / 出行健康</text>
+    <text class="sk-sub" x="939.4" y="133" text-anchor="middle" font-size="11.4">主动提醒 + 代打电话订餐执行</text>
+  </g>
+  <g class="node" data-id="Base" data-shape="rectangle">
+  <rect x="47.5" y="238" width="422" height="47" rx="10" ry="10" fill="#D8C6F0" />
+  <path d="M 53.7 234.2 Q 254.5 234.5 455.8 234.1 Q 465.4 234.1 465.7 244 Q 464.9 257.5 465.5 271.3 Q 465.4 281.1 455.6 280.9 Q 254.5 280.8 53.5 280.9 Q 43.7 281.1 43.5 270.9 Q 43.7 257.5 43.7 244.2 Q 43.3 234 53.2 234.2 Z" fill="#EFE7FA" stroke="none" />
+  <rect x="53.5" y="237" width="402" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 53.7 234.2 Q 254.5 234.5 455.8 234.1 Q 465.4 234.1 465.7 244 Q 464.9 257.5 465.5 271.3 Q 465.4 281.1 455.6 280.9 Q 254.5 280.8 53.5 280.9 Q 43.7 281.1 43.5 270.9 Q 43.7 257.5 43.7 244.2 Q 43.3 234 53.2 234.2 Z" fill="none" stroke="#5F4294" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 53.5 234.2 Q 254.5 233.2 455.5 234.1 Q 465.4 234.1 465.6 244 Q 465 257.5 465.1 271 Q 465.7 281.1 455.5 281.3 Q 254.5 280.3 53.2 281 Q 43.8 280.7 43.5 271.2 Q 43.7 257.5 43.6 243.9 Q 43.6 234.1 53.6 234.1 Z" fill="none" stroke="#5F4294" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="254.5" y="262" text-anchor="middle" font-size="13">共同底座：常驻沙箱 + 长期记忆 + 主动执行 + 工具/API 连接</text>
+  </g>
+  <g class="node" data-id="Guard" data-shape="rectangle">
+  <rect x="46" y="333" width="425" height="47" rx="10" ry="10" fill="#F2C5BB" />
+  <path d="M 51.8 328.9 Q 254.5 329.2 457.1 328.7 Q 467.2 329 467.2 339 Q 466.5 352.5 467.3 366.3 Q 466.8 375.8 456.9 376.2 Q 254.5 376.5 51.7 375.8 Q 42 375.8 41.7 365.9 Q 42.5 352.5 42 339 Q 41.8 329.1 52 329.3 Z" fill="#FDE6E1" stroke="none" />
+  <rect x="52" y="332" width="405" height="3" rx="1.5" fill="#FFFFFF" opacity="0.55" />
+  <path d="M 51.8 328.9 Q 254.5 329.2 457.1 328.7 Q 467.2 329 467.2 339 Q 466.5 352.5 467.3 366.3 Q 466.8 375.8 456.9 376.2 Q 254.5 376.5 51.7 375.8 Q 42 375.8 41.7 365.9 Q 42.5 352.5 42 339 Q 41.8 329.1 52 329.3 Z" fill="none" stroke="#A84232" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 52.2 328.8 Q 254.5 328.7 457.1 328.9 Q 466.8 328.8 467.2 339 Q 466.6 352.5 467.3 365.7 Q 466.8 376.2 457.2 375.7 Q 254.5 376.4 52 376.1 Q 42.2 375.9 41.6 366.1 Q 41.9 352.5 42 339 Q 41.7 328.9 51.8 328.9 Z" fill="none" stroke="#A84232" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" opacity="0.32" />
+    <text class="sk-node" x="254.5" y="357" text-anchor="middle" font-size="13">共同风险护栏：最小授权 / 人工审批 / 隐私隔离 / 责任可追溯</text>
+  </g>
+  <g class="subgraph-tape" data-id="S1">
+    <rect x="128" y="41" width="242.8" height="25" rx="7" fill="#C3D9F0" opacity="0.65" />
+    <rect x="126" y="39" width="242.8" height="25" rx="7" fill="#D0E4F8" stroke="#2B5B84" stroke-width="1.4" />
+    <text class="sk-title" x="247.4" y="55.8" text-anchor="middle" font-size="12.4" fill="#2B5B84">🧑‍💻 xAI Grok Bot（工作队友）</text>
+  </g>
+  <g class="subgraph-tape" data-id="S2">
+    <rect x="519" y="41" width="201.9" height="25" rx="7" fill="#B7E0D1" opacity="0.65" />
+    <rect x="517" y="39" width="201.9" height="25" rx="7" fill="#C6E9DC" stroke="#246A5A" stroke-width="1.4" />
+    <text class="sk-title" x="617.9" y="55.8" text-anchor="middle" font-size="12.4" fill="#246A5A">🏠 Meta Muse（生活托管）</text>
+  </g>
+  <g class="subgraph-tape" data-id="S3">
+    <rect x="830.4" y="41" width="212.8" height="25" rx="7" fill="#F2DC9B" opacity="0.65" />
+    <rect x="828.4" y="39" width="212.8" height="25" rx="7" fill="#FCE9B1" stroke="#9C6A0F" stroke-width="1.4" />
+    <text class="sk-title" x="934.8" y="55.8" text-anchor="middle" font-size="12.4" fill="#9C6A0F">📱 字节「小豆」（本土生态）</text>
+  </g>
+</svg>

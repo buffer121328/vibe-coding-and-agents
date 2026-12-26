@@ -49,7 +49,7 @@ flowchart TD
 
 函数签名 `greet(name: str) -> str` 是你写代码时看到的那份清单，[JSON Schema](https://json-schema.org/) 是对外发布的那份清单。框架要把前者翻译成后者，客户端才知道这个工具要什么参数、参数是什么类型、哪些必填。
 
-**函数检查（introspection）**指的是读取函数自身的声明信息：参数名、类型、默认值、返回注解和 docstring。它不运行函数，也不靠猜测来判断函数是做什么的——所有信息都来自函数定义和它的文档字符串。
+**函数检查（introspection）** 指的是读取函数自身的声明信息：参数名、类型、默认值、返回注解和 docstring。它不运行函数，也不靠猜测来判断函数是做什么的——所有信息都来自函数定义和它的文档字符串。
 
 [ParsedFunction](https://gofastmcp.com/python-sdk/fastmcp-tools-function_parsing) 在本章实现里结合 [Pydantic TypeAdapter](https://pydantic.dev/docs/validation/latest/concepts/type_adapter/) 生成和校验合同。
 
@@ -88,7 +88,7 @@ flowchart LR
   N --> R["返回工具目录"]
 ```
 
-**Provider（能力来源）**是工具的出处，不同 Provider 可以来自不同的组件来源；**Transform（转换）**在登记或输出环节调整工具信息，比如统一加上命名空间前缀，或改写对外展示的说明。有了这两层，同一个服务才能组合本地工具、代理工具和动态能力，而不必把所有函数都塞进同一个文件。
+**Provider（能力来源）** 是工具的出处，不同 Provider 可以来自不同的组件来源；**Transform（转换）** 在登记或输出环节调整工具信息，比如统一加上命名空间前缀，或改写对外展示的说明。有了这两层，同一个服务才能组合本地工具、代理工具和动态能力，而不必把所有函数都塞进同一个文件。
 
 这也解释了两个现象：
 

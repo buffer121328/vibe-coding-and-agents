@@ -262,4 +262,4 @@ FastMCP 的最小闭环只有四步：
 - [FastMCP 官方安装说明](https://gofastmcp.com/getting-started/installation)
 - [Model Context Protocol 官方站点](https://modelcontextprotocol.io/)
 
-**下一节：**用异步 `Client` 调用 HTTP 服务，并让工具返回一张能在对话里直接显示的可视化卡片。
+**下一节：** 用异步 `Client` 调用 HTTP 服务，并让工具返回一张能在对话里直接显示的可视化卡片。

@@ -163,6 +163,9 @@ export default withMermaid(defineConfig({
     },
     lastUpdated: { text: '最后更新' },
     docFooter: { prev: '上一篇', next: '下一篇' },
+    footer: {
+      message: '如需项目定制、简历优化可以私信我：<a href="mailto:buffer121328@163.com">buffer121328@163.com</a>',
+    },
     darkModeSwitchLabel: '主题',
     lightModeSwitchTitle: '切换到浅色模式',
     darkModeSwitchTitle: '切换到深色模式',

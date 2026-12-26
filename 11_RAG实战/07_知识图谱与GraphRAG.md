@@ -159,7 +159,7 @@ LightRAG 的改动不大却很有效：建图时除了抽取实体，还额外�
 
 ### HippoRAG：检索时才在图上“扩散”，像海马体做记忆索引
 
-HippoRAG 借鉴了神经科学里**海马体做记忆索引**的理论：知识不靠提前写摘要，而是在**检索的那一刻**用**个性化 PageRank（PPR）**在图上做多跳扩散——从一个入口实体出发，顺着关系一圈圈把相关节点“激活”。因此它特别擅长“跨文档多跳问答”（A 文档说了甲、B 文档说了乙，答案要把甲和乙连起来才成立），而且因为没有社区摘要这一步，成本远低于微软 GraphRAG。仓库：[OSU-NLP-Group/HippoRAG](https://github.com/OSU-NLP-Group/HippoRAG)。
+HippoRAG 借鉴了神经科学里**海马体做记忆索引**的理论：知识不靠提前写摘要，而是在**检索的那一刻**用**个性化 PageRank（PPR）** 在图上做多跳扩散——从一个入口实体出发，顺着关系一圈圈把相关节点“激活”。因此它特别擅长“跨文档多跳问答”（A 文档说了甲、B 文档说了乙，答案要把甲和乙连起来才成立），而且因为没有社区摘要这一步，成本远低于微软 GraphRAG。仓库：[OSU-NLP-Group/HippoRAG](https://github.com/OSU-NLP-Group/HippoRAG)。
 
 > 🧩 **配套脚本**：`code/s07_graphrag.py` 的 `personalized_pagerank_hits()` 用个性化 PageRank 演示了这种从入口实体出发的多跳扩散。
 

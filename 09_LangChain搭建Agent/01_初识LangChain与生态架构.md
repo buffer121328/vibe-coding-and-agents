@@ -154,7 +154,7 @@ def route_by_complexity(request: ModelRequest, handler) -> ModelResponse:
 
 ### 7. 🆕 1.4 新特性：`langchain.mcp` 命名空间与 MCPAdapter——接入 MCP 工具生态（2026-09-03 发布）
 
-**MCP（Model Context Protocol）**是 Anthropic 发起的模型上下文协议（类比"AI 界的 USB-C 接口"），让任何大模型应用都能用同一套标准连接外部工具与数据源。1.4 起官方把 MCP 支持收编进**一等公民命名空间 `langchain.mcp`**：新增 `MCPAdapter` 适配器，一个入口搞定多服务器连接、鉴权与工具发现——以前要自己装 `langchain-mcp-adapters` 第三方包拼胶水代码，现在框架原生吃下：
+**MCP（Model Context Protocol）** 是 Anthropic 发起的模型上下文协议（类比"AI 界的 USB-C 接口"），让任何大模型应用都能用同一套标准连接外部工具与数据源。1.4 起官方把 MCP 支持收编进**一等公民命名空间 `langchain.mcp`**：新增 `MCPAdapter` 适配器，一个入口搞定多服务器连接、鉴权与工具发现——以前要自己装 `langchain-mcp-adapters` 第三方包拼胶水代码，现在框架原生吃下：
 
 ```python
 # 示意：pip install "langchain[mcp]"   （MCP 支持需装 extra，底层基于 fastmcp>=4.0）

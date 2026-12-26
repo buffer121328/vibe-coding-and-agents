@@ -303,7 +303,7 @@ uv run fastmcp dev apps s03_app_server.py
 - [FastMCP 4 GA 说明](https://blog.gofastmcp.com/3mufbh2vcv22o)
 - [Model Context Protocol 官方站点](https://modelcontextprotocol.io/)
 
-**下一步：**从 [MCP 原理篇](原理篇/README.md) 建立完整调用链，再读 [12.1 从 Python 函数到 MCP 服务端](01_快速开始_从函数到MCP服务.md)，打开 `code/s01_my_server.py` 对照运行。
+**下一步：** 从 [MCP 原理篇](原理篇/README.md) 建立完整调用链，再读 [12.1 从 Python 函数到 MCP 服务端](01_快速开始_从函数到MCP服务.md)，打开 `code/s01_my_server.py` 对照运行。
 
 ## 两个可运行实战项目
 

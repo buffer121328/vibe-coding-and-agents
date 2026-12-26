@@ -13,7 +13,7 @@
 <!-- 图表源文件：img/diagrams/overview-diagram-01.mmd；视觉风格：Pastel 多巴胺 -->
 <p align="center">
   <a href="img/diagrams/overview-diagram-01.svg">
-    <img src="img/diagrams/overview-diagram-01.svg" alt="🧭 第十五章整体认知图谱" width="631" style="max-width:100%;height:auto;">
+    <img src="img/diagrams/overview-diagram-01.svg" alt="🧭 第十五章整体认知图谱" width="530" style="max-width:100%;height:auto;">
   </a>
 </p>
 
@@ -21,7 +21,7 @@
 
 ## 章节目录导航
 
-下面五节分别讨论效率、岗位、历史参照、学习选择和行为边界：
+下面六节分别讨论效率、岗位、历史参照、学习选择、行为边界和 Agent 形态演进：
 
 1. **[15.1 生产力跃迁与超级个体红利：从“机械打字员”到“交响乐指挥官”](./01_生产力跃迁与超级个体红利.md)**
    - **核心内容**：枯燥样板代码与配置的秒级消灭；创造力的平民化破壁；**用真实实验数据讲清 AI 提效（GitHub 55% / 田间实验 26% / 英国政府每天省 56 分钟）**；超级个体真实案例（Base44 被 8000 万美元收购、Pieter Levels 一人年入 300 万美元）；认知探索门槛的指数级塌陷；**以及“AI 提速的三条边界红线”**。
@@ -37,6 +37,9 @@
 
 5. **[15.5 AI 绝不能碰的红线：技术有边界，敬畏是底线](./05_AI绝不能碰的红线.md)**
    - **核心内容**：围绕六类边界展开——未授权的安全攻击、歧视与情感操纵、暴力或违法内容、虚假信息、数据与隐私、学术诚信；结合授权、最小化采集、人工复核和来源核验，说明在实际任务中怎样判断与处理。
+
+6. **[15.6 从 Coze 退场到 Personal Agent：Agent 的下一形态是什么？](./06_从Coze退场到PersonalAgent_Agent的下一形态.md)**
+   - **核心内容**：复盘 2026 年底 Coze 企业版收缩与第一代闭源拖拽工作流退潮原因；提炼三条反脆弱选型原则（协议/数据主权/迁移成本）；横评 Grok Bot、Meta Muse、字节「小豆」三条 Personal Agent 路线及风险边界。
 
 ---
 

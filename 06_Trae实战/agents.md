@@ -1,6 +1,6 @@
 # AGENTS.md（Trae 章节 · 纪律红线）
 
-> 本文件**只收录严格禁止做的事（红线清单）**与项目目录速览。正向开发规范见项目 [.trae/rules/](./project_01_个人博客系统二次开发/.trae/rules/)（frontend / backend / general）与项目 [.traerules](./project_01_个人博客系统二次开发/.traerules)。
+> 本文件**只收录严格禁止做的事（红线清单）** 与项目目录速览。正向开发规范见项目 [.trae/rules/](./project_01_个人博客系统二次开发/.trae/rules/)（frontend / backend / general）与项目 [.traerules](./project_01_个人博客系统二次开发/.traerules)。
 > 撰写教学文档（章节 .md、README）按根目录 [agents.md](../agents.md) 执行。
 > 📌 阶段开发完成后须同步更新 agents.md 与 `.trae/rules/`（frontend / backend / general，含项目目录、文件清单与红线）——每个阶段开始前都站在已开发好的基础上推进。
 
